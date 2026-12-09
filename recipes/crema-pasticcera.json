@@ -1,0 +1,61 @@
+{
+  "id": "crema-pasticcera",
+  "title": {"it": "Crema pasticcera dello zio Piero", "en": "Uncle Piero's pastry cream"},
+  "description": {
+    "it": "Crema pasticcera con le uova montate versate nel latte caldo: si addensa in pochi secondi.",
+    "en": "Pastry cream made by pouring whipped eggs into hot milk: it thickens in seconds."
+  },
+  "tags": ["dolce", "base", "senza-glutine"],
+  "servings": 750,
+  "servings_unit": {"it": ["grammo di crema", "grammi di crema"], "en": ["gram of cream", "grams of cream"]},
+  "yield_g": 750,
+  "equipment": ["saucepan", "hand-mixer", "whisk"],
+  "ingredients": [
+    {"ingredient": "milk", "grams": 500, "unit": "g"},
+    {"ingredient": "sugar", "grams": 150},
+    {"ingredient": "egg-yolk", "grams": 72, "unit": "piece", "estimated": true, "original": "tuorli 4"},
+    {"ingredient": "cornstarch", "grams": 40, "original": "maizena o farina Bi-Aglut 40 gr",
+     "note": {"it": "o farina senza glutine Bi-Aglut", "en": "or Bi-Aglut gluten-free flour"}},
+    {"ingredient": "vanilla", "to_taste": true, "original": "bacca di vaniglia o scorza limone o vanillina"}
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Monta a lungo i tuorli con lo zucchero, poi incorpora l'amido cercando di non smontare il composto.",
+        "en": "Whip the yolks and sugar for a long time, then fold in the starch without knocking the air out."
+      },
+      "actions": [{"action": "separate-egg", "units": 4}, {"action": "whip", "units": 1}]
+    },
+    {
+      "text": {
+        "it": "In un pentolino scalda il latte con la scorza di limone e/o i semi della bacca di vaniglia fin quasi a ebollizione. (La vanillina invece va aggiunta a freddo, alla fine.)",
+        "en": "In a saucepan heat the milk with the lemon zest and/or the seeds of the vanilla pod until almost boiling. (Vanillin goes in at the end, once cold.)"
+      },
+      "passive_min": 8
+    },
+    {
+      "text": {
+        "it": "Versa le uova montate nel latte. Aspetta che il latte le scaldi bene: il latte sale dai lati fino a bucare al centro la montata. Poi gira energicamente con la frusta finché si addensa, 12-15 secondi.",
+        "en": "Pour the whipped eggs into the milk. Wait for the milk to heat them through: the milk rises around the sides until it breaks through the centre. Then whisk hard until it thickens, 12–15 seconds."
+      },
+      "active_min": 3,
+      "original_time": "girate vigorosamente con la frusta finché si addensa (12-15 secondi)"
+    },
+    {
+      "text": {
+        "it": "Travasa in una ciotola e copri con pellicola a contatto, così non si forma la crosticina. Fai raffreddare rapidamente e, se la usi, aggiungi ora la vanillina.",
+        "en": "Transfer to a bowl and cover with cling film touching the surface so no skin forms. Cool quickly and, if using it, stir in the vanillin now."
+      },
+      "active_min": 2,
+      "passive_min": 30
+    }
+  ],
+  "tips": [
+    {
+      "it": "Metodo dello zio Piero (imparato da Montersino, in internet c'è il video), con le dosi della Bi-Aglut.",
+      "en": "Uncle Piero's method (learned from Montersino; there is a video online), with Bi-Aglut's quantities."
+    }
+  ],
+  "source": {"file": "DOLCI/creme - budini - panna cotta -creme brulè/CREMA PASTICCERA.doc", "credit": "Zio Piero"},
+  "reviewed": false
+}

@@ -1,0 +1,62 @@
+{
+  "baking-tray": {
+    "name": {"it": "Teglia da forno", "en": "Baking tray"},
+    "kind": "pan"
+  },
+  "bottles": {
+    "name": {"it": "Bottiglie", "en": "Bottles"},
+    "kind": "tool"
+  },
+  "bread-machine": {
+    "name": {"it": "Macchina del pane (facoltativa)", "en": "Bread machine (optional)"},
+    "kind": "tool"
+  },
+  "cooling-rack": {
+    "name": {"it": "Gratella", "en": "Cooling rack"},
+    "kind": "tool"
+  },
+  "frying-pan": {
+    "name": {"it": "Padella", "en": "Frying pan"},
+    "kind": "tool"
+  },
+  "glass-jar": {
+    "name": {"it": "Barattolo di vetro a chiusura ermetica", "en": "Airtight glass jar"},
+    "kind": "tool"
+  },
+  "hand-mixer": {
+    "name": {"it": "Fruste elettriche", "en": "Electric hand mixer"},
+    "kind": "tool"
+  },
+  "immersion-blender": {
+    "name": {"it": "Frullatore a immersione", "en": "Immersion blender"},
+    "kind": "tool"
+  },
+  "jam-jars": {
+    "name": {"it": "Vasetti per conserve", "en": "Preserving jars"},
+    "kind": "tool"
+  },
+  "large-pot": {
+    "name": {"it": "Pentola capiente", "en": "Large pot"},
+    "kind": "tool"
+  },
+  "saucepan": {
+    "name": {"it": "Pentolino", "en": "Saucepan"},
+    "kind": "tool"
+  },
+  "springform": {
+    "name": {"it": "Tortiera", "en": "Cake tin"},
+    "kind": "pan"
+  },
+  "strainer": {
+    "name": {"it": "Colino", "en": "Strainer"},
+    "kind": "tool"
+  },
+  "tall-pan": {
+    "name": {"it": "Tegame a bordi alti con coperchio", "en": "Deep pan with lid"},
+    "kind": "tool"
+  },
+  "whisk": {
+    "name": {"it": "Frusta", "en": "Whisk"},
+    "kind": "tool"
+  }
+}

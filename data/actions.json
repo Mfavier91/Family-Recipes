@@ -1,0 +1,52 @@
+{
+  "chop-carrot": {
+    "name": {"it": "Pelare e tagliare carote", "en": "Peel and cut carrots"},
+    "unit": {"it": ["carota", "carote"], "en": ["carrot", "carrots"]},
+    "default_s": 60
+  },
+  "chop-onion": {
+    "name": {"it": "Pelare e tritare cipolle", "en": "Peel and chop onions"},
+    "unit": {"it": ["cipolla", "cipolle"], "en": ["onion", "onions"]},
+    "default_s": 120
+  },
+  "clean-greens": {
+    "name": {"it": "Mondare e lavare verdure a foglia", "en": "Trim and wash leafy greens"},
+    "unit": {"it": ["etto", "etti"], "en": ["× 100 g", "× 100 g"]},
+    "default_s": 90
+  },
+  "hull-strawberries": {
+    "name": {"it": "Lavare e tagliare fragole", "en": "Wash, hull and cut strawberries"},
+    "unit": {"it": ["etto", "etti"], "en": ["× 100 g", "× 100 g"]},
+    "default_s": 60
+  },
+  "knead-dough": {
+    "name": {"it": "Impastare a mano", "en": "Knead by hand"},
+    "unit": {"it": ["impasto da ½ kg di farina", "impasti da ½ kg di farina"], "en": ["batch of ½ kg flour", "batches of ½ kg flour"]},
+    "default_s": 600
+  },
+  "peel-potato": {
+    "name": {"it": "Pelare e tagliare patate", "en": "Peel and cut potatoes"},
+    "unit": {"it": ["patata", "patate"], "en": ["potato", "potatoes"]},
+    "default_s": 60
+  },
+  "separate-egg": {
+    "name": {"it": "Separare uova", "en": "Separate eggs"},
+    "unit": {"it": ["uovo", "uova"], "en": ["egg", "eggs"]},
+    "default_s": 20
+  },
+  "shape-roll": {
+    "name": {"it": "Formare panini", "en": "Shape rolls"},
+    "unit": {"it": ["panino", "panini"], "en": ["roll", "rolls"]},
+    "default_s": 30
+  },
+  "shape-small-pieces": {
+    "name": {"it": "Formare gnocchi o pezzetti", "en": "Shape gnocchi or small pieces"},
+    "unit": {"it": ["etto di impasto", "etti di impasto"], "en": ["× 100 g dough", "× 100 g dough"]},
+    "default_s": 120
+  },
+  "whip": {
+    "name": {"it": "Montare (uova, panna)", "en": "Whip (eggs, cream)"},
+    "unit": {"it": ["volta", "volte"], "en": ["batch", "batches"]},
+    "default_s": 300
+  }
+}

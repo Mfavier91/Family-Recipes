@@ -1,0 +1,73 @@
+{
+  "id": "arrosto-ubriaco",
+  "title": {"it": "Arrosto ubriaco di coppa", "en": "Drunken pork neck roast"},
+  "description": {
+    "it": "Coppa di maiale cotta lentamente nello spumante, con il sugo addensato frullando patata e cipolla.",
+    "en": "Pork neck slowly braised in sparkling wine, with a sauce thickened by blending the potato and onion."
+  },
+  "tags": ["secondo", "carne"],
+  "servings": 4,
+  "equipment": ["tall-pan", "immersion-blender"],
+  "ingredients": [
+    {"ingredient": "coppa-roast", "grams": 650, "estimated": true, "original": "arrosto di coppa di maiale da 600/700 gr"},
+    {"ingredient": "sparkling-wine", "grams": 740, "unit": "ml", "estimated": true, "original": "1 bottiglia di spumante brut o vino bianco"},
+    {"ingredient": "onion", "grams": 120, "unit": "piece", "estimated": true, "original": "1 cipolla media"},
+    {"ingredient": "potato", "grams": 150, "unit": "piece", "estimated": true, "original": "1 patata media"},
+    {"ingredient": "rosemary", "to_taste": true, "original": "rosmarino (un paio di rametti)"},
+    {"ingredient": "olive-oil", "to_taste": true, "original": "olio"},
+    {"ingredient": "salt", "grams": 5, "unit": "tsp", "estimated": true, "original": "sale (un cucchiaino)"},
+    {"ingredient": "flour-00", "grams": 24, "unit": "tbsp", "estimated": true,
+     "original": "2 cucchiai di farina o amido di mais (per la quantità dipende da quanto è liquido il sugo)",
+     "note": {"it": "o amido di mais, secondo quanto è liquido il sugo", "en": "or cornflour, depending on how runny the sauce is"}}
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pela patata e cipolla e tagliale in 4 pezzi. In un tegame ampio a bordi alti falle dorare in un filo d'olio.",
+        "en": "Peel the potato and onion and cut each into 4. In a wide, deep pan, brown them in a little oil."
+      },
+      "actions": [{"action": "peel-potato", "units": 1}, {"action": "chop-onion", "units": 1}]
+    },
+    {
+      "text": {
+        "it": "Alza la fiamma, aggiungi la carne e rosolala bene su tutti i lati, così i succhi restano dentro.",
+        "en": "Turn up the heat, add the meat and brown it well on every side to seal in the juices."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "A fiamma massima versa tutto lo spumante in una volta e lascia evaporare l'alcol per un minuto. Abbassa al minimo, aggiungi due rametti di rosmarino e un cucchiaino di sale, mescola e copri.",
+        "en": "On maximum heat pour in all the wine at once and let the alcohol evaporate for a minute. Turn the heat to the minimum, add two rosemary sprigs and a teaspoon of salt, stir and cover."
+      },
+      "active_min": 3,
+      "original_time": "lasciate evaporare l'alcool per un minutino"
+    },
+    {
+      "text": {
+        "it": "Cuoci coperto per circa 2 ore (dipende dalla grandezza). Ogni 30 minuti gira la carne e bagnala con un po' del suo brodo.",
+        "en": "Cook covered for about 2 hours (depending on size). Every 30 minutes turn the meat and baste it with some of its liquid."
+      },
+      "active_min": 8,
+      "passive_min": 120,
+      "original_time": "puntatelo ogni 30 minuti per 2 ore circa (dipende da quanto è grande)"
+    },
+    {
+      "text": {
+        "it": "Spegni, togli il coperchio e lascia raffreddare la carne nel vino. Quando è tiepida spostala su un tagliere e tagliala a fette spesse.",
+        "en": "Turn off the heat, remove the lid and let the meat cool in the wine. When lukewarm, move it to a board and cut thick slices."
+      },
+      "active_min": 5,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Riscalda il sugo, aggiungi la farina e frulla con il frullatore a immersione insieme a patata e cipolla. Regola di sale, rimetti le fette nel sugo e scaldale a fiamma vivace. Servi ben caldo con pane croccante, polenta o purè.",
+        "en": "Reheat the cooking liquid, add the flour and blend it with the potato and onion using an immersion blender. Season with salt, put the slices back and heat them over a high flame. Serve very hot with crusty bread, polenta or mashed potatoes."
+      },
+      "active_min": 10
+    }
+  ],
+  "source": {"file": "CARNE/maiale/AAA arrosto di coppa ubriaco.doc"},
+  "reviewed": false
+}

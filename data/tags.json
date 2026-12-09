@@ -1,0 +1,22 @@
+{
+  "antipasto": {"it": "Antipasti", "en": "Starters"},
+  "primo": {"it": "Primi", "en": "First courses"},
+  "zuppa": {"it": "Zuppe e vellutate", "en": "Soups"},
+  "secondo": {"it": "Secondi", "en": "Main courses"},
+  "carne": {"it": "Carne", "en": "Meat"},
+  "pesce": {"it": "Pesce", "en": "Fish"},
+  "contorno": {"it": "Contorni e verdure", "en": "Sides and vegetables"},
+  "pane": {"it": "Pane e lievitati", "en": "Bread and leavened"},
+  "pizza-focaccia": {"it": "Pizza e focaccia", "en": "Pizza and focaccia"},
+  "dolce": {"it": "Dolci", "en": "Desserts"},
+  "base": {"it": "Preparazioni di base", "en": "Base recipes"},
+  "salsa": {"it": "Salse, paté e creme", "en": "Sauces, pâtés and spreads"},
+  "conserva": {"it": "Conserve e marmellate", "en": "Preserves and jams"},
+  "liquore": {"it": "Liquori", "en": "Liqueurs"},
+  "senza-glutine": {"it": "Senza glutine", "en": "Gluten-free"},
+  "vegetariano": {"it": "Vegetariano", "en": "Vegetarian"},
+  "forno": {"it": "Al forno", "en": "Oven-baked"},
+  "mondo": {"it": "Cucina dal mondo", "en": "World cuisine"},
+  "natale": {"it": "Natale", "en": "Christmas"},
+  "pasqua": {"it": "Pasqua", "en": "Easter"}
+}

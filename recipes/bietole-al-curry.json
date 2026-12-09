@@ -1,0 +1,59 @@
+{
+  "id": "bietole-al-curry",
+  "title": {"it": "Bietole al curry", "en": "Curried Swiss chard"},
+  "description": {
+    "it": "Un contorno saporito, e anche leggero se usi yogurt o latte di cocco al posto della panna.",
+    "en": "A tasty side dish, and a light one too if you use yoghurt or coconut milk instead of cream."
+  },
+  "tags": ["contorno", "vegetariano"],
+  "servings": 4,
+  "equipment": ["tall-pan"],
+  "ingredients": [
+    {"ingredient": "chard", "grams": 1000},
+    {"ingredient": "onion", "grams": 60, "unit": "piece", "estimated": true, "original": "1/2 cipolla o 1 scalogno",
+     "note": {"it": "o 1 scalogno", "en": "or 1 shallot"}},
+    {"ingredient": "butter", "grams": 15, "unit": "piece", "estimated": true, "original": "1 noce di burro"},
+    {"ingredient": "vegetable-stock", "grams": 100, "unit": "ml", "original": "1 dl di brodo vegetale"},
+    {"ingredient": "tomato-paste", "grams": 15, "unit": "tbsp", "estimated": true, "original": "1 cucchiaio di concentrato di pomodoro"},
+    {"ingredient": "curry-paste", "grams": 15, "unit": "tbsp", "estimated": true, "original": "1 cucchiaio di curry in pasta (o in polvere)"},
+    {"ingredient": "cooking-cream", "grams": 100, "unit": "ml", "estimated": true,
+     "original": "q dl di panna (o yogurt/latte di cocco)",
+     "note": {"it": "o yogurt o latte di cocco", "en": "or yoghurt or coconut milk"}},
+    {"ingredient": "salt", "to_taste": true, "original": "salate se il caso"}
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Monda, lava e taglia le bietole a strisce. Sbuccia e affetta la cipolla (o lo scalogno). Sciogli il curry e il concentrato nel brodo vegetale.",
+        "en": "Trim, wash and cut the chard into strips. Peel and slice the onion (or shallot). Stir the curry and tomato paste into the vegetable stock."
+      },
+      "actions": [{"action": "clean-greens", "units": 10}, {"action": "chop-onion", "units": 0.5}],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "In una padella capiente soffriggi la cipolla nel burro, aggiungi le bietole e lasciale insaporire. Copri con il brodo, abbassa la fiamma, metti il coperchio e cuoci per circa 25 minuti.",
+        "en": "In a large pan fry the onion in the butter, add the chard and let it take on flavour. Cover with the stock, lower the heat, put the lid on and cook for about 25 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 25,
+      "original_time": "lasciate cuocere per circa 25 minuti"
+    },
+    {
+      "text": {
+        "it": "Togli il coperchio e lascia evaporare il liquido in eccesso. Sala se serve, aggiungi la panna (o lo yogurt o il latte di cocco) e mescola. Servi caldo.",
+        "en": "Remove the lid and let the excess liquid evaporate. Salt if needed, add the cream (or yoghurt or coconut milk) and stir. Serve hot."
+      },
+      "active_min": 3,
+      "passive_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel testo originale c'è «q dl di panna»: probabilmente 1 dl, da verificare.",
+      "en": "The original says \"q dl of cream\": probably 1 dl, to be checked."
+    }
+  ],
+  "source": {"file": "verdure/AAA Bietole al curry.odt"},
+  "reviewed": false
+}

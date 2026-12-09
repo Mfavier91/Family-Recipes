@@ -1,0 +1,62 @@
+{
+  "id": "marmellata-di-fragole",
+  "title": {"it": "Marmellata di fragole di Rossanina", "en": "Rossanina's strawberry jam"},
+  "description": {
+    "it": "Marmellata in tre tempi: macerazione, una notte di riposo e una cottura velocissima.",
+    "en": "Jam made in three stages: maceration, a night's rest and a very quick boil."
+  },
+  "tags": ["conserva"],
+  "servings": 6,
+  "servings_unit": {"it": ["vasetto da 250 g", "vasetti da 250 g"], "en": ["250 g jar", "250 g jars"]},
+  "equipment": ["large-pot", "jam-jars", "immersion-blender"],
+  "ingredients": [
+    {"ingredient": "strawberries", "grams": 1000, "original": "un chilo di fragole non trattate",
+     "note": {"it": "non trattate", "en": "unsprayed"}},
+    {"ingredient": "sugar", "grams": 700},
+    {"ingredient": "lemon-juice", "grams": 35, "unit": "piece", "estimated": true, "original": "il succo di un limone"}
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava le fragole, togli il picciolo e tagliale a pezzi. Mescolale con lo zucchero e il succo di limone e lasciale in infusione per un po' (anche tutta la notte in frigo).",
+        "en": "Wash and hull the strawberries and cut them into pieces. Mix with the sugar and lemon juice and leave to macerate for a while (even overnight in the fridge)."
+      },
+      "actions": [{"action": "hull-strawberries", "units": 10}],
+      "passive_min": 120,
+      "original_time": "lascio in infusione per un po' (a volte anche tutta la notte in frigo)"
+    },
+    {
+      "text": {
+        "it": "Metti il succo rilasciato dalle fragole in una pentola e porta a bollore. Aggiungi le fragole e spegni.",
+        "en": "Pour the juice released by the strawberries into a pot and bring to the boil. Add the strawberries and turn off the heat."
+      },
+      "active_min": 5,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Travasa e lascia riposare coperto in frigo per una notte.",
+        "en": "Transfer to a container and leave covered in the fridge overnight."
+      },
+      "passive_min": 600,
+      "original_time": "lascio riposare, coperto, per una notte in frigo"
+    },
+    {
+      "text": {
+        "it": "Rimetti tutto nella pentola, porta a bollore LENTAMENTE, poi alza la fiamma e cuoci velocissimo per 10 minuti. Invasa subito.",
+        "en": "Put everything back in the pot, bring it SLOWLY to the boil, then turn up the heat and cook very fast for 10 minutes. Pour into jars straight away."
+      },
+      "active_min": 15,
+      "passive_min": 15,
+      "original_time": "cuocio velocissimo per 10 minuti e poi invaso"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con fragole biologiche, che contengono poca acqua, la marmellata diventa densissima; con fragole normali resta un po' liquida: in quel caso frullala un po' con il frullatore a immersione.",
+      "en": "With organic strawberries, which hold little water, the jam sets very thick; with ordinary ones it stays a bit runny: in that case blend it briefly with an immersion blender."
+    }
+  ],
+  "source": {"file": "DOLCI/Conserve/MARMELLATA DI FRAGOLE di Rossanina.doc", "credit": "Rossanina"},
+  "reviewed": false
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pan-di-spagna-senza-glutine",
+  "title": {"it": "Pan di spagna senza glutine", "en": "Gluten-free sponge cake"},
+  "description": {
+    "it": "Pan di spagna da 6 uova per una torta molto grande, testato solo con farina senza glutine.",
+    "en": "Six-egg sponge for a very large cake, tested only with gluten-free flour."
+  },
+  "tags": ["dolce", "base", "senza-glutine", "forno"],
+  "servings": 1,
+  "servings_unit": {"it": ["pan di spagna", "pan di spagna"], "en": ["sponge cake", "sponge cakes"]},
+  "yield_g": 850,
+  "pan": {"equipment": "baking-tray", "shape": "rect", "w_cm": 30, "l_cm": 40},
+  "equipment": ["baking-tray", "hand-mixer"],
+  "ingredients": [
+    {"ingredient": "egg", "grams": 330, "unit": "piece", "estimated": true, "original": "6 uova"},
+    {"ingredient": "sugar", "grams": 250},
+    {"ingredient": "gluten-free-flour", "grams": 300},
+    {"ingredient": "baking-powder", "grams": 8, "unit": "piece", "estimated": true, "original": "½ bustina di lievito"},
+    {"ingredient": "water", "grams": 45, "unit": "tbsp", "estimated": true,
+     "original": "qualche cucchiaio di acqua calda (si può sostituire con un uovo in più)",
+     "note": {"it": "calda; oppure un uovo in più", "en": "hot; or one more egg"}}
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Separa le uova e monta gli albumi a neve fermissima.",
+        "en": "Separate the eggs and whip the whites to very stiff peaks."
+      },
+      "actions": [{"action": "separate-egg", "units": 6}, {"action": "whip", "units": 1}]
+    },
+    {
+      "text": {
+        "it": "Monta i tuorli con lo zucchero, aggiungendo qualche cucchiaio di acqua calda.",
+        "en": "Whip the yolks with the sugar, adding a few spoonfuls of hot water."
+      },
+      "actions": [{"action": "whip", "units": 1}]
+    },
+    {
+      "text": {
+        "it": "Aggiungi ai tuorli, alternandoli, gli albumi montati e la farina setacciata; per ultimo il lievito.",
+        "en": "Fold the whipped whites and the sifted flour into the yolks, alternating them; add the baking powder last."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Versa in una teglia molto grande unta e infarinata e cuoci a 180 °C per 35-40 minuti.",
+        "en": "Pour into a very large greased and floured tray and bake at 180 °C for 35–40 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 38,
+      "original_time": "cuocere a 180° per 35/40 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con queste dosi serve una teglia molto grande: la mamma ha usato una teglia usa e getta più grande di una lasagnera da 12. Le misure 30 × 40 cm sono quelle della torta di fragole.",
+      "en": "These amounts need a very large tray: Mum used a disposable tray bigger than a 12-portion lasagne dish. The 30 × 40 cm size comes from the strawberry cake."
+    },
+    {
+      "it": "Ricetta testata solo con farina senza glutine: con la farina normale non è detto che venga uguale, e ci sono ricette più sicure fatte apposta.",
+      "en": "Only tested with gluten-free flour: with regular flour the result may differ, and there are safer recipes made for it."
+    }
+  ],
+  "source": {"file": "DOLCI/Torte a strati farciti/Torta di fragole (contiene la ricetta del Pan di spagna).doc"},
+  "reviewed": false
+}
