@@ -1,0 +1,125 @@
+{
+  "id": "tagliatelle-di-farro-con-asparagi-creme-fraiche-e-limone",
+  "title": {
+    "it": "Tagliatelle grezze con asparagi, crème fraîche e scorza di limone",
+    "en": "Spelt tagliatelle with asparagus, crème fraîche and lemon zest"
+  },
+  "description": {
+    "it": "Tagliatelle di farro con asparagi e porro saltati, profumate alla scorza di limone e legate con crème fraîche.",
+    "en": "Spelt tagliatelle with sautéed asparagus and leek, scented with lemon zest and bound with crème fraîche."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pasta",
+      "grams": 350,
+      "note": {
+        "it": "tagliatelle di farro",
+        "en": "spelt tagliatelle"
+      }
+    },
+    {
+      "ingredient": "asparagus",
+      "grams": 400,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 mazzolino di asparagi"
+    },
+    {
+      "ingredient": "leek",
+      "grams": 150,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 porro"
+    },
+    {
+      "ingredient": "creme-fraiche",
+      "grams": 150,
+      "original": "1 confezione di cameo Crème Fraîche Classica (150 g)"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 6,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 limoni non trattati",
+      "note": {
+        "it": "di limoni non trattati",
+        "en": "from unwaxed lemons"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio Extra vergine di oliva"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia il porro sottilissimo e fallo soffriggere in padella con l'olio.",
+        "en": "Slice the leek very thinly and fry it gently in a pan with the oil."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 1.5
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi gli asparagi tagliati a pezzetti, sala, pepa e cuoci per 7-8 minuti. Spegni e grattugia dentro la scorza dei limoni.",
+        "en": "Add the asparagus cut into small pieces, season with salt and pepper and cook for 7–8 minutes. Turn off the heat and grate in the lemon zest."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 4
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 7.5,
+      "original_time": "fate cuocere 7-8 minuti"
+    },
+    {
+      "text": {
+        "it": "Cuoci le tagliatelle in abbondante acqua salata, scolale al dente e finisci la cottura in padella con gli asparagi e la crème fraîche.",
+        "en": "Cook the tagliatelle in plenty of salted water, drain them al dente and finish cooking them in the pan with the asparagus and crème fraîche."
+      },
+      "active_min": 4,
+      "passive_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta indica circa 4 porzioni, difficoltà media, al massimo 40 minuti.",
+      "en": "The recipe says about 4 servings, medium difficulty, up to 40 minutes."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo di verdure/AAA tagliatelle-grezze-con-asparagi-creme-fraiche-e-scorza-di-limone.pdf",
+    "credit": "cameo"
+  },
+  "reviewed": false
+}

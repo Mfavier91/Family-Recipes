@@ -1,0 +1,123 @@
+{
+  "id": "tagliolini-al-salmone-affumicato",
+  "title": {
+    "it": "Tagliolini al salmone affumicato",
+    "en": "Tagliolini with smoked salmon"
+  },
+  "description": {
+    "it": "Tagliolini all'uovo per due con salmone affumicato appena scottato, scalogno, prezzemolo e un filo di panna.",
+    "en": "Egg tagliolini for two with lightly seared smoked salmon, shallot, parsley and a touch of cream."
+  },
+  "tags": [
+    "primo",
+    "pesce"
+  ],
+  "servings": 2,
+  "equipment": [
+    "frying-pan",
+    "saucepan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "smoked-salmon",
+      "grams": 100
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "grams": 250,
+      "unit": "ml",
+      "original": "250 ml di brodo vegetale"
+    },
+    {
+      "ingredient": "shallot",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 scalogno"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio d'olio extravergine di oliva"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pizzico di sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo"
+    },
+    {
+      "ingredient": "egg-pasta",
+      "grams": 160,
+      "original": "160 g di tagliolini all'uovo",
+      "note": {
+        "it": "tagliolini",
+        "en": "tagliolini"
+      }
+    },
+    {
+      "ingredient": "cooking-cream",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di panna"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Togli dal salmone le parti scure e dure e tritalo grossolanamente con la mezzaluna. Scalda il brodo.",
+        "en": "Trim the dark, tough parts off the salmon and chop it roughly with a mezzaluna. Heat the stock."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "In una padella soffriggi lo scalogno tritato finemente nell'olio. Appena imbiondisce aggiungi due cucchiai di brodo, un pizzico di sale e una macinata di pepe e cuoci a fiamma media per 3-4 minuti.",
+        "en": "In a frying pan fry the finely chopped shallot in the oil. As soon as it turns golden add two spoonfuls of stock, a pinch of salt and some ground pepper and cook over a medium heat for 3–4 minutes."
+      },
+      "active_min": 4,
+      "passive_min": 3.5,
+      "original_time": "farlo cuocere a fiamma media per 3-4 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci il salmone e scottalo appena, il tempo che prenda colore. Spegni, aggiungi pepe e prezzemolo tritato (tienine un po' da parte) e copri.",
+        "en": "Add the salmon and sear it just until it changes colour. Turn off the heat, add pepper and chopped parsley (keep a little aside) and cover."
+      },
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Lessa i tagliolini in abbondante acqua salata. Poco prima di scolarli versa mezzo mestolo della loro acqua nella padella e riaccendi il fuoco. Salta la pasta nel condimento a fiamma vivace, unisci la panna e mescola. Servi subito con il prezzemolo tenuto da parte.",
+        "en": "Cook the tagliolini in plenty of salted water. Just before draining, add half a ladle of their water to the pan and turn the heat back on. Toss the pasta in the sauce over a high heat, add the cream and stir. Serve at once, garnished with the reserved parsley."
+      },
+      "active_min": 4,
+      "passive_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il testo elenca 250 ml di brodo ma ne usa solo due cucchiai più l'acqua di cottura: il resto serve se il sugo si asciuga.",
+      "en": "The text lists 250 ml of stock but only uses two spoonfuls plus the pasta water: keep the rest in case the sauce dries out."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di pesce o con acciughe/AAA Tagliolini al salmone affumicato.doc"
+  },
+  "reviewed": false
+}

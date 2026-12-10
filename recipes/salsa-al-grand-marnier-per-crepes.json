@@ -1,0 +1,90 @@
+{
+  "id": "salsa-al-grand-marnier-per-crepes",
+  "title": {
+    "it": "Salsa al Grand Marnier per crêpes",
+    "en": "Grand Marnier sauce for crêpes"
+  },
+  "description": {
+    "it": "Salsa all'arancia e Grand Marnier per crêpes Suzette.",
+    "en": "Orange and Grand Marnier sauce for crêpes Suzette."
+  },
+  "tags": [
+    "dolce",
+    "salsa",
+    "vegetariano"
+  ],
+  "servings": 400,
+  "servings_unit": {
+    "it": [
+      "grammo di salsa",
+      "grammi di salsa"
+    ],
+    "en": [
+      "gram of sauce",
+      "grams of sauce"
+    ]
+  },
+  "yield_g": 400,
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "orange-juice",
+      "grams": 250,
+      "unit": "g"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 65
+    },
+    {
+      "ingredient": "butter",
+      "grams": 40
+    },
+    {
+      "ingredient": "grand-marnier",
+      "grams": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una padella larga sciogli il burro con lo zucchero e lascia caramellare leggermente.",
+        "en": "In a wide pan melt the butter with the sugar and let it caramelise lightly."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi il succo d'arancia e lascia ridurre a fuoco medio finché la salsa è sciropposa.",
+        "en": "Add the orange juice and let it reduce over medium heat until syrupy."
+      },
+      "active_min": 2,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Aggiungi il Grand Marnier e cuoci ancora un paio di minuti. Scalda le crêpes nella salsa, piegate in quattro.",
+        "en": "Add the Grand Marnier and cook for another couple of minutes. Warm the crêpes in the sauce, folded in four."
+      },
+      "active_min": 5,
+      "passive_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    },
+    {
+      "it": "Negli appunti c'è anche «prova: farina 20 gr»: una prova per addensare la salsa con 20 g di farina.",
+      "en": "The notes also say \"prova: farina 20 gr\": a test thickening the sauce with 20 g of flour."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/Gran Mariner per crepes.txt"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,161 @@
+{
+  "id": "cavolfiore-arrosto-con-vellutata-di-kefir",
+  "title": {
+    "it": "Cavolfiore arrosto con vellutata di kefir alla curcuma",
+    "en": "Roast cauliflower with turmeric kefir sauce"
+  },
+  "description": {
+    "it": "Cimette di cavolfiore al garam masala arrostite in forno e condite con una salsa di kefir, cipolla rossa, curcuma e farina di ceci.",
+    "en": "Garam masala cauliflower florets roasted in the oven and dressed with a sauce of kefir, red onion, turmeric and chickpea flour."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 4,
+  "equipment": [
+    "pressure-cooker",
+    "baking-tray",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "cauliflower",
+      "grams": 900,
+      "original": "1 grosso cavolfiore, del peso di circa 900 g"
+    },
+    {
+      "ingredient": "garam-masala",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di Garam Masala"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale fino"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "olio evo (un cucchiaio per il cavolfiore)"
+    },
+    {
+      "heading": {
+        "it": "Vellutata di kefir",
+        "en": "Kefir sauce"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "olio evo (un cucchiaio per la cipolla)"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 150,
+      "note": {
+        "it": "rossa, tritata",
+        "en": "red, chopped"
+      }
+    },
+    {
+      "ingredient": "turmeric",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di curcuma in polvere"
+    },
+    {
+      "ingredient": "chili-powder",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di peperoncino in polvere o un pezzetto di peperoncino",
+      "note": {
+        "it": "o un pezzetto di peperoncino",
+        "en": "or a piece of chilli"
+      }
+    },
+    {
+      "ingredient": "chickpea-flour",
+      "grams": 30
+    },
+    {
+      "ingredient": "kefir",
+      "grams": 494,
+      "unit": "ml",
+      "original": "480 ml di kefir o latticello fresco",
+      "note": {
+        "it": "o latticello fresco",
+        "en": "or fresh buttermilk"
+      }
+    },
+    {
+      "ingredient": "parsley",
+      "grams": 8,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di prezzemolo tritato"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Scalda il forno a 200 °C. Cuoci il cavolfiore nella pentola a pressione per 10 minuti dal fischio, poi toglilo e dividilo in cimette.",
+        "en": "Heat the oven to 200 °C. Cook the cauliflower in the pressure cooker for 10 minutes from when it starts to hiss, then take it out and divide it into florets."
+      },
+      "active_min": 5,
+      "passive_min": 15,
+      "original_time": "10 minuti dal fischio"
+    },
+    {
+      "text": {
+        "it": "In una teglia condisci le cimette con il garam masala, il sale e un cucchiaio d'olio, mescolando con le mani perché si ricoprano bene. Inforna per 20-30 minuti, finché il cavolfiore è ben cotto, meglio se leggermente arrostito.",
+        "en": "In a baking tray toss the florets with the garam masala, salt and a tablespoon of oil, mixing with your hands so they are evenly coated. Roast for 20–30 minutes, until well cooked and ideally slightly charred."
+      },
+      "active_min": 3,
+      "passive_min": 25,
+      "original_time": "Infornate per 20-30 minuti"
+    },
+    {
+      "text": {
+        "it": "Intanto, in una casseruola dal fondo spesso, ammorbidisci la cipolla in un cucchiaio d'olio caldo per 4-5 minuti a fiamma media, mescolando; se serve aggiungi un po' di acqua di cottura del cavolfiore. Aggiungi curcuma e peperoncino e cuoci ancora 30 secondi.",
+        "en": "Meanwhile, in a heavy-based saucepan, soften the onion in a tablespoon of hot oil for 4–5 minutes over a medium heat, stirring; add a little of the cauliflower cooking water if needed. Add the turmeric and chilli and cook for another 30 seconds."
+      },
+      "active_min": 6,
+      "original_time": "per 4-5 minuti, a fiamma media"
+    },
+    {
+      "text": {
+        "it": "Abbassa la fiamma al minimo, aggiungi la farina di ceci e cuoci 2-3 minuti senza smettere di mescolare. Versa il kefir e portalo a un leggero bollore, mescolando finché si addensa (2-3 minuti dal bollore).",
+        "en": "Turn the heat to the minimum, add the chickpea flour and cook for 2–3 minutes, stirring constantly. Pour in the kefir and bring to a gentle simmer, stirring until it thickens (2–3 minutes from simmering)."
+      },
+      "active_min": 7,
+      "original_time": "fate cuocere per 2-3 minuti … 2-3 minuti dal bollore"
+    },
+    {
+      "text": {
+        "it": "Versa la salsa sulle cimette e mescola delicatamente. Regola di sale, cospargi di prezzemolo tritato e servi subito.",
+        "en": "Pour the sauce over the florets and mix gently. Adjust the salt, sprinkle with chopped parsley and serve immediately."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il giudizio della mamma: «BUONISSIMO».",
+      "en": "Mum's verdict: \"DELICIOUS\"."
+    }
+  ],
+  "source": {
+    "file": "verdure/CAVOLFIORE ARROSTO CON VELLUTATA DI KEFIR ALLA CURCUMA.odt"
+  },
+  "reviewed": false
+}

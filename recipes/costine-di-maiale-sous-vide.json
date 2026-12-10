@@ -1,0 +1,224 @@
+{
+  "id": "costine-di-maiale-sous-vide",
+  "title": {
+    "it": "Costine di maiale sous vide",
+    "en": "Sous-vide pork ribs"
+  },
+  "description": {
+    "it": "Costato di maiale intero strofinato con un rub di spezie, cotto sottovuoto per 36 ore a 63 °C e finito in forno o alla griglia, volendo con salsa barbecue.",
+    "en": "A whole rack of pork ribs rubbed with a spice mix, cooked sous vide for 36 hours at 63 °C and finished in the oven or on the grill, with barbecue sauce if you like."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "mondo",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "sous-vide",
+    "vacuum-sealer",
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-ribs",
+      "grams": 1500,
+      "estimated": true,
+      "original": "Costine di Maiale (non divise)",
+      "note": {
+        "it": "un costato intero, non diviso",
+        "en": "a whole rack, not cut up"
+      }
+    },
+    {
+      "heading": {
+        "it": "Rub piccantino (in alternativa al classico)",
+        "en": "Spicy rub (or use the classic one)"
+      }
+    },
+    {
+      "ingredient": "paprika",
+      "grams": 16,
+      "unit": "g",
+      "estimated": true,
+      "original": "16 parti Paprika dolce",
+      "note": {
+        "it": "dolce",
+        "en": "sweet"
+      }
+    },
+    {
+      "ingredient": "brown-sugar",
+      "grams": 16,
+      "unit": "g",
+      "estimated": true,
+      "original": "16 parti Zucchero di canna"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 12,
+      "unit": "g",
+      "estimated": true,
+      "original": "12 parti Sale fino",
+      "note": {
+        "it": "fino",
+        "en": "fine"
+      }
+    },
+    {
+      "ingredient": "mustard-seeds",
+      "grams": 6,
+      "unit": "g",
+      "estimated": true,
+      "original": "6 parti Semi di senape gialla"
+    },
+    {
+      "ingredient": "garlic-powder",
+      "grams": 6,
+      "unit": "g",
+      "estimated": true,
+      "original": "6 parti Aglio in Polvere"
+    },
+    {
+      "ingredient": "oregano",
+      "grams": 3,
+      "unit": "g",
+      "estimated": true,
+      "original": "3 parti Origano"
+    },
+    {
+      "ingredient": "coriander-seeds",
+      "grams": 3,
+      "unit": "g",
+      "estimated": true,
+      "original": "3 parti Coriandolo"
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 1,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 parte Pepe"
+    },
+    {
+      "ingredient": "chili",
+      "grams": 1,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 parte Peperoncino"
+    },
+    {
+      "heading": {
+        "it": "Rub classico (in alternativa al piccantino)",
+        "en": "Classic rub (or use the spicy one)"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 16,
+      "unit": "g",
+      "estimated": true,
+      "original": "4 parti Sale fino",
+      "note": {
+        "it": "fino",
+        "en": "fine"
+      }
+    },
+    {
+      "ingredient": "garlic-powder",
+      "grams": 8,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 parti Aglio in Polvere"
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 4,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 parte Pepe nero"
+    },
+    {
+      "heading": {
+        "it": "Per finire (facoltativo)",
+        "en": "To finish (optional)"
+      }
+    },
+    {
+      "ingredient": "barbecue-sauce",
+      "to_taste": true,
+      "original": "salsa barbecue"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Scegli il rub che preferisci e mescola le spezie; se non hanno la stessa grana frullale per renderle uniformi.",
+        "en": "Choose the rub you prefer and mix the spices; if they are not all the same texture, blitz them so they are even."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Strofina il rub su tutta la superficie delle costine e mettile sottovuoto. Lasciale in frigorifero 4-12 ore, così il sale penetra nella carne e le spezie la insaporiscono (dry brining).",
+        "en": "Rub the spice mix all over the ribs and vacuum-seal them. Leave them in the fridge for 4–12 hours so the salt penetrates the meat and the spices flavour it (dry brining)."
+      },
+      "active_min": 10,
+      "passive_min": 480,
+      "original_time": "Lasciate le costine in frigo per 4-12 ore"
+    },
+    {
+      "text": {
+        "it": "Cuoci con il roner a 63 °C per 36 ore.",
+        "en": "Cook in the sous-vide circulator at 63 °C for 36 hours."
+      },
+      "active_min": 5,
+      "passive_min": 2160,
+      "original_time": "cuocete per 36 ore a 63 gradi utilizzanto un roner"
+    },
+    {
+      "text": {
+        "it": "Se vuoi conservarle (al massimo 5 giorni), immergi subito il sacchetto in acqua molto fredda: non serve a fermare la cottura ma a raffreddarle in fretta, così non si sviluppano batteri. Quando sono fredde mettile in frigorifero.",
+        "en": "If you want to keep them (5 days at most), plunge the bag straight into very cold water: this is not to stop the cooking but to cool them quickly so no bacteria develop. Once cold, put them in the fridge."
+      },
+      "active_min": 2,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Per finire togli le costine dal sacchetto (puoi tenere i succhi per una salsa) e tamponale con un tovagliolo, senza togliere le spezie. Se vuoi aggiungi ancora un po' di rub.",
+        "en": "To finish, take the ribs out of the bag (you can keep the juices for a sauce) and pat them dry with a cloth without rubbing off the spices. Add a little more rub if you like."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "In forno: scaldalo a 150 °C, metti le costine su una griglia con sotto una teglia che raccolga il grasso e cuoci per 40 minuti. Alla griglia: cuocile finché fanno una bella crosticina e sono calde dentro. In tutti e due i casi, circa 10 minuti prima della fine puoi spennellarle di salsa barbecue e lasciarla caramellare.",
+        "en": "In the oven: heat it to 150 °C, put the ribs on a rack over a tray to catch the dripping fat and cook for 40 minutes. On the grill: cook until they have a good crust and are hot inside. Either way, about 10 minutes before the end you can brush them with barbecue sauce and let it caramelise."
+      },
+      "active_min": 5,
+      "passive_min": 40,
+      "original_time": "IN FORNO: scaldare il forno a 150 C ... Cuocere per 40 min"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il rub è dato in parti: qui 1 parte = 1 g per il piccantino e 4 g per il classico, cioè circa quanto serve per un costato da 1,5 kg (sale intorno all'1 % del peso della carne). Le dosi non dipendono dalla quantità di costine: conviene prepararne molto e conservare quello che avanza.",
+      "en": "The rub is given in parts: here 1 part = 1 g for the spicy rub and 4 g for the classic one, roughly what a 1.5 kg rack needs (salt about 1% of the meat's weight). The amounts don't depend on the quantity of ribs: it's worth making plenty and keeping what's left."
+    },
+    {
+      "it": "Si usano le due ricette di rub in alternativa, non insieme.",
+      "en": "The two rubs are alternatives, not used together."
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/Costine di Maiale Sous Vide.pdf",
+    "url": "https://www.seriouseats.com/r…",
+    "url_status": "truncated",
+    "checked": "2026-12-09",
+    "credit": "Serious Eats"
+  },
+  "reviewed": false
+}

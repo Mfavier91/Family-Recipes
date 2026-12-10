@@ -1,0 +1,194 @@
+{
+  "id": "panini-rigonfi-al-vapore-senza-glutine",
+  "title": {
+    "it": "Panini rigonfi al vapore senza glutine",
+    "en": "Gluten-free steam-puffed rolls"
+  },
+  "description": {
+    "it": "Panini cotti in pentola con un po' d'acqua e il coperchio: il vapore li gonfia e il fondo fa una crosta dorata.",
+    "en": "Rolls cooked in a covered pan with a little water: the steam puffs them up and the bottom forms a golden crust."
+  },
+  "tags": [
+    "pane",
+    "senza-glutine",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "rolling-pin"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Farina (mix di Felix e Cappera, al posto di 500 g di farina)",
+        "en": "Flour (Felix and Cappera's blend, instead of 500 g flour)"
+      }
+    },
+    {
+      "ingredient": "gf-flour-farmo-fibrepan",
+      "grams": 280
+    },
+    {
+      "ingredient": "gf-flour-pandea",
+      "grams": 120
+    },
+    {
+      "ingredient": "gf-flour-agluten",
+      "grams": 100
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 60,
+      "unit": "g"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 190,
+      "unit": "g",
+      "note": {
+        "it": "tiepido",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 60
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un uovo in più per la versione senza glutine (oppure 60 g di latte)",
+      "note": {
+        "it": "in più per il senza glutine; o 60 g di latte",
+        "en": "extra for gluten-free; or 60 g milk"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ cubetto di lievito di birra"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di sale"
+    },
+    {
+      "heading": {
+        "it": "Per la cottura",
+        "en": "For cooking"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio d'oliva"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "un po' di burro"
+    },
+    {
+      "ingredient": "water",
+      "grams": 150,
+      "unit": "ml",
+      "estimated": true,
+      "original": "3/4 di un bicchiere d'acqua (eventualmente altra acqua)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara un lievitino con i 60 g di acqua, il lievito e 100 g della farina e lascialo riposare almeno 10 minuti.",
+        "en": "Make a starter with the 60 g of water, the yeast and 100 g of the flour and let it rest for at least 10 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 10,
+      "original_time": "Riposo almeno 10'"
+    },
+    {
+      "text": {
+        "it": "Sciogli zucchero e sale nel latte tiepido e aggiungi il burro. Versa in una terrina e unisci la farina, le uova e il lievitino. Lavora a lungo la pasta a mano, poi lasciala lievitare un'ora.",
+        "en": "Dissolve the sugar and salt in the lukewarm milk and add the butter. Pour into a bowl and add the flour, the eggs and the starter. Knead the dough by hand for a long time, then let it rise for an hour."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 60,
+      "original_time": "lasciarla a riposare e lievitare un'ora"
+    },
+    {
+      "text": {
+        "it": "Stendi la pasta a uno spessore di circa 1,5 cm e ritaglia dei dischetti con il bordo di un bicchiere (oppure forma delle pagnottine). Lasciali lievitare ancora 30 minuti.",
+        "en": "Roll the dough out about 1.5 cm thick and cut out discs with the rim of a glass (or shape small rolls). Let them rise for another 30 minutes."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        },
+        {
+          "action": "shape-roll",
+          "units": 20
+        }
+      ],
+      "passive_min": 30,
+      "original_time": "Lascia lievitare ancora 30 minuti"
+    },
+    {
+      "text": {
+        "it": "In una pentola a bordi alti con coperchio scalda un po' d'olio e di burro. Disponi i dischetti sul fondo senza che si tocchino, versa 3/4 di bicchiere d'acqua e copri subito. Cuoci finché si forma una crosta dorata sotto e i panini si sono gonfiati, poi girali e cuocili dall'altra parte, aggiungendo altra acqua se serve. Procedi a più riprese.",
+        "en": "In a deep pan with a lid heat a little oil and butter. Arrange the discs on the bottom without touching, pour in 3/4 of a glass of water and cover at once. Cook until a golden crust forms underneath and the rolls have puffed up, then turn them and cook the other side, adding more water if needed. Work in batches."
+      },
+      "active_min": 10,
+      "passive_min": 40
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il documento parte dalla versione con farina normale (500 g di farina e un solo uovo): per il senza glutine si sostituisce la farina con lo stesso peso di farina senza glutine e si aggiunge un uovo (oppure 60 g di latte). Il mix di Felix e Cappera indicato è ottimo.",
+      "en": "The document starts from the regular-flour version (500 g flour and just one egg): for gluten-free, replace the flour with the same weight of gluten-free flour and add one egg (or 60 g milk). The Felix and Cappera blend given here works very well."
+    },
+    {
+      "it": "Con questa dose ne viene una quantità industriale: la prima volta conviene farne mezza dose. Si possono surgelare; per usarli, scongelali nel microonde e riscaldali un po' in forno o in padella antiaderente.",
+      "en": "This makes a huge batch: the first time, make half. They freeze well; to use them, thaw in the microwave and warm briefly in the oven or a non-stick pan."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/PANINI RIGONFI AL VAPORE gluten free.doc",
+    "credit": "Felix e Cappera (mix di farine)"
+  },
+  "reviewed": false
+}

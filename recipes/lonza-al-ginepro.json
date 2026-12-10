@@ -1,0 +1,122 @@
+{
+  "id": "lonza-al-ginepro",
+  "title": {
+    "it": "Arrosto freddo di lonza al ginepro",
+    "en": "Cold juniper-crusted pork loin"
+  },
+  "description": {
+    "it": "Lonza passata in una polvere di ginepro, cumino, pepe e sale, bagnata col Cognac e cotta in forno nella carta, da servire fredda a fettine sottili con l'insalata di melone e pomodorini.",
+    "en": "Pork loin rolled in ground juniper, cumin, pepper and salt, splashed with Cognac and baked in a paper parcel, served cold and thinly sliced with melon and cherry tomato salad."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno",
+    "senza-glutine"
+  ],
+  "servings": 6,
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-loin",
+      "grams": 1000,
+      "estimated": true,
+      "original": "1 lonza di maiale"
+    },
+    {
+      "ingredient": "juniper-berries",
+      "grams": 15,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 conf. bacche di ginepro"
+    },
+    {
+      "ingredient": "cumin",
+      "grams": 10,
+      "unit": "g",
+      "estimated": true,
+      "original": "½ conf semi di cumino",
+      "note": {
+        "it": "in semi",
+        "en": "seeds"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio extravergine di oliva"
+    },
+    {
+      "ingredient": "cognac",
+      "grams": 60,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai Cognac"
+    },
+    {
+      "heading": {
+        "it": "Per servire",
+        "en": "To serve"
+      }
+    },
+    {
+      "recipe": "insalata-di-melone-e-pomodorini",
+      "grams": 1100,
+      "original": "insalata di melone e pachino"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Accendi il forno a 200 °C. Riduci in polvere ginepro, cumino, pepe e sale.",
+        "en": "Heat the oven to 200 °C. Grind the juniper, cumin, pepper and salt to a powder."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Ungi leggermente la lonza e passala nella polvere di spezie. Mettila su un foglio di carta da forno, bagnala con il Cognac e chiudi la carta a caramella.",
+        "en": "Lightly oil the loin and roll it in the spice powder. Put it on a sheet of baking paper, sprinkle with the Cognac and twist the paper closed like a sweet wrapper."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Inforna per 40 minuti.",
+        "en": "Bake for 40 minutes."
+      },
+      "passive_min": 40,
+      "original_time": "infornare per 40 minuti"
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare e affetta sottile. Servi con l'insalata di melone e pomodorini.",
+        "en": "Leave to cool and slice thinly. Serve with the melon and cherry tomato salad."
+      },
+      "active_min": 8,
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le confezioni di spezie sono stimate: circa 15 g di ginepro e 10 g di cumino.",
+      "en": "The spice packets are estimates: about 15 g of juniper and 10 g of cumin."
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA arrosto freddo di lonza al ginepro.doc"
+  },
+  "reviewed": false
+}

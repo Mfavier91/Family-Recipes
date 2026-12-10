@@ -1,0 +1,179 @@
+{
+  "id": "tagliatelle-al-ragu-di-agnello",
+  "title": {
+    "it": "Tagliatelle al ragù d'agnello",
+    "en": "Tagliatelle with lamb ragù"
+  },
+  "description": {
+    "it": "Polpa d'agnello a pezzetti cotta lentamente con pomodorini, erbe e brodo, poi saltata con le tagliatelle e il pecorino.",
+    "en": "Diced lamb slowly cooked with small tomatoes, herbs and stock, then tossed with tagliatelle and pecorino."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "large-pot",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lamb",
+      "grams": 300,
+      "original": "POLPA DI AGNELLO 300 gr",
+      "note": {
+        "it": "polpa",
+        "en": "boneless"
+      }
+    },
+    {
+      "ingredient": "egg-pasta",
+      "grams": 400,
+      "original": "TAGLIATELLE ALL'UOVO 400 gr",
+      "note": {
+        "it": "tagliatelle",
+        "en": "tagliatelle"
+      }
+    },
+    {
+      "ingredient": "pecorino",
+      "grams": 50,
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    },
+    {
+      "ingredient": "cherry-tomatoes",
+      "grams": 300,
+      "original": "POMODORI pendolino - 300 gr",
+      "note": {
+        "it": "pendolino",
+        "en": "pendolino variety"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "OLIO EXTRAVERGINE D'OLIVA (EVO) q.b."
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "CIPOLLE 1"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "CAROTE 1"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "SEDANO 1 costa"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 99,
+      "unit": "ml",
+      "estimated": true,
+      "original": "VINO BIANCO ½ bicchieri"
+    },
+    {
+      "ingredient": "meat-stock",
+      "grams": 200,
+      "unit": "ml",
+      "estimated": true,
+      "original": "BRODO DI CARNE 1 bicchiere"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "ROSMARINO 1 rametto"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "ALLORO 1 foglia"
+    },
+    {
+      "ingredient": "thyme",
+      "to_taste": true,
+      "original": "TIMO 1 rametto"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "PEPE NERO q.b."
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "SALE q.b."
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia la carne a pezzetti; monda e trita cipolla, carota e sedano.",
+        "en": "Cut the meat into small pieces; trim and chop the onion, carrot and celery."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "chop-carrot",
+          "units": 1
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "In una casseruola rosola le verdure nell'olio; quando cominciano a colorirsi aggiungi la carne e falla rosolare a fiamma vivace per 10 minuti, mescolando spesso.",
+        "en": "In a saucepan fry the vegetables in the oil; when they start to colour add the meat and brown it over a high heat for 10 minutes, stirring often."
+      },
+      "active_min": 13,
+      "original_time": "rosolare, a fiamma vivace per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Sfuma con il vino e lascia evaporare l'alcol, poi sala e pepa. Aggiungi le erbe sbriciolate, i pomodori tagliati a metà e il brodo e cuoci per 1 ora e 30 minuti a fiamma bassissima.",
+        "en": "Deglaze with the wine and let the alcohol evaporate, then season with salt and pepper. Add the crumbled herbs, the halved tomatoes and the stock and cook for 1 hour 30 minutes over the lowest heat."
+      },
+      "active_min": 5,
+      "passive_min": 90,
+      "original_time": "lasciate cuocere per 1 ora e 30 minuti a fiamma bassissima"
+    },
+    {
+      "text": {
+        "it": "Lessa le tagliatelle al dente, scolale e saltale in padella con il ragù e il pecorino grattugiato.",
+        "en": "Cook the tagliatelle al dente, drain them and toss them in a pan with the ragù and the grated pecorino."
+      },
+      "active_min": 5,
+      "passive_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel nome del file la mamma l'ha segnato come «OTTIMO».",
+      "en": "Mum marked it \"EXCELLENT\" in the file name."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/AAA Tagliatelle al ragù d_agnello OTTIMO.odt"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,108 @@
+{
+  "id": "baccala-al-latte",
+  "title": {
+    "it": "Baccalà al latte",
+    "en": "Salt cod cooked in milk"
+  },
+  "description": {
+    "it": "Baccalà già dissalato, infarinato e rosolato sulla cipolla, poi cotto nel latte finché lo assorbe. Da servire con la polenta.",
+    "en": "Desalted salt cod, floured and browned on onion, then cooked in milk until it is absorbed. Serve with polenta."
+  },
+  "tags": [
+    "secondo",
+    "pesce"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "salt-cod",
+      "grams": 500,
+      "note": {
+        "it": "già dissalato",
+        "en": "already desalted"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla media"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 515,
+      "unit": "ml",
+      "estimated": true,
+      "original": "circa ½ litro di latte"
+    },
+    {
+      "ingredient": "flour-00",
+      "to_taste": true,
+      "original": "farina"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio oliva per il soffritto"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Affetta la cipolla e soffriggila nell'olio in una padella antiaderente.",
+        "en": "Slice the onion and fry it gently in the oil in a non-stick pan."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi il baccalà tagliato a pezzi e infarinato e fallo colorire sui lati per pochi minuti.",
+        "en": "Add the salt cod, cut into pieces and floured, and let it colour on each side for a few minutes."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Copri con il latte e cuoci finché è assorbito. Insaporisci con poco pepe, se ti piace.",
+        "en": "Cover with the milk and cook until it is absorbed. Season with a little pepper if you like."
+      },
+      "active_min": 3,
+      "passive_min": 40
+    },
+    {
+      "text": {
+        "it": "Servi con fette di polenta abbrustolita, fritta o gratinata in forno con poco olio.",
+        "en": "Serve with slices of polenta, toasted, fried or browned in the oven with a little oil."
+      }
+    }
+  ],
+  "tips": [
+    {
+      "it": "Baccalà e stoccafisso sono lo stesso pesce: il baccalà è merluzzo sotto sale, lo stoccafisso è merluzzo essiccato. Il primo va dissalato e il secondo reidratato in acqua per 3 o 4 giorni, cambiando l'acqua: un lavoraccio. La mamma raccomanda di comprarlo già dissalato, e dissalato bene, altrimenti non si può fare.",
+      "en": "Salt cod (baccalà) and stockfish are the same fish: baccalà is salted cod, stockfish is dried cod. The first must be desalted and the second rehydrated in water for 3 or 4 days, changing the water: hard work. Mum's advice is to buy it already desalted, and well desalted, otherwise you can't make this."
+    },
+    {
+      "it": "Usa una pentola antiaderente, altrimenti si attacca tutto.",
+      "en": "Use a non-stick pan, otherwise everything sticks."
+    }
+  ],
+  "source": {
+    "file": "PESCE/AAA Baccalà al latte.docx"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,196 @@
+{
+  "id": "cheesecake-allo-yogurt",
+  "title": {
+    "it": "Cheesecake allo yogurt (senza cottura)",
+    "en": "No-bake yoghurt cheesecake"
+  },
+  "description": {
+    "it": "Cheesecake fresca senza forno: base di biscotti e miele, crema di yogurt e panna, velo di marmellata di mirtilli.",
+    "en": "A fresh no-bake cheesecake: biscuit and honey base, yoghurt and cream filling, a thin layer of blueberry jam."
+  },
+  "tags": [
+    "dolce"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 24
+  },
+  "equipment": [
+    "springform",
+    "saucepan",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Base",
+        "en": "Base"
+      }
+    },
+    {
+      "ingredient": "biscuits",
+      "grams": 200,
+      "original": "200 g frollini (ideali i digestive, io uso avanzi di biscotti misti) (biscotti senza glutine per una torta gluten free)",
+      "note": {
+        "it": "digestive o avanzi di biscotti misti; senza glutine per una torta senza glutine",
+        "en": "digestives or leftover mixed biscuits; gluten-free ones for a gluten-free cake"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 75
+    },
+    {
+      "ingredient": "honey",
+      "grams": 50,
+      "note": {
+        "it": "dal gusto leggero, ideale l'acacia",
+        "en": "mild, ideally acacia"
+      }
+    },
+    {
+      "heading": {
+        "it": "Crema",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "yogurt",
+      "grams": 1000,
+      "note": {
+        "it": "bianco naturale cremoso, già zuccherato",
+        "en": "creamy plain, already sweetened"
+      }
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 225,
+      "estimated": true,
+      "original": "200/250 g di panna fresca da montare"
+    },
+    {
+      "ingredient": "gelatine-sheets",
+      "grams": 14,
+      "original": "14 g di colla di pesce Paneangeli (una intera confezione più un foglio)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 50,
+      "original": "50 g di zucchero (2 cucchiai colmi)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 37.5,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 o 3 cucchiai di acqua"
+    },
+    {
+      "heading": {
+        "it": "Copertura",
+        "en": "Topping"
+      }
+    },
+    {
+      "ingredient": "jam",
+      "grams": 230,
+      "estimated": true,
+      "original": "marmellata di mirtilli o ai frutti di bosco (2/3 di vasetto)",
+      "note": {
+        "it": "di mirtilli o frutti di bosco",
+        "en": "blueberry or mixed berry"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Base: sciogli il burro con il miele nel microonde o a bagnomaria e mescolalo ai biscotti sbriciolati.",
+        "en": "Base: melt the butter with the honey in the microwave or a bain-marie and mix with the crushed biscuits."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Metti un foglio di carta forno sul piatto da portata e appoggiaci un anello per torte (o il bordo di una tortiera apribile, o un anello di cartoncino ben foderato di alluminio o pellicola). Compatta i biscotti sul fondo e metti in frigo o in freezer. Quando la base è ben fredda sfila con delicatezza la carta da sotto.",
+        "en": "Put a sheet of baking paper on the serving plate and set a cake ring on it (or the side of a springform tin, or a card ring well lined with foil or cling film). Press the biscuits firmly over the bottom and put in the fridge or freezer. When the base is well chilled, gently slide the paper out from underneath."
+      },
+      "active_min": 5,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Crema: metti lo yogurt in una terrina larga, togline circa una tazza e mescolala con lo zucchero. Ammolla la colla di pesce in acqua fredda per qualche minuto.",
+        "en": "Filling: put the yoghurt in a wide bowl, take out about a cupful and mix it with the sugar. Soak the gelatine in cold water for a few minutes."
+      },
+      "active_min": 3,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Sciogli la colla di pesce, scolata senza strizzarla troppo, nel microonde o in un tegamino a fuoco basso con 2-3 cucchiai d'acqua. Fuori dal fuoco, ancora calda, versaci lo yogurt zuccherato mescolando (non il contrario, altrimenti si formano grumi), poi amalgama bene con il resto dello yogurt.",
+        "en": "Melt the gelatine, roughly drained, in the microwave or a small pan over low heat with 2–3 tablespoons of water. Off the heat, while still warm, pour the sweetened yoghurt into it while stirring (not the other way round, or you get lumps), then mix well into the rest of the yoghurt."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Monta la panna e incorporala alla crema. Versala sulla base di biscotti e lasciala rassodare in frigo per almeno 6 ore.",
+        "en": "Whip the cream and fold it into the filling. Pour it over the biscuit base and let it set in the fridge for at least 6 hours."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 360,
+      "original_time": "lasciare solidificare in frigo (almeno 6 ore)"
+    },
+    {
+      "text": {
+        "it": "Intiepidisci la marmellata per renderla più fluida e stendine un velo sulla torta. Conserva in frigo.",
+        "en": "Warm the jam slightly to loosen it and spread a thin layer over the cake. Keep in the fridge."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Prima di servire passa la lama di un coltello lungo tutto il bordo per staccare la torta dall'anello, poi toglilo.",
+        "en": "Before serving, run a knife blade all round the edge to free the cake from the ring, then remove it."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "La carta sotto i biscotti evita che si attacchino al piatto, ma lasciata lì rende la torta antiestetica quando la servi: se l'estetica non conta, lasciala.",
+      "en": "The paper under the biscuits stops them sticking to the plate, but left in place it spoils the look when serving: if looks don't matter, leave it."
+    },
+    {
+      "it": "Passare il coltello lungo il bordo prima di togliere l'anello è essenziale, altrimenti i bordi vengono irregolari.",
+      "en": "Running a knife round the edge before removing the ring is essential, otherwise the sides come out ragged."
+    },
+    {
+      "it": "Con biscotti senza glutine la torta è senza glutine.",
+      "en": "With gluten-free biscuits the cake is gluten-free."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Cheese cake -Brownie cheesecake - Tarte au fromage/Cheese cake allo Yogurth (senza cottura).doc"
+  },
+  "reviewed": false
+}

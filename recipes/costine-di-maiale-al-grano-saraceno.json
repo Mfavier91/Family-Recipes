@@ -1,0 +1,100 @@
+{
+  "id": "costine-di-maiale-al-grano-saraceno",
+  "title": {
+    "it": "Costine di maiale al forno con panatura di grano saraceno",
+    "en": "Oven-baked pork ribs in a buckwheat coating"
+  },
+  "description": {
+    "it": "Costine condite con olio, sale e pepe, passate nella sola farina di grano saraceno e cotte in forno finché sono croccanti.",
+    "en": "Ribs seasoned with oil, salt and pepper, coated in buckwheat flour only and baked until crisp."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-ribs",
+      "grams": 1000,
+      "estimated": true,
+      "original": "costine di maiale"
+    },
+    {
+      "ingredient": "buckwheat-flour",
+      "grams": 60,
+      "estimated": true,
+      "original": "farina di grano saraceno"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio (poco)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "wild-fennel",
+      "to_taste": true,
+      "original": "finocchietto selvatico secco (facoltativo)",
+      "note": {
+        "it": "secco, facoltativo, per servire",
+        "en": "dried, optional, for serving"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Togli dalle costine l'eventuale grasso in eccesso e tagliale a pezzi regolari. Condiscile con poco olio, sale e pepe e mescola bene.",
+        "en": "Trim any excess fat from the ribs and cut them into even pieces. Toss them with a little oil, salt and pepper and mix well."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Impanale con la sola farina di grano saraceno e disponile distanziate in una teglia antiaderente.",
+        "en": "Coat them with buckwheat flour only and lay them out, well spaced, on a non-stick baking tray."
+      },
+      "actions": [
+        {
+          "action": "bread-meat",
+          "units": 12
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno già caldo a 200 °C per 45-60 minuti, girandole a metà cottura (controlla!).",
+        "en": "Bake in a preheated oven at 200 °C for 45–60 minutes, turning them halfway (keep an eye on them!)."
+      },
+      "active_min": 2,
+      "passive_min": 53,
+      "original_time": "cuocere da 45 a 60 minuti (controllare!)"
+    },
+    {
+      "text": {
+        "it": "Quando sono pronte scolale dal grasso rimasto sul fondo della teglia e servile su un piatto caldo, con un po' di finocchietto selvatico secco da sbriciolare sopra per chi lo desidera.",
+        "en": "When done, drain them from the fat left in the tray and serve on a warm platter, with some dried wild fennel for anyone who wants to crumble it over."
+      },
+      "active_min": 3
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA Costine di maiale al forno con panatura di grano saraceno.doc"
+  },
+  "reviewed": false
+}

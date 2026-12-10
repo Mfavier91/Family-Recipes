@@ -1,0 +1,186 @@
+{
+  "id": "panini-rigonfi-al-vapore",
+  "title": {
+    "it": "Panini rigonfi al vapore",
+    "en": "Puffed pan-steamed rolls"
+  },
+  "description": {
+    "it": "Panini al burro cotti in tegame coperto con un po' d'acqua: si gonfiano col vapore e fanno una crosta dorata.",
+    "en": "Butter rolls cooked in a covered pan with a little water: the steam puffs them up and they get a golden crust."
+  },
+  "tags": [
+    "pane",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "rolling-pin"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100,
+      "original": "100 g dei 500 g di farina"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ cubetto di lievito di birra"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 400,
+      "original": "il resto dei 500 g di farina"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 190,
+      "note": {
+        "it": "tiepido",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 60
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di sale"
+    },
+    {
+      "heading": {
+        "it": "Per la cottura",
+        "en": "For cooking"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio d'oliva"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "un po' di burro"
+    },
+    {
+      "ingredient": "water",
+      "grams": 150,
+      "unit": "ml",
+      "estimated": true,
+      "original": "3/4 di un bicchiere d'acqua"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara un lievitino con 60 g di acqua, 100 g di farina e il lievito e lascialo riposare almeno 10 minuti.",
+        "en": "Make a starter with 60 g of water, 100 g of flour and the yeast and let it rest for at least 10 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 10,
+      "original_time": "Riposo almeno 10'."
+    },
+    {
+      "text": {
+        "it": "Sciogli zucchero e sale nel latte tiepido e aggiungi il burro. Versa in una terrina e unisci la farina, l'uovo e il lievitino.",
+        "en": "Dissolve the sugar and salt in the warm milk and add the butter. Pour into a bowl and add the flour, egg and starter."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Lavora a mano a lungo, poi lascia riposare e lievitare un'ora.",
+        "en": "Knead by hand for a long time, then let it rest and rise for an hour."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ],
+      "passive_min": 60,
+      "original_time": "lasciarla a riposare e lievitare un'ora"
+    },
+    {
+      "text": {
+        "it": "Stendi l'impasto alto circa 3 cm e ritaglia dei dischetti con il bordo di un bicchiere (o forma delle pagnottine).",
+        "en": "Roll the dough out about 3 cm thick and cut out discs with the rim of a glass (or shape small rolls)."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare ancora 30 minuti.",
+        "en": "Let them rise for another 30 minutes."
+      },
+      "passive_min": 30,
+      "original_time": "Lascia lievitare ancora 30 minuti."
+    },
+    {
+      "text": {
+        "it": "Scalda l'olio e un po' di burro in un tegame dai bordi alti con coperchio. Disponi i dischetti sul fondo senza che si tocchino, aggiungi ¾ di bicchiere d'acqua e copri subito. Cuoci finché si forma una crosta dorata e i panini si gonfiano col vapore. Girali e cuocili dall'altra parte, aggiungendo altra acqua se serve.",
+        "en": "Heat the oil and a little butter in a deep pan with a lid. Place the discs on the bottom without touching, add ¾ of a glass of water and cover at once. Cook until a golden crust forms and the rolls puff up with the steam. Turn them and cook the other side, adding more water if needed."
+      },
+      "active_min": 5,
+      "passive_min": 20
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il testo non dice dove mettere il lievito: va nel lievitino.",
+      "en": "The text does not say where the yeast goes: put it in the starter."
+    },
+    {
+      "it": "Nel procedimento si parla di «uova», ma tra gli ingredienti ce n'è uno solo.",
+      "en": "The method mentions 'eggs', but the ingredient list has only one."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/PANINI RIGONFI AL VAPORE.doc"
+  },
+  "reviewed": false
+}

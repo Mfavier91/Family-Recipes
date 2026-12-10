@@ -1,0 +1,134 @@
+{
+  "id": "risotto-nero-con-le-seppie",
+  "title": {
+    "it": "Risotto nero con le seppie",
+    "en": "Black cuttlefish risotto"
+  },
+  "description": {
+    "it": "La versione della mamma del risotto al nero: seppie stufate con scorza di limone e riso tinto con il loro nero.",
+    "en": "Mum's version of black risotto: cuttlefish braised with lemon zest and rice coloured with their ink."
+  },
+  "tags": [
+    "primo",
+    "pesce"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "cuttlefish",
+      "grams": 750,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 grosse seppie non eviscerate",
+      "note": {
+        "it": "intere, con la sacca del nero",
+        "en": "whole, with their ink sac"
+      }
+    },
+    {
+      "ingredient": "risotto-rice",
+      "grams": 500
+    },
+    {
+      "ingredient": "shallot",
+      "to_taste": true,
+      "original": "scalogno"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 60,
+      "unit": "piece",
+      "estimated": true,
+      "original": "cipolla (mezza, nel procedimento)"
+    },
+    {
+      "ingredient": "white-wine",
+      "to_taste": true,
+      "original": "vino bianco secco",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "to_taste": true,
+      "original": "brodo vegetale"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio evo"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "to_taste": true,
+      "original": "buccia di limone non trattato",
+      "note": {
+        "it": "di limone non trattato, tritata",
+        "en": "from an unwaxed lemon, chopped"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pulisci le seppie tenendo da parte la sacchetta con il nero e tagliale a listarelle.",
+        "en": "Clean the cuttlefish, keeping the ink sacs aside, and cut them into strips."
+      },
+      "actions": [
+        {
+          "action": "clean-fish",
+          "units": 7.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Rosola lo scalogno tritato nell'olio, aggiungi le seppie, sfuma con un po' di vino e unisci la scorza di limone tritata. Copri e cuoci a fuoco lento per circa 20 minuti.",
+        "en": "Fry the chopped shallot in the oil, add the cuttlefish, pour in a little wine and add the chopped lemon zest. Cover and cook over a low heat for about 20 minutes."
+      },
+      "active_min": 6,
+      "passive_min": 20,
+      "original_time": "lasciate cuocere a fuoco lento per circa 20 minuti"
+    },
+    {
+      "text": {
+        "it": "In una seconda casseruola rosola mezza cipolla tritata, aggiungi il riso, tostalo e sfuma con il vino.",
+        "en": "In a second pan fry half an onion, chopped, add the rice, toast it and pour in some wine."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 0.5
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Unisci le seppie e il nero e porta a cottura aggiungendo brodo vegetale poco alla volta.",
+        "en": "Add the cuttlefish and the ink and cook until done, adding vegetable stock a little at a time."
+      },
+      "active_min": 17
+    }
+  ],
+  "tips": [
+    {
+      "it": "È la ricetta della mamma, che la giudica «MOLTO BUONO»: la buccia di limone sgrassa, dà acidità e fa la differenza.",
+      "en": "This is Mum's own recipe, which she rates \"VERY GOOD\": the lemon zest cuts the richness, adds acidity and makes the difference."
+    },
+    {
+      "it": "Se non trovi seppie con la sacchetta del nero, compra il nero di seppia a parte.",
+      "en": "If you can't find cuttlefish with their ink sacs, buy cuttlefish ink separately."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/riso risotto sformati di riso/AAA Risotto nero con le seppie (mio).doc"
+  },
+  "reviewed": false
+}

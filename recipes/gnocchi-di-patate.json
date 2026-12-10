@@ -1,0 +1,153 @@
+{
+  "id": "gnocchi-di-patate",
+  "title": {
+    "it": "Gnocchi di patate senza glutine",
+    "en": "Gluten-free potato gnocchi"
+  },
+  "description": {
+    "it": "Gli gnocchi di patate della mamma, fatti a occhio con patate bianche, un uovo e farina Bi-Aglut.",
+    "en": "Mum's potato gnocchi, made by eye with white potatoes, one egg and Bi-Aglut flour."
+  },
+  "tags": [
+    "primo",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 6,
+  "yield_g": 1300,
+  "equipment": [
+    "potato-ricer",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "potato",
+      "grams": 1000,
+      "estimated": true,
+      "original": "patate bianche (NO rosse) — dose a occhio",
+      "note": {
+        "it": "bianche, non rosse",
+        "en": "white (floury) potatoes, not red ones"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo (basta per 5/6 persone)"
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 300,
+      "estimated": true,
+      "original": "farina Bi-Aglut, tanta quanta l'impasto richiede"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "corn-flour",
+      "to_taste": true,
+      "original": "farina di mais giallo a grana grossa per infarinare (se c'è)",
+      "note": {
+        "it": "gialla a grana grossa, per il piatto",
+        "en": "coarse yellow cornmeal, for dusting"
+      }
+    },
+    {
+      "heading": {
+        "it": "Per condire",
+        "en": "To serve"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro crudo o burro cotto"
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "salvia (con il burro cotto)"
+    },
+    {
+      "ingredient": "parmigiano",
+      "to_taste": true,
+      "original": "parmigiano"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lessa le patate con la buccia finché sono tenere.",
+        "en": "Boil the potatoes in their skins until tender."
+      },
+      "active_min": 3,
+      "passive_min": 35
+    },
+    {
+      "text": {
+        "it": "Pelale ancora bollenti e schiacciale man mano sulla spianatoia.",
+        "en": "Peel them while still very hot and mash them one by one onto the work surface."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 7
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Aggiungi sale, l'uovo e tanta farina quanta ne chiede l'impasto. Lavora il minimo indispensabile, fino a ottenere una palla soda.",
+        "en": "Add salt, the egg and as much flour as the dough needs. Work it as little as possible, just until you have a firm ball."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Prendi poco impasto alla volta, fanne un salamino e taglialo a tocchetti. Disponi gli gnocchi su un piatto ben infarinato, se possibile con farina di mais gialla a grana grossa.",
+        "en": "Take a little dough at a time, roll it into a log and cut it into short pieces. Lay the gnocchi on a well-floured plate, ideally dusted with coarse yellow cornmeal."
+      },
+      "actions": [
+        {
+          "action": "shape-small-pieces",
+          "units": 13
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lessali in abbondante acqua bollente salata e scolali un paio di minuti dopo che sono venuti a galla.",
+        "en": "Cook them in plenty of boiling salted water and drain them a couple of minutes after they rise to the surface."
+      },
+      "active_min": 5,
+      "passive_min": 5,
+      "original_time": "scolarli un paio di minuti dopo che sono saliti a galla"
+    },
+    {
+      "text": {
+        "it": "Condisci con burro crudo e parmigiano, oppure con burro fuso e soffritto con la salvia e parmigiano.",
+        "en": "Dress with raw butter and Parmigiano, or with butter melted and sizzled with sage, plus Parmigiano."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma non pesa niente e va a occhio: le dosi indicate sono una stima. Per 5-6 persone basta un uovo, per quantità maggiori bisogna aumentarlo.",
+      "en": "Mum doesn't weigh anything and goes by eye: the amounts given are an estimate. For 5–6 people one egg is enough; for more, add more egg."
+    },
+    {
+      "it": "Usa patate bianche, non rosse.",
+      "en": "Use white potatoes, not red ones."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/gnocchi, canederli, spaetzle, rotoli di gnocco/gnocchi di patate.doc"
+  },
+  "reviewed": false
+}

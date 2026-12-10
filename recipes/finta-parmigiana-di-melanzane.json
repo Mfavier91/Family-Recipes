@@ -1,0 +1,93 @@
+{
+  "id": "finta-parmigiana-di-melanzane",
+  "title": {
+    "it": "Finta parmigiana di melanzane",
+    "en": "Mock aubergine parmigiana"
+  },
+  "description": {
+    "it": "Una parmigiana leggera: melanzane crude affettate sottili a strati con passata, formaggio e pangrattato, cotte in forno senza friggere.",
+    "en": "A light parmigiana: thinly sliced raw aubergines layered with passata, cheese and breadcrumbs, baked without frying."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 4,
+  "equipment": [
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "eggplant",
+      "to_taste": true,
+      "original": "melanzane crude con la buccia affettate sottilmente",
+      "note": {
+        "it": "con la buccia, affettate sottili",
+        "en": "unpeeled, thinly sliced"
+      }
+    },
+    {
+      "ingredient": "tomato-passata",
+      "to_taste": true,
+      "original": "passata di pomodoro"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale pepe"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "sale pepe"
+    },
+    {
+      "ingredient": "grana-padano",
+      "to_taste": true,
+      "original": "grana o altro formaggio tritato",
+      "note": {
+        "it": "o altro formaggio grattugiato",
+        "en": "or another grated cheese"
+      }
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pangrattato"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "un filo di olio"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Affetta sottilmente le melanzane crude, senza sbucciarle.",
+        "en": "Thinly slice the raw aubergines, leaving the skin on."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Ungi una padella da forno e fai degli strati di melanzane, passata, sale e pepe, formaggio e poco pangrattato. Termina con passata e pangrattato e completa con un filo d'olio.",
+        "en": "Oil an ovenproof pan and make layers of aubergine, passata, salt and pepper, cheese and a little breadcrumbs. Finish with passata and breadcrumbs and drizzle with oil."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno a 180 °C per 50-60 minuti.",
+        "en": "Bake at 180 °C for 50–60 minutes."
+      },
+      "passive_min": 55,
+      "original_time": "forno a 180° per 50/60 minuti"
+    }
+  ],
+  "source": {
+    "file": "verdure/melanzane/AAA Finta parmigiana di melanzane.doc"
+  },
+  "reviewed": false
+}

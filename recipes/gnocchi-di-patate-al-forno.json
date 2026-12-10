@@ -1,0 +1,164 @@
+{
+  "id": "gnocchi-di-patate-al-forno",
+  "title": {
+    "it": "Gnocchi di patate cotte al forno",
+    "en": "Gnocchi with oven-baked potatoes"
+  },
+  "description": {
+    "it": "Gnocchi con patate cotte intere in forno, formati sulla semola, passati nel burro fuso e grana.",
+    "en": "Gnocchi made with potatoes baked whole, shaped on semolina and tossed in melted butter and grana."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 2,
+  "equipment": [
+    "potato-ricer",
+    "meat-thermometer",
+    "large-pot",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "potato",
+      "grams": 525,
+      "original": "patate 525 gr (pesate con buccia)",
+      "note": {
+        "it": "pesate con la buccia",
+        "en": "weighed with skin"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100,
+      "original": "farina 100 gr"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 8
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "saffron",
+      "grams": 0.1,
+      "unit": "g",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    },
+    {
+      "heading": {
+        "it": "Per formare gli gnocchi",
+        "en": "For shaping"
+      }
+    },
+    {
+      "ingredient": "semolina",
+      "to_taste": true,
+      "original": "semola rimacinata q.b"
+    },
+    {
+      "heading": {
+        "it": "Per finire",
+        "en": "To finish"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro"
+    },
+    {
+      "ingredient": "grana-padano",
+      "to_taste": true,
+      "original": "grana"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Cuoci le patate intere con la buccia in forno ventilato a 200 °C finché l'interno della patata più grande arriva a 90 °C (senza termometro: finché sono morbide, circa 45 minuti secondo la grandezza).",
+        "en": "Bake the whole potatoes in their skins in a 200 °C fan oven until the centre of the largest reaches 90 °C (without a thermometer: until soft, about 45 minutes depending on size)."
+      },
+      "active_min": 2,
+      "passive_min": 45,
+      "original_time": "circa 45 minuti ma dipende dalla dimensione"
+    },
+    {
+      "text": {
+        "it": "Sbucciale ancora calde e passale nello schiacciapatate.",
+        "en": "Peel them while still hot and press them through a potato ricer."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 3.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Quando non sono più troppo calde (l'uovo non deve cuocere) unisci la farina mescolata allo zafferano, il sale e l'uovo. Impasta senza esagerare, solo finché il composto sta insieme. Intanto metti a bollire l'acqua, SENZA sale.",
+        "en": "When they are no longer too hot (the egg must not cook) add the flour mixed with the saffron, the salt and the egg. Knead as little as possible, just until it holds together. Meanwhile bring water to the boil, WITHOUT salt."
+      },
+      "active_min": 5,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Cospargi la spianatoia di semola, forma dei cilindri, tagliali a gnocchi e cospargili di semola.",
+        "en": "Dust the board with semolina, roll the dough into ropes, cut them into gnocchi and dust them with semolina."
+      },
+      "actions": [
+        {
+          "action": "shape-small-pieces",
+          "units": 7
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Butta gli gnocchi nell'acqua bollente: sono cotti quando salgono a galla (se non salgono, di solito bastano 2 minuti). Scolali con una schiumarola direttamente in una padella con il burro fuso e condiscili con abbondante grana.",
+        "en": "Drop the gnocchi into the boiling water: they are done when they float (if they don't, 2 minutes is usually right). Lift them with a spider straight into a pan of melted butter and finish with plenty of grana."
+      },
+      "active_min": 8,
+      "original_time": "sono cotti quando salgono (se non salissero generalmente 2 minuti sono giusti)"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La semola, a differenza della farina, non torna appiccicosa e non lascia retrogusto.",
+      "en": "Unlike flour, semolina doesn't turn sticky again and leaves no aftertaste."
+    },
+    {
+      "it": "Lavora l'impasto il meno possibile per non sviluppare il glutine: una farina debole (per dolci) probabilmente aiuta a tenerli morbidi.",
+      "en": "Work the dough as little as possible to avoid developing gluten: a weak (cake) flour probably helps keep them soft."
+    },
+    {
+      "it": "Nella versione inglese degli stessi appunti: 500 g di patate e 40-45 minuti di forno.",
+      "en": "The English version of the same notes says 500 g of potatoes and 40–45 minutes in the oven."
+    },
+    {
+      "it": "Per la tecnica di formatura c'è un video di J. Kenji López-Alt, «How to Make Ricotta Gnocchi», su YouTube.",
+      "en": "For the shaping technique there is a YouTube video by J. Kenji López-Alt, \"How to Make Ricotta Gnocchi\"."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/gnocchi.txt"
+  },
+  "reviewed": false
+}

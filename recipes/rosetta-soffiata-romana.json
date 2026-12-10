@@ -1,0 +1,186 @@
+{
+  "id": "rosetta-soffiata-romana",
+  "title": {
+    "it": "Rosetta soffiata romana",
+    "en": "Roman puffed rosetta rolls"
+  },
+  "description": {
+    "it": "Rosette vuote e croccanti con biga di 20–24 ore e tanto vapore in cottura.",
+    "en": "Hollow, crisp rosetta rolls with a 20–24 hour biga and plenty of steam in the oven."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 10,
+  "servings_unit": {
+    "it": [
+      "rosetta",
+      "rosette"
+    ],
+    "en": [
+      "rosetta",
+      "rosettas"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "baking-stone",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Biga",
+        "en": "Biga"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 500,
+      "original": "500 gr farina (Manitoba tipo 0 oppure 00)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 225,
+      "original": "225 gr acqua minerale naturale (45%) più quanto basta ad impastare",
+      "note": {
+        "it": "minerale naturale",
+        "en": "still mineral water"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 5,
+      "original": "5 gr lievito di birra fresco (1%)"
+    },
+    {
+      "heading": {
+        "it": "Impasto (più tutta la biga)",
+        "en": "Dough (plus all the biga)"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 50
+    },
+    {
+      "ingredient": "water",
+      "grams": 61,
+      "note": {
+        "it": "minerale naturale",
+        "en": "still mineral water"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 11,
+      "original": "11 gr sale (2% sul totale della farina)"
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 5,
+      "original": "5 gr malto d'orzo (1% sul totale della farina) (in assenza zucchero o miele d'acacia insapore)",
+      "note": {
+        "it": "o zucchero o miele d'acacia",
+        "en": "or sugar or acacia honey"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "Olio EVO q.b. per pennellare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la biga con la sola manitoba: sciogli il lievito nell'acqua, versalo nella ciotola dell'impastatrice, aggiungi tutta la farina e lavora a velocità 1 finché è omogenea, anche se un po' asciutta e granulosa. Se resta farina sul fondo aggiungi appena una goccia d'acqua.",
+        "en": "Make the biga with the strong flour only: dissolve the yeast in the water, pour it into the mixer bowl, add all the flour and mix on speed 1 until even, though a little dry and grainy. If flour is left on the bottom, add just a drop of water."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Copri con pellicola e un telo e lascia lievitare 20–24 ore (l'ideale è un impasto a 18 °C).",
+        "en": "Cover with cling film and a cloth and leave to rise for 20–24 hours (ideally at a dough temperature of 18 °C)."
+      },
+      "passive_min": 1320,
+      "original_time": "lasciamo lievitare coperto da un telo per 20-24 ore"
+    },
+    {
+      "text": {
+        "it": "Il giorno dopo aggiungi alla biga, poco alla volta, gli altri ingredienti (il malto sciolto nell'acqua, il sale mescolato alla farina) e impasta col gancio per circa 10 minuti a velocità 1. L'impasto finito non deve superare i 23–24 °C.",
+        "en": "The next day add the other ingredients to the biga a little at a time (the malt dissolved in the water, the salt mixed with the flour) and knead with the hook for about 10 minutes on speed 1. The finished dough must not go above 23–24 °C."
+      },
+      "active_min": 3,
+      "passive_min": 10,
+      "original_time": "per circa dieci minuti a velocità 1"
+    },
+    {
+      "text": {
+        "it": "Forma una palla, ungila con olio e lasciala riposare coperta, al riparo dalle correnti, per 30 minuti.",
+        "en": "Shape a ball, brush it with oil and let it rest, covered and away from draughts, for 30 minutes."
+      },
+      "passive_min": 30,
+      "original_time": "lasciamo riposare ... per 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Taglia porzioni da 80 g, dai a ciascuna 3–4 giri di pieghe a quattro (aiutandoti col mattarello) e forma delle palline. Ungile e lasciale lievitare coperte da pellicola per 30–40 minuti.",
+        "en": "Cut 80 g portions, give each 3–4 rounds of four-way folds (using the rolling pin) and shape into balls. Oil them and let them rise under cling film for 30–40 minutes."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 10
+        }
+      ],
+      "active_min": 10,
+      "passive_min": 35,
+      "original_time": "per altri 30/40 minuti"
+    },
+    {
+      "text": {
+        "it": "Stampa le rosette con l'apposito stampo o con un taglia-mele, premendo da una parte sola senza arrivare al fondo. Copri con pellicola e un telo e lascia lievitare 60 minuti con la parte stampata verso il basso (ideale 30 °C).",
+        "en": "Stamp the rosettes with a rosetta stamp or an apple corer, pressing from one side only and not all the way through. Cover with cling film and a cloth and let them rise for 60 minutes stamped side down (ideally at 30 °C)."
+      },
+      "active_min": 5,
+      "passive_min": 60,
+      "original_time": "lasciamo lievitare per 60 minuti"
+    },
+    {
+      "text": {
+        "it": "Scalda il forno al massimo con una teglia o la pietra refrattaria dentro. Inforna a 240–250 °C, forno statico, con la parte stampata in alto. Vaporizza acqua sulle pareti prima e dopo aver infornato, poi 5–6 volte a un minuto di distanza nei primi 5 minuti. Dal 10° minuto lascia il forno socchiuso. Cuoci 22–25 minuti in tutto; dopo 20 minuti controlla il fondo.",
+        "en": "Heat the oven to maximum with a tray or baking stone inside. Bake at 240–250 °C, static oven, stamped side up. Spray water on the oven walls before and after loading, then 5–6 times at one-minute intervals in the first 5 minutes. From the 10th minute leave the door ajar. Bake 22–25 minutes in all; check the bottom after 20 minutes."
+      },
+      "active_min": 6,
+      "passive_min": 23.5,
+      "original_time": "La cottura delle rosette romane impiega 22/25 minuti circa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le rosette vanno mangiate fresche: perdono l'aroma in giornata. Se le mangi il giorno dopo, congelale.",
+      "en": "Rosettas are best eaten fresh: they lose their aroma within the day. If you eat them the next day, freeze them."
+    },
+    {
+      "it": "Senza impastatrice puoi impastare a mano: farina a fontana, liquido versato poco alla volta al centro.",
+      "en": "Without a mixer you can knead by hand: make a well with the flour and pour the liquid in gradually."
+    },
+    {
+      "it": "Il vapore è essenziale: serve uno spruzzino per vaporizzare l'acqua nel forno.",
+      "en": "Steam is essential: you need a spray bottle to mist water into the oven."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Rosetta soffiata romana.doc",
+    "url": "http://www.cookaround.com/yabbse1/showthread.php?t=215371",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Cookaround (forum)"
+  },
+  "reviewed": false
+}

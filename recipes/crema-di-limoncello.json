@@ -1,0 +1,126 @@
+{
+  "id": "crema-di-limoncello",
+  "title": {
+    "it": "Crema di limoncello",
+    "en": "Creamy limoncello"
+  },
+  "description": {
+    "it": "Liquore cremoso al limone fatto con latte, zucchero e scorze macerate nell'alcol.",
+    "en": "A creamy lemon liqueur made with milk, sugar and lemon peel steeped in alcohol."
+  },
+  "tags": [
+    "liquore",
+    "vegetariano"
+  ],
+  "servings": 2,
+  "servings_unit": {
+    "it": [
+      "litro",
+      "litri"
+    ],
+    "en": [
+      "litre",
+      "litres"
+    ]
+  },
+  "equipment": [
+    "glass-jar",
+    "saucepan",
+    "strainer",
+    "bottles"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lemon-zest",
+      "grams": 18,
+      "unit": "piece",
+      "estimated": true,
+      "original": "6 limoni non trattati",
+      "note": {
+        "it": "solo la parte gialla della scorza, di limoni non trattati",
+        "en": "yellow part of the peel only, from unwaxed lemons"
+      }
+    },
+    {
+      "ingredient": "alcohol-95",
+      "grams": 405,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1/2 l di alcol"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 850
+    },
+    {
+      "ingredient": "milk",
+      "grams": 1030,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 l di latte UHT intero",
+      "note": {
+        "it": "UHT intero",
+        "en": "UHT whole milk"
+      }
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di vanillina"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pela i limoni prendendo solo la parte gialla della scorza e lasciala macerare nell'alcol per 10 giorni.",
+        "en": "Peel the lemons, taking only the yellow part of the skin, and steep the peel in the alcohol for 10 days."
+      },
+      "active_min": 10,
+      "passive_min": 14400,
+      "original_time": "Lascio per 10 giorni le scorze dei limoni (solo parte gialla) a macerare nell'alcol"
+    },
+    {
+      "text": {
+        "it": "Intiepidisci appena il latte, togli dal fuoco, aggiungi lo zucchero e mescola bene. Lascia raffreddare completamente.",
+        "en": "Warm the milk just slightly, take it off the heat, add the sugar and stir well. Let it cool completely."
+      },
+      "active_min": 5,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Aggiungi la vanillina e l'alcol filtrato (oppure tutta l'infusione, e filtra dopo), mescola e imbottiglia.",
+        "en": "Add the vanillin and the strained alcohol (or the whole infusion, straining it afterwards), stir and bottle."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Lascia riposare almeno 2 settimane prima di berla. Conservala in frigorifero o in freezer.",
+        "en": "Leave it to rest for at least 2 weeks before drinking. Keep it in the fridge or freezer."
+      },
+      "passive_min": 20160,
+      "original_time": "Faccio riposare qualche giorno prima di consumarla (direi, viste le esperienze fatte, un minimo di 2 settimane)"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma lascia macerare le scorze 10 giorni; Bressanini dice che ne bastano 3.",
+      "en": "Mum steeps the peel for 10 days; Bressanini says 3 are enough."
+    },
+    {
+      "it": "Dalla sua esperienza la mamma consiglia di aspettare almeno 2 settimane prima di berla, non solo qualche giorno, e la tiene sempre in frigorifero o in freezer.",
+      "en": "From experience, Mum recommends waiting at least 2 weeks before drinking it, not just a few days, and always keeps it in the fridge or freezer."
+    },
+    {
+      "it": "Il testo dice solo «alcol»: si intende alcol a 95° per liquori.",
+      "en": "The original just says \"alcohol\": this means 95% alcohol for liqueurs."
+    }
+  ],
+  "source": {
+    "file": "liquori/Crema di limoncello.doc"
+  },
+  "reviewed": false
+}

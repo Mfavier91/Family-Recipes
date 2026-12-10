@@ -1,0 +1,200 @@
+{
+  "id": "brownie-cheesecake",
+  "title": {
+    "it": "Brownie cheesecake",
+    "en": "Brownie cheesecake"
+  },
+  "description": {
+    "it": "Brownie al cioccolato marmorizzato con crema di ricotta e mascarpone, senza glutine. Una teglia fa 15-20 porzioni.",
+    "en": "Gluten-free chocolate brownie swirled with a ricotta and mascarpone cream. One tray makes 15–20 portions."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "teglia",
+      "teglie"
+    ],
+    "en": [
+      "tray",
+      "trays"
+    ]
+  },
+  "pan": {
+    "equipment": "baking-tray",
+    "shape": "rect",
+    "w_cm": 20,
+    "l_cm": 28
+  },
+  "equipment": [
+    "baking-tray",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Brownie",
+        "en": "Brownie"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 280
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 250
+    },
+    {
+      "ingredient": "butter",
+      "grams": 160
+    },
+    {
+      "ingredient": "milk",
+      "grams": 90,
+      "unit": "g"
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 150
+    },
+    {
+      "ingredient": "egg",
+      "grams": 275,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uova 5 (6 se sono molto piccole)"
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "estratto di vaniglia 1 cucchiaino (o mezza busta di vanillina)",
+      "note": {
+        "it": "o mezza bustina di vanillina",
+        "en": "or half a sachet of vanillin"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "sale 1 presa"
+    },
+    {
+      "heading": {
+        "it": "Crema da cheesecake",
+        "en": "Cheesecake cream"
+      }
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 200
+    },
+    {
+      "ingredient": "mascarpone",
+      "grams": 170
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uovo 1"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "zucchero 2 cucchiai"
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 18,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "farina Bi-Aglut 1 cucchiaio colmo"
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "estratto di vaniglia 1 cucchiaino (o mezza busta di vanillina)",
+      "note": {
+        "it": "o mezza bustina di vanillina",
+        "en": "or half a sachet of vanillin"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la crema mescolando ricotta, mascarpone, zucchero, vaniglia, uovo e farina fino a renderla liscia. Tienila da parte.",
+        "en": "Make the cream by mixing the ricotta, mascarpone, sugar, vanilla, egg and flour until smooth. Set aside."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Sciogli a bagnomaria il cioccolato spezzettato con il burro e il latte, finché è tutto liscio.",
+        "en": "Melt the broken-up chocolate with the butter and milk in a bain-marie until completely smooth."
+      },
+      "active_min": 3,
+      "passive_min": 7
+    },
+    {
+      "text": {
+        "it": "In una ciotola capiente sbatti le uova con lo zucchero e la vaniglia. Unisci il cioccolato e la farina, alternandoli, e il sale.",
+        "en": "In a large bowl beat the eggs with the sugar and vanilla. Add the chocolate and the flour alternately, then the salt."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Versa l'impasto in una teglia 20 × 28 cm foderata di carta forno. Distribuisci sopra la crema a chiazze e disegna qualche striatura con una forchetta o un coltello, senza esagerare perché gli impasti non si mescolino.",
+        "en": "Pour the batter into a 20 × 28 cm tray lined with baking paper. Spoon the cream on top in blobs and swirl a little with a fork or knife, not too much or the two mixtures blend together."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Cuoci a 180 °C per circa 35 minuti: è meglio se al centro resta leggermente umido, poi si rapprende da solo.",
+        "en": "Bake at 180 °C for about 35 minutes: it is better slightly moist in the centre, as it sets on its own as it cools."
+      },
+      "passive_min": 35,
+      "original_time": "Far cuocere a 180°C per circa 35 minuti"
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare, tieni un po' al fresco e poi taglia a quadretti.",
+        "en": "Leave to cool, chill for a while, then cut into squares."
+      },
+      "active_min": 3,
+      "passive_min": 90
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ricetta di Rose Bakery con le varianti della mamma (farina senza glutine Bi-Aglut).",
+      "en": "Rose Bakery's recipe with Mum's changes (Bi-Aglut gluten-free flour)."
+    },
+    {
+      "it": "Non cuocerlo troppo: se al centro è ancora un po' umido va bene.",
+      "en": "Don't overbake it: it's fine if the centre is still a little moist."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Cheese cake -Brownie cheesecake - Tarte au fromage/Brownie cheesecake.doc",
+    "credit": "Rose Bakery"
+  },
+  "reviewed": false
+}

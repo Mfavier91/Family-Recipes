@@ -1,0 +1,219 @@
+{
+  "id": "pizzette-di-rosticceria",
+  "title": {
+    "it": "Pizzette come in rosticceria",
+    "en": "Bakery-style mini pizzas"
+  },
+  "description": {
+    "it": "Pizzette morbide e alte con impasto allo strutto (o olio) leggermente dolce, condite con sughetto di pomodoro, scamorza e farciture a piacere.",
+    "en": "Soft, thick mini pizzas with a slightly sweet dough made with lard (or oil), topped with tomato sauce, scamorza and toppings of your choice."
+  },
+  "tags": [
+    "pizza-focaccia",
+    "antipasto",
+    "forno"
+  ],
+  "servings": 32,
+  "servings_unit": {
+    "it": [
+      "pizzetta",
+      "pizzette"
+    ],
+    "en": [
+      "mini pizza",
+      "mini pizzas"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 250,
+      "original": "500 gr. di farina di cui 250 00 e 250 Manitoba"
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 250,
+      "original": "500 gr. di farina di cui 250 00 e 250 Manitoba"
+    },
+    {
+      "ingredient": "lard",
+      "grams": 50,
+      "original": "50 gr. di strutto (io ho usato 60 gr di olio extra vergine oliva e la terza volta con strutto)",
+      "note": {
+        "it": "o 60 g di olio extravergine",
+        "en": "or 60 g extra virgin olive oil"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 35
+    },
+    {
+      "ingredient": "salt",
+      "grams": 15,
+      "original": "15 gr. di sale (con 20 gr di sale … PER ME sono perfette)"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25,
+      "unit": "piece",
+      "original": "1 cubetto di lievito -25 gr- (diminuire a piacere)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 220
+    },
+    {
+      "heading": {
+        "it": "Sughetto",
+        "en": "Tomato sauce"
+      }
+    },
+    {
+      "ingredient": "tomatoes",
+      "to_taste": true,
+      "original": "pomodoro fresco tritato",
+      "note": {
+        "it": "freschi, tritati",
+        "en": "fresh, chopped"
+      }
+    },
+    {
+      "ingredient": "oregano",
+      "to_taste": true,
+      "original": "origano"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale (anche una spolveratina in superficie)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "heading": {
+        "it": "Farcitura",
+        "en": "Toppings"
+      }
+    },
+    {
+      "ingredient": "scamorza",
+      "to_taste": true,
+      "original": "ho usato scamorza tritata",
+      "note": {
+        "it": "tritata",
+        "en": "chopped"
+      }
+    },
+    {
+      "ingredient": "cooked-ham",
+      "to_taste": true,
+      "original": "prosciutto"
+    },
+    {
+      "ingredient": "anchovies",
+      "to_taste": true,
+      "original": "acciughe"
+    },
+    {
+      "ingredient": "capers",
+      "to_taste": true,
+      "original": "capperi"
+    },
+    {
+      "ingredient": "olives",
+      "to_taste": true,
+      "original": "olive"
+    },
+    {
+      "ingredient": "frankfurters",
+      "to_taste": true,
+      "original": "wurstel ecc."
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Nell'impastatrice: sciogli a parte il lievito nell'acqua con lo zucchero. Metti la farina e lo strutto (o l'olio) nella ciotola e unisci l'acqua poco alla volta a velocità 1 per qualche minuto. Aggiungi il sale, passa a velocità 2 e impasta circa 5 minuti.",
+        "en": "In the stand mixer: dissolve the yeast in the water with the sugar. Put the flour and lard (or oil) in the bowl and add the water a little at a time on speed 1 for a few minutes. Add the salt, switch to speed 2 and knead for about 5 minutes."
+      },
+      "active_min": 10,
+      "original_time": "Impastato per circa 5 minuti."
+    },
+    {
+      "text": {
+        "it": "Forma una palla e lasciala lievitare un'ora e mezza.",
+        "en": "Shape into a ball and let it rise for an hour and a half."
+      },
+      "active_min": 1,
+      "passive_min": 90,
+      "original_time": "far lievitare un'ora e mezza"
+    },
+    {
+      "text": {
+        "it": "Stendi la pasta col mattarello a mezzo centimetro e ritaglia dei dischi con coppapasta da 5, 5,5 e 6 cm. Mettili su carta forno, spennellali con il sughetto di pomodoro e aggiungi la farcitura preferita. Spolvera di sale, un filo d'olio e origano.",
+        "en": "Roll out the dough to half a centimetre and cut rounds with 5, 5.5 and 6 cm cutters. Place them on baking paper, brush with the tomato sauce and add your favourite toppings. Sprinkle with salt, a drizzle of oil and oregano."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 25
+    },
+    {
+      "text": {
+        "it": "Lasciale lievitare ancora un'ora abbondante, poi cuocile a 220 °C per 15-20 minuti (ventilato se usi due teglie, altrimenti statico).",
+        "en": "Let them rise for a good hour more, then bake at 220 °C for 15–20 minutes (fan oven if you use two trays, otherwise conventional)."
+      },
+      "passive_min": 85,
+      "original_time": "Lasciar lievitare ancora un'ora abbondante ,poi infornare a 220 per 15-20 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con 20 g di sale, un po' di sale nel sughetto e una spolverata in superficie sono perfette per chi le ha scritte; se mangi poco salato resta sui 15 g.",
+      "en": "With 20 g of salt, a little salt in the sauce and a sprinkle on top they are perfect for the author; if you prefer less salt, keep to 15 g."
+    },
+    {
+      "it": "Con 1 cm di spessore vengono 30-35 pizzette; stendendo più sottile c'è chi ne ha fatte 60, ma non esagerare: devono restare cicciottelle. Il lievito si può diminuire se hai più tempo.",
+      "en": "At 1 cm thick you get 30–35 mini pizzas; rolling thinner someone made 60, but don't overdo it: they should stay plump. You can use less yeast if you have more time."
+    },
+    {
+      "it": "Senza farcitura vengono delle focaccine in cui si sente di più il gusto dolciastro dello zucchero: se non piace, diminuiscilo. Con i ritagli fai delle palline: ottimi panini da buffet.",
+      "en": "Without toppings they make little focacce where the sweetness of the sugar shows more: reduce it if you don't like it. Roll the scraps into balls for excellent buffet rolls."
+    },
+    {
+      "it": "Bimby: sciogli lievito, acqua e zucchero 35 sec vel. 2 a 37 °C; aggiungi farina, olio e sale, 35 sec vel. 5 e 1 min modalità spiga. A mano: setaccia farina e zucchero, aggiungi poco per volta i liquidi e l'olio, e il sale per ultimo.",
+      "en": "Thermomix: dissolve the yeast, water and sugar 35 sec speed 2 at 37 °C; add the flour, oil and salt, 35 sec speed 5 and 1 min on dough mode. By hand: sift the flour and sugar, add the liquids and oil a little at a time, and the salt last."
+    },
+    {
+      "it": "Ricetta originale di RO: 1 kg di farina 00, 100 g di strutto, 70 g di zucchero (100 per la versione dolce), 1 cubetto di lievito (mezzo con tempi più lunghi), circa 400 g di acqua fino a una pasta morbida. Dopo la prima lievitazione si forma, si lascia lievitare in teglia, si spennella con uovo (e latte) e si cuoce a circa 180 °C fino a doratura.",
+      "en": "RO's original recipe: 1 kg flour type 00, 100 g lard, 70 g sugar (100 for the sweet version), 1 cube of yeast (half with longer rising), about 400 g water until soft. After the first rise shape, let rise in the tin, brush with egg (and milk) and bake at about 180 °C until golden."
+    },
+    {
+      "it": "Per congelarle, cuocile a metà senza farle colorire, raffreddale e congela; al momento scongelale e finisci la cottura.",
+      "en": "To freeze, half-bake them without browning, cool and freeze; when needed, thaw and finish baking."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/Pizzette  come in rosticceria impasto di RO.doc",
+    "credit": "RO (forum Coquinaria)"
+  },
+  "reviewed": false
+}

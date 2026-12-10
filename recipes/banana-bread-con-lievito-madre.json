@@ -1,0 +1,191 @@
+{
+  "id": "banana-bread-con-lievito-madre",
+  "title": {
+    "it": "Banana bread con lievito madre",
+    "en": "Sourdough banana bread"
+  },
+  "description": {
+    "it": "Pane dolce alla banana con molto licoli, farina integrale e olio d'oliva, meno grasso e meno dolce del solito. Fa due stampi da plumcake.",
+    "en": "Banana bread with plenty of liquid sourdough starter, wholemeal flour and olive oil, less fatty and less sweet than usual. Makes two loaves."
+  },
+  "tags": [
+    "dolce",
+    "colazione",
+    "lievito-madre",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 2,
+  "servings_unit": {
+    "it": [
+      "pane",
+      "pani"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "loaf-tin",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "olive-oil",
+      "grams": 170
+    },
+    {
+      "ingredient": "brown-sugar",
+      "grams": 300,
+      "original": "300 g di zucchero di canna o miele",
+      "note": {
+        "it": "o miele",
+        "en": "or honey"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 200,
+      "original": "200 g (4 uova intere), a temperatura ambiente",
+      "note": {
+        "it": "a temperatura ambiente",
+        "en": "at room temperature"
+      }
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "grams": 12,
+      "original": "12 g (1 cucchiaio) di vaniglia"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 6,
+      "original": "6 g di scorza di limone grattugiata (da un limone medio)"
+    },
+    {
+      "ingredient": "whole-wheat-flour",
+      "grams": 280
+    },
+    {
+      "ingredient": "salt",
+      "grams": 6,
+      "original": "6 g (1 cucchiaino) di sale"
+    },
+    {
+      "ingredient": "baking-soda",
+      "grams": 2.3,
+      "original": "2,3 g (1/2 cucchiaino) di bicarbonato di sodio"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 10.4,
+      "original": "10,4 g (1 cucchiaio da tavola) di lievito"
+    },
+    {
+      "ingredient": "cinnamon",
+      "grams": 3.8,
+      "original": "3,8 g (2 cucchiaini) di cannella"
+    },
+    {
+      "ingredient": "ground-ginger",
+      "grams": 1.7,
+      "original": "1,7 g (1 cucchiaino) di zenzero"
+    },
+    {
+      "recipe": "licoli-con-uva",
+      "grams": 475,
+      "original": "475 g di licoli maturo al 100% di idratazione",
+      "note": {
+        "it": "licoli (lievito madre liquido) maturo, al 100% di idratazione",
+        "en": "mature liquid starter, 100% hydration"
+      }
+    },
+    {
+      "ingredient": "banana",
+      "grams": 300,
+      "original": "300 g di banana purea molto matura (circa 3 banane medie)",
+      "note": {
+        "it": "molto mature, schiacciate",
+        "en": "very ripe, mashed"
+      }
+    },
+    {
+      "ingredient": "nectarine",
+      "grams": 180,
+      "original": "180 g di polpa di nettarina molto matura (sbucciata), tritata finemente, o un peso equivalente di purea di banana aggiuntiva",
+      "note": {
+        "it": "molto matura, sbucciata e tritata finemente; oppure altra banana",
+        "en": "very ripe, peeled and finely chopped; or more banana"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Accendi il forno a 175 °C (350 °F) e imburra bene due stampi da plumcake di metallo da circa 21 × 11 cm.",
+        "en": "Heat the oven to 175 °C (350 °F) and generously butter two metal loaf tins of about 21 × 11 cm (8.5 × 4.5 in)."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Nella planetaria con la foglia sbatti l'olio con lo zucchero (o il miele) fino a renderlo liscio. Aggiungi le uova una alla volta, sbattendo bene dopo ognuna. Unisci vaniglia e scorza di limone e sbatti a velocità medio-alta finché il composto schiarisce.",
+        "en": "In the stand mixer with the paddle, beat the oil with the sugar (or honey) until smooth. Add the eggs one at a time, beating well after each. Add the vanilla and lemon zest and beat on medium-high speed until the mixture lightens."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Aggiungi il lievito madre e mescola a bassa velocità finché è quasi tutto incorporato: qualche striatura va bene.",
+        "en": "Add the sourdough starter and mix on low speed until almost fully combined: a few streaks are fine."
+      },
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Schiaccia le banane e trita finemente la pesca noce. Setaccia la farina con sale, lievito, bicarbonato, cannella e zenzero e aggiungila all'impasto alternandola con la frutta, cominciando e finendo con la farina e mescolando delicatamente dopo ogni aggiunta.",
+        "en": "Mash the bananas and finely chop the nectarine. Sift the flour with the salt, baking powder, bicarbonate, cinnamon and ginger and add it to the batter alternately with the fruit, starting and ending with the flour and mixing gently after each addition."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 4.8
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Versa negli stampi e cuoci a 175 °C per circa 1 ora, finché uno stecchino al centro esce pulito. Fai raffreddare su una gratella.",
+        "en": "Pour into the tins and bake at 175 °C for about 1 hour, until a skewer in the centre comes out clean. Cool on a rack."
+      },
+      "active_min": 2,
+      "passive_min": 60,
+      "original_time": "Cuocere in forno a 350 ° per circa 1 ora"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma: a piacere aggiungi cioccolato fondente tritato o gocce di cioccolato.",
+      "en": "Mum: if you like, add chopped dark chocolate or chocolate chips."
+    },
+    {
+      "it": "Il lievito madre deve essere liquido (circa 100% di idratazione) per incorporarsi senza lavorare troppo l'impasto.",
+      "en": "The starter must be liquid (about 100% hydration) so it blends in without overworking the batter."
+    },
+    {
+      "it": "Variante più vicina al banana bread del Moosewood Cookbook (da cui l'autore è partito): burro fuso al posto dell'olio (stesso peso), scorza di un'arancia invece del limone, ½ cucchiaino (1,2 g) di noce moscata invece dello zenzero, più 1 cucchiaio (4 g) di caffè espresso in polvere e ½ cucchiaino (2,8 g) di estratto di mandorla.",
+      "en": "A variation closer to the Moosewood Cookbook banana bread (the author's starting point): melted butter instead of the oil (same weight), the zest of an orange instead of the lemon, ½ teaspoon (1.2 g) of nutmeg instead of the ginger, plus 1 tablespoon (4 g) of espresso powder and ½ teaspoon (2.8 g) of almond extract."
+    },
+    {
+      "it": "Ricetta di un blog americano (2011) che ha adattato il banana bread del Moosewood Cookbook di Mollie Katzen.",
+      "en": "Recipe from an American blog (2011) that adapted the banana bread from Mollie Katzen's Moosewood Cookbook."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Ciambelle e cake  da colazione - merenda - tea/AAA Sourdough Banana Bread.docx"
+  },
+  "reviewed": false
+}

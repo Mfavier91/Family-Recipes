@@ -1,0 +1,125 @@
+{
+  "id": "pollo-tandoori",
+  "title": {
+    "it": "Pollo tandoori",
+    "en": "Tandoori chicken"
+  },
+  "description": {
+    "it": "Cosce di pollo marinate almeno 12 ore nello yogurt con spezie tandoori e cotte in forno.",
+    "en": "Chicken legs marinated for at least 12 hours in yoghurt with tandoori spices, then baked."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno",
+    "mondo"
+  ],
+  "servings": 4,
+  "equipment": [
+    "immersion-blender",
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chicken-leg",
+      "grams": 2000,
+      "unit": "piece",
+      "estimated": true,
+      "original": "8 cosce di pollo"
+    },
+    {
+      "ingredient": "yogurt",
+      "grams": 250
+    },
+    {
+      "ingredient": "spring-onion",
+      "grams": 15,
+      "unit": "g",
+      "estimated": true,
+      "original": "parte verde di un cipollotto o di un porro",
+      "note": {
+        "it": "solo la parte verde; o di un porro",
+        "en": "green part only; or of a leek"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 spicchio d'aglio"
+    },
+    {
+      "ingredient": "tandoori-masala",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di tandori masala"
+    },
+    {
+      "ingredient": "paprika",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaio da tè di paprica dolce",
+      "note": {
+        "it": "dolce",
+        "en": "sweet"
+      }
+    },
+    {
+      "ingredient": "chili",
+      "to_taste": true,
+      "original": "peperoncino trito a piacere"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "succo di un limone"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio evo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Frulla lo yogurt con la parte verde del cipollotto affettata, lo spicchio d'aglio intero, le spezie, un filo d'olio e il succo di limone.",
+        "en": "Blend the yoghurt with the sliced green part of the spring onion, the whole garlic clove, the spices, a drizzle of oil and the lemon juice."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Versa il composto sul pollo, copri con pellicola e lascia marinare almeno 12 ore (per esempio dalla sera per il pranzo del giorno dopo).",
+        "en": "Pour the mixture over the chicken, cover with cling film and leave to marinate for at least 12 hours (for example from the evening for the next day's lunch)."
+      },
+      "active_min": 3,
+      "passive_min": 720,
+      "original_time": "lasciare marinare per almeno 12 ore"
+    },
+    {
+      "text": {
+        "it": "Scalda il forno a 200 °C e cuoci il pollo con tutta la marinata. Controlla che il fondo non si asciughi troppo; se serve aggiungi poca acqua.",
+        "en": "Heat the oven to 200 °C and bake the chicken with all the marinade. Check that the bottom doesn't dry out too much; add a little water if needed."
+      },
+      "active_min": 3,
+      "passive_min": 50
+    },
+    {
+      "text": {
+        "it": "Accompagna con riso lesso (ma anche con un buon pane).",
+        "en": "Serve with boiled rice (or good bread)."
+      },
+      "active_min": 1
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Pollo tandoori.doc"
+  },
+  "reviewed": false
+}

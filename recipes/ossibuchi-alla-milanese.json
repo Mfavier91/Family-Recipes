@@ -1,0 +1,156 @@
+{
+  "id": "ossibuchi-alla-milanese",
+  "title": {
+    "it": "Ossibuchi alla milanese",
+    "en": "Ossobuco Milanese style"
+  },
+  "description": {
+    "it": "Ossibuchi infarinati e rosolati nel burro, cotti lentamente con cipolla, vino e brodo e serviti con la gremolata di aglio, prezzemolo, limone e rosmarino.",
+    "en": "Floured veal shanks browned in butter, slowly cooked with onion, wine and stock and served with a gremolata of garlic, parsley, lemon and rosemary."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "veal-shank-slices",
+      "grams": 1400,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 ossobuchi (300/400 gr. l'uno)"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 100
+    },
+    {
+      "ingredient": "butter",
+      "grams": 100
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 50
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 100,
+      "unit": "ml",
+      "original": "1 dl di vino bianco secco",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "meat-stock",
+      "grams": 250,
+      "unit": "ml",
+      "original": "25 cl di brodo di carne"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale (solo nel procedimento)"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe (solo nel procedimento)"
+    },
+    {
+      "heading": {
+        "it": "Gremolata",
+        "en": "Gremolata"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uno spicchio d'aglio"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "un ciuffo di prezzemolo"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "un rametto di rosmarino"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 1.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ scorza di limone"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Con un coltellino affilato incidi in qualche punto il bordo esterno degli ossibuchi, così non si deformano in cottura. Infarinali in modo uniforme.",
+        "en": "With a small sharp knife make a few cuts in the outer edge of the shanks so they don't curl up during cooking. Dust them evenly with flour."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Sciogli il burro in una padella larga a fuoco medio e rosola gli ossibuchi salati e pepati finché sono ben coloriti da entrambi i lati, poi toglili e tienili da parte.",
+        "en": "Melt the butter in a wide pan over a medium heat and brown the salted and peppered shanks well on both sides, then take them out and set aside."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Nella stessa padella fai colorire la cipolla tagliata a bastoncini, rimetti gli ossibuchi e versa il vino bianco.",
+        "en": "In the same pan colour the onion, cut into sticks, return the shanks and pour in the white wine."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Quando il vino è evaporato copri gli ossibuchi con il brodo e cuoci con il coperchio per un'ora e mezza.",
+        "en": "When the wine has evaporated, cover the shanks with the stock and cook with the lid on for an hour and a half."
+      },
+      "active_min": 5,
+      "passive_min": 90,
+      "original_time": "lasciateli cuocere per un'ora e mezza con il coperchio"
+    },
+    {
+      "text": {
+        "it": "Nel frattempo prepara la gremolata tritando finemente aglio, prezzemolo, scorza di limone e rosmarino. Cospargila sugli ossibuchi cotti e servi subito.",
+        "en": "Meanwhile make the gremolata by finely chopping the garlic, parsley, lemon zest and rosemary. Sprinkle it over the cooked shanks and serve at once."
+      },
+      "active_min": 6
+    }
+  ],
+  "tips": [
+    {
+      "it": "Varianti: senza rosmarino nella gremolata, oppure con un po' di passata di pomodoro nel sugo.",
+      "en": "Variations: leave the rosemary out of the gremolata, or add a little tomato passata to the sauce."
+    },
+    {
+      "it": "Tempi indicati nell'originale: 20 minuti di preparazione e 1 ora e 40 di cottura.",
+      "en": "Times given in the original: 20 minutes' preparation and 1 hour 40 minutes' cooking."
+    }
+  ],
+  "source": {
+    "file": "CARNE/manzo/AAA Ossibuchi alla milanese.doc"
+  },
+  "reviewed": false
+}

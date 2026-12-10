@@ -1,0 +1,127 @@
+{
+  "id": "torta-al-cioccolato-fondente-di-leonarda",
+  "title": {
+    "it": "Torta al cioccolato fondente di Leonarda",
+    "en": "Leonarda's dark chocolate cake"
+  },
+  "description": {
+    "it": "Torta al cioccolato con pochissima fecola e niente farina: buona e senza glutine.",
+    "en": "A chocolate cake with very little potato starch and no flour: good, and gluten-free."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "springform",
+    "saucepan",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "potato-starch",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "Fecola 2 cucchiai"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 100
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 180
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 200
+    },
+    {
+      "ingredient": "egg",
+      "grams": 165,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Uova 3"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "Acqua 2 cucchiai"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Vanillina 1 bustina"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Fondi il cioccolato con l'acqua e il burro. Separa le uova e monta i tuorli con lo zucchero e la vanillina, poi unisci il cioccolato fuso.",
+        "en": "Melt the chocolate with the water and butter. Separate the eggs and whisk the yolks with the sugar and vanillin, then stir in the melted chocolate."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 3
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Monta gli albumi a neve e incorporali alternandoli con la fecola setacciata.",
+        "en": "Whisk the whites to stiff peaks and fold them in alternately with the sifted potato starch."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Versa in una tortiera imburrata e inforna a 170 °C per 40 minuti.",
+        "en": "Pour into a buttered tin and bake at 170 °C for 40 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 40,
+      "original_time": "Infornate a 170° per 40 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma: buona.",
+      "en": "Mum: good."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/AAA_torta al cioccolato con poca farina (Leonarda).doc",
+    "credit": "Leonarda"
+  },
+  "reviewed": false
+}

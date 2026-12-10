@@ -1,26 +1,100 @@
 {
   "id": "panini-al-latte",
-  "title": {"it": "Panini al latte", "en": "Milk rolls"},
+  "title": {
+    "it": "Panini al latte",
+    "en": "Milk rolls"
+  },
   "description": {
     "it": "Panini morbidi arrotolati come croissant, con un lievitino iniziale.",
     "en": "Soft rolls shaped like croissants, made with a starter."
   },
-  "tags": ["pane"],
+  "tags": [
+    "pane",
+    "vegetariano"
+  ],
   "servings": 30,
-  "servings_unit": {"it": ["panino", "panini"], "en": ["roll", "rolls"]},
-  "equipment": ["baking-tray", "cooling-rack", "bread-machine"],
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "cooling-rack",
+    "bread-machine"
+  ],
   "ingredients": [
-    {"heading": {"it": "Lievitino", "en": "Starter"}},
-    {"ingredient": "flour-00", "grams": 100},
-    {"ingredient": "water", "grams": 60, "unit": "g"},
-    {"ingredient": "sugar", "grams": 1, "unit": "tsp", "estimated": true, "original": "1/4 cucchiaino di zucchero"},
-    {"ingredient": "fresh-yeast", "grams": 12, "unit": "piece", "original": "12 g lievito di birra fresco (1/2 cubetto)"},
-    {"heading": {"it": "Impasto finale (più tutto il lievitino)", "en": "Final dough (plus all the starter)"}},
-    {"ingredient": "flour-00", "grams": 500},
-    {"ingredient": "milk", "grams": 300, "unit": "g", "note": {"it": "parzialmente scremato", "en": "semi-skimmed"}},
-    {"ingredient": "olive-oil", "grams": 30, "unit": "g"},
-    {"ingredient": "sugar", "grams": 16, "unit": "tsp", "estimated": true, "original": "4 cucchiaini di zucchero"},
-    {"ingredient": "salt", "grams": 7.5, "unit": "tsp", "estimated": true, "original": "1 e 1/2 cucchiaini di sale"}
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100
+    },
+    {
+      "ingredient": "water",
+      "grams": 60,
+      "unit": "g"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/4 cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12,
+      "unit": "piece",
+      "original": "12 g lievito di birra fresco (1/2 cubetto)"
+    },
+    {
+      "heading": {
+        "it": "Impasto finale (più tutto il lievitino)",
+        "en": "Final dough (plus all the starter)"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500
+    },
+    {
+      "ingredient": "milk",
+      "grams": 300,
+      "unit": "g",
+      "note": {
+        "it": "parzialmente scremato",
+        "en": "semi-skimmed"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "unit": "g"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 16,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "4 cucchiaini di zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 7.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 e 1/2 cucchiaini di sale"
+    }
   ],
   "steps": [
     {
@@ -36,7 +110,12 @@
         "it": "In una ciotola unisci al lievitino, nell'ordine, latte, zucchero, olio e farina, mescolando con un cucchiaio di legno. Aggiungi il sale. Quando l'impasto si forma, rovescialo sulla spianatoia infarinata e lavoralo bene a mano. Fai una palla e lasciala riposare coperta in una ciotola leggermente unta per circa 20 minuti: dovrebbe cominciare a gonfiarsi.",
         "en": "In a bowl add to the starter, in this order, the milk, sugar, oil and flour, mixing with a wooden spoon. Add the salt. When a dough forms, turn it onto a floured board and knead well by hand. Shape a ball and let it rest, covered, in a lightly oiled bowl for about 20 minutes: it should start to rise."
       },
-      "actions": [{"action": "knead-dough", "units": 1.2}],
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.2
+        }
+      ],
       "passive_min": 20,
       "original_time": "lasciar riposare per circa 20 minuti"
     },
@@ -52,7 +131,12 @@
         "it": "Schiaccia bene l'impasto con le mani, taglialo in triangoli e arrotolali dalla base verso la punta, come i croissant. Mettili su una teglia coperta di carta forno con la chiusura sotto.",
         "en": "Flatten the dough well with your hands, cut it into triangles and roll each from the base to the tip, like croissants. Place them on a tray lined with baking paper, seam side down."
       },
-      "actions": [{"action": "shape-roll", "units": 30}]
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 30
+        }
+      ]
     },
     {
       "text": {
@@ -85,6 +169,8 @@
       "en": "You can also make the starter in the bread machine: when it is ready, add the other ingredients and run the dough programme."
     }
   ],
-  "source": {"file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Panini al Latte.doc"},
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Panini al Latte.doc"
+  },
   "reviewed": false
 }

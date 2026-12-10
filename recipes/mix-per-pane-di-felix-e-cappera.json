@@ -1,0 +1,66 @@
+{
+  "id": "mix-per-pane-di-felix-e-cappera",
+  "title": {
+    "it": "Mix per pane di Felix e Cappera",
+    "en": "Felix and Cappera's bread flour mix"
+  },
+  "description": {
+    "it": "Miscela di farine senza glutine per pane, da preparare in quantità e tenere pronta in un contenitore.",
+    "en": "Gluten-free bread flour blend, made in bulk and kept ready in a container."
+  },
+  "tags": [
+    "base",
+    "senza-glutine",
+    "pane",
+    "vegetariano"
+  ],
+  "servings": 1786,
+  "servings_unit": {
+    "it": [
+      "grammo",
+      "grammi"
+    ],
+    "en": [
+      "gram",
+      "grams"
+    ]
+  },
+  "yield_g": 1786,
+  "ingredients": [
+    {
+      "ingredient": "gf-flour-mix-b",
+      "grams": 1000,
+      "original": "1 kg di Mix B (farina per pane della Schaer)"
+    },
+    {
+      "ingredient": "gf-flour-glutafin",
+      "grams": 500,
+      "original": "1/2 kg di Farina Glutafin"
+    },
+    {
+      "ingredient": "gf-flour-farmo-fibrepan",
+      "grams": 286,
+      "original": "286 g di Farmo Fibre Pan"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola bene le tre farine e conserva il mix in un contenitore grande; preleva la dose che serve di volta in volta.",
+        "en": "Mix the three flours well and store the blend in a large container; take out what you need each time."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Si usa con 80 g di acqua ogni 100 g di mix e un goccio d'olio: vedi le ricette di focaccia bianca, panini, stecche di Jim e pita senza glutine.",
+      "en": "Use it with 80 g of water per 100 g of mix and a drop of oil: see the gluten-free white focaccia, rolls, Jim's sticks and pitta recipes."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Mix per pane di Felix e Cappera.doc",
+    "credit": "Felix e Cappera (Cucinainsimpatia)"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,209 @@
+{
+  "id": "fette-biscottate-integrali",
+  "title": {
+    "it": "Fette biscottate integrali fatte in casa",
+    "en": "Homemade wholemeal rusks"
+  },
+  "description": {
+    "it": "Filoncini di pane integrale lasciati riposare un giorno, poi affettati e tostati lentamente in forno finché sono asciutti e dorati.",
+    "en": "Wholemeal loaves left to rest for a day, then sliced and slowly toasted in the oven until dry and golden."
+  },
+  "tags": [
+    "pane",
+    "colazione",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 3,
+  "servings_unit": {
+    "it": [
+      "filone",
+      "filoni"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "loaf-tin",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 100,
+      "original": "100 g di farina 0, meglio se manitoba",
+      "note": {
+        "it": "meglio Manitoba",
+        "en": "Manitoba is better"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 10
+    },
+    {
+      "ingredient": "water",
+      "grams": 100,
+      "original": "100 g di acqua (presi dai 225 g)"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "whole-wheat-flour",
+      "grams": 400,
+      "original": "400 g farina integrale (io spesso uso un mix di farine integrali, tra cui un 10% di segale, e un 5% di semi di lino interi)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 125,
+      "original": "il resto dei 225 g di acqua"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 25,
+      "original": "25 gr di zucchero (un pizzico nel lievitino)"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 8
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 albume (o un uovo intero diminuendo un poco l'acqua)",
+      "note": {
+        "it": "o un uovo intero, con un po' meno acqua",
+        "en": "or a whole egg, with a little less water"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai di olio di oliva leggero o di semi",
+      "note": {
+        "it": "leggero, o olio di semi",
+        "en": "light, or seed oil"
+      }
+    },
+    {
+      "ingredient": "honey",
+      "grams": 10,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino colmo di miele"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il lievito in 100 g di acqua con un pizzico di zucchero, aggiungi 100 g di farina bianca, impasta e lascia riposare un quarto d'ora. Intanto sciogli il miele nell'acqua restante.",
+        "en": "Dissolve the yeast in 100 g of the water with a pinch of the sugar, add the 100 g of white flour, mix and leave for a quarter of an hour. Meanwhile dissolve the honey in the remaining water."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "lasciar riposare per ¼ d'ora"
+    },
+    {
+      "text": {
+        "it": "Unisci al lievitino tutti gli altri ingredienti e impasta finché l'impasto è bello elastico. Lascialo riposare circa 30 minuti, coperto, in una ciotola appena unta.",
+        "en": "Add all the other ingredients to the starter and knead until the dough is nicely elastic. Leave it to rest for about 30 minutes, covered, in a lightly oiled bowl."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ],
+      "passive_min": 30,
+      "original_time": "Far riposare l'impasto circa 30 minuti a temperatura ambiente"
+    },
+    {
+      "text": {
+        "it": "Dividi in 3 pezzi (o 2 o 4, secondo gli stampi), sgonfiali e arrotondali a palla. Lasciali riposare coperti da un telo 10-15 minuti.",
+        "en": "Divide into 3 pieces (or 2 or 4, depending on your tins), knock back and shape into balls. Leave them covered with a cloth for 10–15 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 12,
+      "original_time": "circa 10/15 minuti"
+    },
+    {
+      "text": {
+        "it": "Schiaccia ogni pallina e arrotolala stretta a filoncino, sigillando bene la chiusura e tenendola sotto. Mettili in stampi da plumcake oliati e infarinati e lasciali lievitare nel forno spento per circa 1 ora.",
+        "en": "Flatten each ball and roll it up tightly into a small loaf, sealing the seam well and keeping it underneath. Put them in oiled, floured loaf tins and let them rise in the switched-off oven for about 1 hour."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 3
+        }
+      ],
+      "passive_min": 60,
+      "original_time": "lasciar lievitare nel forno spento per circa 1 ora"
+    },
+    {
+      "text": {
+        "it": "Spennella di acqua e cuoci a 180-200 °C per circa 45 minuti; dopo 30 minuti, se la superficie è ben colorita, copri con carta forno e abbassa a 180 °C. Fai raffreddare su una gratella.",
+        "en": "Brush with water and bake at 180–200 °C for about 45 minutes; after 30 minutes, if the top is well browned, cover with baking paper and lower to 180 °C. Cool on a rack."
+      },
+      "active_min": 2,
+      "passive_min": 45,
+      "original_time": "cuocere in forno a 180/200° per circa 45 minuti"
+    },
+    {
+      "text": {
+        "it": "Lascia riposare i filoni ben coperti da un telo di cotone per almeno 18-24 ore in un luogo fresco (18-20 °C), o comunque nel posto più fresco della casa.",
+        "en": "Leave the loaves well covered with a cotton cloth for at least 18–24 hours somewhere cool (18–20 °C), or at least in the coolest spot in the house."
+      },
+      "passive_min": 1260,
+      "original_time": "per almeno 18/24h ore a temperatura fresca circa 18°/20°"
+    },
+    {
+      "text": {
+        "it": "Affetta i filoni a 5 mm e tosta le fette in forno a 120-140 °C per circa 1 ora - 1 ora e mezza, finché sono dorate e soprattutto asciuttissime, senza bruciarle.",
+        "en": "Slice the loaves 5 mm thick and toast the slices in the oven at 120–140 °C for about 1 to 1½ hours, until golden and above all completely dry, without burning them."
+      },
+      "active_min": 15,
+      "passive_min": 75,
+      "original_time": "a tostare a 120°/140° (secondo il vostro forno) per circa 1 ora, 1 ora e ½"
+    },
+    {
+      "text": {
+        "it": "Lasciale raffreddare nel forno socchiuso e, una volta fredde, chiudile in sacchetti per alimenti o scatole ermetiche.",
+        "en": "Let them cool in the oven with the door ajar and, once cold, store them in food bags or airtight tins."
+      },
+      "active_min": 3,
+      "passive_min": 30
+    }
+  ],
+  "tips": [
+    {
+      "it": "È la versione della mamma: spesso usa un mix di farine integrali, con circa il 10% di segale e il 5% di semi di lino interi.",
+      "en": "This is Mum's version: she often uses a mix of wholemeal flours, with about 10% rye and 5% whole flaxseeds."
+    },
+    {
+      "it": "Se non vuoi la classica forma di fetta biscottata, fai dei filoni ben stretti e lasciali lievitare sulla carta forno invece che negli stampi.",
+      "en": "If you don't want the classic rusk shape, make tight loaves and let them rise on baking paper instead of in the tins."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/AAA fette biscottate MIE.doc",
+    "credit": "Anice e cannella (blog)"
+  },
+  "reviewed": false
+}

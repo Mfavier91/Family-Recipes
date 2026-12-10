@@ -1,0 +1,132 @@
+{
+  "id": "marmellata-di-ciliegie",
+  "title": {
+    "it": "Marmellata di ciliegie di Rossanina",
+    "en": "Rossanina's cherry jam"
+  },
+  "description": {
+    "it": "Ciliegie snocciolate, macerate una notte e bollite con limone e un goccio di kirsch: resta morbida, con pezzi grossi.",
+    "en": "Pitted cherries macerated overnight and boiled with lemon and a dash of kirsch: soft-set, with big pieces."
+  },
+  "tags": [
+    "conserva",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 6,
+  "servings_unit": {
+    "it": [
+      "vasetto da 250 g",
+      "vasetti da 250 g"
+    ],
+    "en": [
+      "250 g jar",
+      "250 g jars"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "jam-jars"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "cherries",
+      "grams": 1000,
+      "original": "per chilo di ciliege"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 700,
+      "original": "g. 700 di zucchero per chilo di ciliege (la mamma: 500 g)",
+      "note": {
+        "it": "la mamma ne usa 500 g",
+        "en": "Mum uses 500 g"
+      }
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "succo di limone (un limone per chilo)"
+    },
+    {
+      "ingredient": "kirsch",
+      "grams": 47.5,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bicchierino di kirsch"
+    },
+    {
+      "ingredient": "agar-agar",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino piccolissimo (verde) di agar-agar in seconda cottura",
+      "note": {
+        "it": "facoltativo, aggiunta della mamma",
+        "en": "optional, Mum's addition"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Snocciola le ciliegie e mettile con lo zucchero per un paio d'ore.",
+        "en": "Pit the cherries and leave them with the sugar for a couple of hours."
+      },
+      "actions": [
+        {
+          "action": "pit-cherries",
+          "units": 10
+        }
+      ],
+      "passive_min": 120,
+      "original_time": "le metto con lo zucchero per un paio d'ore"
+    },
+    {
+      "text": {
+        "it": "Porta lentamente a ebollizione il liquido che si è formato, poi aggiungi le ciliegie. Riporta a ebollizione, spegni e lascia macerare per una notte.",
+        "en": "Slowly bring the liquid that has formed to the boil, then add the cherries. Bring back to the boil, turn off the heat and leave to macerate overnight."
+      },
+      "active_min": 10,
+      "passive_min": 600,
+      "original_time": "lascio macerare per una notte"
+    },
+    {
+      "text": {
+        "it": "Il giorno dopo aggiungi il succo di limone (e, se lo usi, l'agar-agar) e riporta a ebollizione. Fai bollire per 10 minuti.",
+        "en": "The next day add the lemon juice (and the agar-agar, if using) and bring back to the boil. Boil for 10 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 10,
+      "original_time": "Faccio bollire per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Aggiungi il kirsch, lascia evaporare l'alcol per qualche istante e invasa.",
+        "en": "Add the kirsch, let the alcohol cook off for a moment and pour into jars."
+      },
+      "active_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "Resta abbastanza liquida, anzi parecchio, ma con pezzi grossi. Se la vuoi più soda aggiungi un po' di pectina o di succo di mela.",
+      "en": "It stays fairly runny, quite runny in fact, but with big pieces. For a firmer set add a little pectin or apple juice."
+    },
+    {
+      "it": "La mamma ha aggiunto nella seconda cottura un cucchiaino piccolissimo (verde) di agar-agar e ha ridotto lo zucchero a 500 g per kg di ciliegie: ottima.",
+      "en": "Mum added a tiny (green) spoonful of agar-agar in the second boil and cut the sugar to 500 g per kg of cherries: excellent."
+    },
+    {
+      "it": "Rossanina snocciola le ciliegie con un apposito snocciolatore.",
+      "en": "Rossanina pits the cherries with a cherry pitter."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/MERMELLATA DI CILIEGIE di Rossanina.doc",
+    "credit": "Rossanina"
+  },
+  "reviewed": false
+}

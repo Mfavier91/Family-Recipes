@@ -1,0 +1,200 @@
+{
+  "id": "panini-di-farro-carote-e-papavero",
+  "title": {
+    "it": "Panini di farro con carote e semi di papavero",
+    "en": "Carrot poppy seed spelt dinner rolls"
+  },
+  "description": {
+    "it": "Panini morbidi di farro con carote grattugiate e semi di papavero, cotti vicini in una tortiera.",
+    "en": "Soft spelt rolls with grated carrot and poppy seeds, baked close together in a cake tin."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 15,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 23
+  },
+  "equipment": [
+    "stand-mixer",
+    "springform",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "whole-spelt-flour",
+      "grams": 230,
+      "original": "230 g Whole spelt flour (farro)"
+    },
+    {
+      "ingredient": "spelt-flour",
+      "grams": 120,
+      "original": "120 g Spelt #630 flour",
+      "note": {
+        "it": "tipo 630 (chiara)",
+        "en": "type 630 (light)"
+      }
+    },
+    {
+      "ingredient": "brown-sugar",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 tbsp Brown sugar"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "note": {
+        "it": "marino",
+        "en": "sea salt"
+      }
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 6,
+      "note": {
+        "it": "istantaneo",
+        "en": "instant"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 196,
+      "unit": "ml",
+      "original": "190 ml Warm milk",
+      "note": {
+        "it": "tiepido",
+        "en": "warm"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 25,
+      "note": {
+        "it": "fuso",
+        "en": "melted"
+      }
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 70,
+      "note": {
+        "it": "grattugiate finemente",
+        "en": "finely grated"
+      }
+    },
+    {
+      "ingredient": "poppy-seeds",
+      "grams": 6,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 tsp Poppy seed"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 27.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/2 Egg, lightly beaten",
+      "note": {
+        "it": "per spennellare",
+        "en": "for brushing"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 tsp Water"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Nella ciotola della planetaria con il gancio mescola le farine, lo zucchero, il sale e il lievito. Fai una conca, versa il latte e il burro fuso e mescola. Aggiungi carote e semi di papavero e mescola finché si forma un impasto morbido.",
+        "en": "In the stand mixer bowl with the dough hook, mix the flours, sugar, salt and yeast. Make a well, pour in the milk and melted butter and stir. Add the carrots and poppy seeds and mix until a soft dough forms."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Rovescia l'impasto sul piano leggermente infarinato e impasta 5–7 minuti, finché è liscio ed elastico. Mettilo in una ciotola unta, copri con pellicola e lascia lievitare 1–1 ½ ore, finché raddoppia.",
+        "en": "Turn the dough onto a lightly floured surface and knead for 5–7 minutes, until smooth and elastic. Put it in a greased bowl, cover with cling film and let it rise for 1–1½ hours, until doubled."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.7
+        }
+      ],
+      "passive_min": 75,
+      "original_time": "let rise until doubled in size, about 1 to 1-1/2 hours"
+    },
+    {
+      "text": {
+        "it": "Dividi in 15 pezzi da circa 48 g, fai delle palline e mettile in una tortiera apribile da 23 cm foderata di carta forno.",
+        "en": "Divide into 15 pieces of about 48 g, shape into balls and place them in a 23 cm springform tin lined with baking paper."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 15
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Copri con un canovaccio e lascia lievitare circa 45 minuti, finché raddoppiano.",
+        "en": "Cover with a tea towel and let them rise for about 45 minutes, until doubled."
+      },
+      "passive_min": 45,
+      "original_time": "Proof until doubled in size, about 45 minutes."
+    },
+    {
+      "text": {
+        "it": "Circa 20 minuti prima scalda il forno a 190 °C. Sbatti l'uovo con l'acqua e spennella i panini.",
+        "en": "About 20 minutes before, heat the oven to 190 °C. Beat the egg with the water and brush the rolls."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Cuoci 25–30 minuti, finché sono ben dorati. Toglili dalla tortiera e falli raffreddare su una gratella.",
+        "en": "Bake for 25–30 minutes, until golden brown. Take them out of the tin and cool on a rack."
+      },
+      "passive_min": 27.5,
+      "original_time": "Bake for 25 to 30 minutes"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il testo originale è in inglese; la tortiera è da 9 pollici (23 cm).",
+      "en": "The original is in English; the tin is 9 inches (23 cm)."
+    },
+    {
+      "it": "Ottimi con una vellutata di carote, per esempio la vellutata di carote, zenzero e miele.",
+      "en": "Great with a creamy carrot soup, for example the carrot, ginger and honey soup."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Carrot Poppy Spelt Dinner Rolls.doc",
+    "credit": "Angie's Recipes"
+  },
+  "reviewed": false
+}

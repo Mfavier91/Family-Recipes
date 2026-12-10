@@ -1,0 +1,169 @@
+{
+  "id": "chiffon-cake-cioccolato-e-caffe",
+  "title": {
+    "it": "Chiffon cake cioccolato e caffè",
+    "en": "Chocolate and coffee chiffon cake"
+  },
+  "description": {
+    "it": "Chiffon cake alta e soffice al cioccolato fondente e caffè, molto buona anche da farcire.",
+    "en": "A tall, fluffy chiffon cake with dark chocolate and coffee, also very good filled."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "chiffon-tin",
+    "hand-mixer",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 250,
+      "original": "250gr farina (per il GF Bi-Aglut)",
+      "note": {
+        "it": "o Bi-Aglut per la versione senza glutine",
+        "en": "or Bi-Aglut for a gluten-free version"
+      }
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 16,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di lievito per dolci"
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 110,
+      "unit": "ml",
+      "original": "120 ml olio di semi"
+    },
+    {
+      "ingredient": "water",
+      "grams": 125,
+      "unit": "ml",
+      "original": "125 ml acqua (per il senza glutine un po' meno, direi 75)",
+      "note": {
+        "it": "circa 75 ml nella versione senza glutine",
+        "en": "about 75 ml for the gluten-free version"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 370
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 100,
+      "note": {
+        "it": "la mamma ha usato un 55%",
+        "en": "Mum used 55% cocoa"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 385,
+      "unit": "piece",
+      "estimated": true,
+      "original": "7 uova"
+    },
+    {
+      "ingredient": "coffee",
+      "grams": 50,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 tazzina colma di caffe' forte",
+      "note": {
+        "it": "forte",
+        "en": "strong"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pizzico di sale"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una bustina di vanillina"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Setaccia la farina con il lievito. Sciogli il cioccolato con il caffè e l'acqua e lascia intiepidire.",
+        "en": "Sift the flour with the baking powder. Melt the chocolate with the coffee and water and let it cool to lukewarm."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Separa le uova. Monta gli albumi a neve fermissima con metà dello zucchero; monta leggermente i tuorli con lo zucchero rimasto.",
+        "en": "Separate the eggs. Whisk the whites to very stiff peaks with half the sugar; lightly whisk the yolks with the remaining sugar."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 7
+        },
+        {
+          "action": "whip",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Unisci ai tuorli l'olio e l'acqua al cioccolato e monta benissimo. Aggiungi la farina con il lievito, la vanillina e il sale; quando è tutto amalgamato incorpora gli albumi senza smontarli.",
+        "en": "Add the oil and the chocolate water to the yolks and beat very well. Add the flour with the baking powder, the vanillin and the salt; when everything is combined, fold in the whites without knocking out the air."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Versa nello stampo da chiffon cake e cuoci in forno caldo a 170 °C per circa 65 minuti.",
+        "en": "Pour into the chiffon cake tin and bake in a hot oven at 170 °C for about 65 minutes."
+      },
+      "passive_min": 65,
+      "original_time": "in forno caldo a 170°C per circa 65 minuti"
+    },
+    {
+      "text": {
+        "it": "Rovescia lo stampo e lascia raffreddare la torta capovolta, anche per tutta la notte.",
+        "en": "Turn the tin upside down and leave the cake to cool inverted, even overnight."
+      },
+      "passive_min": 180,
+      "original_time": "rovesciare lo stampo e lasciar raffreddare anche per tutta la notte"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma: molto buono da farcire.",
+      "en": "Mum: very good for filling."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/AAA_Chiffon cake cioccolato e caffè.docx"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,180 @@
+{
+  "id": "capretto-al-forno",
+  "title": {
+    "it": "Capretto al forno con patate",
+    "en": "Roast kid with potatoes"
+  },
+  "description": {
+    "it": "Capretto marinato per una notte nel vino bianco con verdure, erbe e spezie, poi arrostito in forno con le patate e bagnato con la marinata.",
+    "en": "Kid marinated overnight in white wine with vegetables, herbs and spices, then roasted with potatoes and basted with the marinade."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Marinata",
+        "en": "Marinade"
+      }
+    },
+    {
+      "ingredient": "kid-goat",
+      "grams": 1000
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 750
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    },
+    {
+      "ingredient": "onion",
+      "grams": 100,
+      "note": {
+        "it": "bianca",
+        "en": "white"
+      }
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 180
+    },
+    {
+      "ingredient": "celery",
+      "grams": 180
+    },
+    {
+      "ingredient": "vinegar",
+      "grams": 10,
+      "note": {
+        "it": "di vino bianco",
+        "en": "white wine vinegar"
+      }
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "Rosmarino 1 rametto"
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "Salvia 1 rametto"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.9,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Alloro 3 foglie"
+    },
+    {
+      "ingredient": "juniper-berries",
+      "grams": 0.2,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Ginepro 2 bacche"
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 0.1,
+      "unit": "g",
+      "estimated": true,
+      "original": "Pepe nero in grani 2",
+      "note": {
+        "it": "in grani",
+        "en": "whole peppercorns"
+      }
+    },
+    {
+      "heading": {
+        "it": "Cottura",
+        "en": "Roasting"
+      }
+    },
+    {
+      "ingredient": "potato",
+      "grams": 500
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 50
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale fino q.b."
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "Pepe nero q.b."
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Togli il grasso dalla carne e tagliala a pezzi non troppo piccoli. Lava, pela e taglia grossolanamente sedano, carota e cipolla, e mettili in una ciotola capiente con la carne.",
+        "en": "Trim the fat from the meat and cut it into fairly large pieces. Wash, peel and roughly chop the celery, carrot and onion, and put them in a large bowl with the meat."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 4.6
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Lega le erbe aromatiche con uno spago e aggiungile alla ciotola (così sarà facile toglierle). Versa il vino, l'aceto e l'acqua fino a coprire, aggiungi i grani di pepe e il ginepro. Copri con pellicola e lascia marinare in frigorifero per 12 ore.",
+        "en": "Tie the herbs together with string and add them to the bowl (so they are easy to remove later). Pour in the wine, the vinegar and enough water to cover, add the peppercorns and juniper. Cover with cling film and marinate in the fridge for 12 hours."
+      },
+      "active_min": 5,
+      "passive_min": 720,
+      "original_time": "lasciate marinare la carne per 12 ore in frigorifero"
+    },
+    {
+      "text": {
+        "it": "Scola la carne, elimina le spezie e conserva il liquido della marinata. Pela le patate e tagliale a pezzi.",
+        "en": "Drain the meat, discard the spices and keep the marinade liquid. Peel the potatoes and cut them into chunks."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 3
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Ungi una teglia antiaderente, disponi il capretto con le erbe della marinata e le patate, sala e pepa. Cuoci in forno statico già caldo a 200 °C per circa 60 minuti, girando la carne e bagnandola spesso con il liquido della marinata.",
+        "en": "Oil a non-stick roasting tin, add the kid with the herbs from the marinade and the potatoes, and season with salt and pepper. Roast in a preheated conventional oven at 200 °C for about 60 minutes, turning the meat and basting it often with the marinade."
+      },
+      "active_min": 8,
+      "passive_min": 60,
+      "original_time": "Cuocete il capretto in forno preriscaldato statico a 200° per circa 60 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il testo originale elenca le patate e l'aceto ma non dice quando usarli: qui l'aceto va nella marinata e le patate in teglia con la carne.",
+      "en": "The original lists the potatoes and vinegar but doesn't say when to use them: here the vinegar goes into the marinade and the potatoes into the tin with the meat."
+    }
+  ],
+  "source": {
+    "file": "CARNE/Agnello e Capretto/Capretto al forno.docx"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,142 @@
+{
+  "id": "marmellata-di-arance-non-amara",
+  "title": {
+    "it": "Marmellata di arance non amara",
+    "en": "Non-bitter orange marmalade"
+  },
+  "description": {
+    "it": "Arance Navel tenute tre giorni a bagno per togliere l'amaro, poi cotte a fette con tutta la buccia, zucchero, limone, rum e vaniglia.",
+    "en": "Navel oranges soaked for three days to remove the bitterness, then cooked sliced with their peel, sugar, lemon, rum and vanilla."
+  },
+  "tags": [
+    "conserva",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "vasetto da 600 g",
+      "vasetti da 600 g"
+    ],
+    "en": [
+      "600 g jar",
+      "600 g jars"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "jam-jars"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "orange",
+      "grams": 2000,
+      "unit": "g",
+      "original": "massimo otto arance Washington Navel (come peso siamo sui 2 kg)",
+      "note": {
+        "it": "Washington Navel, dolci",
+        "en": "Washington Navel, a sweet variety"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000,
+      "unit": "ml",
+      "original": "un litro di acqua (nel testo anche: acqua di pari peso delle arance)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 2000,
+      "original": "2 kg di zucchero (di pari peso alle arance)"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "il succo di un limone"
+    },
+    {
+      "ingredient": "rum",
+      "grams": 75,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "cinque cucchiai colmi di rum"
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "to_taste": true,
+      "original": "estratto di vaniglia"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Punzecchia le arance con una forchetta e mettile a bagno per tre giorni in una pentola capiente piena d'acqua, cambiandola ogni mattina e ogni sera: così perdono l'amaro e puoi usare anche la buccia.",
+        "en": "Prick the oranges with a fork and soak them for three days in a large pot full of water, changing it every morning and evening: this takes away the bitterness so you can use the peel too."
+      },
+      "active_min": 15,
+      "passive_min": 4320,
+      "original_time": "a bagno per tre giorni"
+    },
+    {
+      "text": {
+        "it": "Il quarto giorno elimina le estremità, taglia le arance a metà, togli eventuali semi e affettale con tutta la buccia a circa mezzo centimetro.",
+        "en": "On the fourth day trim off the ends, halve the oranges, remove any pips and slice them, peel and all, about half a centimetre thick."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 20
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti le fette in una pentola molto capiente con l'acqua e porta a ebollizione.",
+        "en": "Put the slices in a very large pot with the water and bring to the boil."
+      },
+      "active_min": 2,
+      "passive_min": 10,
+      "original_time": "Dopo circa dieci minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci lo zucchero e il succo di limone e mescola finché lo zucchero è sciolto. Abbassa il fuoco e fai sobbollire, mescolando ogni quindici minuti, finché una goccia lasciata raffreddare su un piattino inclinato scivola con fatica. Più a lungo cuoci, più sarà densa.",
+        "en": "Add the sugar and lemon juice and stir until the sugar has dissolved. Lower the heat and simmer, stirring every fifteen minutes, until a drop cooled on a tilted saucer slides down only slowly. The longer you cook, the thicker it will be."
+      },
+      "active_min": 15,
+      "passive_min": 135,
+      "original_time": "Indicativamente, si va dalle due ore alle due ore e mezza"
+    },
+    {
+      "text": {
+        "it": "Spegni, aggiungi il rum e l'estratto di vaniglia e mescola bene. Versa la marmellata bollente in vasetti sterilizzati fino a mezzo centimetro dal bordo, chiudi e capovolgili. Lasciali raffreddare per tutta la notte.",
+        "en": "Turn off the heat, add the rum and vanilla extract and stir well. Pour the boiling marmalade into sterilised jars up to half a centimetre from the rim, close and turn them upside down. Leave them to cool overnight."
+      },
+      "active_min": 20,
+      "passive_min": 600,
+      "original_time": "lasciarli raffreddare per tutta la notte"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le Washington Navel sono arance particolarmente dolci; quelle di Ribera (Agrigento) sono DOP.",
+      "en": "Washington Navel oranges are a particularly sweet variety; those from Ribera (Agrigento) have PDO status."
+    },
+    {
+      "it": "Nel testo l'elenco ingredienti dice un litro d'acqua, ma il procedimento parla di acqua di pari peso delle arance (circa 2 kg): qui è indicato il litro.",
+      "en": "The original lists one litre of water, but the method says an equal weight of water to the oranges (about 2 kg): the litre is used here."
+    },
+    {
+      "it": "Una volta formato il sottovuoto, si conserva per un anno.",
+      "en": "Once the jars have sealed, it keeps for a year."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/marmellata di arance non amara della Cucina Italiana.odt",
+    "credit": "La Cucina Italiana"
+  },
+  "reviewed": false
+}

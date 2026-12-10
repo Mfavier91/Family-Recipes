@@ -1,0 +1,181 @@
+{
+  "id": "panini-intrecciati",
+  "title": {
+    "it": "Panini intrecciati",
+    "en": "Braided rolls"
+  },
+  "description": {
+    "it": "Panini di manitoba e segale integrale sfogliati e intrecciati, cotti sulla pietra refrattaria.",
+    "en": "Laminated, braided rolls of strong flour and wholemeal rye, baked on a baking stone."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 10,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "baking-stone"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 465,
+      "original": "465 g di Farina d'America (Manitoba)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 265
+    },
+    {
+      "ingredient": "rye-flour",
+      "grams": 50,
+      "original": "50 g di farina di segale integrale",
+      "note": {
+        "it": "integrale",
+        "en": "wholemeal"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 25
+    },
+    {
+      "ingredient": "honey",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di miele"
+    },
+    {
+      "ingredient": "soy-lecithin",
+      "grams": 8,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di lecitina di soya"
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 18,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 tuorlo d'uovo"
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 4
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pizzico di sale"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio evo (per spennellare)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti tutti gli ingredienti in planetaria, il sale per ultimo, e lavora 10–15 minuti finché l'impasto è incordato.",
+        "en": "Put all the ingredients in the stand mixer, salt last, and knead for 10–15 minutes until the dough is strong and smooth."
+      },
+      "active_min": 2,
+      "passive_min": 12.5,
+      "original_time": "Incordare per 10-15 minuti."
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare in una ciotola coperta con pellicola per 1 ora.",
+        "en": "Let it rise in a bowl covered with cling film for 1 hour."
+      },
+      "passive_min": 60,
+      "original_time": "Lasciar lievitare in ciotola coperta con pellicola per 1 ora."
+    },
+    {
+      "text": {
+        "it": "Stendi l'impasto col mattarello come per i croissant, piegalo in tre e stendilo di nuovo, ripiegalo e lascialo lievitare coperto 1 ora.",
+        "en": "Roll the dough out as for croissants, fold it in three and roll out again, fold again and let it rise, covered, for 1 hour."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 2
+        }
+      ],
+      "passive_min": 60,
+      "original_time": "ripiegare e mettere a lievitare coperto 1 ora"
+    },
+    {
+      "text": {
+        "it": "Fai pezzi da circa 80 g e allunga ognuno col mattarello. Arrotolalo su se stesso lasciando libera una parte; taglia questa in tre strisce, intrecciale e porta la treccia sopra la parte arrotolata.",
+        "en": "Cut pieces of about 80 g and roll each out. Roll it up on itself leaving one end free; cut that end into three strips, braid them and bring the braid over the rolled part."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 10
+        }
+      ],
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Metti i panini su carta forno larga quanto la pietra e lasciali lievitare fino al raddoppio (almeno 1 ora, meglio di più).",
+        "en": "Place the rolls on baking paper as wide as the stone and let them rise until doubled (at least 1 hour, longer is better)."
+      },
+      "passive_min": 60,
+      "original_time": "io ho avuto poca pazienza solo 1 ora, ma meglio se si aspetta di più"
+    },
+    {
+      "text": {
+        "it": "Intanto scalda il forno a 250 °C con la pietra refrattaria dentro per almeno 40 minuti. Quando è caldo abbassa a 220 °C.",
+        "en": "Meanwhile heat the oven to 250 °C with the baking stone inside for at least 40 minutes. When hot, lower it to 220 °C."
+      },
+      "original_time": "Scaldare il forno a 250 g con la piastra refrattaria dentro per almeno 40 minuti."
+    },
+    {
+      "text": {
+        "it": "Con la pala fai scivolare in forno i panini sulla loro carta, spennellali di olio e cuocili a 220 °C per 15–20 minuti, finché sono dorati. Servono due infornate.",
+        "en": "Slide the rolls on their paper into the oven with a peel, brush them with oil and bake at 220 °C for 15–20 minutes, until golden. It takes two batches."
+      },
+      "active_min": 4,
+      "passive_min": 35,
+      "original_time": "Cuocere a 220 gradi per 15-20 minuti finchè dorati."
+    }
+  ],
+  "tips": [
+    {
+      "it": "La farina originale è una manitoba con vitamina C, che aiuta la tenuta in lievitazione.",
+      "en": "The original flour is a strong flour with added vitamin C, which helps the dough hold during rising."
+    },
+    {
+      "it": "Nel testo c'è «250 g» per il forno: si intende 250 °C.",
+      "en": "The text says '250 g' for the oven: it means 250 °C."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/blog.giallozafferano.it-Panini intrecciati.pdf",
+    "url": "http://blog.giallozafferano.it/ilpanefattoincasa/panini-intrecciati/",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Il pane fatto in casa (GialloZafferano blog)"
+  },
+  "reviewed": false
+}

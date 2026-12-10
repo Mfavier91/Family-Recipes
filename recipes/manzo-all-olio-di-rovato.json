@@ -1,0 +1,145 @@
+{
+  "id": "manzo-all-olio-di-rovato",
+  "title": {
+    "it": "Manzo all'olio di Rovato",
+    "en": "Rovato-style beef braised in olive oil"
+  },
+  "description": {
+    "it": "Piatto bresciano: manzo rosolato nell'olio con acciughe, capperi e verdure, cotto coperto nel vino bianco e servito a fette con la salsa al grana.",
+    "en": "A dish from Brescia: beef browned in olive oil with anchovies, capers and vegetables, cooked covered in white wine and served sliced with a grana-thickened sauce."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tall-pan",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "beef",
+      "grams": 1000,
+      "estimated": true,
+      "original": "Carne di manzo",
+      "note": {
+        "it": "un pezzo intero da brasare",
+        "en": "a whole piece for braising"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "Olio extra vergine d'oliva"
+    },
+    {
+      "ingredient": "salted-anchovies",
+      "to_taste": true,
+      "original": "Qualche acciuga sotto sale"
+    },
+    {
+      "ingredient": "capers",
+      "to_taste": true,
+      "original": "Capperi"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Cipolla"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "sedano"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "carota"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 200,
+      "unit": "ml",
+      "estimated": true,
+      "original": "Vino bianco"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 50,
+      "original": "50 gr parmigiano grattugiato",
+      "note": {
+        "it": "grattugiato (grana)",
+        "en": "grated (grana)"
+      }
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pane grattugiato"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sala e pepa il manzo e rosolalo nell'olio. Aggiungi acciughe (pulite dal sale) e capperi, poi cipolla, sedano e carota a tocchetti.",
+        "en": "Season the beef with salt and pepper and brown it in the oil. Add the anchovies (rinsed of salt) and capers, then the onion, celery and carrot cut into chunks."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "chop-carrot",
+          "units": 1
+        }
+      ],
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Bagna con il vino bianco e cuoci coperto per circa 3 ore.",
+        "en": "Pour in the white wine and cook covered for about 3 hours."
+      },
+      "active_min": 5,
+      "passive_min": 180,
+      "original_time": "cuocere coperto per 3 ore circa"
+    },
+    {
+      "text": {
+        "it": "Togli la carne, passa il sugo, unisci il grana grattugiato e regola di sale; se serve addensa con un po' di pangrattato. Affetta la carne e servila con la salsa.",
+        "en": "Lift out the meat, pass the sauce through a sieve, stir in the grated grana and adjust the salt; thicken with a little breadcrumbs if needed. Slice the meat and serve with the sauce."
+      },
+      "active_min": 12
+    }
+  ],
+  "tips": [
+    {
+      "it": "Viene da un libro di ricette bresciane di un collega della mamma. Lei non l'ha mai provata, ma l'ha passata a Mariella, che dice sia ottima.",
+      "en": "It comes from a book of Brescian recipes belonging to one of Mum's colleagues. She never tried it herself, but she passed it on to Mariella, who says it's excellent."
+    }
+  ],
+  "source": {
+    "file": "CARNE/manzo/Manzo all olio di Rovato.doc",
+    "credit": "Libro di ricette bresciane"
+  },
+  "reviewed": false
+}

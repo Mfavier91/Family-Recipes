@@ -1,0 +1,157 @@
+{
+  "id": "involtini-di-lonza-grigliati",
+  "title": {
+    "it": "Involtini di lonza grigliati",
+    "en": "Grilled stuffed pork loin rolls"
+  },
+  "description": {
+    "it": "Fettine di lonza spalmate con un ripieno di formaggi, ricotta, pangrattato, prezzemolo e limone, arrotolate e cotte sulla piastra in spiedini con la salvia.",
+    "en": "Thin pork loin slices spread with a filling of cheeses, ricotta, breadcrumbs, parsley and lemon, rolled up and griddled on skewers with sage."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "grill-pan",
+    "skewers"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-loin-slices",
+      "grams": 480,
+      "unit": "piece",
+      "estimated": true,
+      "original": "16 fettine sottili di lonza"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai pangrattato"
+    },
+    {
+      "ingredient": "pecorino",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai di pecorino gratt",
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di grana gratt",
+      "note": {
+        "it": "grana grattugiato",
+        "en": "grated grana"
+      }
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 60
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "ciuffo prezzemolo"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 1.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "mezzo limone",
+      "note": {
+        "it": "scorza grattugiata",
+        "en": "grated zest"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "aglio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "pizzico sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai olio"
+    },
+    {
+      "heading": {
+        "it": "Per cuocere",
+        "en": "For cooking"
+      }
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "salvia"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "un filo d'olio"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita prezzemolo e aglio e mescolali con i formaggi, il pangrattato, la scorza di limone grattugiata, un pizzico di sale, pepe e 3 cucchiai d'olio.",
+        "en": "Chop the parsley and garlic and mix them with the cheeses, breadcrumbs, grated lemon zest, a pinch of salt, pepper and 3 tablespoons of oil."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Spalma il ripieno sulle fettine di carne, arrotolale e infila gli involtini su 4 spiedini alternandoli con foglie di salvia.",
+        "en": "Spread the filling over the slices of meat, roll them up and thread the rolls onto 4 skewers, alternating with sage leaves."
+      },
+      "actions": [
+        {
+          "action": "roll-involtini",
+          "units": 16
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Cuoci gli spiedini sulla piastra ben calda, girandoli finché la carne è cotta, e servili con un filo d'olio.",
+        "en": "Cook the skewers on a hot griddle, turning them until the meat is cooked through, and serve with a drizzle of oil."
+      },
+      "active_min": 12
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA Involtini di lonza grigliati.doc"
+  },
+  "reviewed": false
+}

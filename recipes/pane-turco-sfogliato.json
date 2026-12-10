@@ -1,0 +1,216 @@
+{
+  "id": "pane-turco-sfogliato",
+  "title": {
+    "it": "Pane turco sfogliato (katmer poğaça)",
+    "en": "Turkish layered rolls (katmer poğaça)"
+  },
+  "description": {
+    "it": "Panini turchi sfogliati con il burro e ripieni di formaggio fresco, arrotolati come croissant.",
+    "en": "Turkish rolls layered with butter and filled with soft cheese, rolled like croissants."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "mondo"
+  ],
+  "servings": 16,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500
+    },
+    {
+      "ingredient": "milk",
+      "grams": 206,
+      "unit": "ml",
+      "original": "200 ml di latte"
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 92,
+      "unit": "ml",
+      "original": "100 ml di olio riso (uno leggero) (30 g)",
+      "note": {
+        "it": "di riso o un altro olio leggero",
+        "en": "rice bran oil or another light oil"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 15
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 albume"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchaini di sale"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 8,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di zucchero (stabilire peso)"
+    },
+    {
+      "heading": {
+        "it": "Per sfogliare e farcire",
+        "en": "For layering and filling"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 40,
+      "original": "80 gr di burro sciolto (ne bastano 40)",
+      "note": {
+        "it": "fuso, liquido ma non caldo",
+        "en": "melted, liquid but not hot"
+      }
+    },
+    {
+      "ingredient": "cream-cheese",
+      "to_taste": true,
+      "original": "un pò di formaggio fresco"
+    },
+    {
+      "heading": {
+        "it": "Per spennellare",
+        "en": "For brushing"
+      }
+    },
+    {
+      "ingredient": "egg-yolk",
+      "to_taste": true,
+      "original": "tuorlo e latte per spennellare"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "tuorlo e latte per spennellare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Impasta tutti gli ingredienti dell'impasto e lascia riposare fino al raddoppio.",
+        "en": "Knead all the dough ingredients and let it rise until doubled."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ],
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "L'impasto pesa circa 850–880 g: dividilo in 8 palline da circa 110 g e lasciale riposare 15 minuti.",
+        "en": "The dough weighs about 850–880 g: divide it into 8 balls of about 110 g and let them rest for 15 minutes."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ],
+      "passive_min": 15,
+      "original_time": "lasciatele riposare 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Stendi ogni pallina in un disco (tutti più o meno della stessa misura), spennellalo con burro fuso e impilali uno sull'altro.",
+        "en": "Roll each ball into a disc (all about the same size), brush with melted butter and stack them on top of each other."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Capovolgi la torretta e stendila col mattarello in un unico disco di 50–70 cm di diametro. Non aggiungere farina: se la pasta si attacca al mattarello, spennellala con un po' di burro fuso e continua. Taglia il disco in 16 triangoli.",
+        "en": "Turn the stack upside down and roll it out into a single disc 50–70 cm across. Do not add any flour: if the dough sticks to the rolling pin, brush it with a little melted butter and carry on. Cut the disc into 16 triangles."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Metti un po' di formaggio fresco su ogni triangolo, ripiega verso l'interno l'angolo sinistro e poi il destro e arrotola fino a formare un rotolino.",
+        "en": "Put a little soft cheese on each triangle, fold the left corner inwards and then the right, and roll up into a little roll."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 16
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Spennella con tuorlo e latte e lascia riposare un'ora e mezza.",
+        "en": "Brush with egg yolk and milk and let them rest for an hour and a half."
+      },
+      "active_min": 3,
+      "passive_min": 90,
+      "original_time": "messi a riposare per un'ora e trenta"
+    },
+    {
+      "text": {
+        "it": "Cuoci a 200 °C finché sono ben dorati.",
+        "en": "Bake at 200 °C until golden all over."
+      },
+      "passive_min": 20
+    }
+  ],
+  "tips": [
+    {
+      "it": "Dentro sono sfogliati e leggeri come un croissant; con un po' più di zucchero diventano quasi croissant, ma non lo sono!",
+      "en": "Inside they are flaky and light like a croissant; with a little more sugar they almost become croissants, but they are not!"
+    },
+    {
+      "it": "Sul documento c'è l'annotazione «(30 g)» accanto all'olio e «stabilire peso» accanto allo zucchero: forse si può usare molto meno olio.",
+      "en": "The document has the note '(30 g)' next to the oil and 'weigh it' next to the sugar: perhaps much less oil can be used."
+    },
+    {
+      "it": "Il burro per sfogliare deve restare liquido ma non caldo; se si solidifica, scioglilo di nuovo. Ne bastano 40 g invece di 80.",
+      "en": "The butter for layering must stay liquid but not hot; if it sets, melt it again. 40 g is enough instead of 80."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/pane turco sfogliato.doc"
+  },
+  "reviewed": false
+}

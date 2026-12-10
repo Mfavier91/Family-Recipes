@@ -1,0 +1,251 @@
+{
+  "id": "ragu-alla-quasi-bolognese",
+  "title": {
+    "it": "Ragù alla (quasi) bolognese di Bressanini",
+    "en": "Bressanini's (almost) Bolognese ragù"
+  },
+  "description": {
+    "it": "Il ragù «scientifico» di Dario Bressanini: carne e soffritto rosolati separatamente, triplo concentrato e latte, oltre quattro ore di cottura. Meglio il giorno dopo.",
+    "en": "Dario Bressanini's \"scientific\" ragù: meat and soffritto browned separately, triple-concentrated tomato paste and milk, over four hours of cooking. Best the next day."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 12,
+  "yield_g": 1700,
+  "equipment": [
+    "frying-pan",
+    "tall-pan",
+    "meat-thermometer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Carne",
+        "en": "Meat"
+      }
+    },
+    {
+      "ingredient": "minced-veal",
+      "grams": 284
+    },
+    {
+      "ingredient": "minced-beef",
+      "grams": 472,
+      "original": "472 grammi di macinata scelta di manzo (non la «sceltissima», troppo magra)",
+      "note": {
+        "it": "scelta, non troppo magra",
+        "en": "good quality but not extra-lean"
+      }
+    },
+    {
+      "ingredient": "sausage",
+      "grams": 494,
+      "unit": "g",
+      "original": "494 grammi di salsiccia (circa il 40% della carne)",
+      "note": {
+        "it": "di maiale",
+        "en": "pork"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "eventualmente un filo d'olio, giusto per non far attaccare"
+    },
+    {
+      "heading": {
+        "it": "Soffritto",
+        "en": "Soffritto"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 55,
+      "original": "Burro: 55 grammi (potete aumentare o ridurre, ma almeno un po' ci vuole)"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 500,
+      "original": "500 g di cipolle e scalogno (su 700 g di trito)",
+      "note": {
+        "it": "cipolle e scalogno",
+        "en": "onions and shallots"
+      }
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 70,
+      "estimated": true,
+      "original": "il resto dei 700 g di trito: poca carota"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 130,
+      "estimated": true,
+      "original": "il resto dei 700 g di trito: sedano, meno della ricetta standard"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "due o tre spicchi schiacciati per ogni kg di ragù (facoltativo)",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    },
+    {
+      "heading": {
+        "it": "Per finire",
+        "en": "To finish"
+      }
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 198,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bicchiere di bianco (facoltativo)",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "tomato-paste",
+      "grams": 185,
+      "original": "un tubetto di triplo concentrato (185 grammi)",
+      "note": {
+        "it": "triplo concentrato",
+        "en": "triple-concentrated"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 772,
+      "unit": "ml",
+      "estimated": true,
+      "original": "circa 500 ml + altri 250 ml di latte (tenetene pronto un litro)",
+      "note": {
+        "it": "fresco intero",
+        "en": "fresh whole milk"
+      }
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 2.1,
+      "unit": "piece",
+      "estimated": true,
+      "original": "qualche (4<n<10) foglia di alloro fresco",
+      "note": {
+        "it": "fresco, non secco",
+        "en": "fresh, not dried"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale (solo quando indicato)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti la carne in una pentola larga (meglio antiaderente, con un filo d'olio solo se serve) a fuoco alto, senza sale. All'inizio butterà molta acqua: falla evaporare tutta, schiacciando e spezzando la carne.",
+        "en": "Put the meat in a wide pan (ideally non-stick, with a drizzle of oil only if needed) over a high heat, without salt. At first it will release a lot of water: let it all evaporate, pressing and breaking up the meat."
+      },
+      "active_min": 30,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Quando i liquidi sono asciugati continua a fiamma viva e poi media, mescolando, finché buona parte della carne ha preso un bel colore marroncino. Trasferiscila in una ciotola.",
+        "en": "Once the liquid has gone, keep going over a high and then medium heat, stirring, until much of the meat has turned a good brown. Transfer it to a bowl."
+      },
+      "active_min": 25,
+      "passive_min": 5,
+      "original_time": "Ore 11:00 … Sono le ore 12:10"
+    },
+    {
+      "text": {
+        "it": "Trita molto finemente cipolle, scalogni, carota e sedano. Nella pentola fai schiumare il burro e cuocilo finché profuma di nocciola ed è color nocciola, senza bruciarlo.",
+        "en": "Chop the onions, shallots, carrot and celery very finely. In the pan let the butter foam and cook it until it smells nutty and turns hazelnut brown, without burning it."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 7
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi le verdure, abbassa al minimo e lasciale sudare coperte, senza sale, finché la cipolla è traslucida e quasi sciolta. Quando l'acqua è quasi tutta evaporata sala e continua a fuoco basso finché il soffritto è dorato, fermandoti un attimo prima che bruci.",
+        "en": "Add the vegetables, turn the heat to the minimum and let them sweat, covered and unsalted, until the onion is translucent and almost melting. When most of the water has evaporated, salt and carry on over a low heat until golden, stopping just before it starts to burn."
+      },
+      "active_min": 10,
+      "passive_min": 35,
+      "original_time": "Ore 15:05 … Sono le 15:15 … Ore 15:50"
+    },
+    {
+      "text": {
+        "it": "Rimetti la carne a fuoco vivo e lascia evaporare l'umidità residua. Quando ricomincia a sfrigolare puoi sfumare con il vino. Aggiungi il triplo concentrato e mescola.",
+        "en": "Return the meat to the pan over a high heat and let any remaining moisture evaporate. When it sizzles again you can add the wine. Add the triple-concentrated tomato paste and stir."
+      },
+      "active_min": 20,
+      "original_time": "Ore 15:50 … Ore 16:10"
+    },
+    {
+      "text": {
+        "it": "Aggiungi il latte intero poco alla volta, mescolando, finché la carne lo assorbe (anche dieci minuti). Ora sala e aggiungi l'alloro.",
+        "en": "Add the whole milk a little at a time, stirring, until the meat stops absorbing it (it can take ten minutes). Now salt and add the bay leaves."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Cuoci a fuoco molto basso il più a lungo possibile; se si asciuga aggiungi altro latte.",
+        "en": "Cook over a very low heat for as long as possible; if it dries out, add more milk."
+      },
+      "active_min": 5,
+      "passive_min": 130,
+      "original_time": "Lasciate cuocere a fuoco molto basso per più tempo possibile … Ore 18:30 Ho spento il fuoco. Tempo totale 4 ore e 40 minuti."
+    }
+  ],
+  "tips": [
+    {
+      "it": "Bressanini rosola carne e soffritto separatamente per ottenere il massimo sapore (reazione di Maillard): mettendo la carne nel soffritto umido non si raggiungono temperature abbastanza alte.",
+      "en": "Bressanini browns the meat and soffritto separately for maximum flavour (Maillard reaction): raw meat added to a wet soffritto never gets hot enough."
+    },
+    {
+      "it": "La carne deve essere grassa: se si secca tutto è troppo magra. Le proporzioni che usa di solito sono 40% salsiccia, 30% vitello e 30% manzo; dosi e tagli si possono adattare.",
+      "en": "The meat must be fatty: if everything dries out, it is too lean. His usual proportions are 40% sausage, 30% veal and 30% beef; amounts and cuts can be adapted."
+    },
+    {
+      "it": "Usa il burro, non l'olio: il burro nocciola dà aromi che l'olio non dà. Non salare il soffritto all'inizio, o la cipolla rischia di bruciare; se brucia prima di sciogliersi aggiungi un cucchiaio d'acqua alla volta.",
+      "en": "Use butter, not oil: brown butter adds flavours that oil cannot. Don't salt the soffritto at the start or the onion may burn; if it burns before softening, add water a spoonful at a time."
+    },
+    {
+      "it": "Niente pelati né passata: si è fatta tanta fatica a togliere l'acqua. Un termometro che segna circa 105 °C indica che l'acqua è evaporata.",
+      "en": "No peeled tomatoes or passata: you worked hard to drive off the water. A thermometer reading around 105 °C shows the water has evaporated."
+    },
+    {
+      "it": "Al posto del latte si può usare la panna: conta solo la quantità di grasso che resta, e con il latte ci vuole più tempo per far evaporare l'acqua.",
+      "en": "You can use cream instead of milk: only the amount of fat left behind matters, and milk simply takes longer to evaporate."
+    },
+    {
+      "it": "Serve pazienza: almeno tre ore. Meglio prepararlo almeno il giorno prima, o qualche giorno prima congelandolo in piccole porzioni. Bressanini l'ha mangiato il giorno dopo con le tagliatelle.",
+      "en": "It takes patience: at least three hours. Best made at least a day ahead, or a few days ahead and frozen in small portions. Bressanini ate it the next day with tagliatelle."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/ragù alla (quasi) bolognese - Bressanini.pdf",
+    "url": "http://bressanini-lescienze.blogautore.espresso.repubblica.it/2011/06/13/l..",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Dario Bressanini"
+  },
+  "reviewed": false
+}

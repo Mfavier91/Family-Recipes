@@ -1,0 +1,191 @@
+{
+  "id": "baguette-piccole-aromatizzate",
+  "title": {
+    "it": "Baguette piccole aromatizzate",
+    "en": "Small flavoured baguettes"
+  },
+  "description": {
+    "it": "Cinque baguette da circa 200 g con latte e una miscela aromatica a scelta: olive e capperi, pesto, pomodori secchi, paté di olive.",
+    "en": "Five baguettes of about 200 g with milk and a flavouring mix of your choice: olives and capers, pesto, sun-dried tomatoes, olive paste."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 5,
+  "servings_unit": {
+    "it": [
+      "baguette",
+      "baguette"
+    ],
+    "en": [
+      "baguette",
+      "baguettes"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 60,
+      "unit": "ml",
+      "original": "60 ml acqua"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100,
+      "original": "100 g farina"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12,
+      "unit": "piece",
+      "original": "1/2 cubetto di lievito di birra (circa 12g)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "½ cucchiaino di zucchero"
+    },
+    {
+      "heading": {
+        "it": "Impasto finale (più tutto il lievitino)",
+        "en": "Final dough (plus all the starter)"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500
+    },
+    {
+      "ingredient": "water",
+      "grams": 90,
+      "unit": "ml",
+      "original": "90 ml di acqua"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 185,
+      "unit": "ml",
+      "estimated": true,
+      "original": "180 ml di latte oppure di una miscela di yogurt e latte",
+      "note": {
+        "it": "o yogurt e latte",
+        "en": "or yoghurt and milk"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di sale (secondo la sapidità degli aromi)"
+    },
+    {
+      "heading": {
+        "it": "Miscela aromatizzante (esempio: olive e capperi)",
+        "en": "Flavouring mix (example: olives and capers)"
+      }
+    },
+    {
+      "ingredient": "olives",
+      "to_taste": true,
+      "original": "una manciata abbondante di olive verdi denocciolate",
+      "note": {
+        "it": "verdi, denocciolate",
+        "en": "green, pitted"
+      }
+    },
+    {
+      "ingredient": "capers",
+      "to_taste": true,
+      "original": "una manciata di capperi ben dissalati",
+      "note": {
+        "it": "ben dissalati",
+        "en": "well rinsed of salt"
+      }
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "un mazzetto di prezzemolo"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "original": "in questo caso unire agli ingredienti 30 g di olio evo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il lievitino con acqua, farina, lievito e zucchero e lascialo riposare. Intanto prepara la miscela di aromi: per esempio trita olive, capperi e prezzemolo.",
+        "en": "Make the starter with the water, flour, yeast and sugar and let it rest. Meanwhile prepare the flavouring: for example, chop the olives, capers and parsley."
+      },
+      "active_min": 8,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Impasta il lievitino con tutti gli altri ingredienti, il sale per ultimo, dosandolo secondo la sapidità degli aromi. Aggiusta la consistenza con poca farina o poco latte. Impasta circa 5 minuti e lascia riposare coperto circa mezz'ora in una ciotola appena unta.",
+        "en": "Knead the starter with all the other ingredients, adding the salt last according to how salty the flavouring is. Adjust the texture with a little flour or milk. Knead for about 5 minutes and leave covered for about half an hour in a lightly oiled bowl."
+      },
+      "active_min": 6,
+      "passive_min": 30,
+      "original_time": "Impastare per circa 5 minuti, far riposare coperto per circa mezzora"
+    },
+    {
+      "text": {
+        "it": "Dividi in panetti da 200 g, stendili a ovale e arrotolali; allunga ogni rotolo in una striscia lunga e arrotolala stretta, senza punte. Lascia riposare 10-30 minuti.",
+        "en": "Divide into 200 g pieces, flatten them into ovals and roll up; stretch each roll into a long strip and coil it up tightly, without points. Leave to rest for 10–30 minutes."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 5
+        }
+      ],
+      "passive_min": 20,
+      "original_time": "Far riposare dai 10 ai 30 minuti."
+    },
+    {
+      "text": {
+        "it": "Stendi ogni panetto in un ovale lungo, piegalo in due e poi ancora in due, chiudi pizzicando, allungalo e mettilo sulla teglia con la chiusura sotto. Lascia lievitare circa 1 ora.",
+        "en": "Flatten each piece into a long oval, fold it in half and in half again, pinch to seal, stretch it and put it on the tray seam side down. Let rise for about 1 hour."
+      },
+      "active_min": 8,
+      "passive_min": 60,
+      "original_time": "Far lievitare per circa 1 ora."
+    },
+    {
+      "text": {
+        "it": "Fai i tagli tipici della baguette, spennella con abbondante acqua e cuoci a 200 °C per circa 20 minuti.",
+        "en": "Make the typical baguette slashes, brush generously with water and bake at 200 °C for about 20 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 20,
+      "original_time": "infornare a 200° per circa 20'"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Altre miscele: un vasetto di pesto genovese; un vasetto di pesto rosso; pomodori secchi sott'olio tritati con mandorle (facoltative), un pizzico di timo e un pugno di grana; paté di olive nere con qualche oliva nera a pezzetti; avanzi di salse a base di maionese (no salsa tonnata!).",
+      "en": "Other mixes: a jar of Genoese pesto; a jar of red pesto; chopped sun-dried tomatoes in oil with almonds (optional), a pinch of thyme and a handful of grana; black olive paste with a few chopped black olives; leftover mayonnaise-based sauces (not tuna sauce!)."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Baguette piccole aromatizzate.doc"
+  },
+  "reviewed": false
+}

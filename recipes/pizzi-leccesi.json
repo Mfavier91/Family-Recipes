@@ -1,0 +1,163 @@
+{
+  "id": "pizzi-leccesi",
+  "title": {
+    "it": "Pizzi leccesi",
+    "en": "Pizzi leccesi (Apulian olive and tomato rolls)"
+  },
+  "description": {
+    "it": "Panini mignon salentini con olio, pomodoro, cipolla, olive nere e peperoncino impastati nella pasta. Ricetta da panificio per 1 kg di farina.",
+    "en": "Small rolls from Salento with olive oil, tomato, onion, black olives and chilli worked into the dough. A bakery recipe for 1 kg of flour."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 40,
+  "servings_unit": {
+    "it": [
+      "pizzo",
+      "pizzi"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 1000,
+      "original": "FARINA \"00\" (Debole) kg 1",
+      "note": {
+        "it": "debole",
+        "en": "weak"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 40,
+      "original": "LIEVITO g 40"
+    },
+    {
+      "heading": {
+        "it": "Il preparato (in tutto circa 500 g)",
+        "en": "The flavouring mix (about 500 g in all)"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 125,
+      "estimated": true,
+      "original": "OLIO EXTRA VERGINE D'OLIVA g 100/150"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 27.5,
+      "estimated": true,
+      "original": "SALE g 25/30"
+    },
+    {
+      "ingredient": "peeled-tomatoes",
+      "to_taste": true,
+      "original": "POMODORI PELATI"
+    },
+    {
+      "ingredient": "dried-onion",
+      "to_taste": true,
+      "original": "CIPOLLA ESSICCATA (LIOFILIZZATA IN FIOCCHI)"
+    },
+    {
+      "ingredient": "olives",
+      "to_taste": true,
+      "original": "OLIVE NERE DENOCCIOLATE",
+      "note": {
+        "it": "nere, denocciolate",
+        "en": "black, pitted"
+      }
+    },
+    {
+      "ingredient": "chili",
+      "grams": 5,
+      "original": "PEPERONCINO g 5"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "tarare l'impasto con farina o acqua"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti nel recipiente tutti gli ingredienti del preparato e mescolali bene, poi unisci il lievito e il chilo di farina. Impasta a mano, aggiungendo acqua o farina fino alla giusta consistenza.",
+        "en": "Put all the ingredients of the flavouring mix in the bowl and mix well, then add the yeast and the kilo of flour. Knead by hand, adding water or flour until the texture is right."
+      },
+      "active_min": 5,
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia riposare l'impasto per circa 8 minuti.",
+        "en": "Leave the dough to rest for about 8 minutes."
+      },
+      "passive_min": 8,
+      "original_time": "Lasciate riposare l'impasto per circa 8 minuti."
+    },
+    {
+      "text": {
+        "it": "Stendi l'impasto sul piano, allungalo in rotoli lunghi e taglialo in piccoli pezzi mignon. Distribuiscili in modo uniforme sulla teglia.",
+        "en": "Spread the dough on the work surface, stretch it into long ropes and cut it into small bite-sized pieces. Space them evenly on the tray."
+      },
+      "actions": [
+        {
+          "action": "shape-small-pieces",
+          "units": 15
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lasciali lievitare circa 45-50 minuti; il tempo dipende dal clima e dal luogo.",
+        "en": "Let them rise for about 45–50 minutes; the time depends on the weather and the place."
+      },
+      "passive_min": 47,
+      "original_time": "All'incirca 45/50 mm lievitazione"
+    },
+    {
+      "text": {
+        "it": "Inforna a 250 °C per 15-20 minuti al massimo, creando vapore nel forno appena infornato.",
+        "en": "Bake at 250 °C for 15–20 minutes at most, adding steam to the oven as soon as they go in."
+      },
+      "passive_min": 17,
+      "original_time": "Infornare per 15/max 20 minuti a 250°"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il «preparato» (olio, sale, pelati, cipolla, olive e peperoncino) pesa in tutto circa 500 g: le quantità di pelati, cipolla e olive non sono indicate, regolale per arrivare a quel peso.",
+      "en": "The flavouring mix (oil, salt, tomatoes, onion, olives and chilli) weighs about 500 g in all: the amounts of tomatoes, onion and olives aren't given, so adjust them to reach that weight."
+    },
+    {
+      "it": "Nel testo il tempo di lievitazione è scritto «45/50 mm»: probabilmente minuti.",
+      "en": "The original gives the rising time as \"45/50 mm\": probably minutes."
+    },
+    {
+      "it": "La ricetta sconsiglia la cella di lievitazione: lascia lievitare a temperatura ambiente.",
+      "en": "The recipe advises against a proving cabinet: let them rise at room temperature."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/PIZZI LECCESI(pianeta pane).doc",
+    "credit": "Pianeta Pane"
+  },
+  "reviewed": false
+}

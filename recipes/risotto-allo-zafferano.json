@@ -1,0 +1,137 @@
+{
+  "id": "risotto-allo-zafferano",
+  "title": {
+    "it": "Risotto allo zafferano",
+    "en": "Saffron risotto"
+  },
+  "description": {
+    "it": "Risotto giallo mantecato con burro e grana.",
+    "en": "Saffron risotto finished with butter and grana."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 2,
+  "equipment": [
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "risotto-rice",
+      "grams": 160,
+      "estimated": true,
+      "note": {
+        "it": "non negli appunti: 80 g a persona",
+        "en": "not in the notes: 80 g per person"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 67,
+      "unit": "g",
+      "original": "67 cipolla"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 20,
+      "original": "burro 20 prima",
+      "note": {
+        "it": "per il soffritto",
+        "en": "for softening the onion"
+      }
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "grams": 800,
+      "unit": "ml",
+      "estimated": true,
+      "note": {
+        "it": "caldo; non negli appunti",
+        "en": "hot; not in the notes"
+      }
+    },
+    {
+      "ingredient": "saffron",
+      "grams": 0.125,
+      "unit": "g",
+      "estimated": true,
+      "note": {
+        "it": "una bustina; non negli appunti",
+        "en": "one sachet; not in the notes"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "g",
+      "original": "5 sale"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 20,
+      "original": "burro 20 dopo",
+      "note": {
+        "it": "per mantecare",
+        "en": "to finish"
+      }
+    },
+    {
+      "ingredient": "grana-padano",
+      "grams": 40,
+      "original": "40 grana",
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita fine la cipolla e falla appassire dolcemente con i primi 20 g di burro.",
+        "en": "Chop the onion finely and soften it gently in the first 20 g of butter."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 0.5
+        }
+      ],
+      "active_min": 2,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi il riso e tostalo un paio di minuti mescolando.",
+        "en": "Add the rice and toast it for a couple of minutes, stirring."
+      },
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Aggiungi il brodo caldo un mestolo alla volta, mescolando, per circa 17 minuti. A metà cottura unisci lo zafferano sciolto in un po' di brodo e il sale.",
+        "en": "Add the hot stock a ladle at a time, stirring, for about 17 minutes. Halfway through add the saffron dissolved in a little stock, and the salt."
+      },
+      "active_min": 17
+    },
+    {
+      "text": {
+        "it": "Togli dal fuoco e manteca con il burro rimasto e il grana. Lascia riposare un minuto e servi.",
+        "en": "Take off the heat and stir in the remaining butter and the grana. Rest for a minute and serve."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali danno solo cipolla, sale, grana e burro (20 g prima e 20 g dopo): riso, brodo e zafferano sono stati aggiunti considerando le dosi per 2 persone (160 g di riso), e il procedimento è quello classico.",
+      "en": "The original notes only give onion, salt, grana and butter (20 g before and 20 g after): the rice, stock and saffron were added assuming the amounts are for 2 people (160 g of rice), and the method is the classic one."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/risotto zafferano.txt"
+  },
+  "reviewed": false
+}

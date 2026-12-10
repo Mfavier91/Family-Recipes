@@ -1,0 +1,191 @@
+{
+  "id": "pasta-cozze-e-fagioli",
+  "title": {
+    "it": "Pasta cozze e fagioli",
+    "en": "Pasta with mussels and beans"
+  },
+  "description": {
+    "it": "Pasta corta «risottata» nel liquido delle cozze e dei fagioli, con soffritto, cannellini e tanto pepe.",
+    "en": "Short pasta cooked risotto-style in the mussel and bean liquid, with a soffritto, cannellini beans and lots of pepper."
+  },
+  "tags": [
+    "primo",
+    "pesce"
+  ],
+  "servings": 3,
+  "equipment": [
+    "frying-pan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Cozze",
+        "en": "Mussels"
+      }
+    },
+    {
+      "ingredient": "mussels",
+      "grams": 1000,
+      "original": "una confezione di cozze surgelate o (1kg di cozze fresche)",
+      "note": {
+        "it": "fresche, o una confezione di surgelate",
+        "en": "fresh, or one pack of frozen"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uno spicchio d'aglio"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio (un filo, più olio crudo per servire)"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo (il gambo con le cozze, tritato alla fine)"
+    },
+    {
+      "ingredient": "chili",
+      "to_taste": true,
+      "original": "peperoncino (a piacere)"
+    },
+    {
+      "ingredient": "white-wine",
+      "to_taste": true,
+      "original": "goccio di vino bianco"
+    },
+    {
+      "heading": {
+        "it": "Pasta e fagioli",
+        "en": "Pasta and beans"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 72,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una cipolla piccola"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una carota"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 20,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un mezzo gambo di sedano"
+    },
+    {
+      "ingredient": "cannellini-beans",
+      "grams": 200,
+      "estimated": true,
+      "original": "Fagioli cannellini in scatola, 1 barattolo (circa 200g)",
+      "note": {
+        "it": "in scatola, con il loro liquido",
+        "en": "tinned, with their liquid"
+      }
+    },
+    {
+      "ingredient": "pasta",
+      "grams": 300,
+      "original": "300g di pasta corta (consigliate le mezze maniche)",
+      "note": {
+        "it": "corta, meglio mezze maniche",
+        "en": "short, ideally mezze maniche"
+      }
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua calda salata, quanto basta a coprire a filo"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe (tanto pepe)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti a scaldare dell'acqua salata (o usa il bollitore). Se usi cozze fresche, puliscile.",
+        "en": "Put some salted water on to heat (or use a kettle). If using fresh mussels, clean them."
+      },
+      "actions": [
+        {
+          "action": "clean-fish",
+          "units": 10
+        }
+      ],
+      "active_min": 1
+    },
+    {
+      "text": {
+        "it": "In una padella fai imbiondire l'aglio in un filo d'olio, con il gambo del prezzemolo e il peperoncino se li hai. Aggiungi le cozze, falle aprire e sfuma con il vino. Appena diventano opache e sode (non devono cuocere del tutto) toglile e sgusciale, tenendo qualche guscio per decorare se vuoi. Conserva tutto il liquido.",
+        "en": "In a frying pan brown the garlic in a drizzle of oil, with the parsley stalks and chilli if you have them. Add the mussels, let them open and splash in the wine. As soon as they turn opaque and firm (they must not cook through) remove and shell them, keeping a few shells for garnish if you like. Save all the liquid."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Trita carota, cipolla e sedano. In una pentola abbastanza grande per la pasta fai sudare il soffritto in un filo d'olio senza bruciarlo, poi versa il liquido dei fagioli e quello delle cozze.",
+        "en": "Chop the carrot, onion and celery. In a pot big enough for the pasta, sweat the soffritto in a drizzle of oil without burning it, then pour in the bean liquid and the mussel liquid."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 0.6
+        },
+        {
+          "action": "chop-carrot",
+          "units": 1
+        }
+      ],
+      "active_min": 5,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Butta la pasta e aggiungi acqua calda salata fino a coprire a filo: deve «risottare», quindi non esagerare, puoi aggiungerne dopo. A 2-3 minuti dalla fine unisci cozze e fagioli e porta a cottura.",
+        "en": "Add the pasta and enough hot salted water to just cover: it should cook risotto-style, so don't overdo it; you can add more later. 2–3 minutes before the end add the mussels and beans and finish cooking."
+      },
+      "active_min": 8,
+      "passive_min": 5,
+      "original_time": "quando mancano 2-3 minuti alla fine della cottura, aggiungete le cozze e i fagioli"
+    },
+    {
+      "text": {
+        "it": "A fuoco spento aggiungi prezzemolo tritato, tanto pepe ed eventualmente sale. Servi con un filo d'olio crudo, meglio se buono.",
+        "en": "Off the heat add chopped parsley, plenty of pepper and salt if needed. Serve with a drizzle of raw oil, a good one if you have it."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "È ancora più buona leggermente intiepidita: per non farla scuocere spegni 1-2 minuti prima, quando è ancora molto al dente, e lasciala riposare 2-3 minuti fuori dal fuoco.",
+      "en": "It is even better slightly cooled: to keep the pasta from overcooking, take it off the heat 1–2 minutes early, while still very al dente, and let it rest off the heat for 2–3 minutes."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di pesce o con acciughe/Pasta cozze e fagioli.docx"
+  },
+  "reviewed": false
+}

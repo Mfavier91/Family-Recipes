@@ -1,0 +1,101 @@
+{
+  "id": "hummus-di-lenticchie-rosse",
+  "title": {
+    "it": "Hummus di lenticchie rosse",
+    "en": "Red lentil hummus"
+  },
+  "description": {
+    "it": "Una crema veloce di lenticchie rosse con tahine, limone e spezie, da spalmare sul pane o servire con il pinzimonio.",
+    "en": "A quick red lentil dip with tahini, lemon and spices, to spread on bread or serve with crudités."
+  },
+  "tags": [
+    "mondo",
+    "salsa",
+    "antipasto",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "saucepan",
+    "immersion-blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "red-lentils",
+      "to_taste": true,
+      "original": "lenticchie rosse decorticate"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio extravergine d'oliva"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "succo di limone"
+    },
+    {
+      "recipe": "tahine",
+      "to_taste": true,
+      "original": "salsa tahini"
+    },
+    {
+      "ingredient": "coriander-seeds",
+      "to_taste": true,
+      "original": "semi di coriandolo tritati",
+      "note": {
+        "it": "tritati",
+        "en": "crushed"
+      }
+    },
+    {
+      "ingredient": "paprika",
+      "to_taste": true,
+      "original": "paprica dolce",
+      "note": {
+        "it": "dolce",
+        "en": "sweet"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lessa le lenticchie in poca acqua, che deve essere assorbita tutta: dal bollore servono circa 10-12 minuti.",
+        "en": "Cook the lentils in a little water, which should be completely absorbed: about 10–12 minutes from boiling."
+      },
+      "active_min": 2,
+      "passive_min": 11,
+      "original_time": "Dal bollore serviranno circa 10/12 minuti"
+    },
+    {
+      "text": {
+        "it": "Frulla le lenticchie con tutti gli altri ingredienti, dosandoli a piacere.",
+        "en": "Blend the lentils with all the other ingredients, adjusting the amounts to taste."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il documento non dà quantità: regola tutto a gusto. Buono sul pane o con il pinzimonio.",
+      "en": "The document gives no amounts: adjust everything to taste. Good on bread or with crudités."
+    }
+  ],
+  "source": {
+    "file": "patè hummus guacamole pesto  mousse salate/Hummus di lenticchie rosse.doc"
+  },
+  "reviewed": false
+}

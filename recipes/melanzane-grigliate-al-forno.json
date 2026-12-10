@@ -1,0 +1,75 @@
+{
+  "id": "melanzane-grigliate-al-forno",
+  "title": {
+    "it": "Melanzane al forno",
+    "en": "Oven-roasted aubergine slices"
+  },
+  "description": {
+    "it": "Fette di melanzana spennellate d'olio e cotte in forno al posto della griglia.",
+    "en": "Aubergine slices brushed with oil and roasted in the oven instead of on the grill."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 4,
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "eggplant",
+      "to_taste": true,
+      "original": "melanzane",
+      "note": {
+        "it": "a fette",
+        "en": "sliced"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale, pepe"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "sale, pepe"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio extra vergine d'oliva (poco)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Accendi il forno a 180 °C. Taglia le melanzane a fette.",
+        "en": "Heat the oven to 180 °C. Slice the aubergines."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Con un pennello (o il dorso di un cucchiaio) spennella tutte le fette con poco olio, sala e pepa e disponile su una teglia.",
+        "en": "With a brush (or the back of a spoon) brush all the slices with a little oil, season with salt and pepper and lay them on a tray."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Inforna per 15-20 minuti o finché sono dorate, girandole a metà cottura.",
+        "en": "Bake for 15–20 minutes or until golden, turning them halfway."
+      },
+      "active_min": 2,
+      "passive_min": 17.5,
+      "original_time": "Infornare per 15-20 minuti o finché dorate"
+    }
+  ],
+  "source": {
+    "file": "verdure/melanzane/AAA Melanzane grigliate  al forno.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,110 @@
+{
+  "id": "caponata-di-melanzane-patate-e-peperoni",
+  "title": {
+    "it": "Caponata di melanzane, patate e peperoni",
+    "en": "Aubergine, potato and pepper stew"
+  },
+  "description": {
+    "it": "Una caponata di famiglia, senza aceto né zucchero: melanzane, patate e peperoni in parti uguali, stufati in padella con aglio.",
+    "en": "A family-style caponata without vinegar or sugar: equal parts of aubergines, potatoes and peppers, stewed in a pan with garlic."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "eggplant",
+      "to_taste": true,
+      "original": "ugual quantità (volume della verdura intera NON pulita) di melanzane, patate e peperoni",
+      "note": {
+        "it": "non sbucciate",
+        "en": "unpeeled"
+      }
+    },
+    {
+      "ingredient": "potato",
+      "to_taste": true,
+      "original": "ugual quantità (volume della verdura intera NON pulita) di melanzane, patate e peperoni"
+    },
+    {
+      "ingredient": "bell-pepper",
+      "to_taste": true,
+      "original": "ugual quantità (volume della verdura intera NON pulita) di melanzane, patate e peperoni"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "aglio"
+    },
+    {
+      "ingredient": "stock-cube",
+      "to_taste": true,
+      "original": "dado"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "poca acqua, se asciuga"
+    },
+    {
+      "ingredient": "basil",
+      "to_taste": true,
+      "original": "volendo basilico a pezzi",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Ungi una padella, aggiungi l'aglio e i peperoni a pezzetti.",
+        "en": "Oil a frying pan and add the garlic and the peppers cut into small pieces."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Mentre cominciano a cuocere, pela le patate, tagliale a pezzetti e uniscile ai peperoni. Poi fai lo stesso con le melanzane, senza sbucciarle.",
+        "en": "While they start to cook, peel the potatoes, cut them into small pieces and add them to the peppers. Then do the same with the aubergines, without peeling them."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Copri e insaporisci con il dado; se si asciuga aggiungi poca acqua. Cuoci finché le verdure sono tenere.",
+        "en": "Cover and season with the stock cube; add a little water if it dries out. Cook until the vegetables are tender."
+      },
+      "active_min": 3,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Volendo, a freddo, aggiungi basilico spezzettato.",
+        "en": "If you like, add torn basil once it has cooled."
+      },
+      "active_min": 1
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le tre verdure vanno in parti uguali, misurate a volume da intere e non pulite.",
+      "en": "Use the three vegetables in equal parts, measured by volume whole and untrimmed."
+    }
+  ],
+  "source": {
+    "file": "verdure/melanzane/AAA Caponata di melanzane di casa Bozzoni.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,122 @@
+{
+  "id": "ciriola",
+  "title": {
+    "it": "Ciriola",
+    "en": "Ciriola (Roman bread rolls)"
+  },
+  "description": {
+    "it": "Panini romani allungati all'olio, con il taglio laterale fatto a lametta.",
+    "en": "Elongated Roman rolls with olive oil and a side cut made with a blade."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "ciriola",
+      "ciriole"
+    ],
+    "en": [
+      "ciriola",
+      "ciriole"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-0",
+      "grams": 500
+    },
+    {
+      "ingredient": "water",
+      "grams": 275
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 23
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12,
+      "original": "lievito 12 gr"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "malto 1 cucchiaino"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il lievito e il malto in un po' d'acqua presa dal totale. Versa il liquido nella ciotola dell'impastatrice e aggiungi il resto dell'acqua e la farina mescolata con il sale.",
+        "en": "Dissolve the yeast and malt in a little of the water. Pour the liquid into the mixer bowl and add the rest of the water and the flour mixed with the salt."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Fai lavorare l'impastatrice per circa 15 minuti, aggiungendo l'olio a filo.",
+        "en": "Let the mixer knead for about 15 minutes, adding the oil in a thin stream."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "per una quindicina di minuti"
+    },
+    {
+      "text": {
+        "it": "Metti l'impasto in una ciotola unta d'olio, coperto con uno strofinaccio e una copertina, in luogo tiepido, e lascialo lievitare almeno un paio d'ore, finché raddoppia.",
+        "en": "Put the dough in an oiled bowl, covered with a cloth and a small blanket, somewhere warm, and let it rise for at least a couple of hours, until doubled."
+      },
+      "passive_min": 120,
+      "original_time": "Lasciatatelo lievitare per un paio d'ore almeno"
+    },
+    {
+      "text": {
+        "it": "Rovescialo su un tagliere infarinato e dividilo in pezzi da 100 g. Stendi ogni pezzo col mattarello e arrotola la striscia su se stessa, stringendo leggermente le punte.",
+        "en": "Turn it onto a floured board and divide into 100 g pieces. Roll each out with a rolling pin and roll the strip up on itself, pinching the ends slightly."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare finché i panini sono ben gonfi.",
+        "en": "Let them rise until well puffed."
+      },
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Scalda il forno a circa 220 °C. Fai un taglio sulla superficie con una lametta tenuta parallela al pane, come per sollevarne la pelle, spennella con acqua e cuoci per circa 20 minuti. Fai raffreddare su una griglia.",
+        "en": "Heat the oven to about 220 °C. Make a cut on top with a blade held parallel to the bread, as if lifting its skin, brush with water and bake for about 20 minutes. Cool on a rack."
+      },
+      "active_min": 3,
+      "passive_min": 20,
+      "original_time": "facendo cuocere per una ventina di minuti"
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Ciriola.doc"
+  },
+  "reviewed": false
+}

@@ -1,7 +1,63 @@
 {
+  "agar-agar": {
+    "name": {"it": "Agar-agar in polvere", "en": "Agar-agar powder"},
+    "tsp_g": 2
+  },
   "alcohol-95": {
     "name": {"it": "Alcol a 95°", "en": "95% alcohol"},
     "density": 0.81
+  },
+  "allspice": {
+    "name": {"it": "Pimento (pepe della Giamaica)", "en": "Allspice"},
+    "tbsp_g": 6,
+    "tsp_g": 2,
+    "piece_g": 0.15,
+    "piece": {"it": ["grano", "grani"], "en": ["berry", "berries"]}
+  },
+  "almond-flour": {
+    "name": {"it": "Farina di mandorle", "en": "Almond flour"},
+    "tbsp_g": 8,
+    "tsp_g": 3
+  },
+  "almonds": {
+    "name": {"it": "Mandorle", "en": "Almonds"},
+    "piece_g": 1.2,
+    "piece": {"it": ["mandorla", "mandorle"], "en": ["almond", "almonds"]}
+  },
+  "anchovies": {
+    "name": {"it": "Acciughe", "en": "Anchovies"}
+  },
+  "anise-seeds": {
+    "name": {"it": "Semi di anice", "en": "Aniseed"},
+    "tsp_g": 2
+  },
+  "apple": {
+    "name": {"it": "Mele", "en": "Apples"},
+    "piece_g": 180,
+    "piece": {"it": ["mela", "mele"], "en": ["apple", "apples"]}
+  },
+  "apricots": {
+    "name": {"it": "Albicocche", "en": "Apricots"}
+  },
+  "aquafaba": {
+    "name": {"it": "Aquafaba (acqua di cottura dei ceci)", "en": "Aquafaba (chickpea cooking water)"},
+    "density": 1.0
+  },
+  "artichoke": {
+    "name": {"it": "Carciofi", "en": "Artichokes"},
+    "piece_g": 200,
+    "piece": {"it": ["carciofo", "carciofi"], "en": ["artichoke", "artichokes"]}
+  },
+  "asparagus": {
+    "name": {"it": "Asparagi", "en": "Asparagus"}
+  },
+  "aspic-gelatine": {
+    "name": {"it": "Gelatina alimentare in compresse", "en": "Aspic jelly tablets"},
+    "piece_g": 10,
+    "piece": {"it": ["compressa", "compresse"], "en": ["tablet", "tablets"]}
+  },
+  "baking-ammonia": {
+    "name": {"it": "Ammoniaca per dolci", "en": "Baker's ammonia"}
   },
   "baking-powder": {
     "name": {"it": "Lievito per dolci", "en": "Baking powder"},
@@ -10,19 +66,103 @@
     "tbsp_g": 10,
     "tsp_g": 4
   },
+  "baking-soda": {
+    "name": {"it": "Bicarbonato di sodio", "en": "Bicarbonate of soda"},
+    "tsp_g": 4
+  },
+  "balsamic-vinegar": {
+    "name": {"it": "Aceto balsamico", "en": "Balsamic vinegar"}
+  },
+  "banana": {
+    "name": {"it": "Banane", "en": "Bananas"}
+  },
+  "barbecue-sauce": {
+    "name": {"it": "Salsa barbecue", "en": "Barbecue sauce"}
+  },
+  "barley-flour": {
+    "name": {"it": "Farina d'orzo", "en": "Barley flour"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "barley-malt": {
+    "name": {"it": "Malto d'orzo", "en": "Barley malt syrup"},
+    "tsp_g": 7,
+    "tbsp_g": 20
+  },
   "basil": {
-    "name": {"it": "Basilico", "en": "Basil"}
+    "name": {"it": "Basilico", "en": "Basil"},
+    "piece_g": 0.5,
+    "piece": {"it": ["foglia", "foglie"], "en": ["leaf", "leaves"]}
   },
   "bay-leaf": {
     "name": {"it": "Foglie di alloro", "en": "Bay leaves"},
     "piece_g": 0.3,
     "piece": {"it": ["foglia", "foglie"], "en": ["leaf", "leaves"]}
   },
+  "bechamel": {
+    "name": {"it": "Besciamella", "en": "Béchamel sauce"}
+  },
+  "beef": {
+    "name": {"it": "Carne di manzo", "en": "Beef"}
+  },
+  "beef-brisket": {
+    "name": {"it": "Punta di petto di manzo (brisket)", "en": "Beef brisket"}
+  },
+  "beef-cheek": {
+    "name": {"it": "Guancia di manzo", "en": "Beef cheek"}
+  },
+  "beer": {
+    "name": {"it": "Birra", "en": "Beer"},
+    "density": 1.01
+  },
+  "bell-pepper": {
+    "name": {"it": "Peperoni", "en": "Peppers"},
+    "piece_g": 200,
+    "piece": {"it": ["peperone", "peperoni"], "en": ["pepper", "peppers"]}
+  },
+  "biscuits": {
+    "name": {"it": "Biscotti secchi (frollini, digestive)", "en": "Plain biscuits (digestives)"}
+  },
+  "black-olives": {
+    "name": {"it": "Olive nere", "en": "Black olives"},
+    "piece_g": 4,
+    "piece": {"it": ["oliva", "olive"], "en": ["olive", "olives"]}
+  },
   "black-pepper": {
-    "name": {"it": "Pepe nero", "en": "Black pepper"}
+    "name": {"it": "Pepe nero", "en": "Black pepper"},
+    "tbsp_g": 6,
+    "tsp_g": 2,
+    "piece_g": 0.05,
+    "piece": {"it": ["grano", "grani"], "en": ["peppercorn", "peppercorns"]}
+  },
+  "black-rice": {
+    "name": {"it": "Riso Venere (riso nero)", "en": "Venere black rice"}
   },
   "borage": {
     "name": {"it": "Borragine", "en": "Borage"}
+  },
+  "brandy": {
+    "name": {"it": "Brandy", "en": "Brandy"},
+    "density": 0.95,
+    "tbsp_g": 15
+  },
+  "bread": {
+    "name": {"it": "Pane", "en": "Bread"}
+  },
+  "breadcrumbs": {
+    "name": {"it": "Pangrattato", "en": "Breadcrumbs"},
+    "tbsp_g": 8,
+    "tsp_g": 3
+  },
+  "brown-sugar": {
+    "name": {"it": "Zucchero di canna", "en": "Brown sugar"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "buckwheat-flour": {
+    "name": {"it": "Farina di grano saraceno", "en": "Buckwheat flour"},
+    "tbsp_g": 12,
+    "tsp_g": 4
   },
   "butter": {
     "name": {"it": "Burro", "en": "Butter"},
@@ -30,16 +170,187 @@
     "piece": {"it": ["noce", "noci"], "en": ["knob", "knobs"]},
     "tbsp_g": 15
   },
+  "buttermilk": {
+    "name": {"it": "Latticello", "en": "Buttermilk"},
+    "density": 1.03
+  },
+  "cabbage": {
+    "name": {"it": "Cavolo cappuccio", "en": "White cabbage"},
+    "piece_g": 1000,
+    "piece": {"it": ["cavolo", "cavoli"], "en": ["cabbage", "cabbages"]}
+  },
+  "calcium-lactate-gluconate": {
+    "name": {"it": "Lattato gluconato di calcio", "en": "Calcium lactate gluconate"}
+  },
+  "candied-fruit": {
+    "name": {"it": "Frutta candita mista", "en": "Mixed candied fruit"}
+  },
+  "candied-orange-peel": {
+    "name": {"it": "Scorza d'arancia candita", "en": "Candied orange peel"}
+  },
+  "cannellini-beans": {
+    "name": {"it": "Fagioli cannellini", "en": "Cannellini beans"}
+  },
+  "capers": {
+    "name": {"it": "Capperi", "en": "Capers"},
+    "piece_g": 0.5,
+    "piece": {"it": ["cappero", "capperi"], "en": ["caper", "capers"]}
+  },
+  "cardamom": {
+    "name": {"it": "Cardamomo (bacche)", "en": "Cardamom pods"},
+    "piece_g": 0.25,
+    "piece": {"it": ["bacca", "bacche"], "en": ["pod", "pods"]}
+  },
+  "carob-bean-gum": {
+    "name": {"it": "Farina di semi di carrube", "en": "Carob bean gum"}
+  },
   "carrot": {
     "name": {"it": "Carote", "en": "Carrots"},
     "piece_g": 75,
     "piece": {"it": ["carota", "carote"], "en": ["carrot", "carrots"]}
   },
+  "cashews": {
+    "name": {"it": "Anacardi", "en": "Cashew nuts"},
+    "tbsp_g": 10
+  },
+  "cauliflower": {
+    "name": {"it": "Cavolfiore", "en": "Cauliflower"}
+  },
+  "celery": {
+    "name": {"it": "Sedano", "en": "Celery"},
+    "piece_g": 40,
+    "piece": {"it": ["costa", "coste"], "en": ["stalk", "stalks"]}
+  },
   "chard": {
     "name": {"it": "Bietole", "en": "Swiss chard"}
   },
+  "cheddar": {
+    "name": {"it": "Cheddar", "en": "Cheddar"},
+    "density": 0.4
+  },
+  "cheese": {
+    "name": {"it": "Formaggio", "en": "Cheese"}
+  },
+  "cheese-slices": {
+    "name": {"it": "Sottilette (formaggio fuso a fette)", "en": "Processed cheese slices"},
+    "piece_g": 20,
+    "piece": {"it": ["sottiletta", "sottilette"], "en": ["slice", "slices"]}
+  },
+  "cherries": {
+    "name": {"it": "Ciliegie", "en": "Cherries"}
+  },
   "cherry-tomatoes": {
-    "name": {"it": "Pomodorini (Pachino)", "en": "Cherry tomatoes"}
+    "name": {"it": "Pomodorini (Pachino)", "en": "Cherry tomatoes"},
+    "piece_g": 15,
+    "piece": {"it": ["pomodorino", "pomodorini"], "en": ["cherry tomato", "cherry tomatoes"]}
+  },
+  "chicken": {
+    "name": {"it": "Pollo intero", "en": "Whole chicken"},
+    "piece_g": 1500,
+    "piece": {"it": ["pollo", "polli"], "en": ["chicken", "chickens"]}
+  },
+  "chicken-breast": {
+    "name": {"it": "Petto di pollo", "en": "Chicken breast"},
+    "piece_g": 250,
+    "piece": {"it": ["petto", "petti"], "en": ["breast", "breasts"]}
+  },
+  "chicken-drumstick": {
+    "name": {"it": "Coscette di pollo (fusi)", "en": "Chicken drumsticks"},
+    "piece_g": 120,
+    "piece": {"it": ["coscetta", "coscette"], "en": ["drumstick", "drumsticks"]}
+  },
+  "chicken-leg": {
+    "name": {"it": "Cosce di pollo", "en": "Chicken legs"},
+    "piece_g": 250,
+    "piece": {"it": ["coscia", "cosce"], "en": ["leg", "legs"]}
+  },
+  "chicken-thigh": {
+    "name": {"it": "Sovracosce di pollo", "en": "Chicken thighs"},
+    "piece_g": 200,
+    "piece": {"it": ["sovracoscia", "sovracosce"], "en": ["thigh", "thighs"]}
+  },
+  "chickpea-flour": {
+    "name": {"it": "Farina di ceci", "en": "Chickpea flour (besan)"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "chickpeas": {
+    "name": {"it": "Ceci lessati (in scatola)", "en": "Cooked chickpeas (canned)"},
+    "piece_g": 240,
+    "piece": {"it": ["barattolo", "barattoli"], "en": ["can", "cans"]}
+  },
+  "chili": {
+    "name": {"it": "Peperoncino", "en": "Chilli"},
+    "tsp_g": 2,
+    "piece_g": 10,
+    "piece": {"it": ["peperoncino", "peperoncini"], "en": ["chilli", "chillies"]}
+  },
+  "chili-powder": {
+    "name": {"it": "Peperoncino in polvere", "en": "Chilli powder"},
+    "tsp_g": 2
+  },
+  "chinese-cabbage": {
+    "name": {"it": "Cavolo cinese (pak choi)", "en": "Chinese cabbage (pak choi)"}
+  },
+  "chives": {
+    "name": {"it": "Erba cipollina", "en": "Chives"}
+  },
+  "chocolate-pudding-mix": {
+    "name": {"it": "Preparato per budino al cioccolato", "en": "Chocolate pudding mix"},
+    "piece_g": 40,
+    "piece": {"it": ["confezione", "confezioni"], "en": ["packet", "packets"]}
+  },
+  "chopped-tomatoes": {
+    "name": {"it": "Polpa di pomodoro", "en": "Chopped tomatoes"}
+  },
+  "cinnamon": {
+    "name": {"it": "Cannella", "en": "Cinnamon"},
+    "tsp_g": 2
+  },
+  "cinnamon-stick": {
+    "name": {"it": "Cannella in stecca", "en": "Cinnamon sticks"},
+    "piece_g": 3,
+    "piece": {"it": ["stecca", "stecche"], "en": ["stick", "sticks"]}
+  },
+  "cloves": {
+    "name": {"it": "Chiodi di garofano", "en": "Cloves"},
+    "piece_g": 0.1,
+    "piece": {"it": ["chiodo di garofano", "chiodi di garofano"], "en": ["clove", "cloves"]}
+  },
+  "coarse-salt": {
+    "name": {"it": "Sale grosso", "en": "Coarse salt"},
+    "tbsp_g": 18
+  },
+  "cocoa": {
+    "name": {"it": "Cacao amaro in polvere", "en": "Unsweetened cocoa powder"},
+    "tbsp_g": 6,
+    "tsp_g": 2
+  },
+  "coconut-oil": {
+    "name": {"it": "Olio di cocco", "en": "Coconut oil"}
+  },
+  "coffee": {
+    "name": {"it": "Caffè (espresso)", "en": "Coffee (espresso)"},
+    "density": 1.0,
+    "piece_g": 30,
+    "piece": {"it": ["tazzina", "tazzine"], "en": ["espresso cup", "espresso cups"]},
+    "tbsp_g": 15
+  },
+  "cognac": {
+    "name": {"it": "Cognac", "en": "Cognac"},
+    "tbsp_g": 15
+  },
+  "cooked-beetroot": {
+    "name": {"it": "Rape rosse (barbabietole) cotte", "en": "Cooked beetroot"}
+  },
+  "cooked-ham": {
+    "name": {"it": "Prosciutto cotto", "en": "Cooked ham"}
+  },
+  "cooked-polenta": {
+    "name": {"it": "Polenta cotta", "en": "Cooked polenta"}
+  },
+  "cooked-wheat": {
+    "name": {"it": "Grano cotto per pastiera", "en": "Cooked wheat berries (for pastiera)"}
   },
   "cooking-cream": {
     "name": {"it": "Panna da cucina", "en": "Cooking cream"},
@@ -49,61 +360,355 @@
   "coppa-roast": {
     "name": {"it": "Arrosto di coppa di maiale", "en": "Pork neck (coppa) roast"}
   },
+  "coriander-seeds": {
+    "name": {"it": "Semi di coriandolo", "en": "Coriander seeds"},
+    "tbsp_g": 5,
+    "tsp_g": 2
+  },
+  "corn-flakes": {
+    "name": {"it": "Corn flakes", "en": "Cornflakes"}
+  },
+  "corn-flour": {
+    "name": {"it": "Farina di mais", "en": "Cornmeal"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
   "cornstarch": {
     "name": {"it": "Amido di mais (maizena)", "en": "Cornflour (cornstarch)"},
     "tbsp_g": 12,
     "tsp_g": 4
+  },
+  "cottage-cheese": {
+    "name": {"it": "Fiocchi di latte", "en": "Cottage cheese"}
+  },
+  "cream-cheese": {
+    "name": {"it": "Formaggio fresco spalmabile (tipo Philadelphia)", "en": "Cream cheese (Philadelphia type)"}
+  },
+  "creme-fraiche": {
+    "name": {"it": "Crème fraîche", "en": "Crème fraîche"}
+  },
+  "cucumber": {
+    "name": {"it": "Cetrioli", "en": "Cucumbers"}
+  },
+  "cumin": {
+    "name": {"it": "Cumino", "en": "Cumin"},
+    "tsp_g": 2,
+    "tbsp_g": 6
   },
   "curry-paste": {
     "name": {"it": "Curry in pasta (o in polvere)", "en": "Curry paste (or powder)"},
     "tbsp_g": 15,
     "tsp_g": 5
   },
+  "curry-powder": {
+    "name": {"it": "Curry in polvere", "en": "Curry powder"},
+    "tbsp_g": 6,
+    "tsp_g": 2
+  },
+  "cuttlefish": {
+    "name": {"it": "Seppie", "en": "Cuttlefish"},
+    "piece_g": 250,
+    "piece": {"it": ["seppia", "seppie"], "en": ["cuttlefish", "cuttlefish"]}
+  },
   "dandelion": {
     "name": {"it": "Tarassaco", "en": "Dandelion greens"}
+  },
+  "dark-chocolate": {
+    "name": {"it": "Cioccolato fondente", "en": "Dark chocolate"}
+  },
+  "desiccated-coconut": {
+    "name": {"it": "Cocco rapè (farina di cocco)", "en": "Desiccated coconut"}
+  },
+  "dill": {
+    "name": {"it": "Aneto", "en": "Dill"}
+  },
+  "dried-herbs": {
+    "name": {"it": "Erbe aromatiche essiccate", "en": "Dried herbs"}
+  },
+  "dried-mint": {
+    "name": {"it": "Menta essiccata", "en": "Dried mint"}
+  },
+  "dried-mushrooms": {
+    "name": {"it": "Funghi secchi", "en": "Dried mushrooms"}
+  },
+  "dried-onion": {
+    "name": {"it": "Cipolla essiccata in fiocchi", "en": "Dried onion flakes"}
+  },
+  "dried-sourdough": {
+    "name": {"it": "Lievito madre essiccato", "en": "Dried sourdough starter"},
+    "tsp_g": 3
+  },
+  "dry-yeast": {
+    "name": {"it": "Lievito di birra secco", "en": "Dried yeast"},
+    "piece_g": 7,
+    "piece": {"it": ["bustina", "bustine"], "en": ["sachet", "sachets"]},
+    "tsp_g": 3
   },
   "egg": {
     "name": {"it": "Uova", "en": "Eggs"},
     "piece_g": 55,
     "piece": {"it": ["uovo", "uova"], "en": ["egg", "eggs"]}
   },
+  "egg-pasta": {
+    "name": {"it": "Pasta all'uovo", "en": "Egg pasta"}
+  },
+  "egg-white": {
+    "name": {"it": "Albumi", "en": "Egg whites"},
+    "piece_g": 35,
+    "piece": {"it": ["albume", "albumi"], "en": ["egg white", "egg whites"]}
+  },
   "egg-yolk": {
     "name": {"it": "Tuorli", "en": "Egg yolks"},
     "piece_g": 18,
     "piece": {"it": ["tuorlo", "tuorli"], "en": ["yolk", "yolks"]}
+  },
+  "eggplant": {
+    "name": {"it": "Melanzane", "en": "Aubergines"},
+    "piece_g": 300,
+    "piece": {"it": ["melanzana", "melanzane"], "en": ["aubergine", "aubergines"]}
+  },
+  "einkorn-flour": {
+    "name": {"it": "Farina di Enkir (farro monococco)", "en": "Einkorn flour"}
+  },
+  "fennel-seeds": {
+    "name": {"it": "Semi di finocchio", "en": "Fennel seeds"},
+    "tsp_g": 2
+  },
+  "figs": {
+    "name": {"it": "Fichi", "en": "Figs"}
+  },
+  "fish-sauce": {
+    "name": {"it": "Salsa di pesce", "en": "Fish sauce"}
+  },
+  "flaxseeds": {
+    "name": {"it": "Semi di lino", "en": "Flaxseeds (linseeds)"}
+  },
+  "flour-0": {
+    "name": {"it": "Farina 0", "en": "Flour (type 0)"},
+    "tbsp_g": 12,
+    "tsp_g": 4
   },
   "flour-00": {
     "name": {"it": "Farina 00", "en": "Flour (type 00)"},
     "tbsp_g": 12,
     "tsp_g": 4
   },
+  "fontina": {
+    "name": {"it": "Fontina", "en": "Fontina cheese"}
+  },
+  "food-colouring": {
+    "name": {"it": "Colorante alimentare", "en": "Food colouring"}
+  },
+  "frankfurters": {
+    "name": {"it": "Würstel", "en": "Frankfurters"}
+  },
+  "fresh-anchovies": {
+    "name": {"it": "Alici fresche", "en": "Fresh anchovies"},
+    "piece_g": 15,
+    "piece": {"it": ["alice", "alici"], "en": ["anchovy", "anchovies"]}
+  },
+  "fresh-coriander": {
+    "name": {"it": "Coriandolo fresco", "en": "Fresh coriander"},
+    "tsp_g": 1
+  },
   "fresh-ginger": {
-    "name": {"it": "Zenzero fresco", "en": "Fresh ginger"}
+    "name": {"it": "Zenzero fresco", "en": "Fresh ginger"},
+    "piece_g": 3,
+    "piece": {"it": ["cm di radice", "cm di radice"], "en": ["cm of root", "cm of root"]}
   },
   "fresh-yeast": {
     "name": {"it": "Lievito di birra fresco", "en": "Fresh yeast"},
     "piece_g": 25,
     "piece": {"it": ["cubetto", "cubetti"], "en": ["cube", "cubes"]}
   },
+  "frozen-artichokes": {
+    "name": {"it": "Carciofi surgelati", "en": "Frozen artichokes"}
+  },
+  "garam-masala": {
+    "name": {"it": "Garam masala", "en": "Garam masala"},
+    "tsp_g": 2
+  },
   "garlic": {
     "name": {"it": "Aglio", "en": "Garlic"},
     "piece_g": 4,
     "piece": {"it": ["spicchio", "spicchi"], "en": ["clove", "cloves"]}
+  },
+  "garlic-paste": {
+    "name": {"it": "Pasta d'aglio", "en": "Garlic paste"},
+    "tbsp_g": 15,
+    "tsp_g": 5
+  },
+  "garlic-powder": {
+    "name": {"it": "Aglio in polvere", "en": "Garlic powder"},
+    "tsp_g": 2
+  },
+  "gelatine-sheets": {
+    "name": {"it": "Colla di pesce (gelatina in fogli)", "en": "Gelatine sheets"},
+    "piece_g": 2,
+    "piece": {"it": ["foglio", "fogli"], "en": ["sheet", "sheets"]}
+  },
+  "gf-flour-agluten": {
+    "name": {"it": "Agluten (farina senza glutine)", "en": "Agluten (gluten-free flour)"}
+  },
+  "gf-flour-bi-aglut": {
+    "name": {"it": "Farina Bi-Aglut (senza glutine)", "en": "Bi-Aglut flour (gluten-free)"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "gf-flour-farmo-fibrepan": {
+    "name": {"it": "Farmo Fibrepan (farina senza glutine)", "en": "Farmo Fibrepan (gluten-free flour)"}
+  },
+  "gf-flour-glutafin": {
+    "name": {"it": "Farina Glutafin (senza glutine)", "en": "Glutafin flour (gluten-free)"}
+  },
+  "gf-flour-mix-b": {
+    "name": {"it": "Mix B Schär (farina senza glutine per pane)", "en": "Schär Mix B (gluten-free bread flour)"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "gf-flour-pandea": {
+    "name": {"it": "Pandea (farina senza glutine)", "en": "Pandea (gluten-free flour)"}
+  },
+  "glucose-syrup": {
+    "name": {"it": "Sciroppo di glucosio", "en": "Glucose syrup"},
+    "tbsp_g": 20
+  },
+  "gluten-free-bread": {
+    "name": {"it": "Pane senza glutine", "en": "Gluten-free bread"}
   },
   "gluten-free-flour": {
     "name": {"it": "Farina senza glutine (mix)", "en": "Gluten-free flour mix"},
     "tbsp_g": 12,
     "tsp_g": 4
   },
+  "goat-cheese": {
+    "name": {"it": "Caprino (formaggio fresco di capra)", "en": "Fresh goat's cheese"}
+  },
+  "gorgonzola": {
+    "name": {"it": "Gorgonzola", "en": "Gorgonzola"}
+  },
+  "grana-padano": {
+    "name": {"it": "Grana Padano", "en": "Grana Padano"},
+    "tbsp_g": 6,
+    "tsp_g": 2
+  },
+  "grand-marnier": {
+    "name": {"it": "Grand Marnier", "en": "Grand Marnier"},
+    "density": 1.0,
+    "tbsp_g": 15
+  },
+  "grapefruit": {
+    "name": {"it": "Pompelmo", "en": "Grapefruit"},
+    "piece_g": 350,
+    "piece": {"it": ["pompelmo", "pompelmi"], "en": ["grapefruit", "grapefruits"]}
+  },
+  "grapes": {
+    "name": {"it": "Uva", "en": "Grapes"},
+    "piece_g": 5,
+    "piece": {"it": ["acino", "acini"], "en": ["grape", "grapes"]}
+  },
+  "greek-yogurt": {
+    "name": {"it": "Yogurt greco", "en": "Greek yoghurt"},
+    "tbsp_g": 15
+  },
+  "green-olives": {
+    "name": {"it": "Olive verdi denocciolate", "en": "Pitted green olives"}
+  },
+  "ground-coriander": {
+    "name": {"it": "Coriandolo in polvere", "en": "Ground coriander"},
+    "tsp_g": 2
+  },
+  "ground-ginger": {
+    "name": {"it": "Zenzero in polvere", "en": "Ground ginger"},
+    "tsp_g": 2
+  },
+  "guanciale": {
+    "name": {"it": "Guanciale", "en": "Guanciale (cured pork cheek)"}
+  },
+  "guinea-fowl": {
+    "name": {"it": "Faraona", "en": "Guinea fowl"},
+    "piece_g": 1200,
+    "piece": {"it": ["faraona", "faraone"], "en": ["guinea fowl", "guinea fowl"]}
+  },
+  "hazelnuts": {
+    "name": {"it": "Nocciole", "en": "Hazelnuts"}
+  },
+  "hemp-seed-flour": {
+    "name": {"it": "Farina di semi di canapa", "en": "Hemp seed flour"}
+  },
   "honey": {
     "name": {"it": "Miele", "en": "Honey"},
     "tbsp_g": 20,
-    "tsp_g": 7
+    "tsp_g": 7,
+    "density": 1.4
   },
   "icing-sugar": {
     "name": {"it": "Zucchero a velo", "en": "Icing sugar"},
     "tbsp_g": 8,
     "tsp_g": 3
+  },
+  "instant-coffee": {
+    "name": {"it": "Caffè solubile", "en": "Instant coffee"},
+    "piece_g": 2,
+    "piece": {"it": ["bustina", "bustine"], "en": ["sachet", "sachets"]}
+  },
+  "jam": {
+    "name": {"it": "Marmellata", "en": "Jam"},
+    "tbsp_g": 20
+  },
+  "jerusalem-artichoke": {
+    "name": {"it": "Topinambur", "en": "Jerusalem artichokes"}
+  },
+  "juniper-berries": {
+    "name": {"it": "Bacche di ginepro", "en": "Juniper berries"},
+    "piece_g": 0.1,
+    "piece": {"it": ["bacca", "bacche"], "en": ["berry", "berries"]}
+  },
+  "kefir": {
+    "name": {"it": "Kefir", "en": "Kefir"},
+    "density": 1.03
+  },
+  "ketchup": {
+    "name": {"it": "Ketchup", "en": "Ketchup"},
+    "tbsp_g": 15,
+    "tsp_g": 5
+  },
+  "kid-goat": {
+    "name": {"it": "Capretto", "en": "Kid (young goat)"}
+  },
+  "kimchi": {
+    "name": {"it": "Kimchi", "en": "Kimchi"}
+  },
+  "king-prawns": {
+    "name": {"it": "Gamberoni", "en": "King prawns"}
+  },
+  "kirsch": {
+    "name": {"it": "Kirsch", "en": "Kirsch"},
+    "density": 0.95
+  },
+  "kumquats": {
+    "name": {"it": "Kumquat", "en": "Kumquats"}
+  },
+  "ladyfingers": {
+    "name": {"it": "Savoiardi", "en": "Ladyfingers (savoiardi)"}
+  },
+  "lamb": {
+    "name": {"it": "Agnello", "en": "Lamb"}
+  },
+  "lamb-shoulder": {
+    "name": {"it": "Spalla di agnello", "en": "Lamb shoulder"}
+  },
+  "lard": {
+    "name": {"it": "Strutto", "en": "Lard"},
+    "tbsp_g": 12
+  },
+  "leek": {
+    "name": {"it": "Porro", "en": "Leek"},
+    "piece_g": 150,
+    "piece": {"it": ["porro", "porri"], "en": ["leek", "leeks"]}
+  },
+  "lemon": {
+    "name": {"it": "Limoni interi", "en": "Whole lemons"}
   },
   "lemon-juice": {
     "name": {"it": "Succo di limone", "en": "Lemon juice"},
@@ -112,21 +717,152 @@
     "tbsp_g": 15,
     "density": 1.03
   },
+  "lemon-zest": {
+    "name": {"it": "Scorza di limone grattugiata", "en": "Grated lemon zest"},
+    "piece_g": 3,
+    "piece": {"it": ["limone", "limoni"], "en": ["lemon", "lemons"]},
+    "tbsp_g": 6,
+    "tsp_g": 2
+  },
+  "lentils": {
+    "name": {"it": "Lenticchie", "en": "Lentils"}
+  },
+  "lettuce": {
+    "name": {"it": "Insalata (lattuga)", "en": "Lettuce"}
+  },
+  "limoncello": {
+    "name": {"it": "Limoncello", "en": "Limoncello"},
+    "density": 1.0,
+    "tbsp_g": 15
+  },
+  "liquorice": {
+    "name": {"it": "Liquirizia pura", "en": "Pure liquorice"}
+  },
+  "malt-flour": {
+    "name": {"it": "Farina di malto", "en": "Malt flour (diastatic malt powder)"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "manitoba-flour": {
+    "name": {"it": "Farina Manitoba", "en": "Manitoba (strong) flour"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "maple-syrup": {
+    "name": {"it": "Sciroppo d'acero", "en": "Maple syrup"},
+    "tbsp_g": 20,
+    "tsp_g": 7
+  },
   "maraschino": {
     "name": {"it": "Maraschino (o brandy, rum)", "en": "Maraschino (or brandy, rum)"},
     "density": 1.0,
     "tbsp_g": 15
   },
+  "marjoram": {
+    "name": {"it": "Maggiorana", "en": "Marjoram"}
+  },
+  "marron-glace": {
+    "name": {"it": "Marron glacé", "en": "Marrons glacés"}
+  },
+  "marsala": {
+    "name": {"it": "Marsala", "en": "Marsala"},
+    "density": 1.0,
+    "tbsp_g": 15
+  },
+  "mascarpone": {
+    "name": {"it": "Mascarpone", "en": "Mascarpone"},
+    "tbsp_g": 15
+  },
+  "mayonnaise": {
+    "name": {"it": "Maionese", "en": "Mayonnaise"}
+  },
+  "meat-stock": {
+    "name": {"it": "Brodo di carne", "en": "Meat stock"},
+    "density": 1.0
+  },
+  "melon": {
+    "name": {"it": "Melone", "en": "Melon"},
+    "piece_g": 1200,
+    "piece": {"it": ["melone", "meloni"], "en": ["melon", "melons"]}
+  },
   "milk": {
     "name": {"it": "Latte", "en": "Milk"},
     "density": 1.03,
-    "tbsp_g": 15
+    "tbsp_g": 15,
+    "tsp_g": 5
+  },
+  "milk-powder": {
+    "name": {"it": "Latte in polvere", "en": "Milk powder"}
+  },
+  "minced-beef": {
+    "name": {"it": "Carne macinata di manzo", "en": "Minced beef"}
+  },
+  "minced-pork": {
+    "name": {"it": "Carne macinata di maiale", "en": "Minced pork"}
+  },
+  "minced-veal": {
+    "name": {"it": "Carne macinata di vitello", "en": "Minced veal"}
+  },
+  "mint": {
+    "name": {"it": "Menta", "en": "Mint"}
+  },
+  "mint-extract": {
+    "name": {"it": "Estratto di menta", "en": "Peppermint extract"}
+  },
+  "mixed-minced-meat": {
+    "name": {"it": "Carne macinata mista", "en": "Mixed minced meat"}
+  },
+  "mixed-vegetables": {
+    "name": {"it": "Verdure miste", "en": "Mixed vegetables"}
+  },
+  "molasses": {
+    "name": {"it": "Melassa (blackstrap)", "en": "Blackstrap molasses"}
+  },
+  "mozzarella": {
+    "name": {"it": "Mozzarella", "en": "Mozzarella"}
+  },
+  "msg": {
+    "name": {"it": "Glutammato monosodico", "en": "Monosodium glutamate (MSG)"}
+  },
+  "mushrooms": {
+    "name": {"it": "Funghi champignon", "en": "Button mushrooms"}
+  },
+  "mussels": {
+    "name": {"it": "Cozze", "en": "Mussels"}
+  },
+  "mustard": {
+    "name": {"it": "Senape", "en": "Mustard"},
+    "tbsp_g": 15,
+    "tsp_g": 5
+  },
+  "mustard-powder": {
+    "name": {"it": "Senape in polvere", "en": "Mustard powder"},
+    "tbsp_g": 6,
+    "tsp_g": 2
+  },
+  "mustard-seeds": {
+    "name": {"it": "Semi di senape gialla", "en": "Yellow mustard seeds"},
+    "tbsp_g": 6,
+    "tsp_g": 2
+  },
+  "nectarine": {
+    "name": {"it": "Pesche noci", "en": "Nectarines"}
   },
   "nettles": {
     "name": {"it": "Ortiche", "en": "Nettles"}
   },
+  "nigella-seeds": {
+    "name": {"it": "Semi di nigella", "en": "Nigella seeds"},
+    "tsp_g": 2
+  },
   "nutmeg": {
     "name": {"it": "Noce moscata", "en": "Nutmeg"}
+  },
+  "octopus": {
+    "name": {"it": "Polpo", "en": "Octopus"}
+  },
+  "old-dough": {
+    "name": {"it": "Pasta di riporto (impasto vecchio)", "en": "Old dough (pâte fermentée)"}
   },
   "olive-oil": {
     "name": {"it": "Olio extravergine d'oliva", "en": "Extra virgin olive oil"},
@@ -134,43 +870,343 @@
     "tbsp_g": 10,
     "tsp_g": 4
   },
+  "olives": {
+    "name": {"it": "Olive", "en": "Olives"}
+  },
   "onion": {
     "name": {"it": "Cipolla", "en": "Onion"},
     "piece_g": 120,
     "piece": {"it": ["cipolla", "cipolle"], "en": ["onion", "onions"]}
   },
+  "orange": {
+    "name": {"it": "Arance", "en": "Oranges"},
+    "piece_g": 200,
+    "piece": {"it": ["arancia", "arance"], "en": ["orange", "oranges"]}
+  },
+  "orange-blossom-aroma": {
+    "name": {"it": "Aroma fiori d'arancio", "en": "Orange blossom flavouring"},
+    "piece_g": 2,
+    "piece": {"it": ["fialetta", "fialette"], "en": ["vial", "vials"]}
+  },
+  "orange-juice": {
+    "name": {"it": "Succo d'arancia", "en": "Orange juice"},
+    "piece_g": 80,
+    "piece": {"it": ["arancia", "arance"], "en": ["orange", "oranges"]},
+    "density": 1.04,
+    "tbsp_g": 15
+  },
+  "orange-peel": {
+    "name": {"it": "Scorze d'arancia", "en": "Orange peel"}
+  },
+  "orange-zest": {
+    "name": {"it": "Scorza d'arancia grattugiata", "en": "Grated orange zest"},
+    "piece_g": 5,
+    "piece": {"it": ["arancia", "arance"], "en": ["orange", "oranges"]}
+  },
+  "oregano": {
+    "name": {"it": "Origano", "en": "Oregano"}
+  },
+  "pancetta": {
+    "name": {"it": "Pancetta", "en": "Pancetta"}
+  },
+  "paprika": {
+    "name": {"it": "Paprika", "en": "Paprika"},
+    "tsp_g": 2,
+    "tbsp_g": 6
+  },
   "parmigiano": {
     "name": {"it": "Parmigiano Reggiano", "en": "Parmigiano Reggiano"},
     "tbsp_g": 6
+  },
+  "parsley": {
+    "name": {"it": "Prezzemolo", "en": "Parsley"},
+    "tbsp_g": 4
+  },
+  "pasta": {
+    "name": {"it": "Pasta secca", "en": "Dried pasta"}
+  },
+  "pav-bhaji-masala": {
+    "name": {"it": "Spezie Pav Bhaji Masala", "en": "Pav bhaji masala spice mix"},
+    "tbsp_g": 6,
+    "tsp_g": 2
+  },
+  "peanuts": {
+    "name": {"it": "Arachidi", "en": "Peanuts"}
+  },
+  "pear": {
+    "name": {"it": "Pere", "en": "Pears"},
+    "piece_g": 180,
+    "piece": {"it": ["pera", "pere"], "en": ["pear", "pears"]}
+  },
+  "pears-in-syrup": {
+    "name": {"it": "Pere sciroppate", "en": "Pears in syrup"}
+  },
+  "pecorino": {
+    "name": {"it": "Pecorino", "en": "Pecorino"},
+    "tbsp_g": 6
+  },
+  "peeled-tomatoes": {
+    "name": {"it": "Pomodori pelati", "en": "Tinned peeled tomatoes"}
+  },
+  "penny-black-bread-flour": {
+    "name": {"it": "Farina integrale per pane nero (Penny)", "en": "Wholemeal black-bread flour mix (Penny)"}
+  },
+  "pine-nuts": {
+    "name": {"it": "Pinoli", "en": "Pine nuts"}
+  },
+  "pink-pepper": {
+    "name": {"it": "Pepe rosa", "en": "Pink peppercorns"},
+    "tbsp_g": 6,
+    "tsp_g": 2
+  },
+  "pomegranate": {
+    "name": {"it": "Melagrane", "en": "Pomegranates"},
+    "piece_g": 300,
+    "piece": {"it": ["melagrana", "melagrane"], "en": ["pomegranate", "pomegranates"]}
+  },
+  "poppy-seeds": {
+    "name": {"it": "Semi di papavero", "en": "Poppy seeds"},
+    "tsp_g": 3,
+    "tbsp_g": 9
+  },
+  "pork": {
+    "name": {"it": "Polpa di maiale", "en": "Pork"}
+  },
+  "pork-loin": {
+    "name": {"it": "Lonza di maiale", "en": "Pork loin"}
+  },
+  "pork-loin-slices": {
+    "name": {"it": "Fettine di lonza di maiale", "en": "Thin pork loin slices"},
+    "piece_g": 30,
+    "piece": {"it": ["fettina", "fettine"], "en": ["slice", "slices"]}
+  },
+  "pork-ribs": {
+    "name": {"it": "Costine di maiale", "en": "Pork ribs"}
   },
   "potato": {
     "name": {"it": "Patate", "en": "Potatoes"},
     "piece_g": 150,
     "piece": {"it": ["patata", "patate"], "en": ["potato", "potatoes"]}
   },
+  "potato-crisps": {
+    "name": {"it": "Patatine (chips)", "en": "Potato crisps"}
+  },
+  "potato-starch": {
+    "name": {"it": "Fecola di patate", "en": "Potato starch"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "precooked-corn-flour": {
+    "name": {"it": "Farina di mais precotta (tipo P.A.N.)", "en": "Precooked maize flour (P.A.N. type)"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "preserved-lemon": {
+    "name": {"it": "Limoni sotto sale", "en": "Preserved lemons"},
+    "piece_g": 10,
+    "piece": {"it": ["fetta", "fette"], "en": ["slice", "slices"]}
+  },
+  "prosciutto": {
+    "name": {"it": "Prosciutto crudo", "en": "Prosciutto (cured ham)"}
+  },
+  "pumpkin": {
+    "name": {"it": "Zucca", "en": "Pumpkin (winter squash)"}
+  },
+  "pumpkin-seeds": {
+    "name": {"it": "Semi di zucca", "en": "Pumpkin seeds"}
+  },
+  "quince": {
+    "name": {"it": "Mele o pere cotogne", "en": "Quinces"}
+  },
+  "rabbit": {
+    "name": {"it": "Coniglio", "en": "Rabbit"}
+  },
+  "radicchio": {
+    "name": {"it": "Radicchio rosso di Treviso", "en": "Treviso radicchio"}
+  },
+  "raisins": {
+    "name": {"it": "Uvetta", "en": "Raisins"}
+  },
+  "raspberries": {
+    "name": {"it": "Lamponi", "en": "Raspberries"}
+  },
+  "ready-shortcrust-pastry": {
+    "name": {"it": "Pasta frolla pronta (rotolo)", "en": "Ready-rolled shortcrust pastry"},
+    "piece_g": 230,
+    "piece": {"it": ["rotolo", "rotoli"], "en": ["sheet", "sheets"]}
+  },
+  "red-cabbage": {
+    "name": {"it": "Cavolo rosso", "en": "Red cabbage"}
+  },
+  "red-food-colouring": {
+    "name": {"it": "Colorante alimentare rosso", "en": "Red food colouring"}
+  },
+  "red-kidney-beans": {
+    "name": {"it": "Fagioli rossi", "en": "Red kidney beans"}
+  },
+  "red-lentils": {
+    "name": {"it": "Lenticchie rosse decorticate", "en": "Split red lentils"}
+  },
+  "red-wine": {
+    "name": {"it": "Vino rosso", "en": "Red wine"},
+    "density": 0.99,
+    "tbsp_g": 15
+  },
+  "rice": {
+    "name": {"it": "Riso", "en": "Rice"}
+  },
   "rice-flour": {
     "name": {"it": "Farina di riso", "en": "Rice flour"},
     "tbsp_g": 12,
     "tsp_g": 4
   },
+  "ricotta": {
+    "name": {"it": "Ricotta", "en": "Ricotta"}
+  },
+  "risotto-rice": {
+    "name": {"it": "Riso per risotti (Carnaroli o Arborio)", "en": "Risotto rice (Carnaroli or Arborio)"}
+  },
+  "rocket": {
+    "name": {"it": "Rucola", "en": "Rocket"}
+  },
   "rosemary": {
-    "name": {"it": "Rosmarino", "en": "Rosemary"}
+    "name": {"it": "Rosmarino", "en": "Rosemary"},
+    "tbsp_g": 3
+  },
+  "round-rice": {
+    "name": {"it": "Riso originario (tondo)", "en": "Round-grain (pudding) rice"}
+  },
+  "rum": {
+    "name": {"it": "Rum", "en": "Rum"},
+    "density": 0.95,
+    "tbsp_g": 15
+  },
+  "rye-flour": {
+    "name": {"it": "Farina di segale", "en": "Rye flour"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "saffron": {
+    "name": {"it": "Zafferano in polvere", "en": "Saffron powder"}
+  },
+  "sage": {
+    "name": {"it": "Salvia", "en": "Sage"},
+    "piece_g": 0.5,
+    "piece": {"it": ["foglia", "foglie"], "en": ["leaf", "leaves"]}
+  },
+  "salmon": {
+    "name": {"it": "Salmone (tranci)", "en": "Salmon (fillets)"},
+    "piece_g": 180,
+    "piece": {"it": ["trancio", "tranci"], "en": ["fillet", "fillets"]}
   },
   "salt": {
     "name": {"it": "Sale", "en": "Salt"},
     "tbsp_g": 15,
     "tsp_g": 5
   },
+  "salt-cod": {
+    "name": {"it": "Baccalà", "en": "Salt cod"}
+  },
+  "salted-anchovies": {
+    "name": {"it": "Acciughe sotto sale", "en": "Salted anchovies"}
+  },
+  "sandwich-biscuits": {
+    "name": {"it": "Biscotti farciti al cioccolato", "en": "Chocolate sandwich biscuits"}
+  },
+  "sandwich-bread": {
+    "name": {"it": "Pane in cassetta", "en": "Sandwich bread"},
+    "piece_g": 25,
+    "piece": {"it": ["fetta", "fette"], "en": ["slice", "slices"]}
+  },
+  "sardines": {
+    "name": {"it": "Sarde", "en": "Sardines"}
+  },
+  "sausage": {
+    "name": {"it": "Salsiccia", "en": "Italian sausage"},
+    "piece_g": 100,
+    "piece": {"it": ["salsiccia", "salsicce"], "en": ["sausage", "sausages"]}
+  },
+  "savoy-cabbage": {
+    "name": {"it": "Cavolo verza", "en": "Savoy cabbage"},
+    "piece_g": 40,
+    "piece": {"it": ["foglia grande", "foglie grandi"], "en": ["large leaf", "large leaves"]}
+  },
+  "scamorza": {
+    "name": {"it": "Scamorza", "en": "Scamorza"}
+  },
+  "seed-oil": {
+    "name": {"it": "Olio di semi", "en": "Seed oil"},
+    "density": 0.92,
+    "tbsp_g": 10,
+    "tsp_g": 4
+  },
+  "semolina": {
+    "name": {"it": "Semola rimacinata di grano duro", "en": "Durum wheat semolina"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "sesame-seeds": {
+    "name": {"it": "Semi di sesamo", "en": "Sesame seeds"},
+    "tbsp_g": 9,
+    "tsp_g": 3
+  },
+  "shallot": {
+    "name": {"it": "Scalogno", "en": "Shallot"},
+    "piece_g": 30,
+    "piece": {"it": ["scalogno", "scalogni"], "en": ["shallot", "shallots"]}
+  },
   "sheep-ricotta": {
     "name": {"it": "Ricotta di pecora", "en": "Sheep's milk ricotta"}
   },
+  "shiitake": {
+    "name": {"it": "Funghi shiitake", "en": "Shiitake mushrooms"}
+  },
+  "shrimp": {
+    "name": {"it": "Gamberetti", "en": "Shrimps"}
+  },
+  "sichuan-pepper": {
+    "name": {"it": "Pepe di Sichuan", "en": "Sichuan pepper"}
+  },
+  "smoked-pancetta": {
+    "name": {"it": "Pancetta affumicata a cubetti", "en": "Diced smoked pancetta"}
+  },
+  "smoked-salmon": {
+    "name": {"it": "Salmone affumicato", "en": "Smoked salmon"}
+  },
+  "smoked-scamorza": {
+    "name": {"it": "Scamorza affumicata", "en": "Smoked scamorza"}
+  },
+  "sodium-alginate": {
+    "name": {"it": "Alginato di sodio", "en": "Sodium alginate"}
+  },
   "sour-cream": {
     "name": {"it": "Panna acida", "en": "Sour cream"},
-    "tbsp_g": 15
+    "tbsp_g": 15,
+    "density": 1.0
+  },
+  "sourdough-starter": {
+    "name": {"it": "Lievito madre (pasta madre)", "en": "Sourdough starter"}
+  },
+  "soy-lecithin": {
+    "name": {"it": "Lecitina di soia", "en": "Soy lecithin"},
+    "tbsp_g": 8
+  },
+  "soy-sauce": {
+    "name": {"it": "Salsa di soia", "en": "Soy sauce"},
+    "tbsp_g": 15,
+    "tsp_g": 5
   },
   "sparkling-wine": {
     "name": {"it": "Spumante brut (o vino bianco)", "en": "Dry sparkling wine (or white wine)"},
     "density": 0.99
+  },
+  "speck": {
+    "name": {"it": "Speck", "en": "Speck"}
+  },
+  "spelt-flour": {
+    "name": {"it": "Farina di farro", "en": "Spelt flour"},
+    "tbsp_g": 12,
+    "tsp_g": 4
   },
   "spinach": {
     "name": {"it": "Spinaci", "en": "Spinach"}
@@ -180,6 +1216,22 @@
     "piece_g": 30,
     "piece": {"it": ["cipollotto", "cipollotti"], "en": ["spring onion", "spring onions"]}
   },
+  "squid": {
+    "name": {"it": "Calamari", "en": "Squid"}
+  },
+  "stale-bread": {
+    "name": {"it": "Pane raffermo", "en": "Stale bread"}
+  },
+  "star-anise": {
+    "name": {"it": "Anice stellato", "en": "Star anise"},
+    "piece_g": 0.5,
+    "piece": {"it": ["stella", "stelle"], "en": ["star", "stars"]}
+  },
+  "stock-cube": {
+    "name": {"it": "Dado da brodo", "en": "Stock cube"},
+    "piece_g": 10,
+    "piece": {"it": ["dado", "dadi"], "en": ["cube", "cubes"]}
+  },
   "strawberries": {
     "name": {"it": "Fragole", "en": "Strawberries"}
   },
@@ -188,33 +1240,163 @@
     "tbsp_g": 12,
     "tsp_g": 4
   },
+  "sun-dried-tomatoes": {
+    "name": {"it": "Pomodori secchi", "en": "Sun-dried tomatoes"},
+    "piece_g": 5,
+    "piece": {"it": ["pomodoro secco", "pomodori secchi"], "en": ["sun-dried tomato", "sun-dried tomatoes"]}
+  },
+  "sunflower-seeds": {
+    "name": {"it": "Semi di girasole", "en": "Sunflower seeds"}
+  },
+  "sweet-potato": {
+    "name": {"it": "Patate dolci", "en": "Sweet potatoes"}
+  },
+  "swordfish": {
+    "name": {"it": "Pesce spada", "en": "Swordfish"}
+  },
+  "tandoori-masala": {
+    "name": {"it": "Spezie tandoori (tandoori masala)", "en": "Tandoori masala"},
+    "tsp_g": 2
+  },
+  "tapioca-starch": {
+    "name": {"it": "Amido di tapioca", "en": "Tapioca starch"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "tarragon": {
+    "name": {"it": "Dragoncello", "en": "Tarragon"}
+  },
+  "thyme": {
+    "name": {"it": "Timo", "en": "Thyme"},
+    "tbsp_g": 3
+  },
+  "tomato-passata": {
+    "name": {"it": "Passata di pomodoro", "en": "Tomato passata"},
+    "density": 1.03,
+    "tbsp_g": 15
+  },
   "tomato-paste": {
     "name": {"it": "Concentrato di pomodoro", "en": "Tomato paste"},
     "tbsp_g": 15,
     "tsp_g": 5
   },
+  "tomatoes": {
+    "name": {"it": "Pomodori", "en": "Tomatoes"},
+    "piece_g": 120,
+    "piece": {"it": ["pomodoro", "pomodori"], "en": ["tomato", "tomatoes"]}
+  },
+  "turkey": {
+    "name": {"it": "Tacchino intero", "en": "Whole turkey"}
+  },
+  "turkey-breast": {
+    "name": {"it": "Petto di tacchino", "en": "Turkey breast"}
+  },
+  "turkey-giblets": {
+    "name": {"it": "Interiora e collo del tacchino", "en": "Turkey giblets and neck"}
+  },
+  "turmeric": {
+    "name": {"it": "Curcuma", "en": "Turmeric"},
+    "tsp_g": 2
+  },
   "vanilla": {
-    "name": {"it": "Vaniglia (bacca), scorza di limone o vanillina", "en": "Vanilla (pod), lemon zest or vanillin"}
+    "name": {"it": "Vaniglia (bacca), scorza di limone o vanillina", "en": "Vanilla (pod), lemon zest or vanillin"},
+    "piece_g": 3,
+    "piece": {"it": ["bacca", "bacche"], "en": ["pod", "pods"]}
+  },
+  "vanilla-extract": {
+    "name": {"it": "Estratto di vaniglia", "en": "Vanilla extract"},
+    "tbsp_g": 15,
+    "tsp_g": 5
+  },
+  "vanilla-pudding-mix": {
+    "name": {"it": "Preparato per budino alla vaniglia", "en": "Vanilla pudding mix"},
+    "piece_g": 40,
+    "piece": {"it": ["bustina", "bustine"], "en": ["sachet", "sachets"]}
   },
   "vanillin": {
     "name": {"it": "Vanillina", "en": "Vanillin"},
     "piece_g": 0.5,
     "piece": {"it": ["bustina", "bustine"], "en": ["sachet", "sachets"]}
   },
+  "veal-fillet": {
+    "name": {"it": "Filetto di vitello", "en": "Veal fillet"}
+  },
+  "veal-shank-slices": {
+    "name": {"it": "Ossibuchi", "en": "Cross-cut veal shanks (ossobuco)"},
+    "piece_g": 350,
+    "piece": {"it": ["ossobuco", "ossibuchi"], "en": ["shank slice", "shank slices"]}
+  },
   "vegetable-stock": {
     "name": {"it": "Brodo vegetale", "en": "Vegetable stock"},
     "density": 1.0
   },
+  "vinegar": {
+    "name": {"it": "Aceto di vino", "en": "Wine vinegar"},
+    "density": 1.01,
+    "tbsp_g": 15
+  },
+  "walnuts": {
+    "name": {"it": "Noci (gherigli)", "en": "Walnuts (shelled)"},
+    "piece_g": 5,
+    "piece": {"it": ["noce", "noci"], "en": ["walnut", "walnuts"]}
+  },
   "water": {
     "name": {"it": "Acqua", "en": "Water"},
     "density": 1.0,
-    "tbsp_g": 15
+    "tbsp_g": 15,
+    "tsp_g": 5
   },
   "whipping-cream": {
     "name": {"it": "Panna fresca da montare", "en": "Whipping cream"},
-    "density": 1.0
+    "density": 1.0,
+    "tbsp_g": 15
+  },
+  "white-beans": {
+    "name": {"it": "Fagioli bianchi", "en": "White beans"}
+  },
+  "white-miso": {
+    "name": {"it": "Miso bianco (shiro miso)", "en": "White miso"},
+    "tbsp_g": 15,
+    "tsp_g": 5
+  },
+  "white-pepper": {
+    "name": {"it": "Pepe bianco", "en": "White pepper"}
+  },
+  "white-wine": {
+    "name": {"it": "Vino bianco", "en": "White wine"},
+    "density": 0.99,
+    "tbsp_g": 15
+  },
+  "whole-spelt-flour": {
+    "name": {"it": "Farina di farro integrale", "en": "Wholemeal spelt flour"},
+    "tbsp_g": 12,
+    "tsp_g": 4
+  },
+  "whole-wheat-flour": {
+    "name": {"it": "Farina integrale", "en": "Wholemeal flour"},
+    "tbsp_g": 12,
+    "tsp_g": 4
   },
   "wild-chicory": {
     "name": {"it": "Cicoria selvatica", "en": "Wild chicory"}
+  },
+  "wild-fennel": {
+    "name": {"it": "Finocchietto selvatico", "en": "Wild fennel"}
+  },
+  "xanthan-gum": {
+    "name": {"it": "Gomma xantana", "en": "Xanthan gum"}
+  },
+  "yeast-extract": {
+    "name": {"it": "Estratto di lievito", "en": "Yeast extract"}
+  },
+  "yogurt": {
+    "name": {"it": "Yogurt bianco", "en": "Plain yoghurt"},
+    "tbsp_g": 15,
+    "density": 1.03
+  },
+  "zucchini": {
+    "name": {"it": "Zucchine", "en": "Courgettes"},
+    "piece_g": 150,
+    "piece": {"it": ["zucchina", "zucchine"], "en": ["courgette", "courgettes"]}
   }
 }

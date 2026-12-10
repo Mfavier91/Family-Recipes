@@ -1,0 +1,130 @@
+{
+  "id": "asparagi-gratinati",
+  "title": {
+    "it": "Asparagi gratinati",
+    "en": "Asparagus gratin"
+  },
+  "description": {
+    "it": "Asparagi al forno coperti di briciole di pane, parmigiano e olio, con un filo di limone. Semplicissimi.",
+    "en": "Baked asparagus topped with breadcrumbs, Parmigiano and oil, finished with lemon. Very simple."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 4,
+  "pan": {
+    "equipment": "oven-dish",
+    "shape": "rect",
+    "w_cm": 20,
+    "l_cm": 30
+  },
+  "equipment": [
+    "food-processor",
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "asparagus",
+      "grams": 500,
+      "estimated": true,
+      "original": "un grosso mazzo di asparagi, circa mezzo kg in totale"
+    },
+    {
+      "ingredient": "sandwich-bread",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 fette di pane bianco senza la crosta, senza glutine per i celiaci",
+      "note": {
+        "it": "senza crosta; senza glutine per i celiaci",
+        "en": "crusts removed; gluten-free for coeliacs"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai di olio extravergine d'oliva"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai di parmigiano grattugiato"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 18,
+      "unit": "piece",
+      "estimated": true,
+      "original": "mezzo limone"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale e pepe"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "sale e pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Spezzetta il pane nel mixer e riducilo a briciole grossolane con la funzione a scatti. Mettile in una ciotola con 2 cucchiai d'olio, il parmigiano, sale e pepe e mescola con una forchetta.",
+        "en": "Tear the bread into the food processor and pulse into coarse crumbs. Put them in a bowl with 2 tablespoons of oil, the Parmigiano, salt and pepper and mix with a fork."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Pulisci gli asparagi eliminando la parte più dura del gambo e sistemali in una teglia rettangolare di circa 20 × 30 cm. Condiscili con il cucchiaio d'olio restante, sale e pepe.",
+        "en": "Clean the asparagus, removing the tough ends, and lay them in a rectangular dish of about 20 × 30 cm. Dress with the remaining tablespoon of oil, salt and pepper."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 5
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Copri con il composto di pane e formaggio e cuoci in forno già caldo a 210-220 °C per circa 20 minuti, finché la superficie è dorata e gli asparagi ben cotti.",
+        "en": "Cover with the bread and cheese mixture and bake in a preheated oven at 210–220 °C for about 20 minutes, until the topping is golden and the asparagus well cooked."
+      },
+      "active_min": 2,
+      "passive_min": 20,
+      "original_time": "cuocere in forno preriscaldato a 210-220 gradi per circa 20 minuti"
+    },
+    {
+      "text": {
+        "it": "Fuori dal forno spruzza con un po' di succo di limone e servi caldi.",
+        "en": "Out of the oven, sprinkle with a little lemon juice and serve hot."
+      },
+      "active_min": 1
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il composto di briciole si può preparare anche un giorno prima, ma il piatto va assemblato poco prima di infornarlo.",
+      "en": "The crumb mixture can be made a day ahead, but assemble the dish just before baking."
+    },
+    {
+      "it": "Per i celiaci usa pane senza glutine.",
+      "en": "For coeliacs use gluten-free bread."
+    }
+  ],
+  "source": {
+    "file": "verdure/AAA ASPARAGI GRATINATI.doc",
+    "credit": "Martha Stewart (Everyday Food)"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,188 @@
+{
+  "id": "buhteljni",
+  "title": {
+    "it": "Buhteljni (brioches slovene)",
+    "en": "Buhteljni (Slovenian filled buns)"
+  },
+  "description": {
+    "it": "Brioches slovene a pacchetto, farcite di marmellata o crema e cotte una accanto all'altra.",
+    "en": "Slovenian parcel-shaped buns filled with jam or cream and baked side by side."
+  },
+  "tags": [
+    "dolce",
+    "pane",
+    "colazione",
+    "mondo",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 16,
+  "servings_unit": {
+    "it": [
+      "brioche",
+      "brioches"
+    ],
+    "en": [
+      "bun",
+      "buns"
+    ]
+  },
+  "equipment": [
+    "bread-machine",
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto (il lievitino si prende dal totale)",
+        "en": "Dough (the starter is taken from the total)"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500
+    },
+    {
+      "ingredient": "milk",
+      "grams": 206,
+      "unit": "ml",
+      "original": "200ml latte"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova medie"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 20
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di sale"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 50
+    },
+    {
+      "ingredient": "butter",
+      "grams": 100,
+      "note": {
+        "it": "a pezzettini",
+        "en": "in small pieces"
+      }
+    },
+    {
+      "heading": {
+        "it": "Ripieno e finitura",
+        "en": "Filling and finish"
+      }
+    },
+    {
+      "recipe": "crema-pasticcera",
+      "grams": 112,
+      "estimated": true,
+      "original": "1 cucchiaino a quadrato: marmellata, nutella, frutta secca tritata con miele, altro (io ho usato crema pasticcera)",
+      "note": {
+        "it": "o marmellata, Nutella, frutta secca tritata con miele",
+        "en": "or jam, Nutella, chopped nuts with honey"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "zucchero a velo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prendendo gli ingredienti dal totale, mescola 50 ml di latte, 1 cucchiaino di zucchero, il lievito e 2 cucchiai di farina. Lascia lievitare una decina di minuti o finché raddoppia.",
+        "en": "Taking them from the total amounts, mix 50 ml of milk, 1 teaspoon of sugar, the yeast and 2 tablespoons of flour. Leave to rise for about ten minutes, or until doubled."
+      },
+      "active_min": 3,
+      "passive_min": 10,
+      "original_time": "far lievitare una decina di minuti o finchè non raddoppia"
+    },
+    {
+      "text": {
+        "it": "Metti la farina nella macchina del pane con le uova, lo zucchero, il resto del latte e il sale. Avvia il programma impasto e aggiungi la pastella lievitata. Quando si forma una palla, senza fermare la macchina, aggiungi poco alla volta il burro a pezzettini e lascia impastare per circa 10 minuti.",
+        "en": "Put the flour in the bread machine with the eggs, sugar, the rest of the milk and the salt. Start the dough programme and add the risen batter. When a ball forms, without stopping the machine, add the butter in small pieces a little at a time and let it knead for about 10 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 10,
+      "original_time": "Far impastare per circa 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Ferma la macchina, copri e lascia lievitare per 1 ora e mezza.",
+        "en": "Stop the machine, cover and let it rise for 1½ hours."
+      },
+      "passive_min": 90,
+      "original_time": "Fermare, coprire e lasciar lievitare per 1h30"
+    },
+    {
+      "text": {
+        "it": "Rovescia la pasta sul piano infarinato e stendila con il mattarello in un quadrato di circa 32 × 32 cm. Tagliala in quadrati di 8 × 8 cm.",
+        "en": "Turn the dough onto a floured surface and roll it into a square of about 32 × 32 cm. Cut it into 8 × 8 cm squares."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Metti un cucchiaino di ripieno al centro di ogni quadrato. Riunisci in alto i quattro angoli e pizzica i bordi per chiudere un piccolo pacchetto. Disponi i pacchetti uno accanto all'altro in una teglia rettangolare a bordi alti coperta di carta forno.",
+        "en": "Put a teaspoon of filling in the centre of each square. Bring the four corners up together and pinch the edges to seal a small parcel. Place the parcels side by side in a deep rectangular tin lined with baking paper."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 16
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare 1 ora o finché raddoppiano di volume.",
+        "en": "Let them rise for 1 hour, or until doubled in size."
+      },
+      "passive_min": 60,
+      "original_time": "Lasciar lievitare 1h o finchè non raddoppiano di volume"
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno già caldo a 180 °C per circa 25 minuti. Spolvera di zucchero a velo prima di servire.",
+        "en": "Bake in a preheated oven at 180 °C for about 25 minutes. Dust with icing sugar before serving."
+      },
+      "active_min": 2,
+      "passive_min": 25,
+      "original_time": "Cuocere in forno preriscaldato a 180°C per 25min circa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta dice 16 brioches; la mamma con queste dosi ne fa almeno 24, più piccole.",
+      "en": "The recipe says 16 buns; with these amounts Mum makes at least 24 smaller ones."
+    },
+    {
+      "it": "Ripieno a scelta: marmellata, Nutella, noci o nocciole con cioccolato, noci e miele. La mamma ha usato la crema pasticcera.",
+      "en": "Filling of your choice: jam, Nutella, walnuts or hazelnuts with chocolate, walnuts and honey. Mum used pastry cream."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/lievitati/AAA Buhteljni (brioches slovene).doc"
+  },
+  "reviewed": false
+}

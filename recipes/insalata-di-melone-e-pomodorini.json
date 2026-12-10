@@ -1,0 +1,122 @@
+{
+  "id": "insalata-di-melone-e-pomodorini",
+  "title": {
+    "it": "Insalata di melone e pomodorini",
+    "en": "Melon and cherry tomato salad"
+  },
+  "description": {
+    "it": "Palline di melone e pomodorini Pachino con julienne di scorza di limone e basilico, condite con il loro succo, quello del melone e del limone.",
+    "en": "Melon balls and Pachino cherry tomatoes with julienned lemon peel and basil, dressed with their own juices, melon juice and lemon juice."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 6,
+  "yield_g": 1100,
+  "equipment": [
+    "melon-baller"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "melon",
+      "grams": 1200,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 melone"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 limone",
+      "note": {
+        "it": "la buccia, a julienne",
+        "en": "the peel, cut into julienne"
+      }
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 limone",
+      "note": {
+        "it": "il succo dello stesso limone",
+        "en": "the juice of the same lemon"
+      }
+    },
+    {
+      "ingredient": "cherry-tomatoes",
+      "grams": 500,
+      "original": "500g pomodori pachino"
+    },
+    {
+      "ingredient": "basil",
+      "to_taste": true,
+      "original": "qualche foglia di basilico (solo nel procedimento)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio extravergine di oliva"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Con uno scavino ricava le palline dal melone e tieni da parte il succo.",
+        "en": "Scoop the melon into balls with a melon baller and keep the juice aside."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Pela il limone e taglia la buccia a julienne, poi spremilo.",
+        "en": "Peel the lemon and cut the peel into fine julienne, then squeeze the juice."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Lava i pomodorini, tagliali in quarti e condiscili con sale, pepe e olio.",
+        "en": "Wash the cherry tomatoes, cut them into quarters and season with salt, pepper and oil."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 5
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Unisci pomodorini, palline di melone, qualche foglia di basilico e la julienne di limone. Condisci con il succo dei pomodorini, del melone e del limone.",
+        "en": "Combine the tomatoes, melon balls, a few basil leaves and the lemon julienne. Dress with the juices from the tomatoes, melon and lemon."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel testo originale si legge «unire pomodorini e palline di limone»: si intendono le palline di melone.",
+      "en": "The original says \"combine the tomatoes and lemon balls\": the melon balls are meant."
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA arrosto freddo di lonza al ginepro.doc"
+  },
+  "reviewed": false
+}

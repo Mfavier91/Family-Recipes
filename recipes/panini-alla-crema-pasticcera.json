@@ -1,0 +1,266 @@
+{
+  "id": "panini-alla-crema-pasticcera",
+  "title": {
+    "it": "Panini alla crema pasticcera",
+    "en": "Custard-filled buns"
+  },
+  "description": {
+    "it": "Panini morbidi con un cuore di crema pasticcera congelata, nella versione al forno della mamma (l'originale coreano è al vapore).",
+    "en": "Soft buns with a heart of frozen pastry cream, in Mum's oven-baked version (the Korean original is steamed)."
+  },
+  "tags": [
+    "dolce",
+    "colazione",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "bun",
+      "buns"
+    ]
+  },
+  "equipment": [
+    "saucepan",
+    "hand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Crema pasticcera",
+        "en": "Pastry cream"
+      }
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 36,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 tuorli d'uovo"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 30
+    },
+    {
+      "ingredient": "butter",
+      "grams": 20
+    },
+    {
+      "ingredient": "milk",
+      "grams": 200,
+      "unit": "g"
+    },
+    {
+      "ingredient": "cornstarch",
+      "grams": 20,
+      "original": "20 g di amido in polvere {qualsiasi amido: patate, mais, ecc.}",
+      "note": {
+        "it": "o qualsiasi altro amido (fecola di patate…)",
+        "en": "or any other starch (potato starch…)"
+      }
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "3-4 gocce di essenza di vaniglia (almeno un cucchiaino di estratto di vaniglia direi) o una bustina di vanillina",
+      "note": {
+        "it": "o una bustina di vanillina",
+        "en": "or a sachet of vanillin"
+      }
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 260,
+      "original": "260 g di farina per tutti gli usi",
+      "note": {
+        "it": "50 g per il lievitino, il resto nell'impasto",
+        "en": "50 g for the starter, the rest in the dough"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 26
+    },
+    {
+      "ingredient": "salt",
+      "grams": 4
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 4
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 3,
+      "original": "3 g di lievito di birra (qui si intende quello secco, 10 per quello fresco)",
+      "note": {
+        "it": "secco, oppure 10 g di lievito fresco",
+        "en": "dried, or 10 g fresh yeast"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 30,
+      "unit": "g",
+      "original": "160 g di latte caldo (temperatura ambiente) 30 g acqua + 130 latte"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 130,
+      "unit": "g",
+      "original": "160 g di latte caldo (temperatura ambiente) 30 g acqua + 130 latte",
+      "note": {
+        "it": "tiepido",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 10,
+      "original": "10 g di olio da cucina"
+    },
+    {
+      "heading": {
+        "it": "Superficie",
+        "en": "Topping"
+      }
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua per spennellare"
+    },
+    {
+      "ingredient": "sugar",
+      "to_taste": true,
+      "original": "zucchero semolato da cospargere"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Crema: monta i tuorli con lo zucchero e l'amido, poi aggiungi a poco a poco il latte caldo. Metti sul fuoco, aggiungi il burro e fai addensare molto bene. Quando è tiepida aggiungi la vaniglia.",
+        "en": "Pastry cream: whisk the yolks with the sugar and starch, then gradually add the hot milk. Put on the heat, add the butter and cook until very thick. When lukewarm, stir in the vanilla."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 2
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Versa la crema in un contenitore ermetico e mettila 20 minuti in freezer. Dividila in 8 parti uguali, arrotolale a palline con le mani, rimettile nel contenitore e congelale per almeno 3 ore.",
+        "en": "Pour the cream into an airtight container and freeze for 20 minutes. Divide it into 8 equal parts, roll them into balls with your hands, return them to the container and freeze for at least 3 hours."
+      },
+      "active_min": 5,
+      "passive_min": 200,
+      "original_time": "in freezer per 20 minuti… in congelatore per almeno 3 ore"
+    },
+    {
+      "text": {
+        "it": "Lievitino: mescola il lievito con 30 g di acqua e 50 g della farina e lascia riposare 15-30 minuti.",
+        "en": "Starter: mix the yeast with 30 g of water and 50 g of the flour and leave to rest for 15–30 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 22.5,
+      "original_time": "Riposo per 15/30 minuti"
+    },
+    {
+      "text": {
+        "it": "Impasta il lievitino con tutti gli altri ingredienti tranne l'olio e lascia riposare 15-30 minuti. Aggiungi l'olio, impasta molto bene finché l'impasto è liscio ed elastico e lascia riposare altri 15-30 minuti.",
+        "en": "Knead the starter with all the other ingredients except the oil and leave to rest for 15–30 minutes. Add the oil, knead very well until smooth and elastic, and rest for another 15–30 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.5
+        }
+      ],
+      "passive_min": 45,
+      "original_time": "Riposo 15/30 minuti… Riposo per 15/30 minuti"
+    },
+    {
+      "text": {
+        "it": "Dividi l'impasto in 8 parti uguali (circa 56-57 g l'una) e arrotondale a palla stretta. Lasciale riposare coperte per 30 minuti.",
+        "en": "Divide the dough into 8 equal pieces (about 56–57 g each) and shape them into tight balls. Leave to rest, covered, for 30 minutes."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ],
+      "passive_min": 30,
+      "original_time": "Riposo per 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Metti ogni pallina con la chiusura verso l'alto e stendila in un cerchio di circa 10 cm. Metti al centro una pallina di crema congelata, richiudi bene e sistema il panino sulla teglia con la chiusura sotto.",
+        "en": "Place each ball seam side up and flatten it into a circle about 10 cm across. Put a frozen ball of cream in the centre, seal well and set the bun on the tray seam side down."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Fai lievitare per circa 1 ora (anche di più) nel forno spento con un pentolino di acqua bollente.",
+        "en": "Leave to rise for about 1 hour (or longer) in the switched-off oven with a small pan of boiling water."
+      },
+      "passive_min": 60,
+      "original_time": "Far lievitare per circa 1 ora (anche di più)"
+    },
+    {
+      "text": {
+        "it": "Togli la teglia e accendi il forno a 200 °C. Spennella i panini d'acqua e cospargili di zucchero semolato. Cuoci 20 minuti a 200 °C, poi abbassa a 180 °C e cuoci per altri 5 minuti circa (controlla).",
+        "en": "Take out the tray and heat the oven to 200 °C. Brush the buns with water and sprinkle with granulated sugar. Bake for 20 minutes at 200 °C, then lower to 180 °C and bake for about 5 more minutes (check)."
+      },
+      "active_min": 3,
+      "passive_min": 40,
+      "original_time": "cuocere per i primi 20 minuti a 200°, diminuire a 180 e cuocere per altri 5 minuti circa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Versione originale (dal video): niente lievitino, si impasta tutto insieme e l'olio si aggiunge alla fine impastando 3-5 minuti; i panini, ciascuno su un quadrato di carta forno, riposano 30 minuti nella vaporiera tiepida, poi cuociono 12 minuti al vapore a fuoco medio-alto e restano altri 5 minuti a fuoco spento senza aprire il coperchio. Con un po' di impasto in più si possono fare orecchie e naso da orsetto.",
+      "en": "Original version (from the video): no starter, everything is kneaded together and the oil is worked in at the end for 3–5 minutes; the buns, each on a square of baking paper, rest for 30 minutes in a warm steamer, then steam for 12 minutes over medium-high heat and stay 5 more minutes off the heat without lifting the lid. With a little extra dough you can add bear ears and a nose."
+    },
+    {
+      "it": "Se hai uno stampo in silicone a semisfere, versa la crema ancora tiepida nelle semisfere e mettila in freezer.",
+      "en": "If you have a silicone half-sphere mould, pour the still-warm cream into it and freeze."
+    },
+    {
+      "it": "La mamma: la proporzione tra impasto e crema è perfetta.",
+      "en": "Mum: the ratio of dough to cream is perfect."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Ciambelle e cake  da colazione - merenda - tea/AAA Panini con crema pasticcera.pdf",
+    "url": "https://www.youtube.com/watch?v=Ed_0pLggDvM",
+    "url_status": "ok",
+    "checked": "2026-12-09",
+    "credit": "deliciousday (YouTube)"
+  },
+  "reviewed": false
+}

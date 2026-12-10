@@ -1,0 +1,193 @@
+{
+  "id": "licoli-con-uva",
+  "title": {
+    "it": "Licoli (lievito madre liquido) avviato con l'uva",
+    "en": "Licoli (liquid sourdough starter) started with grapes"
+  },
+  "description": {
+    "it": "Diario passo passo per avviare un lievito liquido con l'acqua dell'uva, e il metodo degli pseudo-rinfreschi per avere licoli attivo pronto per panificare senza sprecare farina.",
+    "en": "Step-by-step diary for starting a liquid starter with grape water, plus the \"pseudo-refresh\" method to get active licoli ready for baking without wasting flour."
+  },
+  "tags": [
+    "base",
+    "lievito-madre",
+    "vegetariano"
+  ],
+  "servings": 250,
+  "servings_unit": {
+    "it": [
+      "grammo di licoli attivo",
+      "grammi di licoli attivo"
+    ],
+    "en": [
+      "gram of active licoli",
+      "grams of active licoli"
+    ]
+  },
+  "yield_g": 250,
+  "equipment": [
+    "glass-jar",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Avvio (solo la prima volta, circa 220 g)",
+        "en": "Starting it (first time only, about 220 g)"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 100,
+      "original": "15 + 15 + 15 + 15 + 40 g di farina (12% di proteine: simile alla manitoba)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 40,
+      "original": "20 + 20 g di acqua presa dal vasetto con l'uva",
+      "note": {
+        "it": "presa dal vasetto con l'uva in ammollo",
+        "en": "taken from the jar of grapes soaking in water"
+      }
+    },
+    {
+      "ingredient": "grapes",
+      "grams": 10,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 + 2 mezzi chicchi schiacciati nel colino",
+      "note": {
+        "it": "schiacciati nel colino",
+        "en": "crushed through a strainer"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 80,
+      "original": "20 + 20 + 40 g di acqua di rubinetto",
+      "note": {
+        "it": "di rubinetto",
+        "en": "tap water"
+      }
+    },
+    {
+      "heading": {
+        "it": "Pseudo-rinfreschi per panificare (partendo da 30 g di licoli della scorta in frigo)",
+        "en": "Pseudo-refreshes for baking (starting from 30 g of licoli from the fridge stock)"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 110,
+      "original": "20 + 20 + 20 + 50 g di farina di forza"
+    },
+    {
+      "ingredient": "water",
+      "grams": 110,
+      "original": "20 + 20 + 20 + 50 g di acqua"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Giorno 1, primo pomeriggio: mescola con un cucchiaio 20 g di acqua presa dal vasetto con l'uva, 2 mezzi acini schiacciati nel colino e 15 g di farina. Trasferisci la pappetta in una ciotolina di vetro pulita, coprila con un panno di cotone e lasciala in un posto riparato dalle correnti. Ripeti questo travaso in un contenitore pulito dopo ogni rinfresco.",
+        "en": "Day 1, early afternoon: stir together 20 g of water taken from the jar of grapes, 2 grape halves crushed through a strainer and 15 g of flour. Move the paste to a clean small glass bowl, cover with a cotton cloth and leave it somewhere out of draughts. Repeat this transfer to a clean container after every feed."
+      },
+      "active_min": 3,
+      "passive_min": 595,
+      "original_time": "Venerdì 4 maggio alle 14:50 … alle 24:45"
+    },
+    {
+      "text": {
+        "it": "Giorno 1, mezzanotte: aggiungi 20 g di acqua dell'uva, altri 2 mezzi acini schiacciati e 15 g di farina; mescola e travasa.",
+        "en": "Day 1, midnight: add 20 g of grape water, another 2 crushed grape halves and 15 g of flour; stir and transfer."
+      },
+      "active_min": 2,
+      "passive_min": 555,
+      "original_time": "Venerdì 4 maggio alle 24:45 … Sabato 5 maggio alle 10:00"
+    },
+    {
+      "text": {
+        "it": "Giorno 2, mattina: aggiungi 20 g di acqua di rubinetto e 15 g di farina; mescola e travasa.",
+        "en": "Day 2, morning: add 20 g of tap water and 15 g of flour; stir and transfer."
+      },
+      "active_min": 2,
+      "passive_min": 360,
+      "original_time": "Sabato 5 maggio alle 10:00 … alle 16:00"
+    },
+    {
+      "text": {
+        "it": "Giorno 2, pomeriggio: aggiungi ancora 20 g di acqua e 15 g di farina; mescola e travasa.",
+        "en": "Day 2, afternoon: add another 20 g of water and 15 g of flour; stir and transfer."
+      },
+      "active_min": 2,
+      "passive_min": 480,
+      "original_time": "Sabato 5 maggio alle 16:00 … alle 24:00"
+    },
+    {
+      "text": {
+        "it": "Giorno 2, mezzanotte: aggiungi 40 g di acqua e 40 g di farina; mescola e travasa. La mattina dopo il licoli è pronto per impastare il pane.",
+        "en": "Day 2, midnight: add 40 g of water and 40 g of flour; stir and transfer. The next morning the licoli is ready to make bread."
+      },
+      "active_min": 2,
+      "passive_min": 540,
+      "original_time": "Sabato 5 maggio alle 24:00 … Domenica 6 maggio alle 9:00 ho impastato"
+    },
+    {
+      "text": {
+        "it": "Conservazione: tieni la scorta in frigo. Quando ne restano 80-100 g fai un rinfresco totale con 1 parte di licoli, 1 parte di farina di forza e 1,3 parti di acqua (per esempio 100 g di licoli, 100 g di farina e 130 g di acqua), lascia fermentare e rimetti in frigo.",
+        "en": "Storage: keep the stock in the fridge. When 80–100 g are left, do a full refresh with 1 part licoli, 1 part strong flour and 1.3 parts water (e.g. 100 g licoli, 100 g flour and 130 g water), let it ferment and put it back in the fridge."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Per panificare: preleva 30 g di licoli dalla scorta, lascialo mezz'ora a temperatura ambiente, poi aggiungi 20 g di acqua e 20 g di farina di forza e lascia fermentare a temperatura ambiente per 6-8 ore (in estate 5-6). Anche se non sembra fermentato, prosegui.",
+        "en": "To bake: take 30 g of licoli from the stock, leave it at room temperature for half an hour, then add 20 g of water and 20 g of strong flour and let it ferment at room temperature for 6–8 hours (5–6 in summer). Carry on even if it doesn't look fermented."
+      },
+      "active_min": 2,
+      "passive_min": 450,
+      "original_time": "lo lascio mezz'ora a temperatura ambiente … faccio fermentare, a temperatura ambiente, per 6-8 ore"
+    },
+    {
+      "text": {
+        "it": "Ai 70 g ottenuti aggiungi 20 g di acqua e 20 g di farina e lascia fermentare altre 6-8 ore; poi ai 110 g aggiungi di nuovo 20 g di acqua e 20 g di farina e aspetta altre 6-8 ore: ora la fermentazione è ben visibile.",
+        "en": "To the resulting 70 g add 20 g of water and 20 g of flour and leave for another 6–8 hours; then add 20 g of water and 20 g of flour to the 110 g and wait another 6–8 hours: by now the fermentation is clearly visible."
+      },
+      "active_min": 4,
+      "passive_min": 840,
+      "original_time": "per 6-8 ore (due volte)"
+    },
+    {
+      "text": {
+        "it": "Se ti servono 250 g di licoli, aggiungi ai 150 g ottenuti 50 g di acqua e 50 g di farina di forza e lascia fermentare 6-8 ore. Se invece devi aspettare, continua con pseudo-rinfreschi da 20 g di acqua e 20 g di farina.",
+        "en": "If you need 250 g of licoli, add 50 g of water and 50 g of strong flour to the 150 g and let it ferment for 6–8 hours. If you have to wait longer, keep doing pseudo-refreshes with 20 g of water and 20 g of flour."
+      },
+      "active_min": 2,
+      "passive_min": 420,
+      "original_time": "faccio fermentare, a temperatura ambiente, per 6-8 ore"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Se dopo 3-4 giorni di pseudo-rinfreschi il licoli è diventato tantissimo, togli la parte che serve per panificare e continua a rinfrescare il resto come prima.",
+      "en": "If after 3–4 days of pseudo-refreshes there is a lot of licoli, take what you need for baking and keep refreshing the rest as before."
+    },
+    {
+      "it": "Per avere 400-500 g di licoli molto attivo, parti da 60 g invece di 30 g e fai pseudo-rinfreschi da 50 g di acqua e 50 g di farina di forza fino alla quantità voluta.",
+      "en": "For 400–500 g of very active licoli, start from 60 g instead of 30 g and do pseudo-refreshes with 50 g of water and 50 g of strong flour until you reach the amount you need."
+    },
+    {
+      "it": "Secondo alcuni il licoli resta in frigo fino a 3 mesi senza rinfreschi, ma è meglio rinfrescarlo almeno una volta al mese perché non si indebolisca.",
+      "en": "Some say licoli keeps in the fridge for up to 3 months without feeding, but it is better to refresh it at least once a month so it doesn't weaken."
+    },
+    {
+      "it": "Con questo metodo non si spreca farina: basta regolare il numero di pseudo-rinfreschi sulla quantità di licoli che serve.",
+      "en": "This method wastes no flour: just adjust the number of pseudo-refreshes to the amount of licoli you need."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/LIEVITO solo naturale/licoluva.doc"
+  },
+  "reviewed": false
+}

@@ -413,8 +413,10 @@ def main(argv):
         for sub in subs:
             if sub not in known:
                 errors.append(f"recipes/{rid}.json: sub-recipe '{sub}' does not exist")
-            elif sub in recipes and "yield_g" not in recipes[sub]:
-                errors.append(f"recipes/{sub}.json: used as a sub-recipe by '{rid}', so it needs 'yield_g'")
+            elif sub in recipes and "yield_g" not in recipes[sub] and any(
+                    i.get("recipe") == sub and "grams" in i for i in recipes.get(rid, {}).get("ingredients", [])):
+                # only lines with an amount need the sub-recipe's total weight, to scale the link
+                errors.append(f"recipes/{sub}.json: used with an amount by '{rid}', so it needs 'yield_g'")
     cycle = find_cycle(graph)
     if cycle:
         errors.append("sub-recipe cycle: " + " -> ".join(cycle))

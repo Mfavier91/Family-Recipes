@@ -1,0 +1,159 @@
+{
+  "id": "linguine-al-pesce-spada",
+  "title": {
+    "it": "Linguine al pesce spada",
+    "en": "Linguine with swordfish"
+  },
+  "description": {
+    "it": "Cubetti di pesce spada con olive, capperi, pomodoro e limone, per linguine finite di cuocere nel sugo.",
+    "en": "Diced swordfish with olives, capers, tomato and lemon, with linguine finished in the sauce."
+  },
+  "tags": [
+    "primo",
+    "pesce"
+  ],
+  "servings": 3,
+  "equipment": [
+    "frying-pan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "swordfish",
+      "grams": 300,
+      "original": "300g di pesce spada (anche un pezzo particolarmente brutto va bene)"
+    },
+    {
+      "ingredient": "black-olives",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "10 olive nere"
+    },
+    {
+      "ingredient": "capers",
+      "grams": 2.75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "5-6 capperi sotto sale",
+      "note": {
+        "it": "sotto sale",
+        "en": "salt-packed"
+      }
+    },
+    {
+      "ingredient": "tomato-passata",
+      "to_taste": true,
+      "original": "Passata di pomodoro (o pomodori datterini)",
+      "note": {
+        "it": "o pomodori datterini",
+        "en": "or datterini tomatoes"
+      }
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 17.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "il succo di mezzo limone"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "la scorza di un limone con buccia edibile",
+      "note": {
+        "it": "non trattato",
+        "en": "unwaxed"
+      }
+    },
+    {
+      "ingredient": "shallot",
+      "to_taste": true,
+      "original": "Scalogno"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio (di quello buono)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 99,
+      "unit": "ml",
+      "estimated": true,
+      "original": "Mezzo bicchiere di vino bianco"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "Prezzemolo"
+    },
+    {
+      "ingredient": "pasta",
+      "to_taste": true,
+      "original": "la pasta (linguine)",
+      "note": {
+        "it": "linguine",
+        "en": "linguine"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita finemente scalogno, capperi e olive e soffriggili in un filo d'olio. Intanto taglia il pesce spada a cubetti di circa 1 cm.",
+        "en": "Finely chop the shallot, capers and olives and fry them in a drizzle of oil. Meanwhile cut the swordfish into roughly 1 cm cubes."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Quando il soffritto è pronto aggiungi il pesce spada e cuocilo su tutti i lati. Sfuma con il vino e aggiungi il succo di mezzo limone.",
+        "en": "When the soffritto is ready add the swordfish and sear it on all sides. Deglaze with the wine and add the juice of half a lemon."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi il pomodoro e cuoci per 10 minuti. Nel frattempo lessa la pasta.",
+        "en": "Add the tomato and cook for 10 minutes. Meanwhile cook the pasta."
+      },
+      "active_min": 2,
+      "passive_min": 10,
+      "original_time": "farlo cuocere per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "All'80% della cottura trasferisci la pasta nel sugo, aggiungi acqua se serve e porta a cottura mescolando con delicatezza, perché il pesce non si sfaldi. A fuoco spento aggiungi la scorza di limone e il prezzemolo tritato.",
+        "en": "When the pasta is 80% cooked, move it into the sauce, add water if needed and finish cooking, stirring gently so the fish does not break up. Off the heat add the lemon zest and chopped parsley."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Va bene anche un pezzo di pesce spada poco bello, tanto va tagliato a cubetti.",
+      "en": "Even an unattractive piece of swordfish is fine, since it gets diced anyway."
+    },
+    {
+      "it": "Il testo non dice quanta pasta usare: per 2-3 persone circa 240-320 g.",
+      "en": "The text doesn't say how much pasta: for 2–3 people about 240–320 g."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di pesce o con acciughe/Untitled document.docx"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,169 @@
+{
+  "id": "torta-rustica-di-spinaci",
+  "title": {
+    "it": "Torta rustica di spinaci",
+    "en": "Spinach and ricotta pie"
+  },
+  "description": {
+    "it": "Torta salata con pasta all'olio e vino bianco e ripieno di spinaci e ricotta, con il bordo tagliato a fette e girato a raggiera.",
+    "en": "Savoury pie with an olive-oil and white-wine pastry and a spinach and ricotta filling, its edge cut into strips and twisted like a sunburst."
+  },
+  "tags": [
+    "antipasto",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 8,
+  "pan": {
+    "equipment": "baking-tray",
+    "shape": "round",
+    "d_cm": 30
+  },
+  "equipment": [
+    "food-processor",
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Pasta",
+        "en": "Pastry"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500,
+      "original": "500 g di farina"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 82,
+      "unit": "ml",
+      "original": "90 ml di olio extra vergine di oliva"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 198,
+      "unit": "ml",
+      "original": "200 ml di vino bianco secco tiepido",
+      "note": {
+        "it": "secco, tiepido",
+        "en": "dry, lukewarm"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "spinach",
+      "grams": 350,
+      "note": {
+        "it": "lessati",
+        "en": "boiled"
+      }
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 350
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 100,
+      "original": "100 g di parmigiano o grana padano grattugiato",
+      "note": {
+        "it": "o grana padano, grattugiato",
+        "en": "or Grana Padano, grated"
+      }
+    },
+    {
+      "ingredient": "parmigiano",
+      "to_taste": true,
+      "original": "un po' di grana o parmigiano grattugiato sul ripieno"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale (un generoso pizzico)"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe (una macinata)"
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pangrattato"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pasta: impasta tutti gli ingredienti nel mixer fino a un panetto liscio e omogeneo. Avvolgilo nella pellicola mentre prepari il ripieno.",
+        "en": "Pastry: blend all the ingredients in the food processor into a smooth dough. Wrap it in cling film while you make the filling."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Ripieno: mescola gli spinaci lessati (se vuoi tritati un po' con la mezzaluna) con la ricotta, poi aggiungi l'uovo, il formaggio grattugiato, un generoso pizzico di sale e una macinata di pepe. Amalgama bene.",
+        "en": "Filling: mix the boiled spinach (chopped a little with a mezzaluna if you like) with the ricotta, then add the egg, the grated cheese, a generous pinch of salt and a grind of pepper. Mix well."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Dividi la pasta in due parti e stendi ciascuna in un cerchio di circa 30 cm di diametro. Metti il primo cerchio sulla teglia e cospargilo di pangrattato, che assorbe l'umidità e mantiene asciutta la sfoglia.",
+        "en": "Divide the pastry in two and roll each piece into a circle about 30 cm across. Put the first circle on the tray and sprinkle it with breadcrumbs, which absorb moisture and keep the pastry dry."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti parte del ripieno al centro e il resto lungo il bordo, a corona. Spolvera di formaggio grattugiato, copri con il secondo disco e sigilla bene i bordi con le mani e i rebbi di una forchetta.",
+        "en": "Put some of the filling in the centre and the rest in a ring around the edge. Dust with grated cheese, cover with the second disc and seal the edges well with your hands and the tines of a fork."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Appoggia al centro un piattino capovolto e premi leggermente; bucherella con una forchetta tutto intorno. Taglia il bordo ripieno a fette di 2 cm e gira ogni fetta su se stessa, fino a completare il giro.",
+        "en": "Place an upturned saucer in the centre and press lightly; prick all around with a fork. Cut the filled edge into 2 cm slices and twist each slice over, all the way round."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno a 180 °C per 30 minuti.",
+        "en": "Bake at 180 °C for 30 minutes."
+      },
+      "passive_min": 30,
+      "original_time": "Infornare la torta rustica di spinaci a 180° per 30 minuti"
+    }
+  ],
+  "source": {
+    "file": "torte salate/AAA TORTA RUSTICA di SPINACI.doc"
+  },
+  "reviewed": false
+}

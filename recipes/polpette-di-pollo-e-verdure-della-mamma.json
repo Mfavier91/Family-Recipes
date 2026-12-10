@@ -1,0 +1,138 @@
+{
+  "id": "polpette-di-pollo-e-verdure-della-mamma",
+  "title": {
+    "it": "Polpette di pollo e verdure della mamma",
+    "en": "Mum's chicken and vegetable meatballs"
+  },
+  "description": {
+    "it": "La versione della mamma: pollo crudo, peperone e carote stufati, pane senza glutine e un po' di ricotta, cotte in padella e sfumate col vino bianco.",
+    "en": "Mum's version: raw chicken, stewed pepper and carrots, gluten-free bread and a little ricotta, cooked in a pan and finished with white wine."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan",
+    "food-processor"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chicken-breast",
+      "to_taste": true,
+      "original": "pollo crudo tritato"
+    },
+    {
+      "ingredient": "bell-pepper",
+      "grams": 200,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 peperone a pezzettini"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 150,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 carote tritate grosse"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo"
+    },
+    {
+      "ingredient": "gluten-free-bread",
+      "to_taste": true,
+      "original": "fette di pane gf"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "to_taste": true,
+      "original": "scorza di limone"
+    },
+    {
+      "ingredient": "ricotta",
+      "to_taste": true,
+      "original": "poca ricotta (un avanzo)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale, pepe"
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pan gratì",
+      "note": {
+        "it": "senza glutine",
+        "en": "gluten-free"
+      }
+    },
+    {
+      "ingredient": "white-wine",
+      "to_taste": true,
+      "original": "poco vino bianco"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Stufa in padella il peperone a pezzettini e le carote tritate grossolanamente con poco olio.",
+        "en": "Stew the diced pepper and the coarsely chopped carrots in a pan with a little oil."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 3.5
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Metti tutto nel mixer con il pollo, il prezzemolo, il pane, la scorza di limone, la ricotta, sale e pepe e trita senza ridurre a crema. Regola la consistenza con il pangrattato.",
+        "en": "Put everything in the food processor with the chicken, parsley, bread, lemon zest, ricotta, salt and pepper and chop without making a purée. Adjust the consistency with breadcrumbs."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Forma le polpette e passale nel pangrattato.",
+        "en": "Shape the meatballs and roll them in breadcrumbs."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Cuocile coperte in padella con poco olio. Alla fine sfuma con poco vino bianco e lascia asciugare.",
+        "en": "Cook them covered in a pan with a little oil. At the end add a splash of white wine and let it evaporate."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Fatte dalla mamma: «Molto buone!»",
+      "en": "Made by Mum: \"Very good!\""
+    },
+    {
+      "it": "Le dosi non sono indicate: regola le quantità a occhio.",
+      "en": "No amounts are given: judge the quantities by eye."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/polpette di pollo e verdure.odt"
+  },
+  "reviewed": false
+}

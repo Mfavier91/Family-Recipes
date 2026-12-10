@@ -1,0 +1,93 @@
+{
+  "id": "bagna-alle-fragole",
+  "title": {
+    "it": "Bagna alle fragole per torte",
+    "en": "Strawberry soaking syrup for cakes"
+  },
+  "description": {
+    "it": "Fragole macerate una notte nello zucchero, poi scaldate, frullate e setacciate: per bagnare il pan di spagna delle torte alla frutta.",
+    "en": "Strawberries macerated overnight in sugar, then heated, blended and sieved: for soaking the sponge of fruit layer cakes."
+  },
+  "tags": [
+    "dolce",
+    "base",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 300,
+  "servings_unit": {
+    "it": [
+      "grammo di bagna",
+      "grammi di bagna"
+    ],
+    "en": [
+      "gram of syrup",
+      "grams of syrup"
+    ]
+  },
+  "yield_g": 300,
+  "equipment": [
+    "saucepan",
+    "immersion-blender",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "strawberries",
+      "grams": 250,
+      "original": "Un cestino di fragole da 250 gr"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 100
+    },
+    {
+      "ingredient": "maraschino",
+      "to_taste": true,
+      "original": "liquore per aromatizzare (facoltativo)",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava bene le fragole e tagliale a pezzetti. Mettile in una ciotola con lo zucchero, mescola e riponi in frigo fino al giorno dopo.",
+        "en": "Wash the strawberries well and cut them small. Put them in a bowl with the sugar, stir and refrigerate until the next day."
+      },
+      "actions": [
+        {
+          "action": "hull-strawberries",
+          "units": 2.5
+        }
+      ],
+      "active_min": 1,
+      "passive_min": 720,
+      "original_time": "Il giorno successivo"
+    },
+    {
+      "text": {
+        "it": "Scalda tutto in un pentolino e frulla. Passa al setaccio e aromatizza con un po' di liquore.",
+        "en": "Heat everything in a small pan and blend. Pass through a sieve and flavour with a little liqueur."
+      },
+      "active_min": 10,
+      "passive_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Se la bagna è troppo densa, diluiscila con un po' di sciroppo di zucchero.",
+      "en": "If the syrup is too thick, thin it with a little sugar syrup."
+    },
+    {
+      "it": "Per la grande torta di fragole della mamma la bagna è fatta con 750 g di fragole: vedi la Torta di fragole.",
+      "en": "Mum's big strawberry cake uses a syrup made with 750 g of strawberries: see the Strawberry layer cake."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/salse/AAA La bagna per torte alle fragole.doc"
+  },
+  "reviewed": false
+}

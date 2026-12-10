@@ -1,0 +1,123 @@
+{
+  "id": "galettes-bretonnes",
+  "title": {
+    "it": "Galettes bretonnes (crêpes di grano saraceno)",
+    "en": "Breton galettes (buckwheat crêpes)"
+  },
+  "description": {
+    "it": "Le crêpes salate della Bretagna, solo con farina di grano saraceno: più croccanti delle crêpes e perfette con ripieni salati.",
+    "en": "Brittany's savoury crêpes, made only with buckwheat flour: crisper than crêpes and perfect with savoury fillings."
+  },
+  "tags": [
+    "mondo",
+    "senza-glutine",
+    "vegetariano",
+    "base"
+  ],
+  "servings": 10,
+  "servings_unit": {
+    "it": [
+      "galette da 24 cm",
+      "galettes da 24 cm"
+    ],
+    "en": [
+      "24 cm galette",
+      "24 cm galettes"
+    ]
+  },
+  "yield_g": 750,
+  "equipment": [
+    "whisk",
+    "crepe-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "buckwheat-flour",
+      "grams": 250
+    },
+    {
+      "ingredient": "water",
+      "grams": 250,
+      "unit": "g"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 250,
+      "unit": "g"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di sale"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "un pochino di olio evo (per ungere la padella)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Setaccia la farina in una ciotola, aggiungi sale e uova e mescola con la frusta (si formano grumi, è normale). Unisci latte e acqua mescolati insieme in 3-4 volte, sbattendo finché la pastella è liscia.",
+        "en": "Sift the flour into a bowl, add the salt and eggs and whisk (lumps will form; that's normal). Add the milk and water, mixed together, in 3–4 additions, whisking until the batter is smooth."
+      },
+      "active_min": 7
+    },
+    {
+      "text": {
+        "it": "Copri con pellicola e tieni in frigo almeno 2 ore (anche dalla sera prima, o dalla mattina per la sera).",
+        "en": "Cover with cling film and refrigerate for at least 2 hours (it can be made the night before, or in the morning for the evening)."
+      },
+      "passive_min": 120,
+      "original_time": "mettete in frigo per almeno 2 ore"
+    },
+    {
+      "text": {
+        "it": "Rimescola la pastella dal basso verso l'alto. Scalda una padella antiaderente a bordi bassi e ungila pochissimo con un batuffolo di cotone imbevuto d'olio. Versa mezzo mestolo di pastella, stendila sottile con lo spandicrêpes, stacca i bordi con una paletta e, quando il fondo si colora (circa 10 secondi), gira la galette e cuocila ancora 30 secondi circa. Ungi la padella prima di ogni galette e impilale in un piatto.",
+        "en": "Stir the batter up from the bottom. Heat a shallow non-stick pan and grease it very lightly with a cotton pad dipped in oil. Pour in half a ladle of batter, spread it thin with a crêpe spreader, loosen the edges with a spatula and, when the underside colours (about 10 seconds), flip the galette and cook it about 30 seconds more. Grease the pan before each galette and stack them on a plate."
+      },
+      "actions": [
+        {
+          "action": "cook-crepe",
+          "units": 10
+        }
+      ],
+      "original_time": "in 10 secondi si colorirà… cuocere ancora 30 secondi o poco più"
+    },
+    {
+      "text": {
+        "it": "Per farcirle rimetti una galette nella padella ben calda, aggiungi il ripieno, piegala in due (o chiudi i lati a quadrato) e scalda finché il ripieno è caldo; se vuoi girala ancora un attimo. Servi subito.",
+        "en": "To fill, put a galette back into the very hot pan, add the filling, fold it in half (or fold the sides into a square) and heat until the filling is warm; turn it once more if you like. Serve at once."
+      },
+      "active_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "La classica è la galette complète con gruyère, prosciutto e uovo. Altre idee: roquefort e noci, salmone affumicato e crème fraîche, crescenza o gorgonzola e prosciutto cotto, burrata e carciofi, fontina, trevisana e cipolle caramellate.",
+      "en": "The classic is the galette complète with Gruyère, ham and egg. Other ideas: Roquefort and walnuts, smoked salmon and crème fraîche, crescenza or gorgonzola with cooked ham, burrata and artichokes, fontina, radicchio and caramelised onions."
+    },
+    {
+      "it": "Buone anche dolci: con Nutella o con mele saltate in padella con cannella e miele.",
+      "en": "Good sweet too: with Nutella or with apples sautéed with cinnamon and honey."
+    },
+    {
+      "it": "Lo spandicrêpes è indispensabile per farle sottili e uniformi. La prima non viene mai bene perché la padella non è ancora abbastanza calda. Usa pochissimo olio. Più la pastella sta in frigo più si addensa, ma senza esagerare.",
+      "en": "A crêpe spreader is essential for thin, even galettes. The first one never turns out well because the pan isn't hot enough yet. Use very little oil. The longer the batter rests in the fridge the thicker it gets, but don't overdo it."
+    }
+  ],
+  "source": {
+    "file": "Crepes/AAA Galettes Bretonnes o Crepes di saraceno.docx"
+  },
+  "reviewed": false
+}

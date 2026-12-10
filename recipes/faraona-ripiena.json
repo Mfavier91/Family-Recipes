@@ -1,0 +1,223 @@
+{
+  "id": "faraona-ripiena",
+  "title": {
+    "it": "Faraona ripiena",
+    "en": "Stuffed guinea fowl"
+  },
+  "description": {
+    "it": "Faraona farcita di pangrattato, parmigiano e uovo, avvolta nello speck e cotta in padella, con il suo sughetto.",
+    "en": "Guinea fowl stuffed with breadcrumbs, Parmigiano and egg, wrapped in speck and pot-roasted, with its own gravy."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "saucepan",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "guinea-fowl",
+      "grams": 1200,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una faraona"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Stuffing"
+      }
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "grams": 80,
+      "unit": "g",
+      "estimated": true,
+      "original": "due manciate abbondanti (mezza scodella) di pangrattato"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 30,
+      "unit": "g",
+      "estimated": true,
+      "original": "una manciata di parmigiano grattugiato"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "un poco di burro (o olio)",
+      "note": {
+        "it": "o olio",
+        "en": "or oil"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uno spicchio d'aglio"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un uovo intero"
+    },
+    {
+      "ingredient": "parsley",
+      "grams": 4,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "una cucchiaiata di prezzemolo tritato"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "una generosa spruzzata di pepe"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale a piacere"
+    },
+    {
+      "ingredient": "meat-stock",
+      "to_taste": true,
+      "original": "poco alla volta del brodo o del latte",
+      "note": {
+        "it": "o latte",
+        "en": "or milk"
+      }
+    },
+    {
+      "heading": {
+        "it": "Per la cottura",
+        "en": "For cooking"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "un po' di sale all'interno della faraona"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "un rametto di rosmarino"
+    },
+    {
+      "ingredient": "speck",
+      "to_taste": true,
+      "original": "fettine di speck o lardo a piacere",
+      "note": {
+        "it": "o lardo",
+        "en": "or lard"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "dell'olio"
+    },
+    {
+      "ingredient": "meat-stock",
+      "grams": 100,
+      "unit": "ml",
+      "estimated": true,
+      "original": "mezzo bicchiere di brodo caldo"
+    },
+    {
+      "heading": {
+        "it": "Sughetto",
+        "en": "Gravy"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 3,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "una spolverata di farina bianca (un cucchiaino scarso)"
+    },
+    {
+      "ingredient": "meat-stock",
+      "to_taste": true,
+      "original": "il brodo per recuperare il fondo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Eviscera e lava bene la faraona, togliendo anche i residui di piume, poi asciugala bene.",
+        "en": "Gut and wash the guinea fowl well, removing any remaining feathers, then dry it thoroughly."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Prepara il ripieno: mescola il pangrattato con il parmigiano. In un pentolino scalda un po' di burro (o olio) e insaporiscilo per un minuto con l'aglio tritato; versalo nel miscuglio e mescola. Unisci l'uovo, il prezzemolo, una generosa macinata di pepe e sale a piacere. Aggiungi brodo o latte poco alla volta finché ottieni una crema densa ma compatta.",
+        "en": "Make the stuffing: mix the breadcrumbs with the Parmigiano. In a small pan heat a little butter (or oil) and flavour it with the chopped garlic for a minute; pour it into the mixture and stir. Add the egg, parsley, a generous grinding of pepper and salt to taste. Add stock or milk a little at a time until you have a thick but firm paste."
+      },
+      "actions": [
+        {
+          "action": "chop-garlic",
+          "units": 1
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Sala l'interno della faraona, farciscila e chiudi le aperture con ago e filo. Metti un rametto di rosmarino sotto le ali, avvolgi la faraona con fettine di speck o lardo e lega ali e zampe con lo spago.",
+        "en": "Salt the inside of the guinea fowl, stuff it and sew up the openings with a needle and thread. Tuck a sprig of rosemary under the wings, wrap the bird in slices of speck or lard and tie the wings and legs with string."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "In una padella con coperchio scalda l'olio e rosola la faraona su tutti i lati a fuoco medio.",
+        "en": "In a pan with a lid heat the oil and brown the guinea fowl on all sides over a medium heat."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Abbassa la fiamma, aggiungi mezzo bicchiere di brodo caldo, copri e cuoci per circa 90 minuti, girando ogni tanto la faraona.",
+        "en": "Lower the heat, add half a glass of hot stock, cover and cook for about 90 minutes, turning the bird now and then."
+      },
+      "active_min": 5,
+      "passive_min": 90,
+      "original_time": "cuoci mettendo il coperchio per 90 minuti circa"
+    },
+    {
+      "text": {
+        "it": "Togli la faraona dalla padella. Filtra il sugo con un colino a maglie medie e rimettilo nella stessa padella; spolvera con un cucchiaino scarso di farina e mescola. Versa del brodo sul colino per recuperare il fondo rimasto attaccato, mescola e spegni.",
+        "en": "Take the guinea fowl out of the pan. Strain the juices through a medium-mesh strainer and return them to the same pan; sprinkle in a scant teaspoon of flour and stir. Pour some stock through the strainer to recover the bits stuck to it, stir and turn off the heat."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Taglia la faraona in circa 6 pezzi e tienili nella padella con il sughetto fino al momento di servire. Accompagna con patate arrosto e verdura fresca di stagione.",
+        "en": "Cut the guinea fowl into about 6 pieces and keep them in the pan with the gravy until serving. Serve with roast potatoes and fresh seasonal vegetables."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Versare il brodo sul colino serve a recuperare tutto il buono del sugo rimasto sul fondo della padella.",
+      "en": "Pouring stock through the strainer recovers all the tasty bits left at the bottom of the pan."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Faraona Ripiena.doc"
+  },
+  "reviewed": false
+}

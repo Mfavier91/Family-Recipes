@@ -1,0 +1,90 @@
+{
+  "id": "farinata",
+  "title": {
+    "it": "Farinata",
+    "en": "Farinata (chickpea flatbread)"
+  },
+  "description": {
+    "it": "Torta sottile di farina di ceci, acqua e olio cotta in forno molto caldo.",
+    "en": "Thin chickpea-flour flatbread baked in a very hot oven."
+  },
+  "tags": [
+    "antipasto",
+    "forno",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "pan": {
+    "equipment": "baking-tray",
+    "shape": "rect",
+    "w_cm": 21,
+    "l_cm": 31
+  },
+  "equipment": [
+    "baking-tray",
+    "whisk"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chickpea-flour",
+      "grams": 300
+    },
+    {
+      "ingredient": "water",
+      "grams": 800,
+      "unit": "g"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 80,
+      "original": "olio 80"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "sale 1 cucchiaino"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Versa la farina di ceci nell'acqua poco alla volta, mescolando con una frusta perché non si formino grumi, poi aggiungi il sale.",
+        "en": "Add the chickpea flour to the water a little at a time, whisking so no lumps form, then add the salt."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Accendi il forno a 240 °C. Versa l'olio nella teglia, poi la pastella, e mescola delicatamente perché l'olio si distribuisca.",
+        "en": "Heat the oven to 240 °C. Pour the oil into the tin, then the batter, and stir gently to spread the oil."
+      },
+      "active_min": 3,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Cuoci 15 minuti sul ripiano più basso del forno, poi altri 15 a metà altezza.",
+        "en": "Bake for 15 minutes on the lowest shelf, then 15 more in the middle."
+      },
+      "passive_min": 30,
+      "original_time": "240 in forno piú basso per 15 min e poi in mezzo per altri 15"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le dosi sono per una teglia di 31 × 21 cm.",
+      "en": "The amounts are for a 31 × 21 cm tin."
+    },
+    {
+      "it": "Di solito la pastella si lascia riposare qualche ora prima di cuocerla, togliendo la schiuma in superficie (non è negli appunti).",
+      "en": "The batter is usually left to rest for a few hours before baking, skimming off the foam (not in the notes)."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/farinata.txt"
+  },
+  "reviewed": false
+}

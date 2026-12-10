@@ -1,0 +1,171 @@
+{
+  "id": "rumbledethumps",
+  "title": {
+    "it": "Rumbledethumps (purè di patate con verza e cipolle)",
+    "en": "Rumbledethumps (mashed potato with cabbage and onion)"
+  },
+  "description": {
+    "it": "Piatto scozzese: patate schiacciate con verza e cipolla stufate nel burro, gratinate in forno con cheddar.",
+    "en": "A Scottish dish: crushed potatoes with cabbage and onion stewed in butter, baked with a cheddar topping."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano",
+    "forno",
+    "mondo"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot",
+    "frying-pan",
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "potato",
+      "grams": 500
+    },
+    {
+      "ingredient": "savoy-cabbage",
+      "grams": 400,
+      "note": {
+        "it": "o cavolo cappuccio",
+        "en": "or white cabbage"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 180,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 grossa cipolla bionda (non avendola in casa, ho usato 4 scalogni)",
+      "note": {
+        "it": "bionda; o 4 scalogni",
+        "en": "yellow; or 4 shallots"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50
+    },
+    {
+      "ingredient": "butter",
+      "grams": 15,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una noce per ungere la pirofila",
+      "note": {
+        "it": "per la pirofila",
+        "en": "for the dish"
+      }
+    },
+    {
+      "ingredient": "cheddar",
+      "grams": 80,
+      "note": {
+        "it": "grattugiato; o groviera, emmental o simili",
+        "en": "grated; or Gruyère, Emmental or similar"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale e pepe q.b."
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "sale e pepe q.b."
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti le patate con la buccia in una casseruola di acqua fredda salata e portale a ebollizione; abbassa la fiamma e cuocile per circa 20 minuti, finché sono tenere.",
+        "en": "Put the unpeeled potatoes in a pan of cold salted water and bring to the boil; lower the heat and cook for about 20 minutes, until tender."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "fatele cuocere per 20 minuti o fino a quando risulteranno tenere"
+    },
+    {
+      "text": {
+        "it": "Scolale, lasciale intiepidire e pelale. Schiacciale grossolanamente con una forchetta e tienile da parte coperte.",
+        "en": "Drain, let them cool a little and peel them. Crush them roughly with a fork and keep covered."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 3.3
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Pulisci la verza togliendo le prime foglie, lavala, elimina il torsolo e tagliala a striscioline. Affetta sottilmente la cipolla.",
+        "en": "Clean the cabbage, removing the outer leaves, wash it, cut out the core and slice into thin strips. Thinly slice the onion."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 4
+        },
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Sciogli il burro in una padella larga e rosola la cipolla a fuoco molto dolce per dieci minuti. Aggiungi la verza, sala e stufa coperto per cinque minuti, mescolando spesso.",
+        "en": "Melt the butter in a wide pan and cook the onion over a very low heat for ten minutes. Add the cabbage, salt it and stew covered for five minutes, stirring often."
+      },
+      "active_min": 6,
+      "passive_min": 10,
+      "original_time": "per dieci minuti … fate stufare coperto per cinque minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci le patate, mescola e togli dal fuoco. Incorpora due terzi del formaggio grattugiato a fori larghi, pepa, aggiusta di sale e mescola ancora.",
+        "en": "Add the potatoes, mix and take off the heat. Stir in two thirds of the cheese, coarsely grated, add pepper, adjust the salt and mix again."
+      },
+      "actions": [
+        {
+          "action": "grate-cheese",
+          "units": 0.8
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Imburra una pirofila, versaci il composto, cospargi con il formaggio rimasto e gratina in forno già caldo a 180 °C per 20 minuti.",
+        "en": "Butter a baking dish, spread the mixture in it, sprinkle with the remaining cheese and bake in a preheated oven at 180 °C for 20 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 20,
+      "original_time": "fate gratinare in forno già caldo, a 180°, per 20 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Al posto della cipolla puoi usare la parte bianca di un grosso porro, ancora più dolce.",
+      "en": "Instead of the onion you can use the white part of a large leek, which is even sweeter."
+    },
+    {
+      "it": "Per un piatto più cremoso aggiungi mezzo bicchiere di latte quando unisci le patate alla verza.",
+      "en": "For a creamier dish add half a glass of milk when you add the potatoes to the cabbage."
+    },
+    {
+      "it": "In alternativa puoi pelare le patate e cuocerle a vapore, anche nella pentola a pressione.",
+      "en": "Alternatively peel the potatoes and steam them, also in a pressure cooker."
+    }
+  ],
+  "source": {
+    "file": "verdure/AAA RUMBLEDETHUMPS.doc"
+  },
+  "reviewed": false
+}

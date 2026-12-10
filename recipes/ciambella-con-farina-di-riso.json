@@ -1,0 +1,168 @@
+{
+  "id": "ciambella-con-farina-di-riso",
+  "title": {
+    "it": "Ciambella con farina di riso e mandorle",
+    "en": "Rice flour and almond ring cake"
+  },
+  "description": {
+    "it": "Ciambella senza glutine soffice, umida e profumata al limone, con farina di riso e di mandorle: per la colazione o il tè.",
+    "en": "A soft, moist, lemon-scented gluten-free ring cake with rice and almond flour: for breakfast or afternoon tea."
+  },
+  "tags": [
+    "dolce",
+    "colazione",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "ring-mould",
+    "shape": "round",
+    "d_cm": 26
+  },
+  "equipment": [
+    "ring-mould",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rice-flour",
+      "grams": 300
+    },
+    {
+      "ingredient": "almond-flour",
+      "grams": 100
+    },
+    {
+      "ingredient": "egg",
+      "grams": 220,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 uova intere"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 120,
+      "unit": "g"
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 85,
+      "note": {
+        "it": "di girasole",
+        "en": "sunflower"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 6,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 limoni non trattati (scorza grattugiata)"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 70,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 limoni non trattati (succo)"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 16,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di lievito per dolci"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "sale (un pizzico)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Accendi il forno a 180 °C. Imburra e infarina uno stampo a ciambella da 26 cm. Separa le uova.",
+        "en": "Heat the oven to 180 °C. Butter and flour a 26 cm ring tin. Separate the eggs."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 4
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Lavora i tuorli con lo zucchero finché sono chiari e spumosi e versa l'olio a filo. Aggiungi un pizzico di sale, la farina di mandorle, la scorza grattugiata e il succo dei limoni. Setaccia la farina di riso con il lievito e uniscila alternandola con il latte.",
+        "en": "Beat the yolks with the sugar until pale and fluffy and pour in the oil in a thin stream. Add a pinch of salt, the almond flour, and the grated zest and juice of the lemons. Sift the rice flour with the baking powder and add it alternately with the milk."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Monta gli albumi a neve ben ferma e incorporali delicatamente con una spatola, dal basso verso l'alto. Versa nello stampo e cuoci per 45 minuti.",
+        "en": "Whisk the whites to stiff peaks and fold them in gently with a spatula, lifting from the bottom. Pour into the tin and bake for 45 minutes."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 45,
+      "original_time": "cuocere per 45 minuti"
+    },
+    {
+      "text": {
+        "it": "Sforna e lascia raffreddare prima di toglierla dallo stampo.",
+        "en": "Take out and leave to cool before turning out of the tin."
+      },
+      "passive_min": 45
+    }
+  ],
+  "tips": [
+    {
+      "it": "Farina di mandorle fatta in casa: frulla 100 g di mandorle intere con 20 g di zucchero presi dal totale.",
+      "en": "Homemade almond flour: blitz 100 g of whole almonds with 20 g of sugar taken from the total."
+    },
+    {
+      "it": "Dal libro «Di farina in farina» di Marianna Franchi. Resta soffice e umida anche dopo qualche giorno.",
+      "en": "From the book \"Di farina in farina\" by Marianna Franchi. It stays soft and moist for a few days."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Ciambelle e cake  da colazione - merenda - tea/AAA blog.giallozafferano.it-Ciambella con farina di riso.pdf",
+    "url": "http://blog.giallozafferano.it/cucinavistamare/ciambella-con-farina-di-riso/",
+    "url_status": "ok",
+    "checked": "2026-12-09",
+    "credit": "Cucina vista mare (GialloZafferano blog)"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,157 @@
+{
+  "id": "torihamu",
+  "title": {
+    "it": "Torihamu (\"prosciutto\" di pollo fatto in casa)",
+    "en": "Torihamu (homemade chicken \"ham\")"
+  },
+  "description": {
+    "it": "Ricetta giapponese: petti di pollo marinati due giorni con miele e sale, dissalati e cotti piano finché diventano un affettato tenero.",
+    "en": "A Japanese recipe: chicken breasts cured for two days with honey and salt, desalted and gently cooked into a tender cold cut."
+  },
+  "tags": [
+    "carne",
+    "mondo",
+    "base"
+  ],
+  "servings": 4,
+  "servings_unit": {
+    "it": [
+      "petto di pollo",
+      "petti di pollo"
+    ],
+    "en": [
+      "chicken breast",
+      "chicken breasts"
+    ]
+  },
+  "yield_g": 850,
+  "equipment": [
+    "large-pot",
+    "meat-thermometer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chicken-breast",
+      "grams": 1000,
+      "unit": "piece",
+      "original": "250g di petto di pollo pulito e senza pelle per ogni torihamu (qui per 4)",
+      "note": {
+        "it": "pulito e senza pelle",
+        "en": "trimmed and skinless"
+      }
+    },
+    {
+      "ingredient": "honey",
+      "grams": 80,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di miele di qualsiasi tipo, oppure zucchero (per ogni petto)",
+      "note": {
+        "it": "o zucchero: 1 cucchiaio e ½ per ogni cucchiaio di miele",
+        "en": "or sugar: 1½ tablespoons for each tablespoon of honey"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 30,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 e 1/2 cucchiaino di sale marino (per ogni petto)",
+      "note": {
+        "it": "marino",
+        "en": "sea salt"
+      }
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe nero macinato grossolanamente"
+    },
+    {
+      "ingredient": "dried-herbs",
+      "to_taste": true,
+      "original": "erbe aromatiche essiccate di vostra scelta"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Togli grasso e tendini dai petti e dividi le due metà. In un sacchetto per ogni petto metti il miele e il sale, aggiungi le due metà e massaggia bene per ricoprirle. Se vuoi aggiungi pepe nero e/o erbe e spezie e mescola ancora.",
+        "en": "Trim any fat and sinew from the breasts and separate the two halves. In one bag per breast put the honey and salt, add the two halves and massage well to coat them. Add black pepper and/or herbs and spices if you like and mix again."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Fai uscire più aria possibile, chiudi bene e lascia marinare in frigo per 48 ore (mai meno di 5 ore, al massimo 72).",
+        "en": "Squeeze out as much air as possible, seal tightly and leave to marinate in the fridge for 48 hours (never less than 5 hours, at most 72)."
+      },
+      "passive_min": 2880,
+      "original_time": "48 ore o 2 giorni completi, mai meno di 5 ore fino ad un massimo di 72 ore"
+    },
+    {
+      "text": {
+        "it": "Togli i petti dal sacchetto, lavali bene sotto l'acqua corrente fredda e lasciali in ammollo in abbondante acqua fredda per circa 1 ora, per eliminare il sale in eccesso.",
+        "en": "Take the breasts out of the bags, rinse them well under cold running water and soak them in plenty of cold water for about 1 hour to remove the excess salt."
+      },
+      "active_min": 5,
+      "passive_min": 60,
+      "original_time": "lasciare in ammollo in abbondante acqua fredda, per circa 1 ora"
+    },
+    {
+      "text": {
+        "it": "Porta a bollore una pentola d'acqua e abbassa il fuoco al minimo. Intanto asciuga bene ogni petto con carta da cucina, stendilo sul tagliere e, se vuoi, aggiungi altre erbe. Arrotolalo stretto accoppiando le due metà un po' sfalsate, infilalo in un sacchetto adatto alla cottura (o nella pellicola da cottura), avvolgi stretto e lega con spago o elastici a forma di salame.",
+        "en": "Bring a pot of water to the boil and turn the heat to the minimum. Meanwhile dry each breast well with kitchen paper, lay it on the board and add more herbs if you like. Roll it up tightly, matching the two halves slightly offset, slip it into a bag suitable for cooking (or cooking film), wrap tightly and tie with string or rubber bands into a salami shape."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Metti gli involucri nell'acqua calda e cuoci 5 minuti, poi copri e spegni il fuoco. Lascia raffreddare nell'acqua per almeno un'ora.",
+        "en": "Put the parcels into the hot water and cook for 5 minutes, then cover and turn off the heat. Leave to cool in the water for at least an hour."
+      },
+      "active_min": 2,
+      "passive_min": 65,
+      "original_time": "cuocere per 5 minuti, mettere un coperchio e spegnere il fuoco. Lasciare per almeno un'ora a raffreddare nella sua acqua"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma l'ha lasciato marinare circa 60 ore ed era piuttosto salato.",
+      "en": "Mum marinated it for about 60 hours and it came out rather salty."
+    },
+    {
+      "it": "La mamma ha usato una miscela di spezie per arista alla lavanda comprata a Firenze.",
+      "en": "Mum used a lavender spice mix for roast pork bought in Florence."
+    },
+    {
+      "it": "Secondo la mamma i sacchetti per congelatore Lidl a rotolo sono belli spessi e perfetti anche per la cottura in acqua.",
+      "en": "Mum finds the Lidl freezer bags on a roll thick enough to be perfect for cooking in water too."
+    },
+    {
+      "it": "Puoi cuocerlo senza involucro: il risultato è meno umido ma ottieni un brodo utilizzabile.",
+      "en": "You can cook it unwrapped: the result is less moist but you get a usable stock."
+    },
+    {
+      "it": "Variante al forno della ricetta originale: su carta forno per 35-40 minuti in forno già caldo a 120 °C, poi lascia raffreddare su un piatto. Al cuore deve arrivare a 73 °C.",
+      "en": "Oven variation from the original recipe: on baking paper for 35–40 minutes in a preheated 120 °C oven, then cool on a plate. The centre should reach 73 °C."
+    },
+    {
+      "it": "Con una marinatura breve puoi saltare la dissalatura (ma il sapore sarà meno pieno); con una marinatura lunga prolunga l'ammollo fino a 2 ore.",
+      "en": "With a short cure you can skip the desalting (but the flavour will be less full); with a long cure soak for up to 2 hours."
+    },
+    {
+      "it": "Una volta freddo si conserva una settimana in frigo e si congela bene. Programma tipico: sale e miele il giovedì sera, cottura la domenica, poi lo mangi tutta la settimana.",
+      "en": "Once cold it keeps for a week in the fridge and freezes well. Typical schedule: salt and honey on Thursday evening, cook on Sunday, then eat it all week."
+    },
+    {
+      "it": "Affettalo per panini, insalate e antipasti, o servilo con un po' di salsa di soia e wasabi.",
+      "en": "Slice it for sandwiches, salads and starters, or serve it with a little soy sauce and wasabi."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Torihamu or Homemade Chicken.doc",
+    "credit": "Maki (blog Just Hungry)"
+  },
+  "reviewed": false
+}

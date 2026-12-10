@@ -1,0 +1,177 @@
+{
+  "id": "panini-ai-fiocchi-di-latte-senza-glutine",
+  "title": {
+    "it": "Panini ai fiocchi di latte senza glutine (per hamburger)",
+    "en": "Gluten-free cottage cheese buns (for burgers)"
+  },
+  "description": {
+    "it": "Panini morbidi senza glutine con fiocchi di latte, adatti anche per gli hamburger.",
+    "en": "Soft gluten-free buns made with cottage cheese, also good for burgers."
+  },
+  "tags": [
+    "pane",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "bun",
+      "buns"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "gluten-free-flour",
+      "grams": 350,
+      "original": "350 g del nostro mix per pane e lievitati",
+      "note": {
+        "it": "mix per pane e lievitati del libro",
+        "en": "the book's bread and yeast-dough mix"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 100,
+      "unit": "ml",
+      "note": {
+        "it": "tiepida",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "ingredient": "cottage-cheese",
+      "grams": 200
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 15
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 36,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai rasi di zucchero (la mamma: mettere meno zucchero)",
+      "note": {
+        "it": "la mamma ne mette meno",
+        "en": "Mum uses less"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di sale"
+    },
+    {
+      "ingredient": "baking-soda",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "Un pizzico di bicarbonato"
+    },
+    {
+      "heading": {
+        "it": "Per spennellare",
+        "en": "For brushing"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "to_taste": true,
+      "original": "emulsione di uovo e panna"
+    },
+    {
+      "ingredient": "cooking-cream",
+      "to_taste": true,
+      "original": "emulsione di uovo e panna"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "solo latte in superficie (nota della mamma)",
+      "note": {
+        "it": "al posto di uovo e panna",
+        "en": "instead of egg and cream"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il lievito nell'acqua tiepida, aggiungi la farina e poi, poco alla volta, tutti gli altri ingredienti, il sale per ultimo.",
+        "en": "Dissolve the yeast in the lukewarm water, add the flour and then, a little at a time, all the other ingredients, the salt last."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Impasta con le fruste a spirale o con l'impastatrice finché l'impasto è omogeneo e gonfio. Lascialo lievitare coperto per un'ora e mezza.",
+        "en": "Knead with the spiral hooks of a hand mixer or with a stand mixer until the dough is smooth and puffy. Let it rise, covered, for an hour and a half."
+      },
+      "active_min": 8,
+      "passive_min": 90,
+      "original_time": "Farlo lievitare in un luogo coperto per un'ora e 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Riprendi l'impasto e forma dei panini rotondi con la superficie ben liscia.",
+        "en": "Take the dough and shape round buns with a nice smooth surface."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lasciali lievitare finché raddoppiano, ma non oltre, altrimenti si appiattiscono.",
+        "en": "Let them rise until doubled, but no more, or they will flatten."
+      },
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Spennellali con uovo sbattuto con la panna (o solo latte) e cuocili in forno a 220 °C finché sono ben dorati.",
+        "en": "Brush them with egg beaten with cream (or just milk) and bake at 220 °C until golden brown."
+      },
+      "active_min": 2,
+      "passive_min": 20,
+      "original_time": "Cuocere in forno a 220 gradi fino a che non si presentano ben dorati"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma mette meno zucchero e spennella la superficie solo con il latte.",
+      "en": "Mum uses less sugar and brushes the tops with milk only."
+    },
+    {
+      "it": "Ricetta fotografata da un libro di cucina senza glutine (capitolo «Pane & lievitati», p. 97), che usa un proprio mix di farine per pane e lievitati.",
+      "en": "Recipe photographed from a gluten-free cookbook (\"Pane & lievitati\" chapter, p. 97), which uses its own bread flour mix."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Panini per hamburger (mettere meno zucchero, solo latte in superficie).jpeg"
+  },
+  "reviewed": false
+}

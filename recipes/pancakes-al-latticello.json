@@ -1,0 +1,144 @@
+{
+  "id": "pancakes-al-latticello",
+  "title": {
+    "it": "Pancakes al latticello",
+    "en": "Buttermilk pancakes"
+  },
+  "description": {
+    "it": "Pancakes soffici con latticello e albumi montati.",
+    "en": "Fluffy pancakes with buttermilk and whipped egg whites."
+  },
+  "tags": [
+    "dolce",
+    "colazione",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 250,
+      "original": "farina 250 gr"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 5,
+      "unit": "g",
+      "original": "5 gr lievito chimico"
+    },
+    {
+      "ingredient": "baking-soda",
+      "grams": 2.5,
+      "unit": "g"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "g"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 15,
+      "unit": "g"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 124,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova grandi separate",
+      "note": {
+        "it": "grandi, tuorli e albumi separati",
+        "en": "large, separated"
+      }
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "+ 1 chiara"
+    },
+    {
+      "ingredient": "buttermilk",
+      "grams": 500,
+      "unit": "g"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "original": "50 gr burro (meglio qualcosa di liquido)",
+      "note": {
+        "it": "fuso, o un grasso liquido",
+        "en": "melted, or a liquid fat"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola farina, lievito, bicarbonato, sale e zucchero.",
+        "en": "Mix the flour, baking powder, bicarbonate, salt and sugar."
+      },
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Sbatti i tuorli con il latticello e il burro fuso.",
+        "en": "Whisk the yolks with the buttermilk and melted butter."
+      },
+      "active_min": 3,
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Monta a neve i tre albumi.",
+        "en": "Whip the three egg whites to stiff peaks."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Versa i liquidi sulla farina e mescola appena (qualche grumo va bene), poi incorpora delicatamente gli albumi.",
+        "en": "Pour the wet mix onto the dry and stir briefly (a few lumps are fine), then gently fold in the whites."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Cuoci un mestolino alla volta in una padella leggermente unta, a fuoco medio, finché compaiono le bolle; gira e cuoci ancora un minuto.",
+        "en": "Cook a small ladle at a time in a lightly greased pan over medium heat until bubbles appear; flip and cook one more minute."
+      },
+      "actions": [
+        {
+          "action": "cook-crepe",
+          "units": 16
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/pancakes.txt"
+  },
+  "reviewed": false
+}

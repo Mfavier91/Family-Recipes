@@ -1,0 +1,110 @@
+{
+  "id": "panini-bianchi-soffiati-senza-glutine",
+  "title": {
+    "it": "Panini bianchi soffiati senza glutine",
+    "en": "Gluten-free puffed white rolls"
+  },
+  "description": {
+    "it": "I panini senza glutine della mamma con farina Bi-Aglut: un impasto morbido messo in formine o a cucchiaiate.",
+    "en": "Mum's gluten-free rolls with Bi-Aglut flour: a soft dough put into moulds or dropped by the spoonful."
+  },
+  "tags": [
+    "pane",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "silicone-moulds",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "water",
+      "grams": 270,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 250,
+      "original": "250 gr. di farina Bi-Aglut sacchetto da 1 Kg"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 grossi pizzichi di sale fino"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/2 cubetto di lievito di birra"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di zucchero (nel lievitino)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il lievitino con il lievito, 100 ml dell'acqua, 80 g della farina e lo zucchero: mescola con un mestolo e lascia lievitare circa 30 minuti.",
+        "en": "Make the starter with the yeast, 100 ml of the water, 80 g of the flour and the sugar: mix with a wooden spoon and let it rise for about 30 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 30,
+      "original_time": "far lievitare per circa 30'"
+    },
+    {
+      "text": {
+        "it": "Unisci tutto il resto e amalgama bene. Distribuisci l'impasto in formine di silicone o a grosse cucchiaiate sulla carta forno e lascia lievitare 1 ora.",
+        "en": "Add everything else and mix well. Divide the dough among silicone moulds or drop large spoonfuls onto baking paper and let rise for 1 hour."
+      },
+      "active_min": 8,
+      "passive_min": 60,
+      "original_time": "far lievitare per 1 ora"
+    },
+    {
+      "text": {
+        "it": "Cuoci a 180 °C per 25 minuti, poi abbassa la temperatura e lasciali asciugare in forno almeno altri 10 minuti.",
+        "en": "Bake at 180 °C for 25 minutes, then lower the temperature and let them dry out in the oven for at least another 10 minutes."
+      },
+      "passive_min": 35,
+      "original_time": "Cuocere per 25' a 180°, poi far asciugare per almeno 10' a temperatura più bassa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ricetta della mamma.",
+      "en": "Mum's own recipe."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/panini soffiati (miei).doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,104 @@
+{
+  "id": "fagottini-di-verza-al-pomodoro",
+  "title": {
+    "it": "Fagottini di verza al forno al pomodoro",
+    "en": "Baked Savoy cabbage parcels in tomato sauce"
+  },
+  "description": {
+    "it": "Foglie di verza sbollentate che racchiudono un pezzo di scamorza affumicata, gratinate in forno con salsa di pomodoro e grana.",
+    "en": "Blanched Savoy cabbage leaves wrapped around a piece of smoked scamorza, baked with tomato sauce and Grana."
+  },
+  "tags": [
+    "secondo",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot",
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "savoy-cabbage",
+      "to_taste": true,
+      "original": "verza (foglie)"
+    },
+    {
+      "heading": {
+        "it": "Salsa di pomodoro (già preparata)",
+        "en": "Tomato sauce (made beforehand)"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "to_taste": true,
+      "original": "soffritto di cipolla"
+    },
+    {
+      "ingredient": "tomato-passata",
+      "to_taste": true,
+      "original": "passata di pomodoro"
+    },
+    {
+      "heading": {
+        "it": "Ripieno e copertura",
+        "en": "Filling and topping"
+      }
+    },
+    {
+      "ingredient": "smoked-scamorza",
+      "to_taste": true,
+      "original": "scamorza affumicata"
+    },
+    {
+      "ingredient": "grana-padano",
+      "to_taste": true,
+      "original": "grana tritato"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara una salsa di pomodoro con un soffritto di cipolla e la passata.",
+        "en": "Make a tomato sauce from fried onion and passata."
+      },
+      "active_min": 5,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Sbollenta le foglie di verza per 2 o 3 minuti, finché sono morbide e si piegano.",
+        "en": "Blanch the cabbage leaves for 2 or 3 minutes, until soft and pliable."
+      },
+      "active_min": 5,
+      "passive_min": 3,
+      "original_time": "Sbollentare per 2 o 3 minuti"
+    },
+    {
+      "text": {
+        "it": "Metti un pezzo di scamorza in ogni foglia e chiudila bene a fagottino.",
+        "en": "Put a piece of scamorza on each leaf and wrap it up tightly into a parcel."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Stendi uno strato di salsa in una teglia antiaderente, sistemaci i fagottini, coprili di salsa, cospargi di grana grattugiato e gratina in forno.",
+        "en": "Spread a layer of sauce in a non-stick dish, arrange the parcels on it, cover with sauce, sprinkle with grated Grana and bake until golden."
+      },
+      "active_min": 3,
+      "passive_min": 20
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il testo non indica dosi né tempi di forno: regola a occhio.",
+      "en": "The original gives no amounts or oven time: judge by eye."
+    }
+  ],
+  "source": {
+    "file": "verdure/Fagottini di  verza al pomodoro.doc"
+  },
+  "reviewed": false
+}

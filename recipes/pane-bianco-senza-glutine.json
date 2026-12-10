@@ -1,0 +1,83 @@
+{
+  "id": "pane-bianco-senza-glutine",
+  "title": {
+    "it": "Pane bianco senza glutine (macchina del pane)",
+    "en": "Gluten-free white bread (bread machine)"
+  },
+  "description": {
+    "it": "Pagnotta bianca senza glutine con Mix B, fatta interamente nella macchina del pane.",
+    "en": "Gluten-free white loaf with Mix B flour, made entirely in the bread machine."
+  },
+  "tags": [
+    "pane",
+    "senza-glutine",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "pagnotta",
+      "pagnotte"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "bread-machine"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "water",
+      "grams": 250,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gf-flour-mix-b",
+      "grams": 250
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 grossi pizzichi di sale fino"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ cubetto di lievito di birra"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti tutti gli ingredienti nel cestello della macchina del pane.",
+        "en": "Put all the ingredients in the bread machine pan."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Avvia il programma Classico 1, dose ridotta, doratura media, e alla fine prolunga la cottura di 10 minuti.",
+        "en": "Run the Classic 1 programme, small loaf size, medium crust, and at the end bake for 10 minutes more."
+      },
+      "passive_min": 190,
+      "original_time": "Cuocere 10 minuti in più rispetto al programma"
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Macchina del Pane/Mdp_pane bianco.doc"
+  },
+  "reviewed": false
+}

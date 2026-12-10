@@ -1,0 +1,138 @@
+{
+  "id": "tiramisu",
+  "title": {
+    "it": "Tiramisù",
+    "en": "Tiramisù"
+  },
+  "description": {
+    "it": "Il tiramisù classico con crema al mascarpone e uova montate, a strati di savoiardi o di pan di spagna bagnati nel caffè.",
+    "en": "Classic tiramisù with a mascarpone and whipped egg cream, layered with ladyfingers or sponge dipped in coffee."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano"
+  ],
+  "servings": 8,
+  "equipment": [
+    "oven-dish",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Base",
+        "en": "Base"
+      }
+    },
+    {
+      "recipe": "pan-di-spagna-bi-aglut",
+      "grams": 600,
+      "estimated": true,
+      "original": "savoiardi pronti o un pan di spagna",
+      "note": {
+        "it": "oppure savoiardi pronti",
+        "en": "or shop-bought ladyfingers"
+      }
+    },
+    {
+      "ingredient": "coffee",
+      "to_taste": true,
+      "original": "caffè con poco latte"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "poco latte (nel caffè)"
+    },
+    {
+      "heading": {
+        "it": "Crema",
+        "en": "Cream"
+      }
+    },
+    {
+      "ingredient": "mascarpone",
+      "grams": 500
+    },
+    {
+      "ingredient": "egg",
+      "grams": 275,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 uova grandi, 5 medie o 6 piccole"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 150
+    },
+    {
+      "heading": {
+        "it": "Copertura",
+        "en": "Topping"
+      }
+    },
+    {
+      "ingredient": "cocoa",
+      "to_taste": true,
+      "original": "abbondante cacao amaro"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il pan di spagna (se non usi i savoiardi) e fallo raffreddare. Prepara il caffè, allungalo con poco latte e lascialo intiepidire.",
+        "en": "Make the sponge (if you are not using ladyfingers) and let it cool. Make the coffee, add a little milk and let it cool down."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Separa le uova. Monta gli albumi con metà dello zucchero e, a parte, i tuorli con l'altra metà.",
+        "en": "Separate the eggs. Whip the whites with half the sugar and, separately, the yolks with the other half."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 5
+        },
+        {
+          "action": "whip",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Incorpora il mascarpone ai tuorli e per ultimi gli albumi montati, mescolando delicatamente.",
+        "en": "Stir the mascarpone into the yolks and finally fold in the whipped whites gently."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Fai uno strato di biscotti (o fette di pan di spagna) bagnati nel caffè, coprilo con metà crema, poi un altro strato di biscotti bagnati e la crema rimasta.",
+        "en": "Make a layer of ladyfingers (or sponge slices) dipped in the coffee, cover with half the cream, then another layer of dipped ladyfingers and the rest of the cream."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Spolvera in modo uniforme con abbondante cacao amaro e tieni in frigo qualche ora prima di servire.",
+        "en": "Dust evenly with plenty of unsweetened cocoa and keep in the fridge for a few hours before serving."
+      },
+      "active_min": 2,
+      "passive_min": 240
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con il pan di spagna di farina Bi-Aglut il tiramisù è senza glutine; con i savoiardi pronti no.",
+      "en": "With the Bi-Aglut sponge the tiramisù is gluten-free; with shop-bought ladyfingers it is not."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/A base di biscotti - tiramisù-   salami di cioccolata  - zuccotti -  panettone o pandoro farcito/AAA Tiramisù.docx"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,218 @@
+{
+  "id": "stella-di-natale",
+  "title": {
+    "it": "Stella di Natale (pan brioche a fiore)",
+    "en": "Christmas star bread (flower brioche)"
+  },
+  "description": {
+    "it": "Il pão flor in versione natalizia: pan brioche leggermente dolce a strati, con il centro colorato di curcuma e i petali di barbabietola. Ottimo con gli antipasti.",
+    "en": "Pão flor dressed for Christmas: a lightly sweet layered brioche bread, with a turmeric-coloured centre and beetroot-tinted petals. Great with starters."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "natale"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "pane",
+      "pani"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/4 cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25,
+      "unit": "piece",
+      "original": "25 g lievito di birra fresco (1 cubetto)"
+    },
+    {
+      "heading": {
+        "it": "Impasto finale (più tutto il lievitino)",
+        "en": "Final dough (plus all the starter)"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 600
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova + tanto latte quanto basta a raggiungere, insieme al peso delle uova, 360 g"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 250,
+      "estimated": true,
+      "original": "tanto latte quanto basta a raggiungere, insieme al peso delle uova, 360 g"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 50
+    },
+    {
+      "ingredient": "salt",
+      "grams": 7.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 e 1/2 cucchiaini di sale"
+    },
+    {
+      "heading": {
+        "it": "Sfogliatura",
+        "en": "Layering"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 30,
+      "original": "30 g o poco più di burro sciolto",
+      "note": {
+        "it": "fuso",
+        "en": "melted"
+      }
+    },
+    {
+      "heading": {
+        "it": "Decorazione",
+        "en": "Decoration"
+      }
+    },
+    {
+      "ingredient": "turmeric",
+      "to_taste": true,
+      "original": "poca curcuma sciolta in 2 cucchiai di acqua"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di acqua (per la curcuma)"
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "to_taste": true,
+      "original": "qualche seme di sesamo"
+    },
+    {
+      "ingredient": "cooked-beetroot",
+      "to_taste": true,
+      "original": "frullato di barbabietola rossa cotta al forno diluito con acqua",
+      "note": {
+        "it": "cotta al forno, frullata e diluita con acqua",
+        "en": "roasted, blended and thinned with water"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il lievitino con farina, acqua, zucchero e lievito e lascialo lievitare finché è gonfio e pieno di bolle.",
+        "en": "Make the starter with the flour, water, sugar and yeast and let it rise until puffy and bubbly."
+      },
+      "active_min": 3,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Impasta il lievitino con tutti gli ingredienti dell'impasto finale e lascia riposare circa 20 minuti.",
+        "en": "Knead the starter with all the final dough ingredients and leave for about 20 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.4
+        }
+      ],
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Forma il fiore come per il pão flor: tieni da parte un pezzetto di impasto per il cuore, dividi il resto in due parti disuguali e fai con ognuna 5 dischi sottili (circa 24 cm e 18 cm), spennellati di burro fuso e impilati. Taglia ogni pila in 8 spicchi senza staccarli al centro e sovrapponi la pila piccola alla grande, con i petali alternati.",
+        "en": "Shape the flower as for pão flor: keep a small piece of dough for the heart, divide the rest into two unequal parts and make 5 thin discs from each (about 24 cm and 18 cm), brushed with melted butter and stacked. Cut each stack into 8 wedges without separating them in the middle and place the small stack on the large one, with the petals alternating."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 10
+        }
+      ],
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Dividi il pezzetto tenuto da parte in una decina di palline e disponile al centro: imitano meglio il cuore della stella di Natale. Lascia lievitare circa 1 ora.",
+        "en": "Divide the reserved piece into about ten small balls and arrange them in the centre: they look more like the heart of a poinsettia. Let it rise for about 1 hour."
+      },
+      "active_min": 5,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Un istante prima di infornare colora il centro con la curcuma sciolta nell'acqua e qualche seme di sesamo, e i petali con il frullato di barbabietola. Cuoci 15 minuti a 200 °C e poi altri 20 a 180 °C; se colora troppo presto abbassa prima la temperatura.",
+        "en": "Just before baking colour the centre with the turmeric mixed with water and a few sesame seeds, and the petals with the beetroot purée. Bake for 15 minutes at 200 °C and then another 20 at 180 °C; if it colours too soon, lower the temperature earlier."
+      },
+      "active_min": 5,
+      "passive_min": 35,
+      "original_time": "Cuocere 15 minuti a 200° poi proseguire per altri 20 a 180°."
+    }
+  ],
+  "tips": [
+    {
+      "it": "Rispetto al pão flor originale i grassi sono ridotti e l'olio è sostituito dal burro. Per gustarlo al meglio scaldalo in forno prima di servirlo.",
+      "en": "Compared with the original pão flor the fat is reduced and the oil replaced with butter. For the best flavour, warm it in the oven before serving."
+    },
+    {
+      "it": "Per le foto della formatura vedi la ricetta del pão flor della mamma.",
+      "en": "For the shaping steps, see Mum's pão flor recipe."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Stella di Natale.doc",
+    "credit": "Pane in Pavo (blog)"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,91 @@
+{
+  "id": "involtini-di-lonza-grigliati-con-melanzane",
+  "title": {
+    "it": "Involtini di lonza grigliati con melanzane",
+    "en": "Grilled pork loin rolls with aubergine"
+  },
+  "description": {
+    "it": "Fettine di lonza arrotolate con melanzana grigliata e scamorza, infilate su spiedini e cotte sulla piastra.",
+    "en": "Thin pork loin slices rolled around grilled aubergine and scamorza, threaded on skewers and cooked on a griddle."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "grill-pan",
+    "skewers"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-loin-slices",
+      "grams": 480,
+      "unit": "piece",
+      "estimated": true,
+      "original": "16 fettine sottili di lonza"
+    },
+    {
+      "ingredient": "eggplant",
+      "grams": 300,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una melanzana"
+    },
+    {
+      "ingredient": "scamorza",
+      "to_taste": true,
+      "original": "scamorza (poca)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia la melanzana a fette sottili e grigliale.",
+        "en": "Cut the aubergine into thin slices and grill them."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 3
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Su ogni fettina di lonza metti una fetta di melanzana e un pezzetto di scamorza, sala, pepa e arrotola. Infila gli involtini su 4 spiedini.",
+        "en": "On each pork slice put a slice of aubergine and a small piece of scamorza, season with salt and pepper and roll up. Thread the rolls onto 4 skewers."
+      },
+      "actions": [
+        {
+          "action": "roll-involtini",
+          "units": 16
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Cuoci gli spiedini sulla piastra ben calda, girandoli finché la carne è cotta.",
+        "en": "Cook the skewers on a hot griddle, turning them until the meat is cooked through."
+      },
+      "active_min": 12
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA Involtini di lonza grigliati con melanzane.docx"
+  },
+  "reviewed": false
+}

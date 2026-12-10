@@ -1,0 +1,111 @@
+{
+  "id": "frittelle-di-zucchine",
+  "title": {
+    "it": "Frittelle di zucchine",
+    "en": "Courgette fritters"
+  },
+  "description": {
+    "it": "Pancakes salati di zucchine grattugiate e cipolla.",
+    "en": "Savoury pancakes of grated courgette and onion."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "cipolla 1"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 300,
+      "unit": "piece",
+      "estimated": true,
+      "original": "zucchine 2"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "g"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100,
+      "original": "farina 100 gr"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 5,
+      "unit": "g",
+      "original": "lievito chimico 5 gr"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "unit": "g",
+      "original": "olio 30 gr",
+      "note": {
+        "it": "per cuocere",
+        "en": "for frying"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uova 2"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Grattugia le zucchine, salale e lasciale scolare un quarto d'ora; poi strizzale bene. Trita fine la cipolla.",
+        "en": "Grate the courgettes, salt them and leave them to drain for a quarter of an hour; then squeeze them well. Chop the onion finely."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 3
+        },
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ],
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Mescola zucchine e cipolla con uova, farina e lievito.",
+        "en": "Mix the courgettes and onion with the eggs, flour and baking powder."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Cuoci cucchiaiate di impasto in padella con l'olio, appiattendole, circa 3 minuti per lato.",
+        "en": "Fry spoonfuls of the mixture in the oil, flattening them, about 3 minutes per side."
+      },
+      "active_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/pancakes zucchine.txt"
+  },
+  "reviewed": false
+}

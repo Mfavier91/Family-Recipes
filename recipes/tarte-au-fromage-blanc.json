@@ -1,0 +1,240 @@
+{
+  "id": "tarte-au-fromage-blanc",
+  "title": {
+    "it": "Tarte au fromage blanc",
+    "en": "French fromage blanc tart"
+  },
+  "description": {
+    "it": "Torta francese al formaggio fresco, alta e spumosa, su base di pasta sablée. Nella versione della mamma il fromage blanc è sostituito da latte e ricotta.",
+    "en": "A tall, airy French cheese tart on a sablé pastry base. In Mum's version the fromage blanc is replaced with milk and ricotta."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno",
+    "mondo"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 26
+  },
+  "equipment": [
+    "springform",
+    "stand-mixer",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Pasta sablée",
+        "en": "Sablé pastry"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 250,
+      "original": "250 g de farine"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 100,
+      "original": "100 g de sucre"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 20,
+      "original": "1 paquet de sucre vanillé (l'ho sostituito con 20 g di zucchero normale)",
+      "note": {
+        "it": "al posto dello zucchero vanigliato",
+        "en": "instead of vanilla sugar"
+      }
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 8,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/2 paquet de levure chimique"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pincée de sel"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 oeuf entier"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 80,
+      "original": "125 g de beurre mou (80 gr burro + 3 cucchiai rum)",
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "ingredient": "rum",
+      "grams": 45,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai rum (al posto di parte del burro)"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 500,
+      "original": "1 kg de fromage blanc au lait entier (40% MG) (500 latte + 500 ricotta)"
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 500,
+      "original": "1 kg de fromage blanc au lait entier (40% MG) (500 latte + 500 ricotta)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 100,
+      "original": "100 g de sucre en poudre"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 20,
+      "original": "1 paquet de sucre vanillé (l'ho sostituito con 20 g di zucchero normale)",
+      "note": {
+        "it": "al posto dello zucchero vanigliato",
+        "en": "instead of vanilla sugar"
+      }
+    },
+    {
+      "ingredient": "vanilla-pudding-mix",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 sachet de pudding chantilly (una confezione di preparato per budino alla vaniglia)"
+    },
+    {
+      "ingredient": "cornstarch",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 c. à soupe de fécule de pomme de terre (maizena)",
+      "note": {
+        "it": "o fecola di patate",
+        "en": "or potato starch"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 165,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 oeufs"
+    },
+    {
+      "recipe": "salsa-al-caramello",
+      "to_taste": true,
+      "note": {
+        "it": "per servire, facoltativa",
+        "en": "to serve, optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pasta sablée: metti tutti gli ingredienti nella ciotola della planetaria e lavora finché l'impasto si attacca alla frusta. Avvolgilo nella carta forno e fallo riposare 30 minuti in frigo.",
+        "en": "Sablé pastry: put all the ingredients in the stand mixer bowl and mix until the dough clings to the beater. Wrap it in baking paper and chill for 30 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 30,
+      "original_time": "laissez reposer 30 minutes au frigo"
+    },
+    {
+      "text": {
+        "it": "Ripieno: separa le uova. Monta i tuorli con metà dello zucchero finché sono chiari, poi aggiungi l'amido e il preparato per budino e sbatti ancora un poco. Unisci latte e ricotta.",
+        "en": "Filling: separate the eggs. Whisk the yolks with half the sugar until pale, then add the starch and the pudding mix and whisk briefly. Add the milk and ricotta."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 3
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Monta gli albumi a neve ferma con l'altra metà dello zucchero e incorporali delicatamente al composto. Accendi il forno a 180 °C.",
+        "en": "Whisk the whites to stiff peaks with the other half of the sugar and fold them gently into the mixture. Heat the oven to 180 °C."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Stendi la pasta in una tortiera apribile a bordo alto da 26 cm foderata di carta forno, versaci il ripieno e cuoci per 45 minuti. Controlla il colore durante la cottura: non deve scurirsi troppo in fretta.",
+        "en": "Line a deep 26 cm springform tin with baking paper, press the pastry into it, pour in the filling and bake for 45 minutes. Check the colour as it bakes: it must not brown too quickly."
+      },
+      "active_min": 8,
+      "passive_min": 45,
+      "original_time": "Mettez au four pendant 45 minutes"
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare e servi da sola o con una salsa di frutta (frutti di bosco, fragole…) o al caramello.",
+        "en": "Leave to cool and serve plain or with a fruit sauce (berries, strawberries…) or caramel sauce."
+      },
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma monta i tuorli con metà dello zucchero e gli albumi con l'altra metà, per avere una meringa più sostenuta.",
+      "en": "Mum whisks the yolks with half the sugar and the whites with the other half, for a firmer meringue."
+    },
+    {
+      "it": "La ricetta originale francese usa 125 g di burro morbido (senza rum), 1 kg di fromage blanc intero al 40% di grassi e due bustine di zucchero vanigliato: la mamma ha messo 80 g di burro più 3 cucchiai di rum, 500 g di latte più 500 g di ricotta e 20 g di zucchero normale per ogni bustina.",
+      "en": "The original French recipe uses 125 g of softened butter (no rum), 1 kg of full-fat (40%) fromage blanc and two sachets of vanilla sugar: Mum used 80 g of butter plus 3 tablespoons of rum, 500 g of milk plus 500 g of ricotta, and 20 g of plain sugar for each sachet."
+    },
+    {
+      "it": "Al posto della pasta sablée si può usare la frolla leggera allo yogurt della crostata di riso al limone.",
+      "en": "Instead of the sablé pastry you can use the light yoghurt pastry from the lemon rice tart."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Cheese cake -Brownie cheesecake - Tarte au fromage/AAA Tarte au fromage blanc.doc"
+  },
+  "reviewed": false
+}

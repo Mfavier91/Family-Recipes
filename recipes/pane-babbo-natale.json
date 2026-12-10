@@ -1,0 +1,193 @@
+{
+  "id": "pane-babbo-natale",
+  "title": {
+    "it": "Pane Babbo Natale (Santa bread)",
+    "en": "Santa bread"
+  },
+  "description": {
+    "it": "Un pane dolce modellato a forma di Babbo Natale, con barba a riccioli, cappello colorato col tuorlo e uvetta per gli occhi.",
+    "en": "A sweet bread shaped like Father Christmas, with a curly beard, a hat coloured with egg yolk and raisins for eyes."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "natale"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "Babbo Natale",
+      "Babbi Natale"
+    ],
+    "en": [
+      "Santa",
+      "Santas"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 250,
+      "original": "250g bread flour",
+      "note": {
+        "it": "farina per pane",
+        "en": "bread flour"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 50,
+      "original": "50g cake flour",
+      "note": {
+        "it": "farina debole per dolci",
+        "en": "cake flour"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 30
+    },
+    {
+      "ingredient": "salt",
+      "grams": 1.25,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/4 tsp salt"
+    },
+    {
+      "ingredient": "milk-powder",
+      "grams": 15
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 3,
+      "original": "3g instant yeast (1/2 tsp + 1/4 tsp)",
+      "note": {
+        "it": "istantaneo",
+        "en": "instant"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 30,
+      "original": "30g whole egg"
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    },
+    {
+      "ingredient": "butter",
+      "grams": 20,
+      "note": {
+        "it": "a pezzetti",
+        "en": "in small pieces"
+      }
+    },
+    {
+      "heading": {
+        "it": "Decorazione",
+        "en": "Decoration"
+      }
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 18,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 yolk (egg wash)"
+    },
+    {
+      "ingredient": "red-food-colouring",
+      "to_taste": true,
+      "original": "Tiny drop of red food colouring"
+    },
+    {
+      "ingredient": "raisins",
+      "to_taste": true,
+      "original": "Raisins for eyes"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Impasta tutti gli ingredienti tranne il burro. Aggiungi il burro e continua finché l'impasto si stende in un velo sottile senza rompersi.",
+        "en": "Knead all the ingredients except the butter. Add the butter and keep kneading until the dough stretches into a thin windowpane without tearing."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Forma una palla, mettila in una ciotola coperta e lasciala lievitare 1 ora e 15 minuti.",
+        "en": "Shape into a ball, put it in a covered bowl and let it rise for 1 hour 15 minutes."
+      },
+      "passive_min": 75,
+      "original_time": "leave to proof for 1 hour 15 minutes"
+    },
+    {
+      "text": {
+        "it": "Sgonfia l'impasto sul piano infarinato e dividilo in due parti, una più piccola. Con la più grande forma un triangolo allungato con gli angoli arrotondati: viso e cappello.",
+        "en": "Knock back the dough on a floured surface and divide it into two, one smaller. Shape the larger piece into a long triangle with rounded corners: the face and hat."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Dividi la parte piccola in due. Appiattiscine una per la barba, tagliala a strisce larghe circa ½ cm (senza staccarle in alto), mettila sotto il viso e attorciglia e arriccia le strisce.",
+        "en": "Divide the smaller piece in two. Flatten one for the beard, cut it into strips about ½ cm wide (leaving them joined at the top), place it below the face and twist and curl the strips."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Con il resto fai i baffi (appiattiti e sfrangiati in fondo) sopra la barba, una pallina per il naso, ripiega la punta del cappello aggiungendo un'altra pallina per il pon-pon e un cordoncino per il bordo del cappello. Lascia lievitare 30 minuti.",
+        "en": "With the rest make the moustache (flattened and fringed at the ends) above the beard, a small ball for the nose, fold over the tip of the hat and add another ball for the bobble, and a thin strip for the hat brim. Let it rise for 30 minutes."
+      },
+      "active_min": 10,
+      "passive_min": 30,
+      "original_time": "Leave to proof for 30 minutes."
+    },
+    {
+      "text": {
+        "it": "Spennella con il tuorlo. Aggiungi al tuorlo rimasto una goccia di colorante rosso e dipingi cappello, naso e guance. Con le forbici fai due taglietti per gli occhi e inserisci l'uvetta.",
+        "en": "Brush with the egg yolk. Add a drop of red colouring to the remaining yolk and paint the hat, nose and cheeks. With scissors make two small slits for the eyes and insert the raisins."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno caldo a 170 °C per 15 minuti, poi a 180 °C per altri 10, girando il pane per una doratura uniforme e coprendo con alluminio le parti che scuriscono troppo. Fai raffreddare su una gratella.",
+        "en": "Bake in a preheated oven at 170 °C for 15 minutes, then at 180 °C for another 10, turning the bread for even colour and covering any parts that brown too fast with foil. Cool on a rack."
+      },
+      "passive_min": 25,
+      "original_time": "Bake in preheated oven 170C for 15 minutes. Then increase to 180C and bake for another 10 minutes."
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il documento contiene anche la versione di Taste of Home (Golden Santa Bread), più grande: circa 4 tazze di farina, 2 uova, latte, burro e zucchero, 1 ora di lievitazione e cottura a 175 °C per circa 25 minuti, coprendo con alluminio i primi 15. La formatura è la stessa; si può usare anche pasta di pane surgelata.",
+      "en": "The document also has the larger Taste of Home version (Golden Santa Bread): about 4 cups of flour, 2 eggs, milk, butter and sugar, a 1-hour rise and baking at 175 °C for about 25 minutes, covered with foil for the first 15. The shaping is the same; frozen bread dough also works."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Santa Bread.doc",
+    "credit": "Vivian (blog); formatura da Taste of Home"
+  },
+  "reviewed": false
+}

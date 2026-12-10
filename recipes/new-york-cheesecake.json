@@ -1,0 +1,262 @@
+{
+  "id": "new-york-cheesecake",
+  "title": {
+    "it": "New York cheesecake (cotta)",
+    "en": "New York-style baked cheesecake"
+  },
+  "description": {
+    "it": "Cheesecake cotta, superba e voluttuosa (e grassissima!), con copertura di panna acida e coulis di lamponi.",
+    "en": "A superb, voluptuous (and very rich!) baked cheesecake with a sour cream topping and raspberry coulis."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 24
+  },
+  "equipment": [
+    "springform",
+    "baking-tray",
+    "food-processor",
+    "hand-mixer",
+    "cooling-rack",
+    "saucepan",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Base",
+        "en": "Base"
+      }
+    },
+    {
+      "ingredient": "biscuits",
+      "grams": 200,
+      "original": "200 g di biscotti Digestives o briciole di biscotti gluten-free",
+      "note": {
+        "it": "digestive, o biscotti senza glutine",
+        "en": "digestives, or gluten-free biscuits"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 50
+    },
+    {
+      "ingredient": "butter",
+      "grams": 115,
+      "note": {
+        "it": "fuso",
+        "en": "melted"
+      }
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "cream-cheese",
+      "grams": 1000,
+      "original": "1 kg di formaggio fresco a temperatura ambiente",
+      "note": {
+        "it": "a temperatura ambiente",
+        "en": "at room temperature"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 35
+    },
+    {
+      "ingredient": "egg",
+      "grams": 275,
+      "unit": "piece",
+      "estimated": true,
+      "original": "5 uova"
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 80,
+      "unit": "ml",
+      "original": "80 ml di panna da montare"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di scorza di limone grattugiata"
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di estratto di vaniglia"
+    },
+    {
+      "heading": {
+        "it": "Copertura",
+        "en": "Topping"
+      }
+    },
+    {
+      "ingredient": "sour-cream",
+      "grams": 240,
+      "unit": "ml",
+      "original": "240 ml di panna acida"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 30
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "grams": 2.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "½ cucchiaino di estratto di vaniglia"
+    },
+    {
+      "heading": {
+        "it": "Coulis di lamponi",
+        "en": "Raspberry coulis"
+      }
+    },
+    {
+      "ingredient": "raspberries",
+      "grams": 250,
+      "note": {
+        "it": "freschi o surgelati",
+        "en": "fresh or frozen"
+      }
+    },
+    {
+      "ingredient": "thyme",
+      "grams": 1,
+      "unit": "g",
+      "estimated": true,
+      "original": "3 rametti di timo limone (facoltativo)",
+      "note": {
+        "it": "timo limone, facoltativo",
+        "en": "lemon thyme, optional"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "grams": 32,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai di zucchero a velo"
+    },
+    {
+      "ingredient": "vanilla",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 stecca di vaniglia"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "se necessario un goccio di acqua"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Fodera il fondo di una tortiera apribile da 24 cm con carta forno e imburra e infarina con cura i bordi. Appoggiala su una teglia grande per raccogliere le perdite (un po' ce ne sono davvero). Accendi il forno a 180 °C.",
+        "en": "Line the bottom of a 24 cm springform tin with baking paper and carefully butter and flour the sides. Stand it on a large tray to catch any leaks (there are some). Heat the oven to 180 °C."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Base: trita finemente i biscotti nel mixer, aggiungi il burro fuso e aziona ancora un po' a impulsi. Trasferisci in una ciotola e mescola con lo zucchero. Pressa il composto nella tortiera con il dorso di un cucchiaio in uno strato uniforme, copri con pellicola e tieni in frigo mentre prepari il ripieno.",
+        "en": "Base: finely crush the biscuits in the food processor, add the melted butter and pulse a little more. Transfer to a bowl and mix in the sugar. Press into the tin with the back of a spoon in an even layer, cover with cling film and keep in the fridge while you make the filling."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Ripieno: lavora il formaggio con lo zucchero e la farina con le fruste elettriche a velocità media fino a renderlo liscio (circa 2 minuti). Aggiungi le uova una alla volta, lavorando circa 30 secondi dopo ognuna. Unisci panna, scorza di limone e vaniglia e sbatti solo finché è amalgamato, senza montarlo.",
+        "en": "Filling: beat the cheese with the sugar and flour with an electric mixer on medium speed until smooth (about 2 minutes). Add the eggs one at a time, beating about 30 seconds after each. Add the cream, lemon zest and vanilla and beat just until combined, not fluffy."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Versa il ripieno sulla base, livella e batti più volte la tortiera sul piano. Mettila dentro una teglia rettangolare più grande e cuoci 15 minuti a 180 °C, poi abbassa a 120 °C e continua per circa 1 ora e mezza, finché la torta è soda e solo il centro è ancora umido e tremolante. Togli dal forno e metti su una gratella.",
+        "en": "Pour the filling over the base, level it and tap the tin on the worktop several times. Set it inside a larger rectangular tray and bake for 15 minutes at 180 °C, then lower to 120 °C and continue for about 1½ hours, until firm with only the centre still moist and wobbly. Take out and set on a rack."
+      },
+      "active_min": 3,
+      "passive_min": 105,
+      "original_time": "infornate per 15 minuti a 180°… abbassate a 120° e continuate a cuocere per circa 1 ora e mezza"
+    },
+    {
+      "text": {
+        "it": "Mescola panna acida, zucchero e vaniglia, stendi la copertura sulla torta calda e rimetti in forno per altri 15 minuti. Sforna e passa subito un coltello tra il bordo della torta e la tortiera, per evitare le crepe mentre si raffredda.",
+        "en": "Mix the sour cream, sugar and vanilla, spread the topping over the hot cake and bake for another 15 minutes. Take out and immediately run a knife between the cake and the tin, to avoid cracks as it cools."
+      },
+      "active_min": 4,
+      "passive_min": 15,
+      "original_time": "rimettete in forno a cuocere per altri 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare completamente, copri con pellicola e metti in frigo: è ancora più buona dopo almeno un giorno.",
+        "en": "Leave to cool completely, cover with cling film and refrigerate: it is even better after at least a day."
+      },
+      "passive_min": 1440,
+      "original_time": "dopo essere stato in frigorifero per almeno un giorno"
+    },
+    {
+      "text": {
+        "it": "Coulis: in un pentolino metti i lamponi lavati e asciugati, lo zucchero a velo setacciato, la stecca di vaniglia incisa per il lungo e il timo limone. Cuoci dolcemente, con un goccio d'acqua se serve, mescolando ogni tanto finché diventa una salsa densa. Filtrala per togliere i semini e, quando è fredda, stendila sulla torta.",
+        "en": "Coulis: put the washed, dried raspberries in a small pan with the sifted icing sugar, the vanilla pod split lengthways and the lemon thyme. Cook gently, adding a splash of water if needed, stirring now and then until it becomes a thick sauce. Strain out the seeds and, once cold, spread it over the cake."
+      },
+      "active_min": 8,
+      "passive_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Panna acida fatta in casa (non è proprio la stessa cosa): mescola 100 ml di panna fresca, 100 g di yogurt greco denso e qualche goccia di succo di limone, copri con pellicola e fai riposare in frigo. Si conserva 1-2 giorni.",
+      "en": "Homemade sour cream (not quite the same): mix 100 ml of fresh cream, 100 g of thick Greek yoghurt and a few drops of lemon juice, cover with cling film and leave in the fridge. It keeps 1–2 days."
+    },
+    {
+      "it": "Si può servire anche con frutta fresca o altre salse di frutta.",
+      "en": "You can also serve it with fresh fruit or other fruit sauces."
+    },
+    {
+      "it": "Con biscotti senza glutine e farina senza glutine al posto della farina 00 diventa senza glutine.",
+      "en": "With gluten-free biscuits and gluten-free flour instead of flour type 00 it becomes gluten-free."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Cheese cake -Brownie cheesecake - Tarte au fromage/New york style cheesecake (con cottura).doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,84 @@
+{
+  "id": "polenta",
+  "title": {
+    "it": "Polenta",
+    "en": "Polenta"
+  },
+  "description": {
+    "it": "Polenta morbida con un pizzico di bicarbonato e di glutammato.",
+    "en": "Soft polenta with a little bicarbonate and MSG."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 6,
+  "equipment": [
+    "large-pot",
+    "whisk"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "water",
+      "grams": 2000,
+      "unit": "ml",
+      "original": "acqua 2 litri"
+    },
+    {
+      "ingredient": "corn-flour",
+      "grams": 333,
+      "original": "farina mais 333 gr"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 20
+    },
+    {
+      "ingredient": "msg",
+      "grams": 7.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "glutammato 5-10 gr"
+    },
+    {
+      "ingredient": "baking-soda",
+      "grams": 3,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Porta a bollore l'acqua con sale, glutammato e bicarbonato.",
+        "en": "Bring the water to the boil with the salt, MSG and bicarbonate."
+      },
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Versa la farina a pioggia mescolando con una frusta perché non si formino grumi.",
+        "en": "Pour in the cornmeal in a steady stream, whisking so no lumps form."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Abbassa la fiamma e cuoci mescolando spesso finché la polenta si stacca dalle pareti, circa 45 minuti (dipende dalla farina).",
+        "en": "Lower the heat and cook, stirring often, until the polenta pulls away from the sides, about 45 minutes (depending on the cornmeal)."
+      },
+      "active_min": 10,
+      "passive_min": 45
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/polenta.txt"
+  },
+  "reviewed": false
+}

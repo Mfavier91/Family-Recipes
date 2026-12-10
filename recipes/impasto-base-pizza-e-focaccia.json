@@ -1,0 +1,118 @@
+{
+  "id": "impasto-base-pizza-e-focaccia",
+  "title": {
+    "it": "Impasto base per pizza e focaccia (idratato al 70%)",
+    "en": "Basic pizza and focaccia dough (70% hydration)"
+  },
+  "description": {
+    "it": "Un solo impasto molto idratato, appena mescolato, da cui nascono pizza in teglia, focaccia bassa e focaccia alta. Dosi per 500 g di farina.",
+    "en": "One very wet, barely mixed dough that becomes tray pizza, thin focaccia or thick focaccia. Amounts for 500 g of flour."
+  },
+  "tags": [
+    "base",
+    "pizza-focaccia",
+    "vegetariano"
+  ],
+  "servings": 880,
+  "servings_unit": {
+    "it": [
+      "grammo di impasto",
+      "grammi di impasto"
+    ],
+    "en": [
+      "gram of dough",
+      "grams of dough"
+    ]
+  },
+  "yield_g": 880,
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino (preso dal totale)",
+        "en": "Starter (taken from the total)"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100
+    },
+    {
+      "ingredient": "water",
+      "grams": 100
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "lievito: 1/2 cubetto ogni 500 g di farina"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "zucchero: 1/2 cucchiaino"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 400,
+      "original": "farina 00 (calcolata in base alla ricetta e alle dimensioni della teglia)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 250,
+      "original": "acqua: il 70% del peso della farina"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "original": "olio: 10 g (un cucchiaio) ogni 500 g di farina"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "sale: 1 cucchiaino ogni 500 g di farina"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il lievitino con 100 g di acqua, 100 g di farina, il lievito e lo zucchero, e lascialo lievitare finché è gonfio e pieno di bolle.",
+        "en": "Make the starter with 100 g of water, 100 g of flour, the yeast and the sugar, and let it rise until puffy and bubbly."
+      },
+      "active_min": 3,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Nella ciotola aggiungi al lievitino l'acqua, l'olio, la farina e per ultimo il sale. Mescola con un cucchiaio di legno solo quanto basta ad amalgamare, non di più: l'impasto è pronto.",
+        "en": "In the bowl add the water, oil, flour and finally the salt to the starter. Stir with a wooden spoon just enough to combine, no more: the dough is ready."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "La quantità di farina si calcola dalla superficie della teglia in cm²: pizza = superficie ÷ 3; focaccia bassa = superficie × 5 ÷ 12; focaccia alta = superficie × 5 ÷ 9. Gli altri ingredienti vanno in proporzione.",
+      "en": "Work out the flour from the tray area in cm²: pizza = area ÷ 3; thin focaccia = area × 5 ÷ 12; thick focaccia = area × 5 ÷ 9. Scale the other ingredients accordingly."
+    },
+    {
+      "it": "La mamma si era fatta un calcolatore con le dosi per le sue teglie (valori arrotondati). Teglia grande a bordi alti 30 × 36: focaccia alta 570 g di farina e 400 g di acqua, focaccia bassa 450 g di farina e 315 g di acqua. Teglia da lasagne 24 × 34: focaccia alta 450 g di farina e 320 g di acqua, focaccia bassa 340 g di farina e 240 g di acqua.",
+      "en": "Mum made herself a calculator with the amounts for her own trays (rounded). Large deep tray 30 × 36: thick focaccia 570 g flour and 400 g water, thin focaccia 450 g flour and 315 g water. Lasagne tin 24 × 34: thick focaccia 450 g flour and 320 g water, thin focaccia 340 g flour and 240 g water."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/Pizza Focaccia alta e bassa.doc"
+  },
+  "reviewed": false
+}

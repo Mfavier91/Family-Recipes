@@ -1,0 +1,125 @@
+{
+  "id": "risotto-alla-melagrana",
+  "title": {
+    "it": "Risotto alla melagrana",
+    "en": "Pomegranate risotto"
+  },
+  "description": {
+    "it": "Risotto sfumato con succo di melagrana e servito con i chicchi freschi, aspri e croccanti.",
+    "en": "Risotto cooked with pomegranate juice and served with the fresh, tart, crunchy seeds."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "risotto-rice",
+      "grams": 320
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "to_taste": true,
+      "original": "brodo vegetale"
+    },
+    {
+      "ingredient": "shallot",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "scalogno o una cipolla piccola",
+      "note": {
+        "it": "o una cipolla piccola",
+        "en": "or a small onion"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio evo"
+    },
+    {
+      "ingredient": "pomegranate",
+      "grams": 600,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 melagrane medie"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 15,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una noce di burro"
+    },
+    {
+      "ingredient": "cooking-cream",
+      "to_taste": true,
+      "original": "un po' di panna o un paio di sottilette",
+      "note": {
+        "it": "o un paio di sottilette",
+        "en": "or a couple of processed cheese slices"
+      }
+    },
+    {
+      "ingredient": "grana-padano",
+      "to_taste": true,
+      "original": "grana grattugiato (una manciata)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia a metà le melagrane come fossero arance. Sgrana mezza melagrana e tieni da parte i chicchi. Spremi le altre metà con lo spremiagrumi, poi recupera i chicchi rimasti nello spremiagrumi e schiacciali con lo schiacciapatate per estrarre tutto il succo.",
+        "en": "Cut the pomegranates in half like oranges. Pick the seeds out of one half and set them aside. Squeeze the other halves on a citrus juicer, then take the seeds left in the juicer and press them through a potato ricer to get out all the juice."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "In un tegame fai appassire a fiamma dolce lo scalogno (o la cipolla) tritato nell'olio. Aggiungi il riso e tostalo, poi sfuma con il succo di melagrana, tenendone da parte un quarto di bicchiere.",
+        "en": "In a wide pan soften the chopped shallot (or onion) in the oil over a low heat. Add the rice and toast it, then pour in the pomegranate juice, keeping back a quarter of a glass."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 0.3
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Prosegui la cottura bagnando con il brodo poco alla volta.",
+        "en": "Carry on cooking, adding the stock a little at a time."
+      },
+      "active_min": 16
+    },
+    {
+      "text": {
+        "it": "Fuori dal fuoco unisci il succo tenuto da parte e manteca con la noce di burro, la panna e una manciata di grana. Servi cospargendo ogni piatto con i chicchi interi tenuti da parte.",
+        "en": "Off the heat stir in the reserved juice and finish with the knob of butter, the cream and a handful of Grana. Serve with the reserved whole seeds scattered over each plate."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Non saltare i chicchi freschi alla fine: è fondamentale, perché il loro gusto aspro fa da contrasto al riso.",
+      "en": "Don't skip the fresh seeds at the end: they are essential, as their tartness contrasts with the rice."
+    },
+    {
+      "it": "Al posto della panna puoi mantecare con un paio di sottilette.",
+      "en": "Instead of cream you can stir in a couple of processed cheese slices."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/riso risotto sformati di riso/AAA Risotto alla melagrana.doc"
+  },
+  "reviewed": false
+}

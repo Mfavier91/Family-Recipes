@@ -1,0 +1,117 @@
+{
+  "id": "pancakes-di-fagioli-rossi",
+  "title": {
+    "it": "Pancakes di fagioli rossi",
+    "en": "Red kidney bean pancakes"
+  },
+  "description": {
+    "it": "Pancakes salati con fagioli rossi frullati nella pastella, da cuocere in padella. Perfetti con il chili con carne.",
+    "en": "Savoury pancakes with puréed red kidney beans in the batter, cooked in a frying pan. Perfect with chili con carne."
+  },
+  "tags": [
+    "vegetariano",
+    "mondo"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "pancake",
+      "pancakes"
+    ],
+    "en": [
+      "pancake",
+      "pancakes"
+    ]
+  },
+  "yield_g": 460,
+  "equipment": [
+    "food-processor",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 120,
+      "original": "120 g di farina"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 227,
+      "unit": "ml",
+      "original": "220 ml di latte"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un uovo intero"
+    },
+    {
+      "ingredient": "red-kidney-beans",
+      "grams": 100,
+      "note": {
+        "it": "peso da lessati",
+        "en": "cooked weight"
+      }
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di lievito per torte salate",
+      "note": {
+        "it": "per torte salate",
+        "en": "for savoury bakes"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un cucchiaio d'olio"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio per la padella"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Frulla i fagioli cotti nel mixer fino a ottenere una pasta. In una ciotola uniscila all'uovo, al latte, al sale e all'olio, poi aggiungi farina e lievito.",
+        "en": "Blend the cooked beans in a food processor to a paste. In a bowl mix it with the egg, milk, salt and oil, then add the flour and baking powder."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Cuoci la pastella a mestolate in una padella calda unta con poco olio, girando i pancakes quando si formano le bollicine.",
+        "en": "Cook the batter a ladleful at a time in a hot pan greased with a little oil, flipping the pancakes when bubbles form."
+      },
+      "active_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma li serve con il chili con carne e dice che sono perfetti.",
+      "en": "Mum serves them with chili con carne and says they're perfect."
+    },
+    {
+      "it": "Il numero di pancakes è stimato (circa una mestolata da 60 g l'uno).",
+      "en": "The number of pancakes is an estimate (about one 60 g ladleful each)."
+    }
+  ],
+  "source": {
+    "file": "CARNE/manzo/AAA chili con carne e pancakes di fagioli rossi.doc"
+  },
+  "reviewed": false
+}

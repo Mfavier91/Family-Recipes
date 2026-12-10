@@ -75,7 +75,7 @@ The same check runs on GitHub at every push. If it fails, the site is not update
 | `tags` | yes | List of ids from [`data/tags.json`](../data/tags.json) (may be empty). |
 | `servings` | yes | How much the amounts make, as a number: 4 people, 30 rolls, 750 g of cream. |
 | `servings_unit` | no | What `servings` counts, singular and plural: `{"it": ["panino", "panini"], "en": ["roll", "rolls"]}`. Default: porzione/serving. |
-| `yield_g` | no | Total weight produced. **Required if another recipe uses this one as an ingredient.** |
+| `yield_g` | no | Total weight produced. **Required if another recipe uses this one as an ingredient with an amount** (a "serve with" line with `to_taste` doesn't need it). |
 | `pan` | no | The pan the amounts are for, so readers can scale to their own pan: `{"equipment": "springform", "shape": "round", "d_cm": 24}` or `{"shape": "rect", "w_cm": 30, "l_cm": 40}`. |
 | `equipment` | no | List of ids from [`data/equipment.json`](../data/equipment.json). |
 | `ingredients` | yes | See [Ingredient lines](#ingredient-lines). |
@@ -99,7 +99,7 @@ Each line is one of:
 | Field | Meaning |
 |---|---|
 | `ingredient` | Id from [`data/ingredients.json`](../data/ingredients.json). |
-| `recipe` | Id of another recipe used as an ingredient (sub-recipe). The page links to it, already scaled. |
+| `recipe` | Id of another recipe used as an ingredient (sub-recipe). The page links to it, already scaled. With `to_taste` instead of `grams` it is a plain "serve with" link. |
 | `grams` | Amount in grams. Required unless `to_taste`. Liquids too (water: 100 ml = 100 g; see the densities in [conversions](conversions.md)). |
 | `to_taste` | `true` for "q.b.", "a piacere", "un po' di": no amount, not scaled. |
 | `unit` | Which unit to use for the "≈" suggestion when the recipe is scaled: `piece`, `tbsp`, `tsp`, `ml` or `g` (no suggestion). Use the unit of the original wording: "2 cucchiai" → `tbsp`. The ingredient must have the matching weight in the table (`piece_g`, `tbsp_g`, `tsp_g`, `density`). |
@@ -148,7 +148,7 @@ speeds** using the times each reader saved in Settings.
 
 | Field | Meaning |
 |---|---|
-| `file` | Path of the original document inside the shared folder "RICETTARIO CONDIVISO" (kept in Dropbox, not on the site). Required in `source`. |
+| `file` | Path of the original document (kept in Dropbox, not on the site). Required in `source`. Paths starting with `Cucina/` are Marco's own notes (`Dropbox/Cucina/…`); all others are inside the shared family folder "RICETTARIO CONDIVISO". |
 | `url` | Web page the recipe came from, if any. |
 | `url_status` | Required with `url`: `ok`, `redirect`, `dead`, or `truncated` (the address was cut off in the printout). Dead links are shown as plain text, not as links. |
 | `checked` | Required with `url`: date of the check, `YYYY-MM-DD`. Results so far are in [link-check.md](link-check.md). |

@@ -1,19 +1,54 @@
 {
   "id": "marmellata-di-fragole",
-  "title": {"it": "Marmellata di fragole di Rossanina", "en": "Rossanina's strawberry jam"},
+  "title": {
+    "it": "Marmellata di fragole di Rossanina",
+    "en": "Rossanina's strawberry jam"
+  },
   "description": {
     "it": "Marmellata in tre tempi: macerazione, una notte di riposo e una cottura velocissima.",
     "en": "Jam made in three stages: maceration, a night's rest and a very quick boil."
   },
-  "tags": ["conserva"],
+  "tags": [
+    "conserva",
+    "vegetariano"
+  ],
   "servings": 6,
-  "servings_unit": {"it": ["vasetto da 250 g", "vasetti da 250 g"], "en": ["250 g jar", "250 g jars"]},
-  "equipment": ["large-pot", "jam-jars", "immersion-blender"],
+  "servings_unit": {
+    "it": [
+      "vasetto da 250 g",
+      "vasetti da 250 g"
+    ],
+    "en": [
+      "250 g jar",
+      "250 g jars"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "jam-jars",
+    "immersion-blender"
+  ],
   "ingredients": [
-    {"ingredient": "strawberries", "grams": 1000, "original": "un chilo di fragole non trattate",
-     "note": {"it": "non trattate", "en": "unsprayed"}},
-    {"ingredient": "sugar", "grams": 700},
-    {"ingredient": "lemon-juice", "grams": 35, "unit": "piece", "estimated": true, "original": "il succo di un limone"}
+    {
+      "ingredient": "strawberries",
+      "grams": 1000,
+      "original": "un chilo di fragole non trattate",
+      "note": {
+        "it": "non trattate",
+        "en": "unsprayed"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 700
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "il succo di un limone"
+    }
   ],
   "steps": [
     {
@@ -21,7 +56,12 @@
         "it": "Lava le fragole, togli il picciolo e tagliale a pezzi. Mescolale con lo zucchero e il succo di limone e lasciale in infusione per un po' (anche tutta la notte in frigo).",
         "en": "Wash and hull the strawberries and cut them into pieces. Mix with the sugar and lemon juice and leave to macerate for a while (even overnight in the fridge)."
       },
-      "actions": [{"action": "hull-strawberries", "units": 10}],
+      "actions": [
+        {
+          "action": "hull-strawberries",
+          "units": 10
+        }
+      ],
       "passive_min": 120,
       "original_time": "lascio in infusione per un po' (a volte anche tutta la notte in frigo)"
     },
@@ -57,6 +97,9 @@
       "en": "With organic strawberries, which hold little water, the jam sets very thick; with ordinary ones it stays a bit runny: in that case blend it briefly with an immersion blender."
     }
   ],
-  "source": {"file": "DOLCI/Conserve/MARMELLATA DI FRAGOLE di Rossanina.doc", "credit": "Rossanina"},
+  "source": {
+    "file": "DOLCI/Conserve/MARMELLATA DI FRAGOLE di Rossanina.doc",
+    "credit": "Rossanina"
+  },
   "reviewed": false
 }

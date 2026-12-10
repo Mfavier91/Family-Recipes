@@ -1,0 +1,191 @@
+{
+  "id": "pastiera-eretica",
+  "title": {
+    "it": "Pastiera eretica",
+    "en": "\"Heretical\" pastiera (Neapolitan Easter tart)"
+  },
+  "description": {
+    "it": "Pastiera semplificata della mamma, a dosi «a spanne», con frolla pronta, grano già cotto e crema pasticcera pronta. Molto buona.",
+    "en": "Mum's simplified pastiera with rough-and-ready amounts, using ready-made shortcrust, pre-cooked wheat and ready-made custard. Very good."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno",
+    "pasqua"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "tart",
+      "tarts"
+    ]
+  },
+  "equipment": [
+    "oven-dish",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Pasta",
+        "en": "Pastry"
+      }
+    },
+    {
+      "ingredient": "ready-shortcrust-pastry",
+      "grams": 460,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 fogli di pasta frolla pronta"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "cooked-wheat",
+      "grams": 700,
+      "estimated": true,
+      "original": "una confezione di grano già cotto (circa 700 g)"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 180,
+      "unit": "g"
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 250
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 230,
+      "original": "230 g zucchero (180 sono già ok)",
+      "note": {
+        "it": "bastano anche 180 g",
+        "en": "180 g is already enough"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 165,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 uova"
+    },
+    {
+      "ingredient": "candied-orange-peel",
+      "grams": 150,
+      "note": {
+        "it": "tritata",
+        "en": "chopped"
+      }
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "zeste di un limone … tritate"
+    },
+    {
+      "ingredient": "orange-zest",
+      "grams": 5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "zeste … di un'arancia tritate"
+    },
+    {
+      "ingredient": "orange-blossom-aroma",
+      "grams": 2,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 fialetta aroma di fiori d'arancio"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 1,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 bustine vanillina"
+    },
+    {
+      "recipe": "crema-pasticcera",
+      "grams": 125,
+      "original": "125 g crema pasticcera (una confezione di crema pasticcera – stile budino – del Penny)",
+      "note": {
+        "it": "la mamma usa una confezione di crema pronta tipo budino (Penny)",
+        "en": "Mum uses a ready-made pudding-style custard pot (Penny)"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "pizzico sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Scalda il grano con il latte sul fuoco, mescolando finché diventa cremoso. Lascia raffreddare.",
+        "en": "Heat the wheat with the milk, stirring until creamy. Leave to cool."
+      },
+      "active_min": 8,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Unisci al grano tutti gli altri ingredienti del ripieno e mescola bene.",
+        "en": "Add all the other filling ingredients to the wheat and mix well."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Fodera lo stampo con un foglio di frolla, versa il ripieno e con il secondo foglio ritaglia delle strisce da disporre in diagonale sopra.",
+        "en": "Line the dish with one sheet of pastry, pour in the filling, and cut the second sheet into strips to lay diagonally on top."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Cuoci a 170 °C per almeno un'ora, anche un'ora e mezza, finché la superficie è ben dorata.",
+        "en": "Bake at 170 °C for at least an hour, up to an hour and a half, until the top is well browned."
+      },
+      "passive_min": 75,
+      "original_time": "Cuocere a 170° per un'ora almeno, anche 1 ora e ½ finché la superficie non sia ben dorata"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Dosi «a spanne», liberamente tratte da una ricetta di Sal De Riso: per questo la mamma la chiama eretica.",
+      "en": "Rough-and-ready amounts, loosely based on a recipe by Sal De Riso: that's why Mum calls it heretical."
+    },
+    {
+      "it": "La mamma non aveva la teglia giusta e ha usato una pirofila di ceramica; pensava di provare con una teglia usa e getta.",
+      "en": "Mum didn't have the right tin and used a ceramic dish; she thought of trying a disposable tray."
+    },
+    {
+      "it": "Versione senza glutine: al posto del grano usa il miglio (e una frolla senza glutine). Ammolla 200 g di miglio in chicchi in acqua per una ventina di minuti, sciacqualo e scolalo. Porta a bollore 1 litro di latte, aggiungi il miglio e un pizzico di sale e cuoci coperto a fiamma bassa per 20-25 minuti. Da freddo ammorbidiscilo con poco latte.",
+      "en": "Gluten-free version: use millet instead of wheat (and gluten-free shortcrust). Soak 200 g of millet grains in water for about 20 minutes, rinse and drain. Bring 1 litre of milk to the boil, add the millet and a pinch of salt and cook covered over low heat for 20–25 minutes. Once cold, loosen it with a little milk."
+    },
+    {
+      "it": "Al posto della crema pronta puoi usare la crema pasticcera dello zio Piero.",
+      "en": "Instead of ready-made custard you can use Uncle Piero's pastry cream."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Pastiera/AAA PASTIERA eretica fatta da me.odt",
+    "credit": "Sal De Riso"
+  },
+  "reviewed": false
+}

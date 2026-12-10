@@ -1,0 +1,128 @@
+{
+  "id": "pasta-speck-e-curcuma",
+  "title": {
+    "it": "Pasta speck e curcuma",
+    "en": "Pasta with speck and turmeric"
+  },
+  "description": {
+    "it": "Un primo veloce per due: speck saltato con scalogno e vino bianco, legato con panna e curcuma.",
+    "en": "A quick pasta for two: speck sautéed with shallot and white wine, bound with cream and turmeric."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 2,
+  "equipment": [
+    "frying-pan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "speck",
+      "grams": 50,
+      "original": "50 g di speck affettato sottile",
+      "note": {
+        "it": "affettato sottile",
+        "en": "thinly sliced"
+      }
+    },
+    {
+      "ingredient": "shallot",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 scalogno"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio d'olio extravergine di oliva"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 37.5,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2-3 cucchiai di vino bianco secco",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di panna fresca (o latte e maizena)",
+      "note": {
+        "it": "o latte e maizena",
+        "en": "or milk and cornflour"
+      }
+    },
+    {
+      "ingredient": "turmeric",
+      "to_taste": true,
+      "original": "poca curcuma"
+    },
+    {
+      "ingredient": "pasta",
+      "grams": 160
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "abbondante acqua salata"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia lo speck a listarelle non troppo lunghe (2-3 cm). Sbuccia lo scalogno e tritalo finemente.",
+        "en": "Cut the speck into short strips (2–3 cm). Peel the shallot and chop it finely."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "In una padella fai dorare dolcemente lo scalogno nell'olio a fiamma media. Aggiungi lo speck e una macinata di pepe e saltalo qualche minuto a fiamma vivace, girando spesso.",
+        "en": "In a frying pan gently fry the shallot in the oil over a medium heat until golden. Add the speck and some ground pepper and sauté for a few minutes over a high heat, stirring often."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Bagna con il vino, aggiungi altro pepe e lascia evaporare. Spegni, unisci la panna e la curcuma, mescola e copri.",
+        "en": "Pour in the wine, add more pepper and let it evaporate. Turn off the heat, stir in the cream and turmeric and cover."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Lessa la pasta in abbondante acqua salata. Poco prima di scolarla versa un mestolo della sua acqua nella padella del condimento e riaccendi il fuoco.",
+        "en": "Cook the pasta in plenty of salted water. Just before draining, add a ladle of the cooking water to the sauce pan and turn the heat back on."
+      },
+      "active_min": 2,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Salta la pasta scolata nel condimento a fiamma vivace per qualche minuto, girando spesso. Servi subito.",
+        "en": "Toss the drained pasta in the sauce over a high heat for a few minutes, stirring often. Serve at once."
+      },
+      "active_min": 3
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/Pasta speck e curcuma.doc"
+  },
+  "reviewed": false
+}

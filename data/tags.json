@@ -18,5 +18,7 @@
   "forno": {"it": "Al forno", "en": "Oven-baked"},
   "mondo": {"it": "Cucina dal mondo", "en": "World cuisine"},
   "natale": {"it": "Natale", "en": "Christmas"},
-  "pasqua": {"it": "Pasqua", "en": "Easter"}
+  "pasqua": {"it": "Pasqua", "en": "Easter"},
+  "colazione": {"it": "Colazione e merenda", "en": "Breakfast and snacks"},
+  "lievito-madre": {"it": "Lievito madre", "en": "Sourdough"}
 }

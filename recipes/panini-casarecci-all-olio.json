@@ -1,0 +1,136 @@
+{
+  "id": "panini-casarecci-all-olio",
+  "title": {
+    "it": "Panini casarecci all'olio delle sorelle Simili",
+    "en": "Homestyle olive oil rolls (Sorelle Simili)"
+  },
+  "description": {
+    "it": "Panini all'olio con biga, a impasto duretto, da formare in tante forme classiche.",
+    "en": "Olive oil rolls with a biga and a firm dough, to shape in many classic forms."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 6,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Biga",
+        "en": "Biga"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 50
+    },
+    {
+      "ingredient": "water",
+      "grams": 25
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 2
+    },
+    {
+      "heading": {
+        "it": "Impasto (più tutta la biga)",
+        "en": "Dough (plus all the biga)"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 300,
+      "original": "300 g farina"
+    },
+    {
+      "ingredient": "water",
+      "grams": 130
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 10
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "original": "30 g olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Impasta la biga e falla lievitare a temperatura ambiente per tutta la notte (8–10 ore).",
+        "en": "Mix the biga and let it rise at room temperature overnight (8–10 hours)."
+      },
+      "active_min": 3,
+      "passive_min": 540,
+      "original_time": "far lievitare a temperatura ambiente per tutta la notte (in alternativa 8-10 ore)"
+    },
+    {
+      "text": {
+        "it": "Impasta la biga con gli altri ingredienti, sbattendo bene: l'impasto dev'essere duretto.",
+        "en": "Knead the biga with the other ingredients, slapping the dough well: it should be firm."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Dividi in palline da 90 g, spianale a ovale, arrotolale a filoncino e stendile in una striscia spessa ½ cm. Dai la forma che preferisci (carciofo, montasù, mustafà, crocetta, barilino…).",
+        "en": "Divide into 90 g balls, flatten them into ovals, roll them into small logs and roll out into strips ½ cm thick. Shape as you like (artichoke, montasù, mustafà, little cross, barrel…)."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 6
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Disponi sulla teglia, copri con uno straccio umido e fai lievitare circa 50 minuti.",
+        "en": "Place on the tray, cover with a damp cloth and let rise for about 50 minutes."
+      },
+      "passive_min": 50,
+      "original_time": "far levare per circa 50'"
+    },
+    {
+      "text": {
+        "it": "Spennella con acqua e cuoci a 200 °C per 10 minuti, poi abbassa a 180 °C e prosegui per altri 20 (controlla!).",
+        "en": "Brush with water and bake at 200 °C for 10 minutes, then lower to 180 °C and bake for 20 more (check!)."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "cuocere a 200° per 10', abbassare a 180° e proseguire per altri 20' (controllare!!!)"
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Pane all olio delle Simili.doc",
+    "credit": "Sorelle Simili, «Pane e roba dolce»"
+  },
+  "reviewed": false
+}

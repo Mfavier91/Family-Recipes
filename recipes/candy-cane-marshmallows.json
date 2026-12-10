@@ -1,0 +1,177 @@
+{
+  "id": "candy-cane-marshmallows",
+  "title": {
+    "it": "Marshmallow candy cane",
+    "en": "Candy-cane marshmallows"
+  },
+  "description": {
+    "it": "Marshmallow fatti in casa, aromatizzati alla menta e marmorizzati di rosso: sanno di meringa.",
+    "en": "Homemade marshmallows flavoured with peppermint and marbled with red: they taste of meringue."
+  },
+  "tags": [
+    "dolce",
+    "natale",
+    "senza-glutine"
+  ],
+  "servings": 36,
+  "servings_unit": {
+    "it": [
+      "cubetto",
+      "cubetti"
+    ],
+    "en": [
+      "cube",
+      "cubes"
+    ]
+  },
+  "pan": {
+    "shape": "rect",
+    "w_cm": 23,
+    "l_cm": 23
+  },
+  "equipment": [
+    "saucepan",
+    "meat-thermometer",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "sugar",
+      "grams": 460,
+      "note": {
+        "it": "semolato",
+        "en": "granulated"
+      }
+    },
+    {
+      "ingredient": "glucose-syrup",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un cucchiaio di glucosio"
+    },
+    {
+      "ingredient": "water",
+      "grams": 175,
+      "unit": "g"
+    },
+    {
+      "ingredient": "gelatine-sheets",
+      "grams": 24
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 80,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 albumi grandi"
+    },
+    {
+      "ingredient": "mint-extract",
+      "to_taste": true,
+      "original": "estratto di menta, vaniglia, o ciò che preferite",
+      "note": {
+        "it": "o vaniglia o un altro aroma",
+        "en": "or vanilla or another flavouring"
+      }
+    },
+    {
+      "ingredient": "food-colouring",
+      "to_taste": true,
+      "original": "colorante per alimenti, facoltativo",
+      "note": {
+        "it": "rosso, facoltativo",
+        "en": "red, optional"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "zucchero a velo per la teglia"
+    },
+    {
+      "ingredient": "seed-oil",
+      "to_taste": true,
+      "original": "olio di semi per la teglia"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti la gelatina in acqua fredda a idratarsi. Fodera una teglia quadrata da 23 cm con carta forno, spennellala con pochissimo olio e spolverala di zucchero a velo.",
+        "en": "Soak the gelatine in cold water. Line a 23 cm square tin with baking paper, brush it with very little oil and dust with icing sugar."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "In un pentolino non troppo largo metti zucchero, acqua e glucosio e scalda a fiamma media mescolando finché lo zucchero si scioglie. Poi alza un po' la fiamma e cuoci con il termometro fino a 130 °C.",
+        "en": "Put the sugar, water and glucose in a not-too-wide saucepan and heat over a medium flame, stirring, until the sugar dissolves. Then raise the heat a little and cook, with a thermometer in, to 130 °C."
+      },
+      "active_min": 3,
+      "passive_min": 12
+    },
+    {
+      "text": {
+        "it": "Quando lo sciroppo è quasi a temperatura, comincia a montare gli albumi con le fruste elettriche. Raggiunti i 130 °C, togli dal fuoco, aggiungi subito la gelatina ben strizzata e mescola finché si scioglie.",
+        "en": "When the syrup is nearly at temperature, start whipping the egg whites with the electric mixer. At 130 °C, take the pan off the heat, add the well-squeezed gelatine straight away and stir until it dissolves."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Con le fruste a velocità media, versa piano lo sciroppo sugli albumi. Aggiungi l'aroma, alza la velocità e continua a montare per almeno 10 minuti, ma non oltre 15, finché il composto è bianco e ben legato.",
+        "en": "With the mixer on medium speed, slowly pour the syrup onto the whites. Add the flavouring, increase the speed and keep beating for at least 10 minutes but no more than 15, until the mixture is white and thick."
+      },
+      "active_min": 12,
+      "original_time": "continuando a battere per non meno di 10 minuti. Non battete oltre i 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Versa subito il composto nella teglia e livellalo con una spatola. Se vuoi, fai tante piccole macchie di colorante sulla superficie con uno stecchino e trascinale per marmorizzarla.",
+        "en": "Pour the mixture into the tin straight away and level it with a spatula. If you like, dot food colouring over the surface with a toothpick and drag it through to marble it."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Lascia asciugare a temperatura ambiente per qualche ora, o meglio una notte. Taglia a cubi con un coltello affilato passato nello zucchero a velo.",
+        "en": "Leave to set at room temperature for a few hours, or better overnight. Cut into cubes with a sharp knife dipped in icing sugar."
+      },
+      "active_min": 10,
+      "passive_min": 480,
+      "original_time": "Far asciugare il tutto a temperatura ambiente per qualche ora, o meglio una notte"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Non montare oltre i 15 minuti: il marshmallow comincia a solidificare ed è difficile stenderlo.",
+      "en": "Do not beat for more than 15 minutes: the marshmallow starts to set and becomes hard to spread."
+    },
+    {
+      "it": "Al riparo dall'umidità si conservano anche due settimane.",
+      "en": "Kept away from humidity, they last up to two weeks."
+    },
+    {
+      "it": "Vengono benissimo anche con le normali fruste elettriche, senza planetaria. Fatti in casa sono molto più buoni di quelli comprati.",
+      "en": "They work very well with an ordinary electric hand mixer, no stand mixer needed. Homemade ones are far better than shop-bought."
+    },
+    {
+      "it": "Incartati uno a uno come caramelle sono perfetti nella calza della Befana. Si possono usare anche per fare la pasta di zucchero ai marshmallow (MMF).",
+      "en": "Wrapped one by one like sweets, they are perfect for an Epiphany stocking. They can also be used to make marshmallow fondant (MMF)."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/piccola pasticceria/arabafeliceincucina.com-Candy-Cane Marshmallows.pdf",
+    "url": "https://www.arabafeliceincucina.com/2011/01/candy-cane-marshmallows.html",
+    "url_status": "ok",
+    "checked": "2026-12-09",
+    "credit": "Araba Felice in cucina (blog), da Martha Stewart"
+  },
+  "reviewed": false
+}

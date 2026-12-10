@@ -1,0 +1,105 @@
+{
+  "id": "pancake-al-kimchi",
+  "title": {
+    "it": "Pancake al kimchi (kimchijeon)",
+    "en": "Kimchi pancake (kimchijeon)"
+  },
+  "description": {
+    "it": "Frittella coreana croccante di kimchi e cipolla.",
+    "en": "Crispy Korean pancake of kimchi and onion."
+  },
+  "tags": [
+    "antipasto",
+    "mondo"
+  ],
+  "servings": 2,
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "kimchi",
+      "grams": 200,
+      "note": {
+        "it": "strizzato e tagliato",
+        "en": "squeezed and chopped"
+      }
+    },
+    {
+      "ingredient": "kimchi",
+      "grams": 25,
+      "original": "brina 25gr",
+      "note": {
+        "it": "il liquido del kimchi",
+        "en": "the kimchi liquid"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "cipolla 1"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 2,
+      "unit": "tsp",
+      "original": "zucchero mezzo cucchiaino (2gr)"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 50,
+      "original": "farina 50 gr"
+    },
+    {
+      "ingredient": "water",
+      "grams": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "seed-oil",
+      "to_taste": true,
+      "original": "olio qb per soffriggere"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Strizza il kimchi tenendo da parte il liquido, e taglialo a pezzetti. Affetta sottile la cipolla.",
+        "en": "Squeeze the kimchi, keeping the liquid, and chop it. Slice the onion thinly."
+      },
+      "active_min": 3,
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Mescola farina, acqua, zucchero e liquido del kimchi in una pastella, poi unisci kimchi e cipolla.",
+        "en": "Mix the flour, water, sugar and kimchi liquid into a batter, then stir in the kimchi and onion."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Friggi in una padella con un velo d'olio caldo, schiacciando la frittella sottile, circa 4 minuti per lato finché è dorata e croccante.",
+        "en": "Fry in a pan with a film of hot oil, pressing the pancake thin, about 4 minutes per side until golden and crisp."
+      },
+      "active_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/kimchi pancake.txt"
+  },
+  "reviewed": false
+}

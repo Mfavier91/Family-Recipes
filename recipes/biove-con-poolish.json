@@ -1,0 +1,165 @@
+{
+  "id": "biove-con-poolish",
+  "title": {
+    "it": "Biove con poolish",
+    "en": "Biove rolls with poolish"
+  },
+  "description": {
+    "it": "Biove piemontesi con poolish e strutto, dal sito di Gennarino, riviste dalla mamma.",
+    "en": "Piedmontese biove rolls with a poolish and lard, from the Gennarino website, revised by Mum."
+  },
+  "tags": [
+    "pane",
+    "forno"
+  ],
+  "servings": 12,
+  "servings_unit": {
+    "it": [
+      "biova",
+      "biove"
+    ],
+    "en": [
+      "biova",
+      "biove"
+    ]
+  },
+  "equipment": [
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Poolish",
+        "en": "Poolish"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 300,
+      "original": "300 gr di farina forte"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 7.5,
+      "estimated": true,
+      "original": "7-8 gr di lievito di birra"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 600,
+      "original": "Farina: 600 gr"
+    },
+    {
+      "ingredient": "water",
+      "grams": 195
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 18
+    },
+    {
+      "ingredient": "salt",
+      "grams": 18
+    },
+    {
+      "ingredient": "lard",
+      "grams": 45
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una ciotola capiente impasta 300 g di farina, 300 g di acqua e il lievito: viene un impasto molto morbido. Lascialo fermentare a temperatura ambiente (22–24 °C) per 2 ore.",
+        "en": "In a large bowl mix 300 g of flour, 300 g of water and the yeast: it makes a very soft batter. Leave it to ferment at room temperature (22–24 °C) for 2 hours."
+      },
+      "active_min": 3,
+      "passive_min": 120,
+      "original_time": "lasciare fermentare a temperatura ambiente, 22-24° per 2 ore"
+    },
+    {
+      "text": {
+        "it": "Unisci al poolish tutti gli altri ingredienti tranne il sale e impasta; aggiungi il sale a metà lavorazione. Impasta bene e a lungo.",
+        "en": "Add all the other ingredients except the salt to the poolish and knead; add the salt halfway through. Knead well and for a long time."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia riposare l'impasto 15–20 minuti.",
+        "en": "Let the dough rest for 15–20 minutes."
+      },
+      "passive_min": 17.5,
+      "original_time": "farlo riposare per 15-20 minuti"
+    },
+    {
+      "text": {
+        "it": "Dividi in 6 pezzi da circa 250 g. Stendi e piega ogni pezzo in tre per 4–5 volte, poi chiudilo a palla. Stendi ogni palla in un ovale e arrotolala a cilindro. Quando hai fatto tutti i pezzi, partendo dal primo stendi ciascuno in una striscia sottile e arrotolalo a chiocciola.",
+        "en": "Divide into 6 pieces of about 250 g. Roll out and fold each piece in three 4–5 times, then shape into a ball. Roll each ball into an oval and roll it up into a cylinder. When all are done, starting from the first one, roll each into a thin strip and roll it up into a snail."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 6
+        }
+      ],
+      "active_min": 20
+    },
+    {
+      "text": {
+        "it": "Fai lievitare in un ambiente tiepido (27–28 °C) e umido per circa 40 minuti, tra strofinacci che tengano separati i pezzi.",
+        "en": "Let them rise somewhere warm (27–28 °C) and humid for about 40 minutes, between cloths that keep the pieces apart."
+      },
+      "passive_min": 40,
+      "original_time": "per circa 40 minuti"
+    },
+    {
+      "text": {
+        "it": "Dividi ogni chiocciola a metà con un coltello grosso o una spatola e incidi la parte centrale con una lametta. Comprimi leggermente le punte.",
+        "en": "Cut each snail in half with a large knife or scraper and score the middle with a blade. Press the ends together slightly."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Cuoci a 200 °C per circa 20 minuti.",
+        "en": "Bake at 200 °C for about 20 minutes."
+      },
+      "passive_min": 20,
+      "original_time": "infornare a 200° per circa 20 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma ha rivisto la ricetta del sito di Gennarino; le biove della foto sul sito erano state fatte da Maria Teresa.",
+      "en": "Mum revised the recipe from the Gennarino website; the biove in the website photo were made by Maria Teresa."
+    },
+    {
+      "it": "Sul sito ci sono le foto del taglio e dell'incisione.",
+      "en": "The website has photos of the cutting and scoring."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Biove di Maria Teresa Gennarino RIVISTE DA ME.doc",
+    "url": "http://www.gennarino.org/biove2.htm",
+    "url_status": "ok",
+    "checked": "2026-12-09",
+    "credit": "Gennarino (gennarino.org)"
+  },
+  "reviewed": false
+}

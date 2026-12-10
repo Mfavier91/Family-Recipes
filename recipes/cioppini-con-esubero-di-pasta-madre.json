@@ -1,0 +1,126 @@
+{
+  "id": "cioppini-con-esubero-di-pasta-madre",
+  "title": {
+    "it": "Cioppini con esubero di pasta madre",
+    "en": "Sourdough discard bread twists (cioppini)"
+  },
+  "description": {
+    "it": "Panini croccanti arrotolati, velocissimi, per usare l'esubero della pasta madre il giorno del rinfresco.",
+    "en": "Quick, crisp rolled bread twists to use up sourdough discard on feeding day."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "lievito-madre"
+  ],
+  "servings": 25,
+  "servings_unit": {
+    "it": [
+      "cioppino",
+      "cioppini"
+    ],
+    "en": [
+      "twist",
+      "twists"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "sourdough-starter",
+      "grams": 350,
+      "note": {
+        "it": "esubero non rinfrescato",
+        "en": "unfed discard"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 175,
+      "original": "175 g di farina di grano tenero macinata a pietra",
+      "note": {
+        "it": "macinata a pietra",
+        "en": "stone-ground"
+      }
+    },
+    {
+      "ingredient": "honey",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di miele"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 64,
+      "unit": "ml",
+      "estimated": true,
+      "original": "70 ml di olio extra vergine di oliva"
+    },
+    {
+      "ingredient": "water",
+      "grams": 35,
+      "unit": "ml",
+      "estimated": true,
+      "original": "35 ml circa di acqua tiepida"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 12
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "to_taste": true,
+      "original": "semi di sesamo o papavero",
+      "note": {
+        "it": "o di papavero",
+        "en": "or poppy seeds"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "un po' d'olio per spennellare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti nella planetaria tutti gli ingredienti tranne il sale e impasta fino a ottenere un panetto sodo ed elastico; aggiungi il sale alla fine. L'acqua è indicativa: regolala perché la farina venga tutta assorbita.",
+        "en": "Put all the ingredients except the salt in the stand mixer and knead into a firm, elastic dough; add the salt at the end. The water is only a guide: adjust it so all the flour is absorbed."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Dividi in pezzetti da circa 25 g e falli rotolare tra le mani a pallina. Stendi ogni pallina col mattarello e arrotolala su se stessa a formare il cioppino.",
+        "en": "Divide into pieces of about 25 g and roll them into balls between your hands. Roll out each ball with the rolling pin and roll it up on itself to make the twist."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 25
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Disponili sulla teglia coperta di carta forno, spennellali con un po' d'olio, cospargili di semi e cuocili in forno statico già caldo a 180 °C fino a doratura, circa 20 minuti.",
+        "en": "Place them on a tray lined with baking paper, brush with a little oil, sprinkle with seeds and bake in a preheated conventional oven at 180 °C until golden, about 20 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 20,
+      "original_time": "fino a doratura (circa una ventina di minuti)"
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/AAA Cioppini con esubero di pasta madre.doc",
+    "credit": "La cuoca in giallo (blog)"
+  },
+  "reviewed": false
+}

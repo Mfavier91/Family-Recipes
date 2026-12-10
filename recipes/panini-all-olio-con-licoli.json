@@ -1,0 +1,171 @@
+{
+  "id": "panini-all-olio-con-licoli",
+  "title": {
+    "it": "Panini all'olio e latte con licoli",
+    "en": "Olive oil and milk rolls with licoli"
+  },
+  "description": {
+    "it": "Panini morbidissimi con olio, latte e lievito naturale liquido (licoli), a lunga lievitazione.",
+    "en": "Very soft rolls with olive oil, milk and liquid sourdough starter (licoli), with a long rise."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "lievito-madre"
+  ],
+  "servings": 16,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievito naturale rinfrescato (150 g)",
+        "en": "Refreshed starter (150 g)"
+      }
+    },
+    {
+      "recipe": "licoli-con-uva",
+      "grams": 120,
+      "original": "70 g di licoli freddo + 50 g di licoli freddo di frigo"
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 30,
+      "original": "30 g di farina (unita a 70 g di licoli la sera prima)"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 600,
+      "original": "600 gr farina 0 o 00 (con un poco di manitoba)",
+      "note": {
+        "it": "o 00, con un po' di Manitoba",
+        "en": "or type 00, with a little Manitoba flour"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 150,
+      "unit": "ml",
+      "original": "150 ml acqua"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 155,
+      "unit": "ml",
+      "estimated": true,
+      "original": "150 ml latte"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 8,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 36,
+      "unit": "ml",
+      "estimated": true,
+      "original": "40 ml olio extravergine d'oliva"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "La sera prima mescola 70 g di licoli freddo con 30 g di farina e lascialo lievitare tutta la notte. Al mattino aggiungi altri 50 g di licoli freddo preso dal frigo: avrai 150 g di lievito rinfrescato.",
+        "en": "The evening before, mix 70 g of cold licoli with 30 g of flour and let it rise overnight. In the morning add another 50 g of cold licoli from the fridge: you will have 150 g of refreshed starter."
+      },
+      "active_min": 3,
+      "passive_min": 600,
+      "original_time": "facendo lievitare tutta notte"
+    },
+    {
+      "text": {
+        "it": "In una ciotola capiente stempera il lievito con l'acqua e il latte, mescolando con un cucchiaio di legno, poi unisci l'olio. Versa piano piano la farina mescolata con il sale e amalgama finché la pasta si stacca dalle pareti.",
+        "en": "In a large bowl dissolve the starter in the water and milk, stirring with a wooden spoon, then add the oil. Slowly add the flour mixed with the salt and combine until the dough comes away from the sides of the bowl."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Rovescia l'impasto sul piano di lavoro e lavoralo per 20 minuti.",
+        "en": "Turn the dough onto the work surface and knead for 20 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.2
+        }
+      ],
+      "original_time": "lavoratelo per 20 minuti"
+    },
+    {
+      "text": {
+        "it": "Coprilo con una grande ciotola a campana e una copertina di lana e lascialo lievitare 4 ore.",
+        "en": "Cover it with a large upturned bowl and a woollen blanket and let it rise for 4 hours."
+      },
+      "passive_min": 240,
+      "original_time": "fate lievitare 4 ore"
+    },
+    {
+      "text": {
+        "it": "Forma i panini, mettili sulla teglia e lasciali riposare ancora 3-4 ore.",
+        "en": "Shape the rolls, place them on the tray and let them rest for another 3–4 hours."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 16
+        }
+      ],
+      "passive_min": 210,
+      "original_time": "fate riposare,ancora per 3/4 ore"
+    },
+    {
+      "text": {
+        "it": "Spennella i panini con acqua e cuocili a 180 °C per 20-30 minuti, secondo il forno.",
+        "en": "Brush the rolls with water and bake at 180 °C for 20–30 minutes, depending on your oven."
+      },
+      "active_min": 2,
+      "passive_min": 25,
+      "original_time": "Infornate a 180° per 20/30 minuti,dipende dal vostro forno"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma fa lievitare l'impasto in un contenitore di plastica chiuso, 2 ore sul termosifone e poi avvolto in una coperta.",
+      "en": "Mum lets the dough rise in a closed plastic container, 2 hours on the radiator and then wrapped in a blanket."
+    },
+    {
+      "it": "Vengono morbidissimi!",
+      "en": "They come out very soft!"
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/LIEVITO solo naturale/LICOLI PANINI ALL olio e latte.doc"
+  },
+  "reviewed": false
+}

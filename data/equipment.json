@@ -1,18 +1,58 @@
 {
+  "baking-stone": {
+    "name": {"it": "Pietra refrattaria", "en": "Baking stone"},
+    "kind": "tool"
+  },
   "baking-tray": {
     "name": {"it": "Teglia da forno", "en": "Baking tray"},
     "kind": "pan"
+  },
+  "blender": {
+    "name": {"it": "Frullatore", "en": "Blender"},
+    "kind": "tool"
+  },
+  "blowtorch": {
+    "name": {"it": "Cannello da cucina", "en": "Kitchen blowtorch"},
+    "kind": "tool"
   },
   "bottles": {
     "name": {"it": "Bottiglie", "en": "Bottles"},
     "kind": "tool"
   },
   "bread-machine": {
-    "name": {"it": "Macchina del pane (facoltativa)", "en": "Bread machine (optional)"},
+    "name": {"it": "Macchina del pane", "en": "Bread machine"},
     "kind": "tool"
+  },
+  "cake-ring": {
+    "name": {"it": "Anello per torte (cerchio d'acciaio)", "en": "Cake ring"},
+    "kind": "pan"
+  },
+  "cheesecloth": {
+    "name": {"it": "Telo per formaggi", "en": "Cheesecloth"},
+    "kind": "tool"
+  },
+  "chiffon-tin": {
+    "name": {"it": "Stampo da chiffon cake", "en": "Chiffon cake tube tin"},
+    "kind": "pan"
   },
   "cooling-rack": {
     "name": {"it": "Gratella", "en": "Cooling rack"},
+    "kind": "tool"
+  },
+  "crepe-pan": {
+    "name": {"it": "Padella per crêpes antiaderente", "en": "Non-stick crêpe pan"},
+    "kind": "tool"
+  },
+  "flame-diffuser": {
+    "name": {"it": "Spargifiamma", "en": "Heat diffuser"},
+    "kind": "tool"
+  },
+  "food-mill": {
+    "name": {"it": "Passaverdura", "en": "Food mill"},
+    "kind": "tool"
+  },
+  "food-processor": {
+    "name": {"it": "Mixer / robot da cucina", "en": "Food processor"},
     "kind": "tool"
   },
   "frying-pan": {
@@ -23,8 +63,16 @@
     "name": {"it": "Barattolo di vetro a chiusura ermetica", "en": "Airtight glass jar"},
     "kind": "tool"
   },
+  "grill-pan": {
+    "name": {"it": "Bistecchiera", "en": "Griddle pan"},
+    "kind": "tool"
+  },
   "hand-mixer": {
     "name": {"it": "Fruste elettriche", "en": "Electric hand mixer"},
+    "kind": "tool"
+  },
+  "ice-cream-maker": {
+    "name": {"it": "Gelatiera", "en": "Ice-cream maker"},
     "kind": "tool"
   },
   "immersion-blender": {
@@ -35,17 +83,105 @@
     "name": {"it": "Vasetti per conserve", "en": "Preserving jars"},
     "kind": "tool"
   },
+  "kitchen-string": {
+    "name": {"it": "Spago da cucina", "en": "Kitchen string"},
+    "kind": "tool"
+  },
   "large-pot": {
     "name": {"it": "Pentola capiente", "en": "Large pot"},
+    "kind": "tool"
+  },
+  "loaf-tin": {
+    "name": {"it": "Stampo da plumcake", "en": "Loaf tin"},
+    "kind": "pan"
+  },
+  "meat-thermometer": {
+    "name": {"it": "Termometro da cucina", "en": "Kitchen thermometer"},
+    "kind": "tool"
+  },
+  "melon-baller": {
+    "name": {"it": "Scavino", "en": "Melon baller"},
+    "kind": "tool"
+  },
+  "microwave": {
+    "name": {"it": "Forno a microonde", "en": "Microwave"},
+    "kind": "tool"
+  },
+  "mortar": {
+    "name": {"it": "Mortaio", "en": "Mortar and pestle"},
+    "kind": "tool"
+  },
+  "muffin-tin": {
+    "name": {"it": "Stampo per muffin", "en": "Muffin tin"},
+    "kind": "pan"
+  },
+  "oven-dish": {
+    "name": {"it": "Pirofila", "en": "Baking dish"},
+    "kind": "pan"
+  },
+  "pasta-machine": {
+    "name": {"it": "Macchina per la pasta", "en": "Pasta machine"},
+    "kind": "tool"
+  },
+  "piping-bag": {
+    "name": {"it": "Sac à poche", "en": "Piping bag"},
+    "kind": "tool"
+  },
+  "potato-ricer": {
+    "name": {"it": "Schiacciapatate", "en": "Potato ricer"},
+    "kind": "tool"
+  },
+  "pressure-cooker": {
+    "name": {"it": "Pentola a pressione", "en": "Pressure cooker"},
+    "kind": "tool"
+  },
+  "proofing-basket": {
+    "name": {"it": "Cestino per lievitazione (banneton)", "en": "Proofing basket (banneton)"},
+    "kind": "tool"
+  },
+  "ramekins": {
+    "name": {"it": "Ciotoline o vasetti monoporzione", "en": "Ramekins (individual pots)"},
+    "kind": "tool"
+  },
+  "ring-mould": {
+    "name": {"it": "Stampo a ciambella", "en": "Ring (bundt) tin"},
+    "kind": "pan"
+  },
+  "rolling-pin": {
+    "name": {"it": "Mattarello", "en": "Rolling pin"},
     "kind": "tool"
   },
   "saucepan": {
     "name": {"it": "Pentolino", "en": "Saucepan"},
     "kind": "tool"
   },
+  "silicone-moulds": {
+    "name": {"it": "Stampini di silicone", "en": "Silicone moulds"},
+    "kind": "pan"
+  },
+  "skewers": {
+    "name": {"it": "Spiedini", "en": "Skewers"},
+    "kind": "tool"
+  },
+  "sous-vide": {
+    "name": {"it": "Roner (sous vide)", "en": "Sous-vide circulator"},
+    "kind": "tool"
+  },
+  "spaetzle-maker": {
+    "name": {"it": "Grattugia per spätzle", "en": "Spätzle maker"},
+    "kind": "tool"
+  },
   "springform": {
     "name": {"it": "Tortiera", "en": "Cake tin"},
     "kind": "pan"
+  },
+  "stand-mixer": {
+    "name": {"it": "Planetaria", "en": "Stand mixer"},
+    "kind": "tool"
+  },
+  "steamer": {
+    "name": {"it": "Vaporiera", "en": "Steamer"},
+    "kind": "tool"
   },
   "strainer": {
     "name": {"it": "Colino", "en": "Strainer"},
@@ -53,6 +189,18 @@
   },
   "tall-pan": {
     "name": {"it": "Tegame a bordi alti con coperchio", "en": "Deep pan with lid"},
+    "kind": "tool"
+  },
+  "tea-towel": {
+    "name": {"it": "Canovaccio pulito", "en": "Clean tea towel"},
+    "kind": "tool"
+  },
+  "terracotta-pot": {
+    "name": {"it": "Tegame di coccio", "en": "Terracotta pot"},
+    "kind": "tool"
+  },
+  "vacuum-sealer": {
+    "name": {"it": "Macchina per il sottovuoto", "en": "Vacuum sealer"},
     "kind": "tool"
   },
   "whisk": {

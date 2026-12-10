@@ -1,0 +1,169 @@
+{
+  "id": "muffin-al-cioccolato",
+  "title": {
+    "it": "Muffin al cioccolato",
+    "en": "Chocolate muffins"
+  },
+  "description": {
+    "it": "Muffin al cacao con un tocco di caffè e pezzi di cioccolato.",
+    "en": "Cocoa muffins with a hint of coffee and chocolate chunks."
+  },
+  "tags": [
+    "dolce",
+    "colazione",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 12,
+  "servings_unit": {
+    "it": [
+      "muffin",
+      "muffin"
+    ],
+    "en": [
+      "muffin",
+      "muffins"
+    ]
+  },
+  "equipment": [
+    "muffin-tin",
+    "whisk",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Ingredienti secchi",
+        "en": "Dry ingredients"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 300,
+      "original": "300 gr farina"
+    },
+    {
+      "ingredient": "cocoa",
+      "grams": 50
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 10,
+      "unit": "g"
+    },
+    {
+      "ingredient": "baking-soda",
+      "grams": 2.5,
+      "unit": "g"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2.5,
+      "unit": "g"
+    },
+    {
+      "ingredient": "instant-coffee",
+      "grams": 10,
+      "unit": "g",
+      "original": "10 gr caffe in polvere"
+    },
+    {
+      "ingredient": "milk-powder",
+      "grams": 15,
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    },
+    {
+      "heading": {
+        "it": "Ingredienti liquidi",
+        "en": "Wet ingredients"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 150
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 70,
+      "unit": "g",
+      "original": "70 gr olio vegetale"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 275,
+      "unit": "g"
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "grams": 5,
+      "unit": "g"
+    },
+    {
+      "heading": {
+        "it": "Da aggiungere",
+        "en": "To fold in"
+      }
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 200,
+      "original": "cioccolato 200gr",
+      "note": {
+        "it": "a pezzi",
+        "en": "chopped"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Accendi il forno a 190 °C e metti i pirottini nello stampo per muffin.",
+        "en": "Heat the oven to 190 °C and line the muffin tin with paper cases."
+      },
+      "active_min": 3,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "In una ciotola mescola gli ingredienti secchi; in un'altra sbatti uova e zucchero, poi aggiungi olio, latte e vaniglia.",
+        "en": "In one bowl mix the dry ingredients; in another whisk the eggs and sugar, then add the oil, milk and vanilla."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Versa i liquidi sui secchi e mescola appena, solo finché non si vede più farina. Unisci il cioccolato a pezzi.",
+        "en": "Pour the wet ingredients into the dry and stir only until no flour is visible. Fold in the chopped chocolate."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Riempi i pirottini e cuoci circa 20 minuti (lo stecchino deve uscire con poche briciole umide). Lascia raffreddare su una gratella.",
+        "en": "Fill the cases and bake for about 20 minutes (a skewer should come out with a few moist crumbs). Cool on a rack."
+      },
+      "active_min": 3,
+      "passive_min": 20
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/muffin choco.txt"
+  },
+  "reviewed": false
+}

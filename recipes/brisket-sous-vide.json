@@ -1,0 +1,117 @@
+{
+  "id": "brisket-sous-vide",
+  "title": {
+    "it": "Brisket sous vide",
+    "en": "Sous-vide brisket"
+  },
+  "description": {
+    "it": "Punta di petto di manzo con un semplice rub di sale, aglio e pepe, cotta sottovuoto per 48 ore a 63 °C e finita in forno o alla griglia fino a formare una crosta scura.",
+    "en": "Beef brisket with a simple salt, garlic and pepper rub, cooked sous vide for 48 hours at 63 °C and finished in the oven or on the grill until a dark crust forms."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "mondo",
+    "senza-glutine"
+  ],
+  "servings": 8,
+  "equipment": [
+    "sous-vide",
+    "vacuum-sealer",
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "beef-brisket",
+      "grams": 2000,
+      "estimated": true,
+      "original": "Punta di Petto Bovina"
+    },
+    {
+      "heading": {
+        "it": "Rub",
+        "en": "Rub"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 20,
+      "unit": "g",
+      "estimated": true,
+      "original": "4 parti Sale fino",
+      "note": {
+        "it": "fino",
+        "en": "fine"
+      }
+    },
+    {
+      "ingredient": "garlic-powder",
+      "grams": 10,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 parti Aglio in Polvere"
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 parte Pepe nero"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola le spezie del rub, strofinale su tutta la superficie della carne e mettila sottovuoto. Lasciala in frigorifero 4-12 ore, così il sale penetra e le spezie la insaporiscono (dry brining).",
+        "en": "Mix the rub, rub it all over the meat and vacuum-seal it. Leave it in the fridge for 4–12 hours so the salt penetrates and the spices flavour it (dry brining)."
+      },
+      "active_min": 10,
+      "passive_min": 480,
+      "original_time": "Lasciate il petto in frigo per 4-12 ore"
+    },
+    {
+      "text": {
+        "it": "Cuoci con il roner a 63 °C per 48 ore.",
+        "en": "Cook in the sous-vide circulator at 63 °C for 48 hours."
+      },
+      "active_min": 5,
+      "passive_min": 2880,
+      "original_time": "cuocete per 48 ore a 63 gradi utilizzanto un roner"
+    },
+    {
+      "text": {
+        "it": "Se vuoi conservarla (al massimo 5 giorni), immergi subito il sacchetto in acqua molto fredda: non serve a fermare la cottura ma a raffreddare in fretta, così non si sviluppano batteri. Quando è fredda mettila in frigorifero.",
+        "en": "If you want to keep it (5 days at most), plunge the bag straight into very cold water: this is not to stop the cooking but to cool it quickly so no bacteria develop. Once cold, put it in the fridge."
+      },
+      "active_min": 2,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Per finire togli la carne dal sacchetto (puoi tenere i succhi per una salsa) e tamponala con un tovagliolo senza togliere le spezie. Se vuoi aggiungi ancora un po' di rub.",
+        "en": "To finish, take the meat out of the bag (you can keep the juices for a sauce) and pat it dry with a cloth without rubbing off the spices. Add a little more rub if you like."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "In forno: scaldalo a 150 °C, metti il brisket su una griglia con sotto una teglia per il grasso e cuoci per 3 ore, finché si forma una crosta scura. Alla griglia: cuoci finché ha una crosta nera, meglio a fuoco indiretto, a lungo e affumicando.",
+        "en": "In the oven: heat it to 150 °C, put the brisket on a rack over a tray to catch the fat and cook for 3 hours, until a dark crust forms. On the grill: cook until it has a black crust, ideally over indirect heat, for a long time and with smoke."
+      },
+      "active_min": 5,
+      "passive_min": 180,
+      "original_time": "Cuocere per 3 ore finché una crosta nera si forma intorno ad esso"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il rub è dato in parti: qui 1 parte = 5 g, circa quanto serve per 2 kg di carne (sale intorno all'1 % del peso). Il documento non dà il peso della carne né le porzioni: sono stimati.",
+      "en": "The rub is given in parts: here 1 part = 5 g, roughly enough for 2 kg of meat (salt about 1% of its weight). The document gives neither the meat weight nor the servings: both are estimates."
+    }
+  ],
+  "source": {
+    "file": "CARNE/manzo/Brisket Sous Vide.pdf"
+  },
+  "reviewed": false
+}

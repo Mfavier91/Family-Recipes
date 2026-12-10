@@ -1,0 +1,173 @@
+{
+  "id": "panini-al-mais-con-polenta",
+  "title": {
+    "it": "Panini al mais partendo dalla polenta",
+    "en": "Cornmeal rolls made from polenta"
+  },
+  "description": {
+    "it": "Panini sofficissimi fatti con polenta cotta, ricetta della mamma.",
+    "en": "Very soft rolls made with cooked polenta, Mum's recipe."
+  },
+  "tags": [
+    "pane",
+    "forno"
+  ],
+  "servings": 6,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Primo impasto",
+        "en": "First dough"
+      }
+    },
+    {
+      "ingredient": "cooked-polenta",
+      "grams": 125,
+      "original": "125 g polenta (era polenta istantanea – cottura 1 minuto, rapporto acqua farina 4 a 1)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 20
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 8.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/3 cubetto lievito"
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 80
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di zucchero"
+    },
+    {
+      "heading": {
+        "it": "Impasto finale",
+        "en": "Final dough"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 80,
+      "original": "80 g Manitoba (vera, non quella carrefour)",
+      "note": {
+        "it": "vera Manitoba",
+        "en": "genuine Manitoba"
+      }
+    },
+    {
+      "ingredient": "lard",
+      "grams": 10
+    },
+    {
+      "ingredient": "milk-powder",
+      "grams": 10
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "poco sale (la polenta è già salata)"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 20
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "to_taste": true,
+      "original": "qualche spruzzo di Manitoba"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola polenta, acqua, lievito, farina 0 e zucchero e lascia riposare almeno 30 minuti.",
+        "en": "Mix the polenta, water, yeast, type 0 flour and sugar and let it rest for at least 30 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 30,
+      "original_time": "RIPOSO almeno 30'"
+    },
+    {
+      "text": {
+        "it": "Aggiungi manitoba, strutto, latte in polvere, poco sale e latte e impasta, aggiustando la consistenza con un po' di manitoba. Lascia riposare circa 30 minuti.",
+        "en": "Add the strong flour, lard, milk powder, a little salt and the milk and knead, adjusting the consistency with a little more strong flour. Let it rest for about 30 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.3
+        }
+      ],
+      "passive_min": 30,
+      "original_time": "Riposo 30' circa"
+    },
+    {
+      "text": {
+        "it": "Forma i panini: nodi, chiocciole, treccine o cornetti.",
+        "en": "Shape the rolls: knots, spirals, twists or little crescents."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 6
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia riposare 1 ora.",
+        "en": "Let them rest for 1 hour."
+      },
+      "passive_min": 60,
+      "original_time": "Riposo 1h"
+    },
+    {
+      "text": {
+        "it": "Spennella con acqua e cuoci in forno caldo per 15–20 minuti.",
+        "en": "Brush with water and bake in a hot oven for 15–20 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 17.5,
+      "original_time": "Forno caldo per 15/20 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ricetta della mamma, ispirata al «Pane al mais e semi di sesamo» (La cucina di Federica): le foto nel documento mostrano le forme.",
+      "en": "Mum's recipe, inspired by 'Pane al mais e semi di sesamo' (La cucina di Federica): the photos in the document show the shapes."
+    },
+    {
+      "it": "La mamma: molto buoni, sofficissimi.",
+      "en": "Mum: very good, extremely soft."
+    },
+    {
+      "it": "La mamma ha usato polenta istantanea (1 parte di farina e 4 di acqua), già salata: metti poco sale.",
+      "en": "Mum used instant polenta (1 part meal to 4 parts water), already salted: add only a little salt."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Pane al mais partendo dalla polenta MIO.doc"
+  },
+  "reviewed": false
+}

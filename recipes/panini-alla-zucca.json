@@ -1,0 +1,191 @@
+{
+  "id": "panini-alla-zucca",
+  "title": {
+    "it": "Panini alla zucca",
+    "en": "Pumpkin rolls"
+  },
+  "description": {
+    "it": "Panini a forma di zucchetta con la polpa di zucca nell'impasto e la buccia frullata per il picciolo verde: ricetta della mamma.",
+    "en": "Little pumpkin-shaped rolls with pumpkin flesh in the dough and the blended skin for the green stalk: Mum's recipe."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 20,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "food-processor",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 60
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "mezzo panetto di lievito di birra"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un poco dei 3 cucchiaini di zucchero"
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 100,
+      "original": "100 g di farina"
+    },
+    {
+      "heading": {
+        "it": "Impasto (più tutto il lievitino)",
+        "en": "Dough (plus all the starter)"
+      }
+    },
+    {
+      "ingredient": "pumpkin",
+      "grams": 550,
+      "estimated": true,
+      "original": "500/600 g di zucca a buccia verde, privata dei semi, con la buccia",
+      "note": {
+        "it": "a buccia verde, senza semi, con la buccia",
+        "en": "green-skinned, seeds removed, skin on"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 200,
+      "original": "il resto dei 300 g di manitoba"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 450,
+      "original": "450 g farina 00 (dipende dal tipo di zucca)",
+      "note": {
+        "it": "poco alla volta, quanto basta",
+        "en": "a little at a time, as needed"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 8,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "il resto dei 3 cucchiaini di zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 7.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 + ½ cucchiaini di sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola il latte, il lievito, un po' di zucchero e 100 g di farina. Impasta, copri e lascia lievitare.",
+        "en": "Mix the milk, yeast, a little sugar and 100 g of flour. Knead, cover and let it rise."
+      },
+      "active_min": 3,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Cuoci la zucca con la buccia nel microonde e falla raffreddare. Separa la buccia dalla polpa e sfalda la polpa con le mani.",
+        "en": "Cook the pumpkin with its skin in the microwave and let it cool. Separate the skin from the flesh and break the flesh up with your hands."
+      },
+      "active_min": 10,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Impasta tutti gli ingredienti, tranne le bucce, con il lievitino, aggiungendo la farina 00 poco alla volta, quanto basta per un impasto compatto, omogeneo e abbastanza morbido. Lascia lievitare.",
+        "en": "Knead all the ingredients except the skins with the starter, adding the type 00 flour a little at a time, as much as needed for a compact, smooth and fairly soft dough. Let it rise."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.7
+        }
+      ],
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Frulla le bucce e uniscile a poca farina e a una presa di impasto del pane, per avere un impasto verde.",
+        "en": "Blend the skins and mix them with a little flour and a pinch of the bread dough, to make a green dough."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Dividi l'impasto in pezzi uguali (almeno 20), ripiegali 2 volte in tre e forma delle palline strette. Fai un buchino in ognuna e infilaci un pezzetto di impasto verde come foglia o picciolo. Con le forbici fai dei tagli tutto intorno per dare la forma di zucchetta.",
+        "en": "Divide the dough into equal pieces (at least 20), fold each in three twice and shape into tight balls. Make a small hole in each and insert a bit of green dough as a leaf or stalk. With scissors, make cuts all around to give the shape of a little pumpkin."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 20
+        }
+      ],
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Sistemali sulla teglia di cottura e lasciali lievitare coperti da un canovaccio finché sono belli gonfi.",
+        "en": "Place them on the baking tray and let them rise, covered with a tea towel, until well puffed."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Spennella con acqua e cuoci a 200 °C per una ventina di minuti, finché sono coloriti.",
+        "en": "Brush with water and bake at 200 °C for about 20 minutes, until coloured."
+      },
+      "active_min": 2,
+      "passive_min": 20,
+      "original_time": "passare in forno a 200° per una ventina di minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ricetta della mamma.",
+      "en": "Mum's own recipe."
+    },
+    {
+      "it": "La quantità di farina 00 dipende dalla zucca: aggiungila poco alla volta.",
+      "en": "How much type 00 flour you need depends on the pumpkin: add it a little at a time."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Panini alla zucca (miei).doc"
+  },
+  "reviewed": false
+}

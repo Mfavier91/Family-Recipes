@@ -1,0 +1,125 @@
+{
+  "id": "vov",
+  "title": {
+    "it": "VOV (liquore all'uovo)",
+    "en": "VOV (egg liqueur)"
+  },
+  "description": {
+    "it": "Liquore cremoso fatto in casa con latte, tuorli, zucchero, marsala e alcol.",
+    "en": "A homemade creamy liqueur of milk, egg yolks, sugar, Marsala and alcohol."
+  },
+  "tags": [
+    "liquore",
+    "vegetariano"
+  ],
+  "servings": 1.2,
+  "servings_unit": {
+    "it": [
+      "litro",
+      "litri"
+    ],
+    "en": [
+      "litre",
+      "litres"
+    ]
+  },
+  "equipment": [
+    "saucepan",
+    "hand-mixer",
+    "bottles"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "milk",
+      "grams": 515,
+      "unit": "ml",
+      "estimated": true,
+      "original": "½ litro latte"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 400,
+      "note": {
+        "it": "metà con il latte, metà con i tuorli",
+        "en": "half with the milk, half with the yolks"
+      }
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 54,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 tuorli"
+    },
+    {
+      "ingredient": "marsala",
+      "grams": 250,
+      "unit": "ml",
+      "original": "250 cc marsala secco",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "alcohol-95",
+      "grams": 202,
+      "unit": "ml",
+      "estimated": true,
+      "original": "250 cc alcool a 95°"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 busta vanillina"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Fai bollire il latte con metà dello zucchero per 10 minuti, poi lascialo intiepidire.",
+        "en": "Boil the milk with half the sugar for 10 minutes, then let it cool until lukewarm."
+      },
+      "active_min": 3,
+      "passive_min": 25,
+      "original_time": "Bollire latte con metà zucchero per 10 minuti. Far intiepidire."
+    },
+    {
+      "text": {
+        "it": "Monta i tuorli con il resto dello zucchero, unisci il latte e lascia raffreddare.",
+        "en": "Whisk the yolks with the rest of the sugar, add the milk and let it cool."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 3
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 2,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Aggiungi la vanillina, il marsala e l'alcol, imbottiglia e conserva in frigorifero.",
+        "en": "Add the vanillin, Marsala and alcohol, bottle it and keep it in the fridge."
+      },
+      "active_min": 8
+    }
+  ],
+  "tips": [
+    {
+      "it": "Agita la bottiglia prima di servire.",
+      "en": "Shake the bottle before serving."
+    }
+  ],
+  "source": {
+    "file": "liquori/VOV.doc"
+  },
+  "reviewed": false
+}

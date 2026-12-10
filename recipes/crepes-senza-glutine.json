@@ -1,0 +1,104 @@
+{
+  "id": "crepes-senza-glutine",
+  "title": {
+    "it": "Crêpes senza glutine",
+    "en": "Gluten-free crêpes"
+  },
+  "description": {
+    "it": "Crêpes bianche con farina Bi-Aglut, da farcire dolci o salate.",
+    "en": "Plain crêpes made with Bi-Aglut flour, for sweet or savoury fillings."
+  },
+  "tags": [
+    "base",
+    "senza-glutine",
+    "vegetariano"
+  ],
+  "servings": 15,
+  "servings_unit": {
+    "it": [
+      "crêpe",
+      "crêpes"
+    ],
+    "en": [
+      "crêpe",
+      "crêpes"
+    ]
+  },
+  "yield_g": 480,
+  "equipment": [
+    "whisk",
+    "crepe-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 125
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 250,
+      "unit": "g",
+      "original": "250 latte"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "prima di cuocere allungare con acqua"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sbatti le uova con il latte e un pizzico di sale, poi incorpora la farina con la frusta fino a ottenere una pastella liscia.",
+        "en": "Beat the eggs with the milk and a pinch of salt, then whisk in the flour until you have a smooth batter."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Lascia riposare la pastella per qualche ora.",
+        "en": "Let the batter rest for a few hours."
+      },
+      "passive_min": 180,
+      "original_time": "riposare per qualche ora"
+    },
+    {
+      "text": {
+        "it": "Prima di cuocere allunga la pastella con un po' d'acqua. Ungi appena la padella calda, versa un mestolino di pastella, stendila ruotando la padella e cuoci la crêpe da entrambi i lati.",
+        "en": "Before cooking, thin the batter with a little water. Lightly grease the hot pan, pour in a small ladle of batter, spread it by tilting the pan and cook the crêpe on both sides."
+      },
+      "actions": [
+        {
+          "action": "cook-crepe",
+          "units": 15
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "it": "Idee per la farcitura: prosciutto e mozzarella; speck e scamorza; funghi, prosciutto e mozzarella.",
+      "en": "Filling ideas: ham and mozzarella; speck and scamorza; mushrooms, ham and mozzarella."
+    },
+    {
+      "it": "Nello stesso foglio la mamma ha anche la versione con farina normale: vedi le crêpes classiche.",
+      "en": "On the same sheet Mum also has a version with regular flour: see the classic crêpes."
+    }
+  ],
+  "source": {
+    "file": "Crepes/AAA Crepes.doc"
+  },
+  "reviewed": false
+}

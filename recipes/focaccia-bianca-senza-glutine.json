@@ -1,0 +1,163 @@
+{
+  "id": "focaccia-bianca-senza-glutine",
+  "title": {
+    "it": "Focaccia bianca alta senza glutine",
+    "en": "Thick gluten-free white focaccia"
+  },
+  "description": {
+    "it": "Focaccia soffice con il mix di Felix e Cappera e salamoia, infornata a forno freddo perché si gonfi bene. Con meno impasto diventa una focaccia bassa.",
+    "en": "Soft focaccia made with Felix and Cappera's mix and a brine, put into a cold oven so it rises well. With less dough it becomes a thin focaccia."
+  },
+  "tags": [
+    "pizza-focaccia",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "focaccia",
+      "focacce"
+    ],
+    "en": [
+      "focaccia",
+      "focaccias"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 320,
+      "unit": "g"
+    },
+    {
+      "recipe": "mix-per-pane-di-felix-e-cappera",
+      "grams": 400,
+      "original": "Mix per pane di Felix e Cappera 400 g"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di sale fino"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/2 cubetto di lievito di birra"
+    },
+    {
+      "heading": {
+        "it": "Salamoia",
+        "en": "Brine"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 100,
+      "unit": "ml",
+      "estimated": true,
+      "original": "½ bicchiere di acqua"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di sale fino"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 dito di olio evo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Se hai tempo, prepara un lievitino con parte degli ingredienti: 100 g di mix, 80 g di acqua, lo zucchero e il lievito. Lascialo lievitare circa 15 minuti.",
+        "en": "If you have time, make a starter with part of the ingredients: 100 g of the mix, 80 g of the water, the sugar and the yeast. Let it rise for about 15 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "Far levare per circa 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci tutto il resto e impasta molto bene, meglio con un'impastatrice o un robot. Lascia lievitare per circa 1 ora.",
+        "en": "Add everything else and knead very well, preferably with a stand mixer or food processor. Let it rise for about 1 hour."
+      },
+      "active_min": 8,
+      "passive_min": 60,
+      "original_time": "Far lievitare per circa 1 ora"
+    },
+    {
+      "text": {
+        "it": "Reimpasta per sgonfiare, versa l'impasto in una lasagnera antiaderente unta d'olio e stendilo con le mani bagnate. Lascia lievitare almeno un'ora, finché è ben gonfio.",
+        "en": "Knead again to knock it back, put the dough into an oiled non-stick lasagne dish and spread it with wet hands. Let it rise for at least an hour, until well puffed up."
+      },
+      "active_min": 5,
+      "passive_min": 60,
+      "original_time": "Far lievitare almeno un'ora"
+    },
+    {
+      "text": {
+        "it": "Prepara la salamoia: sciogli il sale nell'acqua, aggiungi l'olio e agita. Versala tutta sulla focaccia.",
+        "en": "Make the brine: dissolve the salt in the water, add the oil and shake. Pour it all over the focaccia."
+      },
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Inforna a forno freddo, accendilo a 200 °C e cuoci per 30-40 minuti circa. Non aprire il forno nei primi 30 minuti.",
+        "en": "Put it into a cold oven, turn it on to 200 °C and bake for about 30–40 minutes. Don't open the oven in the first 30 minutes."
+      },
+      "passive_min": 35,
+      "original_time": "Cuocere per 30/40 minuti circa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il forno freddo non è un errore: partendo da freddo la focaccia si gonfia meglio.",
+      "en": "The cold oven is not a mistake: starting cold helps the focaccia rise better."
+    },
+    {
+      "it": "Focaccia bassa: stesso procedimento con dosi ridotte, e solo qualche cucchiaio d'acqua nella salamoia. Allungando o accorciando la cottura la focaccia viene più croccante o più morbida.",
+      "en": "Thin focaccia: same method with smaller amounts, and only a few spoonfuls of water in the brine. Baking it longer or shorter makes it crisper or softer."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Focaccia bianca.doc"
+  },
+  "reviewed": false
+}

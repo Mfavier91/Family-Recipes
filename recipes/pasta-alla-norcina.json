@@ -1,0 +1,136 @@
+{
+  "id": "pasta-alla-norcina",
+  "title": {
+    "it": "Pasta alla norcina",
+    "en": "Pasta alla norcina (sausage, mushrooms and cream)"
+  },
+  "description": {
+    "it": "Salsiccia sbriciolata, funghi e panna: un sugo veloce per il formato di pasta che preferisci.",
+    "en": "Crumbled sausage, mushrooms and cream: a quick sauce for your favourite pasta shape."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 3,
+  "equipment": [
+    "frying-pan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uno spicchio d'aglio sbucciato"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo tritato (prima nel soffritto, poi fresco alla fine)"
+    },
+    {
+      "ingredient": "sausage",
+      "grams": 200,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 salsicce (o l'equivalente in lucanica)",
+      "note": {
+        "it": "o l'equivalente in lucanica",
+        "en": "or the same amount of lucanica"
+      }
+    },
+    {
+      "ingredient": "white-wine",
+      "to_taste": true,
+      "original": "vino bianco"
+    },
+    {
+      "ingredient": "mushrooms",
+      "to_taste": true,
+      "original": "funghi di coltura puliti e affettati"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepare"
+    },
+    {
+      "ingredient": "cooking-cream",
+      "grams": 200,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un barattolino di panna da cucina"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "aggiustare di sale"
+    },
+    {
+      "ingredient": "pasta",
+      "to_taste": true,
+      "original": "il formato di pasta preferito"
+    },
+    {
+      "ingredient": "parmigiano",
+      "to_taste": true,
+      "original": "una buona spolverata di grana o parmigiano grattugiato al momento",
+      "note": {
+        "it": "o grana, grattugiato al momento",
+        "en": "or Grana Padano, freshly grated"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pulisci e affetta i funghi. Spella le salsicce e sbriciolale.",
+        "en": "Clean and slice the mushrooms. Skin the sausages and crumble them."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Scalda poco olio con lo spicchio d'aglio, aggiungi un po' di prezzemolo tritato e subito dopo la salsiccia. Lasciala asciugare.",
+        "en": "Heat a little oil with the garlic clove, add some chopped parsley and straight after the sausage. Let it dry out."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Quando comincia a sfrigolare bagna con il vino bianco e aggiungi i funghi. Pepa e porta a cottura, assaggiando.",
+        "en": "When it starts to sizzle, splash in the white wine and add the mushrooms. Season with pepper and cook until done, tasting as you go."
+      },
+      "active_min": 3,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Togli dal fuoco, unisci la panna e altro prezzemolo fresco tritato e aggiusta di sale. Condisci la pasta e servi con parmigiano o grana grattugiato al momento.",
+        "en": "Take off the heat, stir in the cream and more fresh chopped parsley and adjust the salt. Toss with the pasta and serve with freshly grated Parmigiano or Grana."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Variante: senza funghi e senza panna diventa pasta alla salsiccia.",
+      "en": "Variation: leave out the mushrooms and cream and it becomes pasta with sausage."
+    },
+    {
+      "it": "La mamma raccomanda il formaggio grattugiato al momento: mai quello in busta già grattugiato, meglio piuttosto senza.",
+      "en": "Mum insists on freshly grated cheese: never the ready-grated kind in a bag; better none at all."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/AAA Pasta alla norcina.docx"
+  },
+  "reviewed": false
+}

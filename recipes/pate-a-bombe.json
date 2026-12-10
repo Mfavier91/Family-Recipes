@@ -1,0 +1,109 @@
+{
+  "id": "pate-a-bombe",
+  "title": {
+    "it": "Pâte à bombe",
+    "en": "Pâte à bombe"
+  },
+  "description": {
+    "it": "Tuorli montati con sciroppo di zucchero bollente e poi a bagnomaria finché sono gonfi e densi: la base dei semifreddi.",
+    "en": "Egg yolks whisked with boiling sugar syrup, then over a bain-marie until thick and airy: the base for semifreddi."
+  },
+  "tags": [
+    "dolce",
+    "base",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 380,
+  "servings_unit": {
+    "it": [
+      "grammo",
+      "grammi"
+    ],
+    "en": [
+      "gram",
+      "grams"
+    ]
+  },
+  "yield_g": 380,
+  "equipment": [
+    "saucepan",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "water",
+      "grams": 150,
+      "original": "150 acqua"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200,
+      "original": "200 zucchero"
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 90,
+      "unit": "piece",
+      "estimated": true,
+      "original": "5 tuorli"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara lo sciroppo facendo bollire l'acqua con lo zucchero a fuoco basso.",
+        "en": "Make a syrup by boiling the water with the sugar over a low heat."
+      },
+      "active_min": 2,
+      "passive_min": 10,
+      "original_time": "far bollire l'acqua con lo zucchero a fuoco basso per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Metti i tuorli in una casseruola che possa stare a bagnomaria in una poco più grande, riempita a metà d'acqua e messa a scaldare. Intanto, fuori dal fuoco, monta i tuorli con le fruste elettriche versando lo sciroppo bollente a filo, lentamente, sulle fruste.",
+        "en": "Put the yolks in a saucepan that fits over a slightly larger one, half filled with water and set over the heat. Meanwhile, off the heat, whisk the yolks with an electric mixer, pouring the boiling syrup slowly in a thin stream onto the beaters."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 5
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Quando hai versato tutto lo sciroppo metti la casseruola a bagnomaria e continua a montare finché il composto è molto gonfio e denso. Attenzione a non farlo impazzire: l'acqua deve essere bollente ma non oltre il fremito, e le uova molto calde ma non bollenti.",
+        "en": "Once all the syrup is in, set the pan over the bain-marie and keep whisking until the mixture is very thick and airy. Take great care not to let it split: the water must be hot but no more than barely simmering, and the eggs very hot but not boiling."
+      },
+      "active_min": 15,
+      "original_time": "continuare a montare per circa 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Quando è pronta raffreddala velocemente immergendo la casseruola in acqua fredda.",
+        "en": "When it is ready, cool it quickly by dipping the pan in cold water."
+      },
+      "active_min": 3,
+      "passive_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Alternativa (dal foglio del semifreddo al caffè): 5 tuorli, 120 g di zucchero e 50 g d'acqua scaldati mescolando fino a 82 °C, poi in planetaria a montare finché si raffreddano. Gli altri 80 g di zucchero servono per montare gli albumi del semifreddo.",
+      "en": "Alternative (from the coffee semifreddo sheet): 5 yolks, 120 g sugar and 50 g water heated while stirring to 82 °C, then whisked in a stand mixer until cool. The other 80 g of sugar go into whisking the semifreddo's egg whites."
+    },
+    {
+      "it": "La stessa ricetta compare sia nel semifreddo base sia nel semifreddo al caffè.",
+      "en": "The same recipe appears in both the basic and the coffee semifreddo."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/semifreddi meringate/Semifreddo base.doc"
+  },
+  "reviewed": false
+}

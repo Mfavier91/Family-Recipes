@@ -1,0 +1,162 @@
+{
+  "id": "crostata-di-riso-al-limone",
+  "title": {
+    "it": "Crostata di riso al limone",
+    "en": "Lemon rice tart"
+  },
+  "description": {
+    "it": "Crostata senza glutine con ripieno di riso cotto nel latte, ricotta e limoncello, su una frolla leggera allo yogurt.",
+    "en": "A gluten-free tart filled with rice cooked in milk, ricotta and limoncello, on a light yoghurt pastry."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "tart",
+      "tarts"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 25
+  },
+  "equipment": [
+    "springform",
+    "saucepan",
+    "rolling-pin"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Base",
+        "en": "Base"
+      }
+    },
+    {
+      "recipe": "frolla-leggera-allo-yogurt",
+      "grams": 560,
+      "original": "la base (frolla leggera allo yogurt)"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "round-rice",
+      "grams": 150
+    },
+    {
+      "ingredient": "milk",
+      "grams": 515,
+      "unit": "ml",
+      "original": "500 ml di latte"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 150
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 125,
+      "note": {
+        "it": "setacciata",
+        "en": "sieved"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "limoncello",
+      "grams": 60,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bicchierino colmo di limoncello (non è essenziale)",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "la scorza grattugiata di un limone"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la frolla leggera e mettila in frigo.",
+        "en": "Make the light pastry and chill it."
+      }
+    },
+    {
+      "text": {
+        "it": "Intanto cuoci il riso nel latte finché l'ha assorbito tutto. Unisci metà dello zucchero, mescola e lascia raffreddare.",
+        "en": "Meanwhile cook the rice in the milk until it is all absorbed. Stir in half the sugar and leave to cool."
+      },
+      "active_min": 5,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Lavora le uova con il resto dello zucchero, poi unisci la ricotta setacciata, il riso, il limoncello e la scorza di limone.",
+        "en": "Beat the eggs with the rest of the sugar, then add the sieved ricotta, the rice, the limoncello and the lemon zest."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Accendi il forno a 170 °C. Stendi la frolla in una sfoglia di circa mezzo centimetro e fodera fondo e bordi di una tortiera apribile da 24-26 cm. Bucherella il fondo con una forchetta e versaci il ripieno.",
+        "en": "Heat the oven to 170 °C. Roll the pastry about half a centimetre thick and line the bottom and sides of a 24–26 cm springform tin. Prick the base with a fork and pour in the filling."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Cuoci per circa 45 minuti, finché il ripieno è rappreso e comincia appena a dorarsi.",
+        "en": "Bake for about 45 minutes, until the filling has set and is just starting to colour."
+      },
+      "passive_min": 45,
+      "original_time": "Cuocere in forno preriscaldato a 170° per circa 45 min"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con il riso-latte pronto basta mescolare le uova con lo zucchero e poi unire gli altri ingredienti.",
+      "en": "With ready-made rice pudding, just beat the eggs with the sugar and add the other ingredients."
+    },
+    {
+      "it": "Il limoncello non è essenziale.",
+      "en": "The limoncello is not essential."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Crostate con frutta marmellata crema riso grano/CROSTATA DI RISO AL LIMONE (contiene buona base finta frolla  leggera per ripieni).doc"
+  },
+  "reviewed": false
+}

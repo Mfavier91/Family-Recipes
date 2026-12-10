@@ -1,0 +1,133 @@
+{
+  "id": "olive-sferificate",
+  "title": {
+    "it": "Olive sferificate",
+    "en": "Spherified olives"
+  },
+  "description": {
+    "it": "Le «olive» di el Bulli: succo di olive verdi in sfere con sferificazione inversa.",
+    "en": "El Bulli's \"olives\": green olive juice set into spheres by reverse spherification."
+  },
+  "tags": [
+    "antipasto",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 25,
+  "servings_unit": {
+    "it": [
+      "oliva",
+      "olive"
+    ],
+    "en": [
+      "olive",
+      "olives"
+    ]
+  },
+  "equipment": [
+    "blender",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Olive",
+        "en": "Olives"
+      }
+    },
+    {
+      "ingredient": "green-olives",
+      "grams": 500,
+      "original": "200 g (7 oz) of olive juice (about 500 g of depitted green olives)",
+      "note": {
+        "it": "per ottenere circa 200 g di succo",
+        "en": "to get about 200 g of juice"
+      }
+    },
+    {
+      "ingredient": "xanthan-gum",
+      "grams": 0.75,
+      "unit": "g"
+    },
+    {
+      "ingredient": "calcium-lactate-gluconate",
+      "grams": 2,
+      "unit": "g",
+      "original": "2 g (1%) calcium lactate gluconate",
+      "note": {
+        "it": "1%; non c'è nella ricetta originale di el Bulli",
+        "en": "1%; not in el Bulli's original recipe"
+      }
+    },
+    {
+      "heading": {
+        "it": "Bagno di alginato",
+        "en": "Alginate bath"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 1500,
+      "unit": "g"
+    },
+    {
+      "ingredient": "sodium-alginate",
+      "grams": 7.5,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Frulla le olive e passale al colino per ottenere circa 200 g di succo.",
+        "en": "Blend the olives and strain them to get about 200 g of juice."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Frulla nel succo il lattato gluconato di calcio e la xantana, poi lascia riposare in frigo perché escano le bolle d'aria.",
+        "en": "Blend the calcium lactate gluconate and xanthan into the juice, then rest it in the fridge so the air bubbles escape."
+      },
+      "active_min": 3,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Frulla l'alginato nell'acqua e lascia riposare qualche ora (meglio una notte) finché è limpido.",
+        "en": "Blend the alginate into the water and leave for a few hours (ideally overnight) until clear."
+      },
+      "active_min": 3,
+      "passive_min": 720
+    },
+    {
+      "text": {
+        "it": "Versa il succo di oliva a cucchiaiate (meglio un cucchiaio emisferico) nel bagno di alginato e lascia le sfere 2-3 minuti, poi sciacquale in acqua pulita.",
+        "en": "Drop spoonfuls of olive juice (ideally with a hemispherical spoon) into the alginate bath, leave the spheres for 2–3 minutes, then rinse them in clean water."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Conservale in olio d'oliva, eventualmente aromatizzato.",
+        "en": "Store them in olive oil, flavoured if you like."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    },
+    {
+      "it": "Il lattato gluconato di calcio non è nella ricetta originale, ma senza non è stato possibile far funzionare la sferificazione.",
+      "en": "The calcium lactate gluconate is not in the original recipe, but without it the spherification would not work."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/Spherified_Olives.txt",
+    "credit": "el Bulli (Ferran Adrià), adattata"
+  },
+  "reviewed": false
+}

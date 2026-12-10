@@ -1,0 +1,141 @@
+{
+  "id": "torta-di-biscotti-al-cioccolato",
+  "title": {
+    "it": "Torta di biscotti al cioccolato",
+    "en": "Chocolate biscuit cake"
+  },
+  "description": {
+    "it": "Torta senza cottura di biscotti secchi legati da uno sciroppo al cacao e caffè, coperta di cioccolato fondente.",
+    "en": "No-bake cake of plain biscuits bound with a cocoa and coffee syrup, topped with dark chocolate."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "springform",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Base",
+        "en": "Base"
+      }
+    },
+    {
+      "ingredient": "biscuits",
+      "grams": 400
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 100
+    },
+    {
+      "ingredient": "water",
+      "grams": 100,
+      "unit": "ml",
+      "original": "100 ml di acqua"
+    },
+    {
+      "ingredient": "coffee",
+      "grams": 20,
+      "unit": "ml",
+      "original": "20 ml caffè"
+    },
+    {
+      "ingredient": "cocoa",
+      "grams": 30,
+      "estimated": true,
+      "original": "g cacao (quantità mancante nel testo)"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 70
+    },
+    {
+      "heading": {
+        "it": "Copertura",
+        "en": "Topping"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 100
+    },
+    {
+      "ingredient": "cocoa",
+      "to_taste": true,
+      "original": "cacao amaro q.b. per spolverare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Spezzetta grossolanamente i biscotti in una ciotola.",
+        "en": "Break the biscuits roughly into a bowl."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "In un pentolino mescola cacao e zucchero, aggiungi acqua e caffè e porta a bollore. Unisci il burro e fallo sciogliere.",
+        "en": "In a saucepan mix the cocoa and sugar, add the water and coffee and bring to the boil. Add the butter and let it melt."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Versa lo sciroppo sui biscotti, mescola, sistema il composto in uno stampo rotondo e lascia raffreddare.",
+        "en": "Pour the syrup over the biscuits, mix, press into a round tin and let it cool."
+      },
+      "active_min": 3,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Porta il latte a bollore, toglilo dal fuoco, aggiungi il cioccolato e fallo sciogliere. Versalo sullo strato di biscotti.",
+        "en": "Bring the milk to the boil, take it off the heat, add the chocolate and let it melt. Pour it over the biscuit layer."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare, spolvera di cacao e servi.",
+        "en": "Let it cool, dust with cocoa and serve."
+      },
+      "active_min": 1,
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma la definisce «un po' una porcata», ma efficace e molto meglio del solito salame di cioccolato.",
+      "en": "Mum calls it \"a bit of a junk-food treat\", but it works and is much better than the usual chocolate salami."
+    },
+    {
+      "it": "Nel testo originale la quantità di cacao manca («g cacao»): 30 g è una stima.",
+      "en": "The original text leaves out the amount of cocoa (\"g cacao\"): 30 g is an estimate."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/A base di biscotti - tiramisù-   salami di cioccolata  - zuccotti -  panettone o pandoro farcito/AAA Torta di biscotti al cioccolato.doc"
+  },
+  "reviewed": false
+}

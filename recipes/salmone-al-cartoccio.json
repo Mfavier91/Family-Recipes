@@ -1,0 +1,97 @@
+{
+  "id": "salmone-al-cartoccio",
+  "title": {
+    "it": "Salmone al cartoccio",
+    "en": "Salmon baked in foil parcels"
+  },
+  "description": {
+    "it": "Un cartoccio per ogni commensale: fetta di cipolla, trancio di salmone, burro, limone e prezzemolo, cotto in forno.",
+    "en": "One parcel per guest: a slice of onion, a salmon fillet, butter, lemon and parsley, baked in the oven."
+  },
+  "tags": [
+    "secondo",
+    "pesce",
+    "forno",
+    "senza-glutine"
+  ],
+  "servings": 1,
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 180,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un trancio di salmone per ogni commensale"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 30,
+      "unit": "g",
+      "estimated": true,
+      "original": "una bella fetta di cipolla bianca",
+      "note": {
+        "it": "bianca",
+        "en": "white"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 10,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pezzetto di burro"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "una abbondante strizzata di limone"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "un pochino di prezzemolo tritato"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara un cartoccio singolo di carta stagnola per ogni commensale. Metti sul fondo una bella fetta di cipolla bianca, sopra il trancio di salmone, poi un pezzetto di burro, sale, pepe, un'abbondante spremuta di limone e un po' di prezzemolo tritato.",
+        "en": "Make an individual foil parcel for each guest. Put a good slice of white onion at the bottom, the salmon fillet on top, then a small knob of butter, salt, pepper, a generous squeeze of lemon and a little chopped parsley."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Chiudi bene i cartocci e cuocili in forno già caldo a 180 °C per 20 minuti.",
+        "en": "Seal the parcels well and bake in a preheated oven at 180 °C for 20 minutes."
+      },
+      "active_min": 1,
+      "passive_min": 20,
+      "original_time": "cuocendo a 180° per 20 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Portare in tavola un pacchettino regalo per ogni invitato è sempre carino e, se si riesce a non dire niente, è anche una sorpresa!",
+      "en": "Bringing a little gift parcel to the table for each guest is always a nice touch and, if you can keep quiet about it, it's a surprise too!"
+    }
+  ],
+  "source": {
+    "file": "PESCE/AAA SALMONE AL CARTOCCIO di Lalage.doc",
+    "credit": "Lalage"
+  },
+  "reviewed": false
+}

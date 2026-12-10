@@ -1,0 +1,140 @@
+{
+  "id": "pane-di-segale-al-limone",
+  "title": {
+    "it": "Pane di segale al limone",
+    "en": "Rye and lemon bread rolls"
+  },
+  "description": {
+    "it": "Ricetta da panificio di Giorilli con pasta di riporto e buccia di limone: panini da 50 g o filoni da 350 g.",
+    "en": "A bakery recipe by Giorilli with old dough and lemon peel: 50 g rolls or 350 g loaves."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 45,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 800
+    },
+    {
+      "ingredient": "rye-flour",
+      "grams": 200
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 35,
+      "original": "35 g lievito compresso di birra"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    },
+    {
+      "ingredient": "salt",
+      "grams": 20
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 100,
+      "original": "100 g buccia di limone",
+      "note": {
+        "it": "solo la parte gialla, sbollentata e passata al setaccio",
+        "en": "yellow part only, blanched and sieved"
+      }
+    },
+    {
+      "ingredient": "old-dough",
+      "grams": 500,
+      "original": "500 g pasta di riporto"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava i limoni, preleva la buccia senza la parte bianca e tagliala a bastoncini. Sbollentala qualche minuto, passala al setaccio e lasciala raffreddare.",
+        "en": "Wash the lemons, peel off the zest without the white pith and cut it into sticks. Blanch for a few minutes, press through a sieve and let it cool."
+      },
+      "active_min": 15,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Impasta tutti gli ingredienti tranne sale, pasta di riporto e passata di limone per 3 minuti in prima velocità. Aggiungi pasta di riporto e sale e impasta altri 4 minuti in prima. Infine unisci la passata di limone e impasta ancora qualche minuto in seconda velocità. L'impasto finito deve essere a 25 °C.",
+        "en": "Mix all the ingredients except the salt, old dough and lemon purée for 3 minutes on first speed. Add the old dough and salt and mix for 4 more minutes on first speed. Finally add the lemon purée and mix for a few more minutes on second speed. The finished dough should be 25 °C."
+      },
+      "active_min": 5,
+      "passive_min": 10,
+      "original_time": "3 minuti in 1° velocità ... ancora 4 minuti in 1° velocità ... ancora qualche minuto in 2° velocità"
+    },
+    {
+      "text": {
+        "it": "Lascia puntare l'impasto per circa 1 ora, secondo la temperatura dell'ambiente e la consistenza della pasta.",
+        "en": "Let the dough have its first rise for about 1 hour, depending on the room temperature and the dough."
+      },
+      "passive_min": 60,
+      "original_time": "Lasciate puntare l'impasto circa 1 ora"
+    },
+    {
+      "text": {
+        "it": "Spezza in pezzi da 50 g per i panini (o da 350 g per i filoni), forma e incidi con un coltello.",
+        "en": "Divide into 50 g pieces for rolls (or 350 g for loaves), shape and score with a knife."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 45
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti su teglie e fai lievitare a 27–28 °C fino al raddoppio.",
+        "en": "Place on trays and proof at 27–28 °C until doubled."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Cuoci con vapore: i pezzi piccoli a 230 °C, i filoni da 350 g a 210 °C. Verso fine cottura apri la valvola del forno.",
+        "en": "Bake with steam: small pieces at 230 °C, 350 g loaves at 210 °C. Towards the end open the oven vent."
+      },
+      "passive_min": 18
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le dosi sono da panificio (circa 2,25 kg di impasto): scalale per un impasto di casa.",
+      "en": "These are bakery amounts (about 2.25 kg of dough): scale them down for home baking."
+    },
+    {
+      "it": "La pasta di riporto è un pezzo di impasto di pane avanzato dalla lavorazione precedente.",
+      "en": "Old dough is a piece of bread dough saved from the previous batch."
+    },
+    {
+      "it": "Con lo stesso impasto si fanno circa 6 filoni da 350 g.",
+      "en": "The same dough makes about 6 loaves of 350 g."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/PANE DI SEGALE AL LIMONE.doc",
+    "credit": "Giorilli"
+  },
+  "reviewed": false
+}

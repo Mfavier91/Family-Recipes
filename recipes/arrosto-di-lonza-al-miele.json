@@ -1,0 +1,102 @@
+{
+  "id": "arrosto-di-lonza-al-miele",
+  "title": {
+    "it": "Arrosto di lonza al miele",
+    "en": "Honey-glazed pork loin roast"
+  },
+  "description": {
+    "it": "Lonza di maiale spalmata con miele di castagno, senape e curry e cotta in forno nello stampo da plumcake, bagnandola spesso con il suo sughetto.",
+    "en": "Pork loin spread with chestnut honey, mustard and curry powder and roasted in a loaf tin, basted often with its own juices."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno"
+  ],
+  "servings": 6,
+  "equipment": [
+    "loaf-tin"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-loin",
+      "grams": 1000
+    },
+    {
+      "ingredient": "honey",
+      "grams": 140,
+      "unit": "ml",
+      "estimated": true,
+      "original": "2 tazzine da caffé di miele di castagno",
+      "note": {
+        "it": "di castagno",
+        "en": "chestnut honey"
+      }
+    },
+    {
+      "ingredient": "curry-powder",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di curry"
+    },
+    {
+      "ingredient": "mustard",
+      "grams": 50,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 tazzina da caffé di senape"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale q.b. (se necessario)"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "un pò d'acqua se dovesse asciugarsi troppo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Accendi il forno a 170-180 °C.",
+        "en": "Heat the oven to 170–180 °C."
+      }
+    },
+    {
+      "text": {
+        "it": "In una ciotola mescola miele, senape e curry e spalma abbondantemente il composto sulla carne. Se serve, regola di sale.",
+        "en": "In a bowl mix the honey, mustard and curry powder and spread the mixture generously over the meat. Add salt if needed."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Metti la lonza con il resto del composto in una teglia, meglio ancora in uno stampo da plumcake, così il condimento non schizza e resta attaccato alla carne.",
+        "en": "Put the loin and the rest of the mixture in a roasting tin, or better still a loaf tin, so the glaze doesn't spatter and stays on the meat."
+      },
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Cuoci per circa un'ora e mezza (dipende dal forno), girando la carne ogni 15 minuti e bagnandola col sughetto. Se si asciuga troppo aggiungi un po' d'acqua.",
+        "en": "Roast for about an hour and a half (depending on your oven), turning the meat every 15 minutes and basting it with the juices. If it dries out too much, add a little water."
+      },
+      "active_min": 10,
+      "passive_min": 90,
+      "original_time": "Far cuocere per circa 1 ora e mezza (regolarsi a seconda del proprio forno) girando la carne ogni 15 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Una tazzina da caffè è stimata in circa 50 ml.",
+      "en": "An espresso cup is taken as about 50 ml."
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA  Arrosto al Miele.doc"
+  },
+  "reviewed": false
+}

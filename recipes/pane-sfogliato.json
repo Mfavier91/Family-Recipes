@@ -1,0 +1,178 @@
+{
+  "id": "pane-sfogliato",
+  "title": {
+    "it": "Pane sfogliato",
+    "en": "Laminated bread"
+  },
+  "description": {
+    "it": "Pane al latte sfogliato con strutto o olio, arrotolato e tagliato in profondità per il lungo, così si apre in cottura.",
+    "en": "Milk bread laminated with lard or oil, rolled up and cut deeply lengthwise so it opens up in the oven."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 2,
+  "servings_unit": {
+    "it": [
+      "pane",
+      "pani"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "una punta di zucchero"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500
+    },
+    {
+      "ingredient": "milk",
+      "grams": 150
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "original": "1 cucchiaio olio evo – circa 10 g"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10
+    },
+    {
+      "heading": {
+        "it": "Sfogliatura",
+        "en": "Lamination"
+      }
+    },
+    {
+      "ingredient": "lard",
+      "grams": 30,
+      "original": "30 g strutto o olio evo",
+      "note": {
+        "it": "o olio extravergine",
+        "en": "or extra virgin olive oil"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il lievito e lo zucchero nell'acqua, aggiungi la farina e lascia riposare il lievitino fino al raddoppio.",
+        "en": "Dissolve the yeast and sugar in the water, add the flour and let the starter rise until doubled."
+      },
+      "active_min": 3,
+      "passive_min": 40
+    },
+    {
+      "text": {
+        "it": "Impasta tutti gli ingredienti con il lievitino, il sale per ultimo. Lascia riposare 20 minuti.",
+        "en": "Knead all the ingredients with the starter, adding the salt last. Leave to rest for 20 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.2
+        }
+      ],
+      "passive_min": 20,
+      "original_time": "Lasciar riposare 20'."
+    },
+    {
+      "text": {
+        "it": "Dividi l'impasto in due senza rilavorarlo. Spiana grossolanamente la prima parte, ungila di strutto o olio, piegala in 3 e battila col mattarello; lasciala riposare mentre ripeti con la seconda.",
+        "en": "Divide the dough in two without kneading it again. Roughly roll out the first half, spread it with lard or oil, fold it in 3 and beat it with the rolling pin; let it rest while you repeat with the second half."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Riprendi la prima metà (se vuoi dividila ancora in due), spianala di nuovo, ungila e arrotolala partendo dal lato corto. Fai lo stesso con il resto. Disponi su due teglie.",
+        "en": "Take the first half (divide it in two again if you like), roll it out again, grease it and roll it up from the short side. Do the same with the rest. Place on two trays."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Con una lametta taglia per il lungo molto in profondità, senza tagliare le chiocciole ai lati. Copri e lascia lievitare fino al raddoppio, circa 45-60 minuti.",
+        "en": "With a blade cut very deeply lengthwise, without cutting through the spirals at the ends. Cover and let rise until doubled, about 45–60 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 52,
+      "original_time": "far lievitare fino al raddoppio per circa 45-60 minuti"
+    },
+    {
+      "text": {
+        "it": "Spennella con acqua e cuoci a 200 °C per 30-35 minuti.",
+        "en": "Brush with water and bake at 200 °C for 30–35 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 32,
+      "original_time": "In forno a 200° per 30-35 minuti."
+    }
+  ],
+  "tips": [
+    {
+      "it": "Proporzioni della ricetta: liquidi al 60% della farina, lievito al 2%, grassi al 6,7% in tutto.",
+      "en": "Recipe ratios: liquids 60% of the flour, yeast 2%, fats 6.7% in total."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Pane sfogliato.doc",
+    "credit": "Sorelle Simili (ricetta modificata)"
+  },
+  "reviewed": false
+}

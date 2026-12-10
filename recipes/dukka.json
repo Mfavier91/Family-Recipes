@@ -1,0 +1,118 @@
+{
+  "id": "dukka",
+  "title": {
+    "it": "Dukka",
+    "en": "Dukkah"
+  },
+  "description": {
+    "it": "Miscela egiziana di sesamo, spezie tostate, nocciole e sale, da gustare con pane e olio extravergine.",
+    "en": "Egyptian blend of sesame, toasted spices, hazelnuts and salt, to enjoy with bread and extra-virgin olive oil."
+  },
+  "tags": [
+    "mondo",
+    "base",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 145,
+  "servings_unit": {
+    "it": [
+      "grammo",
+      "grammi"
+    ],
+    "en": [
+      "gram",
+      "grams"
+    ]
+  },
+  "yield_g": 145,
+  "equipment": [
+    "frying-pan",
+    "mortar"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "sesame-seeds",
+      "grams": 36,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "sesamo 4 cucchiai"
+    },
+    {
+      "ingredient": "coriander-seeds",
+      "grams": 5,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "coriandolo 1 cucchiaio"
+    },
+    {
+      "ingredient": "cumin",
+      "grams": 3,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "cumino mezzo cucchiaio",
+      "note": {
+        "it": "in semi",
+        "en": "seeds"
+      }
+    },
+    {
+      "ingredient": "hazelnuts",
+      "grams": 80,
+      "original": "nocciole o noci 80 g",
+      "note": {
+        "it": "o noci",
+        "en": "or walnuts"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 15,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "sale 1 cucchiaio"
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "pepe nero 1 cucchiaio (oppure mezzo nero e mezzo bianco)",
+      "note": {
+        "it": "in grani; o metà nero e metà bianco",
+        "en": "whole; or half black, half white"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Tosta in una padella antiaderente sesamo, coriandolo, cumino e pepe (non il sale né le nocciole). Lasciali raffreddare completamente.",
+        "en": "Toast the sesame, coriander, cumin and pepper (not the salt or the hazelnuts) in a non-stick pan. Let them cool completely."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Pesta grossolanamente i semi nel mortaio. Trita fine al coltello le nocciole e uniscile ai semi insieme al sale.",
+        "en": "Coarsely crush the seeds in a mortar. Finely chop the hazelnuts with a knife and add them to the seeds with the salt."
+      },
+      "active_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "Servi con pane e olio extravergine d'oliva, oppure con burro, crescenza o Philadelphia. Attenzione: dà dipendenza!",
+      "en": "Serve with bread and extra-virgin olive oil, or with butter, crescenza or cream cheese. Warning: it's addictive!"
+    },
+    {
+      "it": "Varianti: pistacchi al posto delle nocciole, dosi diverse di spezie, oppure un po' di menta secca per una nota fresca.",
+      "en": "Variations: pistachios instead of hazelnuts, different amounts of spices, or a little dried mint for a fresh note."
+    }
+  ],
+  "source": {
+    "file": "fai da te/Dukka.pdf"
+  },
+  "reviewed": false
+}

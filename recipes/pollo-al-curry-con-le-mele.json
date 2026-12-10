@@ -1,0 +1,144 @@
+{
+  "id": "pollo-al-curry-con-le-mele",
+  "title": {
+    "it": "Pollo al curry con le mele",
+    "en": "Chicken curry with apples"
+  },
+  "description": {
+    "it": "Pollo cotto con vino, curry e mele, poi nappato con il suo fondo frullato e servito con riso al burro.",
+    "en": "Chicken cooked with wine, curry and apples, then coated with its blended sauce and served with buttered rice."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 3,
+  "equipment": [
+    "tall-pan",
+    "immersion-blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chicken-leg",
+      "grams": 750,
+      "unit": "piece",
+      "estimated": true,
+      "original": "pollo (3 cosce + sovraccosce)"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 190,
+      "unit": "piece",
+      "estimated": true,
+      "original": "cipolla (2 medio piccole)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "stock-cube",
+      "to_taste": true,
+      "original": "sale o dado (dado)",
+      "note": {
+        "it": "o sale",
+        "en": "or salt"
+      }
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "curry-powder",
+      "to_taste": true,
+      "original": "curry a piacere"
+    },
+    {
+      "ingredient": "white-wine",
+      "to_taste": true,
+      "original": "vino bianco (tanto)",
+      "note": {
+        "it": "tanto",
+        "en": "plenty"
+      }
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 540,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 mele medie"
+    },
+    {
+      "heading": {
+        "it": "Per contorno",
+        "en": "To serve"
+      }
+    },
+    {
+      "ingredient": "rice",
+      "to_taste": true,
+      "original": "riso"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Rosola il pollo con la cipolla tritata in poco olio. Sfuma con il vino.",
+        "en": "Brown the chicken with the chopped onion in a little oil. Deglaze with the wine."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 2
+        }
+      ],
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Aggiungi acqua, dado (o sale), pepe e curry a piacere. Unisci le mele sbucciate e affettate e porta a cottura il pollo.",
+        "en": "Add water, the stock cube (or salt), pepper and curry to taste. Add the peeled, sliced apples and cook until the chicken is done."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 5.4
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 40
+    },
+    {
+      "text": {
+        "it": "Scola i pezzi di pollo, frulla il fondo e servi il pollo nappato con la salsa, accompagnato da riso lesso condito con burro.",
+        "en": "Lift out the chicken pieces, blend the cooking liquid and serve the chicken coated with the sauce, with boiled rice dressed with butter."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ricetta di una famiglia amica, che la mamma giudica «molto buono!».",
+      "en": "A recipe from a friend's family, which Mum rates \"very good!\"."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA pollo al curry di casa Rizzini.doc"
+  },
+  "reviewed": false
+}

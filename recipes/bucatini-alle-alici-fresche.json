@@ -1,0 +1,137 @@
+{
+  "id": "bucatini-alle-alici-fresche",
+  "title": {
+    "it": "Bucatini alle alici fresche",
+    "en": "Bucatini with fresh anchovies"
+  },
+  "description": {
+    "it": "Un primo velocissimo: alici fresche saltate con pangrattato, aglio, erbe e scorza di limone.",
+    "en": "A very quick pasta: fresh anchovies sautéed with breadcrumbs, garlic, herbs and lemon zest."
+  },
+  "tags": [
+    "primo",
+    "pesce"
+  ],
+  "servings": 2,
+  "equipment": [
+    "frying-pan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pasta",
+      "grams": 200,
+      "original": "200g di bucatini",
+      "note": {
+        "it": "bucatini",
+        "en": "bucatini"
+      }
+    },
+    {
+      "ingredient": "fresh-anchovies",
+      "grams": 150,
+      "unit": "piece",
+      "estimated": true,
+      "original": "alici fresche (diciamo 5 a testa, pulite)",
+      "note": {
+        "it": "pulite; va bene anche altro pesce",
+        "en": "cleaned; other fish works too"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un paio di cucchiai di olio evo ligure",
+      "note": {
+        "it": "ligure",
+        "en": "Ligurian"
+      }
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pangrattato"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "aglio"
+    },
+    {
+      "ingredient": "basil",
+      "to_taste": true,
+      "original": "erbette fresche (basilico, prezzemolo, timo)"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo (nelle erbette e tritato alla fine)"
+    },
+    {
+      "ingredient": "thyme",
+      "to_taste": true,
+      "original": "timo"
+    },
+    {
+      "ingredient": "chili",
+      "to_taste": true,
+      "original": "peperoncino (se piace)"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "la scorza di un limone biologico"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "il succo di un limone biologico"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti a bollire l'acqua salata per la pasta. Trita aglio ed erbe e gratta la scorza del limone.",
+        "en": "Bring salted water to the boil for the pasta. Chop the garlic and herbs and grate the lemon zest."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "In una padella grande scalda un paio di cucchiai d'olio, aggiungi pangrattato, aglio, erbe e scorza di limone e fai dorare leggermente. Unisci le alici e saltale un paio di minuti, poi spegni: non saranno ancora del tutto cotte. Sala e cospargi di peperoncino tritato.",
+        "en": "In a large pan heat a couple of spoonfuls of oil, add the breadcrumbs, garlic, herbs and lemon zest and toast lightly. Add the anchovies and sauté for a couple of minutes, then turn off the heat: they will not be fully cooked yet. Salt and sprinkle with chopped chilli."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Cuoci i bucatini, scolali e saltali un minuto nella padella con le alici, che così finiscono di cuocere. Spegni, completa con il succo di limone e un po' di prezzemolo tritato e servi.",
+        "en": "Cook the bucatini, drain them and toss them for a minute in the pan with the anchovies, which finish cooking. Turn off the heat, finish with the lemon juice and a little chopped parsley, and serve."
+      },
+      "active_min": 3,
+      "passive_min": 11
+    }
+  ],
+  "tips": [
+    {
+      "it": "Velocissima e semplicissima, ma secondo l'autrice una delle migliori paste mangiate da tempo. Va bene anche con altro pesce.",
+      "en": "Very quick and very simple, yet according to the author one of the best pasta dishes she had eaten in a while. Other fish works too."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di pesce o con acciughe/AAA Bucatini alle alici fresche.doc",
+    "credit": "K-kitchen"
+  },
+  "reviewed": false
+}

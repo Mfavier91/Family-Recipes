@@ -1,0 +1,174 @@
+{
+  "id": "agnello-e-carciofi",
+  "title": {
+    "it": "Agnello e carciofi",
+    "en": "Lamb with artichokes"
+  },
+  "description": {
+    "it": "Spalla di agnello di latte a pezzi, rosolata e sfumata col vino, poi stufata con spicchi di carciofo, aglio, prezzemolo e limone.",
+    "en": "Milk-fed lamb shoulder in pieces, browned and deglazed with wine, then stewed with artichoke wedges, garlic, parsley and lemon."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "senza-glutine"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lamb-shoulder",
+      "grams": 1500,
+      "note": {
+        "it": "di agnello di latte, con l'osso, tagliata a pezzi grandi come un uovo",
+        "en": "milk-fed lamb, on the bone, cut into egg-sized pieces"
+      }
+    },
+    {
+      "ingredient": "artichoke",
+      "grams": 1600,
+      "unit": "piece",
+      "estimated": true,
+      "original": "8 carciofi con le spine",
+      "note": {
+        "it": "con le spine; vanno bene anche surgelati",
+        "en": "the spiny kind; frozen ones are fine too"
+      }
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 100,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1/2 bicchiere di vino bianco secco",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 70,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 limoni succosi",
+      "note": {
+        "it": "mezzo limone per l'acqua dei carciofi, uno e mezzo per finire",
+        "en": "half a lemon for the artichoke water, one and a half to finish"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai d'olio extravergine d'oliva"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 60,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/2 cipolla"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "aglio (solo nel procedimento)"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Togli le foglie esterne dei carciofi, spuntali e pulisci il fondo dalla parte dura e fibrosa. Taglia ognuno in sei spicchi e mettili via via in acqua acidulata con il succo di mezzo limone.",
+        "en": "Remove the outer leaves of the artichokes, trim the tops and pare the tough, fibrous part of the base. Cut each into six wedges and drop them into water acidulated with the juice of half a lemon."
+      },
+      "active_min": 20
+    },
+    {
+      "text": {
+        "it": "Fatti tagliare la carne dal macellaio a pezzi grandi circa come un uovo, senza disossarla. Trita finissima la cipolla.",
+        "en": "Ask the butcher to cut the meat into roughly egg-sized pieces without boning it. Chop the onion very finely."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Scalda l'olio in un tegame largo e rosola la carne con la cipolla a fiamma moderata, girando spesso i pezzi perché si colorino in modo uniforme senza bruciare la cipolla.",
+        "en": "Heat the oil in a wide pan and brown the meat with the onion over a moderate heat, turning the pieces often so they colour evenly without burning the onion."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Quando tutti i pezzi sono ben dorati, sala, alza la fiamma e versa il vino. Appena è sfumato togli la carne e tienila in caldo fra due piatti.",
+        "en": "When all the pieces are well browned, salt them, turn up the heat and pour in the wine. As soon as it has evaporated, take the meat out and keep it warm between two plates."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Nello stesso tegame metti i carciofi scolati, salali, copri e cuoci per cinque minuti.",
+        "en": "Put the drained artichokes in the same pan, salt them, cover and cook for five minutes."
+      },
+      "active_min": 1,
+      "passive_min": 5,
+      "original_time": "lasciateli cuocere per cinque minuti"
+    },
+    {
+      "text": {
+        "it": "Rimetti l'agnello nel tegame e cospargi con un trito finissimo di aglio e prezzemolo. Continua la cottura finché carne e carciofi sono teneri, facendo attenzione che il fondo non si asciughi troppo.",
+        "en": "Return the lamb to the pan and sprinkle with very finely chopped garlic and parsley. Keep cooking until the meat and artichokes are tender, making sure the juices don't dry out too much."
+      },
+      "actions": [
+        {
+          "action": "chop-garlic",
+          "units": 1
+        }
+      ],
+      "active_min": 5,
+      "passive_min": 45,
+      "original_time": "Proseguite la cottura fino a quando la carne e i carciofi saranno teneri"
+    },
+    {
+      "text": {
+        "it": "Unisci il succo di un limone e mezzo e mescola bene prima di servire.",
+        "en": "Add the juice of one and a half lemons and stir well before serving."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Si possono usare anche i carciofi surgelati.",
+      "en": "Frozen artichokes can be used too."
+    },
+    {
+      "it": "L'aglio compare solo nel procedimento, non tra gli ingredienti: qui è stimato uno spicchio.",
+      "en": "Garlic appears only in the method, not in the ingredient list: one clove is assumed here."
+    }
+  ],
+  "source": {
+    "file": "CARNE/Agnello e Capretto/AGNELLO E CARCIOFI.xlsx"
+  },
+  "reviewed": false
+}

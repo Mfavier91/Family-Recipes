@@ -1,0 +1,210 @@
+{
+  "id": "torta-al-cioccolato-farcita",
+  "title": {
+    "it": "Torta al cioccolato farcita",
+    "en": "Chocolate layer cake"
+  },
+  "description": {
+    "it": "Tre strati di pan di spagna al cacao bagnati di latte al caffè o al marsala, con budino al cioccolato, panna e glassa di cioccolato.",
+    "en": "Three layers of cocoa sponge soaked in coffee- or Marsala-flavoured milk, with chocolate pudding, whipped cream and a chocolate glaze."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "saucepan",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Base",
+        "en": "Base"
+      }
+    },
+    {
+      "recipe": "pan-di-spagna-al-cacao",
+      "grams": 580,
+      "estimated": true,
+      "original": "Per la base (pan di spagna al cioccolato)"
+    },
+    {
+      "heading": {
+        "it": "Budino",
+        "en": "Pudding"
+      }
+    },
+    {
+      "ingredient": "chocolate-pudding-mix",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 confezione di preparato per budino al cioccolato di tipo cremoso da zuccherare (tipo San Martino) oppure, in sostituzione, 2 cucchiai di maizena e 1 cucchiaio di cacao amaro",
+      "note": {
+        "it": "da zuccherare; oppure 2 cucchiai di maizena e 1 di cacao amaro",
+        "en": "unsweetened; or 2 tablespoons of cornflour and 1 of cocoa"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 515,
+      "unit": "ml",
+      "original": "½ litro di latte (dei 750 ml)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 36,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai di zucchero (omettere se il preparato è già zuccherato)",
+      "note": {
+        "it": "ometti se il preparato è già zuccherato",
+        "en": "leave out if the mix is already sweetened"
+      }
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 60,
+      "original": "60 gr di cioccolato fondente (dei 120 g)"
+    },
+    {
+      "heading": {
+        "it": "Bagna",
+        "en": "Soaking milk"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 230,
+      "unit": "ml",
+      "estimated": true,
+      "original": "il resto dei 750 ml di latte (½ bicchiere scarso per strato)"
+    },
+    {
+      "ingredient": "coffee",
+      "to_taste": true,
+      "original": "a piacere un po' di caffè o di marsala per aromatizzare",
+      "note": {
+        "it": "o marsala",
+        "en": "or Marsala"
+      }
+    },
+    {
+      "heading": {
+        "it": "Panna",
+        "en": "Cream"
+      }
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 200
+    },
+    {
+      "ingredient": "icing-sugar",
+      "grams": 8,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di zucchero a velo"
+    },
+    {
+      "heading": {
+        "it": "Glassa",
+        "en": "Glaze"
+      }
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 60,
+      "original": "il restante cioccolato (dei 120 g)"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 15,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una noce di burro"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "qualche cucchiaio di latte (dei 750 ml)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il pan di spagna al cacao, fallo raffreddare e taglialo in tre strati orizzontali.",
+        "en": "Make the cocoa sponge, let it cool and cut it horizontally into three layers."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Budino: con il preparato, lo zucchero e mezzo litro di latte prepara il budino seguendo le istruzioni (oppure con maizena e cacao al posto del preparato). Prima di togliere dal fuoco aggiungi 60 g di cioccolato e mescola finché si scioglie.",
+        "en": "Pudding: make the pudding with the mix, sugar and half a litre of milk following the packet instructions (or with cornflour and cocoa instead of the mix). Just before taking it off the heat add 60 g of chocolate and stir until melted."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Metti il primo strato sul piatto da portata e bagnalo con mezzo bicchiere scarso di latte aromatizzato al caffè o al marsala. Coprilo con tutto il budino ancora caldo in uno strato uniforme, appoggia il secondo strato e bagnalo allo stesso modo. Metti in frigo finché è tutto ben freddo (almeno 3 ore).",
+        "en": "Put the first layer on the serving plate and soak it with a scant half glass of milk flavoured with coffee or Marsala. Cover with all the pudding, still hot, in an even layer, add the second layer and soak it the same way. Refrigerate until thoroughly cold (at least 3 hours)."
+      },
+      "active_min": 8,
+      "passive_min": 180,
+      "original_time": "Mettere in frigorifero finché tutto non sarà ben freddo (almeno 3 ore)"
+    },
+    {
+      "text": {
+        "it": "Monta la panna con lo zucchero a velo e stendila sulla torta in uno strato uniforme. Appoggia l'ultimo strato e bagnalo come gli altri. Rimetti in frigo.",
+        "en": "Whip the cream with the icing sugar and spread it over the cake in an even layer. Add the last layer and soak it like the others. Return to the fridge."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Sciogli il cioccolato rimasto con la noce di burro e qualche cucchiaio di latte e ricopri la torta con questa glassa. Conserva in frigo.",
+        "en": "Melt the remaining chocolate with the knob of butter and a few spoonfuls of milk and cover the cake with this glaze. Keep in the fridge."
+      },
+      "active_min": 8
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma preferisce i dolci poco zuccherati: le dosi di zucchero sono lo stretto indispensabile.",
+      "en": "Mum prefers desserts not too sweet: the sugar amounts are the bare minimum."
+    },
+    {
+      "it": "La mamma ha provato a sostituire questa glassa con una glassa al cacao: più magra, più leggera e più amarognola, e la torta è eccellente anche per chi, come lei, non ama i dolci al cioccolato. La ricetta della glassa al cacao era allegata al documento ma non è nella raccolta.",
+      "en": "Mum tried replacing this glaze with a cocoa glaze: leaner, lighter and slightly bitter, and the cake is excellent even for those who, like her, don't love chocolate desserts. The cocoa glaze recipe was attached to the document but is not in the collection."
+    },
+    {
+      "it": "Con farina Bi-Aglut nel pan di spagna la torta diventa senza glutine (controlla il preparato per budino).",
+      "en": "With Bi-Aglut flour in the sponge the cake becomes gluten-free (check the pudding mix)."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte a strati farciti/Torta al cioccolato (contiene la ricetta del pan di spagna al cacao).doc"
+  },
+  "reviewed": false
+}

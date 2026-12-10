@@ -1,0 +1,140 @@
+{
+  "id": "spatzle-con-le-rape-rosse",
+  "title": {
+    "it": "Spätzle con le rape rosse",
+    "en": "Beetroot spätzle"
+  },
+  "description": {
+    "it": "Spätzle color rubino con barbabietola frullata, conditi con burro e pancetta croccante oppure burro e semi di papavero.",
+    "en": "Ruby-red spätzle made with blended beetroot, dressed with butter and crisp pancetta or with butter and poppy seeds."
+  },
+  "tags": [
+    "primo"
+  ],
+  "servings": 3,
+  "equipment": [
+    "immersion-blender",
+    "spaetzle-maker",
+    "large-pot",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Spätzle",
+        "en": "Spätzle"
+      }
+    },
+    {
+      "ingredient": "cooked-beetroot",
+      "grams": 200,
+      "original": "200 g rape rosse già cotte e pulite"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 50
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 220,
+      "original": "220 g farina 0 o Bi-Aglut",
+      "note": {
+        "it": "o Bi-Aglut, per la versione senza glutine",
+        "en": "or Bi-Aglut, for a gluten-free version"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai latte"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico sale"
+    },
+    {
+      "heading": {
+        "it": "Condimento 1",
+        "en": "Dressing 1"
+      }
+    },
+    {
+      "ingredient": "pancetta",
+      "to_taste": true,
+      "original": "pancetta a dadini",
+      "note": {
+        "it": "a dadini",
+        "en": "diced"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro"
+    },
+    {
+      "heading": {
+        "it": "Condimento 2",
+        "en": "Dressing 2"
+      }
+    },
+    {
+      "ingredient": "poppy-seeds",
+      "to_taste": true,
+      "original": "semi di papavero"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Frulla le rape rosse fino a ridurle in crema, poi aggiungi uova, parmigiano, farina, latte e sale e mescola bene. Lascia riposare circa un'ora.",
+        "en": "Blend the beetroot to a smooth purée, then add the eggs, Parmigiano, flour, milk and salt and mix well. Leave to rest for about an hour."
+      },
+      "active_min": 8,
+      "passive_min": 60,
+      "original_time": "ho fatto riposare per circa un'ora"
+    },
+    {
+      "text": {
+        "it": "Prepara il condimento. Versione 1: rosola la pancetta in un pentolino senza grassi finché il grasso si scioglie e diventa croccante, poi aggiungi il burro e fallo fondere. Versione 2: fondi il burro e aggiungi i semi di papavero.",
+        "en": "Make the dressing. Version 1: fry the pancetta in a small pan without fat until the fat melts and it turns crisp, then add the butter and let it melt. Version 2: melt the butter and stir in the poppy seeds."
+      },
+      "active_min": 7
+    },
+    {
+      "text": {
+        "it": "Con l'apposita grattugia fai cadere gli spätzle in acqua salata a bollore. Scolali bene e condiscili.",
+        "en": "Using the spätzle maker, drop the spätzle into boiling salted water. Drain them well and dress them."
+      },
+      "active_min": 8,
+      "passive_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con la farina Bi-Aglut al posto della 0 e il condimento ai semi di papavero diventano un piatto senza glutine e vegetariano.",
+      "en": "With Bi-Aglut instead of flour type 0 and the poppy-seed dressing they become a gluten-free, vegetarian dish."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/gnocchi, canederli, spaetzle, rotoli di gnocco/AAA Spätzle con le rape rosse.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,145 @@
+{
+  "id": "soppressata-di-polpo",
+  "title": {
+    "it": "Soppressata di polpo in gelatina",
+    "en": "Pressed octopus terrine"
+  },
+  "description": {
+    "it": "Polpo bollito e pressato in una bottiglia di plastica, dove si rapprende nella sua gelatina naturale: si affetta sottile e si mangia come un salume.",
+    "en": "Boiled octopus pressed into a plastic bottle, where it sets in its own natural gelatine: sliced thinly and eaten like a cold cut."
+  },
+  "tags": [
+    "antipasto",
+    "pesce",
+    "senza-glutine"
+  ],
+  "servings": 8,
+  "equipment": [
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "octopus",
+      "grams": 1500,
+      "original": "Un polpo eviscerato di circa un chilogrammo e mezzo",
+      "note": {
+        "it": "già eviscerato",
+        "en": "already gutted"
+      }
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 200,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bicchiere di vino bianco secco",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "alcuni gambi di prezzemolo"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.6,
+      "unit": "piece",
+      "estimated": true,
+      "original": "due foglie di alloro"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una cipolla"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un cucchiaio di olio extra vergine di oliva"
+    },
+    {
+      "ingredient": "cloves",
+      "to_taste": true,
+      "original": "chiodi di garofano"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe nero in grani",
+      "note": {
+        "it": "in grani",
+        "en": "whole peppercorns"
+      }
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una carota"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale (solo nel procedimento)"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua fredda per coprire"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pela carota e cipolla e infila i chiodi di garofano nella cipolla. Metti tutti gli ingredienti tranne il sale in una pentola, copri con acqua fredda e cuoci per circa 40 minuti.",
+        "en": "Peel the carrot and onion and stud the onion with the cloves. Put all the ingredients except the salt in a pot, cover with cold water and cook for about 40 minutes."
+      },
+      "active_min": 6,
+      "passive_min": 40,
+      "original_time": "far cuocere per circa 40 minuti"
+    },
+    {
+      "text": {
+        "it": "Aggiungi il sale e finisci la cottura in altri 5-10 minuti. Lascia raffreddare il polpo nella sua acqua di cottura.",
+        "en": "Add the salt and finish cooking for another 5–10 minutes. Let the octopus cool in its cooking water."
+      },
+      "active_min": 1,
+      "passive_min": 128,
+      "original_time": "terminare la cottura per altri 5 - 10 minuti. Lasciar quindi raffreddare il polpo insieme alla sua acqua di cottura"
+    },
+    {
+      "text": {
+        "it": "Nel frattempo taglia una bottiglia di plastica da 1,5 litri togliendo la parte curva in alto. Scola bene il polpo e infilalo nella bottiglia pressandolo bene. Avvolgi un peso (per esempio una lattina di pelati) nella stagnola, appoggialo sul polpo e legalo perché lo tenga pressato.",
+        "en": "Meanwhile cut the curved top off a 1.5 litre plastic bottle. Drain the octopus well and pack it tightly into the bottle. Wrap a weight (a tin of tomatoes, for example) in foil, set it on the octopus and tie it in place so it keeps the octopus pressed."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Metti la bottiglia in frigorifero per tutta la notte: la gelatina naturale del polpo farà il resto. Il giorno dopo sforma la soppressata e tagliala a fettine sottili.",
+        "en": "Put the bottle in the fridge overnight: the octopus's natural gelatine does the rest. The next day turn out the terrine and cut it into thin slices."
+      },
+      "active_min": 5,
+      "passive_min": 720,
+      "original_time": "lasciarla raffreddare per tutta la nottata"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ottima come antipasto o secondo: si taglia a fettine sottili come una soppressata o una testa in cassetta. Se non hai l'affettatrice usa un coltello ben affilato.",
+      "en": "Excellent as a starter or main course: slice it thinly like a soppressata or head cheese. If you don't have a meat slicer, use a very sharp knife."
+    }
+  ],
+  "source": {
+    "file": "PESCE/AAA soppressata di polpo o piovra in gelatina.doc"
+  },
+  "reviewed": false
+}

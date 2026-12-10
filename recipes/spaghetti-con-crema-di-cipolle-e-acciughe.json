@@ -1,0 +1,117 @@
+{
+  "id": "spaghetti-con-crema-di-cipolle-e-acciughe",
+  "title": {
+    "it": "Spaghetti con crema di cipolle e acciughe",
+    "en": "Spaghetti with onion and anchovy cream"
+  },
+  "description": {
+    "it": "Cipolle bianche stufate nel burro fino a sfaldarsi, con acciughe sotto sale sciolte dentro: dolce e sapido insieme.",
+    "en": "White onions stewed in butter until they collapse, with salted anchovies melted in: sweet and savoury at once."
+  },
+  "tags": [
+    "primo",
+    "pesce"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pasta",
+      "grams": 320,
+      "original": "320 g di spaghetti",
+      "note": {
+        "it": "spaghetti",
+        "en": "spaghetti"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 500,
+      "original": "500 g di cipolle (bianche, tassativamente)",
+      "note": {
+        "it": "bianche",
+        "en": "white"
+      }
+    },
+    {
+      "ingredient": "salted-anchovies",
+      "grams": 100
+    },
+    {
+      "ingredient": "butter",
+      "grams": 80
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua calda a filo (e altra se si asciugano)"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "un ciuffetto di prezzemolo"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Affetta le cipolle e mettile in un tegame con il burro. Coprile a filo con acqua calda e falle sobbollire per circa 50 minuti, finché sono sfatte; se si asciugano troppo aggiungi altra acqua calda.",
+        "en": "Slice the onions and put them in a pan with the butter. Just cover them with hot water and simmer for about 50 minutes, until they fall apart; if they dry out too much, add more hot water."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 4
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 50,
+      "original_time": "fatele sobbollire per circa 50 minuti finché non saranno sfatte"
+    },
+    {
+      "text": {
+        "it": "Togli alle acciughe la lisca e le spine, lavale e asciugale. Uniscile alle cipolle e rimetti brevemente sul fuoco finché si sciolgono del tutto. Regola di sale, pepa e aggiungi il prezzemolo tritato.",
+        "en": "Remove the backbone and small bones from the anchovies, rinse and pat them dry. Add them to the onions and return briefly to the heat until they dissolve completely. Season with salt and pepper and add the chopped parsley."
+      },
+      "actions": [
+        {
+          "action": "clean-fish",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Cuoci gli spaghetti in abbondante acqua salata, scolali, condiscili subito con la salsa e servi.",
+        "en": "Cook the spaghetti in plenty of salted water, drain, toss at once with the sauce and serve."
+      },
+      "active_min": 3,
+      "passive_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "Usa tassativamente cipolle bianche: danno un sapore dolce che sta benissimo con la sapidità dell'acciuga.",
+      "en": "You must use white onions: their sweetness goes beautifully with the saltiness of the anchovies."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di pesce o con acciughe/AAA Spaghetti con crema di cipolle e acciughe (Il Mondo di Adrenalina).doc",
+    "credit": "Il Mondo di Adrenalina (blog)"
+  },
+  "reviewed": false
+}

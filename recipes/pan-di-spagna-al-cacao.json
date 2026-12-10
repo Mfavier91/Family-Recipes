@@ -1,0 +1,142 @@
+{
+  "id": "pan-di-spagna-al-cacao",
+  "title": {
+    "it": "Pan di spagna al cacao",
+    "en": "Cocoa sponge cake"
+  },
+  "description": {
+    "it": "Pan di spagna al cacao da tagliare in tre strati, base della torta al cioccolato farcita. Si può fare senza glutine.",
+    "en": "A cocoa sponge to cut into three layers, the base of the chocolate layer cake. It can be made gluten-free."
+  },
+  "tags": [
+    "dolce",
+    "base",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "pan di spagna",
+      "pan di spagna"
+    ],
+    "en": [
+      "sponge cake",
+      "sponge cakes"
+    ]
+  },
+  "yield_g": 580,
+  "equipment": [
+    "springform",
+    "hand-mixer",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 170,
+      "original": "170 g farina 00 (170 di farina Bi-Aglut per una versione senza glutine)",
+      "note": {
+        "it": "o farina Bi-Aglut per la versione senza glutine",
+        "en": "or Bi-Aglut flour for a gluten-free version"
+      }
+    },
+    {
+      "ingredient": "cocoa",
+      "grams": 30
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 160
+    },
+    {
+      "ingredient": "egg",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 uova grandi o 5 piccole"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di lievito per dolci"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pizzico di sale"
+    },
+    {
+      "ingredient": "water",
+      "grams": 45,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai di acqua calda",
+      "note": {
+        "it": "calda",
+        "en": "hot"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Separa i tuorli dagli albumi. Monta gli albumi con un pizzico di sale a neve fermissima.",
+        "en": "Separate the yolks from the whites. Whisk the whites with a pinch of salt to very stiff peaks."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 4.5
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Monta i tuorli con lo zucchero e l'acqua calda finché diventano una crema soffice e densa.",
+        "en": "Whisk the yolks with the sugar and hot water until thick and fluffy."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Aggiungi ai tuorli, alternandoli, la farina setacciata con il cacao e gli albumi, mescolando dal basso verso l'alto per non smontare. Per ultimo incorpora bene il lievito setacciato.",
+        "en": "Fold the flour sifted with the cocoa and the whites into the yolks alternately, lifting from the bottom so as not to knock out the air. Finally fold in the sifted baking powder well."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Versa in uno stampo antiaderente o foderato di carta forno e cuoci a 180 °C per 40-45 minuti. Non aprire il forno prima di 30 minuti; se serve, fai la prova dello stecchino.",
+        "en": "Pour into a non-stick or paper-lined tin and bake at 180 °C for 40–45 minutes. Don't open the oven before 30 minutes; check with a skewer if needed."
+      },
+      "active_min": 3,
+      "passive_min": 42.5,
+      "original_time": "cuocere in forno per 40/45 minuti a 180°"
+    },
+    {
+      "text": {
+        "it": "Sforna, togli dallo stampo e lascia raffreddare su una gratella.",
+        "en": "Take out, turn out of the tin and cool on a rack."
+      },
+      "passive_min": 60
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte a strati farciti/Torta al cioccolato (contiene la ricetta del pan di spagna al cacao).doc"
+  },
+  "reviewed": false
+}

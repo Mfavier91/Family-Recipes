@@ -1,0 +1,147 @@
+{
+  "id": "rotolo-foresta-nera",
+  "title": {
+    "it": "Rotolo Foresta Nera",
+    "en": "Black Forest roll"
+  },
+  "description": {
+    "it": "Rotolo di pasta biscotto al cacao con marmellata di ciliegie e crema al formaggio, ricoperto di cacao.",
+    "en": "Cocoa sponge roll with cherry jam and cream cheese filling, coated in cocoa."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "rotolo",
+      "rotoli"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Base",
+        "en": "Base"
+      }
+    },
+    {
+      "recipe": "pasta-biscotto-al-cacao",
+      "grams": 400,
+      "estimated": true,
+      "original": "Base per pasta biscotto (4 uova)"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "jam",
+      "grams": 200,
+      "estimated": true,
+      "original": "2/3 o ½ vasetto (dipende da quanto è grande) di marmellata di ciliegie/amarene",
+      "note": {
+        "it": "di ciliegie o amarene",
+        "en": "cherry or sour cherry"
+      }
+    },
+    {
+      "heading": {
+        "it": "Ripieno al formaggio (dosi indicative)",
+        "en": "Cream cheese filling (approximate amounts)"
+      }
+    },
+    {
+      "ingredient": "cream-cheese",
+      "grams": 225,
+      "original": "225 g Philadelphia"
+    },
+    {
+      "ingredient": "mascarpone",
+      "grams": 45,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai di mascarpone"
+    },
+    {
+      "ingredient": "icing-sugar",
+      "grams": 115,
+      "original": "1 tazza di zucchero a velo (115 g)"
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di estratto di vaniglia o una busta di vanillina",
+      "note": {
+        "it": "o una bustina di vanillina",
+        "en": "or a sachet of vanillin"
+      }
+    },
+    {
+      "heading": {
+        "it": "Guarnizione",
+        "en": "Coating"
+      }
+    },
+    {
+      "ingredient": "cocoa",
+      "to_taste": true,
+      "original": "Cacao amaro qb"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la pasta biscotto al cacao, rovesciala sullo strofinaccio umido, coprila di pellicola e falla raffreddare.",
+        "en": "Make the cocoa sponge sheet, turn it out onto the damp tea towel, cover with cling film and let it cool."
+      }
+    },
+    {
+      "text": {
+        "it": "Lavora il formaggio spalmabile con il mascarpone, lo zucchero a velo e la vaniglia fino a ottenere una crema liscia.",
+        "en": "Beat the cream cheese with the mascarpone, icing sugar and vanilla until smooth."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Togli la carta, spalma sulla pasta prima la marmellata e poi la crema al formaggio. Chiudi arrotolando.",
+        "en": "Peel off the paper and spread the sheet first with the jam, then with the cream cheese filling. Roll it up."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Rigira il rotolo nel cacao amaro perché si ricopra in modo uniforme. Lascialo in frigo qualche ora prima di gustarlo.",
+        "en": "Roll the log in unsweetened cocoa so it is evenly coated. Leave it in the fridge for a few hours before eating."
+      },
+      "active_min": 2,
+      "passive_min": 180,
+      "original_time": "Lasciare in frigo qualche ora prima di gustare"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel documento c'è scritto «buono!!!».",
+      "en": "The document notes: \"delicious!!!\"."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Rotoli Tronchetti Strudel/Rotolo Foresta Nera.doc"
+  },
+  "reviewed": false
+}

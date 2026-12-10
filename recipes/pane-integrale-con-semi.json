@@ -1,0 +1,172 @@
+{
+  "id": "pane-integrale-con-semi",
+  "title": {
+    "it": "Pane integrale con semi di lino, girasole e zucca",
+    "en": "Wholemeal bread with flax, sunflower and pumpkin seeds"
+  },
+  "description": {
+    "it": "Pagnotta semi-integrale con esubero di lievito madre e tre tipi di semi, con pieghe in ciotola e cottura con vapore.",
+    "en": "A half-wholemeal loaf with sourdough discard and three kinds of seeds, folded in the bowl and baked with steam."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "lievito-madre"
+  ],
+  "servings": 10,
+  "equipment": [
+    "proofing-basket",
+    "baking-tray",
+    "saucepan",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-0",
+      "grams": 250
+    },
+    {
+      "ingredient": "whole-wheat-flour",
+      "grams": 250
+    },
+    {
+      "ingredient": "sourdough-starter",
+      "grams": 180,
+      "note": {
+        "it": "non rinfrescato (esubero)",
+        "en": "unfed (discard)"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 350,
+      "note": {
+        "it": "a temperatura ambiente",
+        "en": "at room temperature"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10
+    },
+    {
+      "ingredient": "honey",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaio da tè di Miele"
+    },
+    {
+      "ingredient": "flaxseeds",
+      "grams": 20
+    },
+    {
+      "ingredient": "sunflower-seeds",
+      "grams": 20
+    },
+    {
+      "ingredient": "pumpkin-seeds",
+      "grams": 20
+    },
+    {
+      "heading": {
+        "it": "Per finire",
+        "en": "To finish"
+      }
+    },
+    {
+      "ingredient": "flaxseeds",
+      "to_taste": true,
+      "original": "cospargete di semi",
+      "note": {
+        "it": "o altri semi",
+        "en": "or other seeds"
+      }
+    },
+    {
+      "ingredient": "semolina",
+      "to_taste": true,
+      "original": "farina di semola per la carta forno"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il lievito madre nell'acqua con il miele. Metti le farine in una ciotola e comincia a impastare aggiungendo il lievito sciolto; quando l'acqua è assorbita unisci il sale e i semi e lavora sulla spianatoia fino a un impasto liscio ed elastico (a mano bastano circa 10 minuti).",
+        "en": "Dissolve the starter in the water with the honey. Put the flours in a bowl and start mixing in the dissolved starter; when the water is absorbed add the salt and seeds and knead on the board until smooth and elastic (about 10 minutes by hand)."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti l'impasto in una ciotola infarinata. Dopo 60 e dopo 120 minuti fai le pieghe stretch & fold: prendi un lembo, allungalo tirandolo verso di te e ripiegalo sul panetto, tutto intorno.",
+        "en": "Put the dough in a floured bowl. After 60 and after 120 minutes do stretch-and-folds: take a flap, stretch it towards you and fold it back over the dough, all the way round."
+      },
+      "actions": [
+        {
+          "action": "stretch-and-fold",
+          "units": 2
+        }
+      ],
+      "passive_min": 180,
+      "original_time": "dopo 60 e 120 minuti dall'inizio del riposo fate delle pieghe … Trascorse tre ore dall'impasto"
+    },
+    {
+      "text": {
+        "it": "Dopo tre ore forma una pagnotta e mettila a lievitare in un cestino da lievitazione coperto da un telo ben infarinato (va bene anche un piccolo cestino portapane), al caldo, per altre 2-3 ore.",
+        "en": "After three hours shape a round loaf and put it to rise in a proofing basket lined with a well-floured cloth (a small bread basket works too), somewhere warm, for another 2–3 hours."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 1
+        }
+      ],
+      "passive_min": 150,
+      "original_time": "fate riposare al caldo ancora 2/3 ore"
+    },
+    {
+      "text": {
+        "it": "Rovescia la pagnotta su una teglia coperta di carta forno ben infarinata (meglio con semola), incidila con una lametta, cospargila di semi.",
+        "en": "Turn the loaf out onto a tray lined with well-floured baking paper (semolina is best), slash it with a blade and sprinkle with seeds."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Imposta il forno a 240 °C con un pentolino di acqua calda dentro; puoi infornare quando arriva a 120 °C. Cuoci 30 minuti a 240 °C e 30 minuti a 200 °C, gli ultimi 10 con il forno socchiuso per far uscire il vapore.",
+        "en": "Set the oven to 240 °C with a small pan of hot water inside; you can put the bread in once it reaches 120 °C. Bake 30 minutes at 240 °C and 30 minutes at 200 °C, the last 10 with the door ajar to let the steam out."
+      },
+      "active_min": 2,
+      "passive_min": 60,
+      "original_time": "per 30 minuti a 240°C e per 30 minuti a 200°C"
+    },
+    {
+      "text": {
+        "it": "Spegni, sposta il pane su una gratella e lascialo raffreddare dentro il forno socchiuso.",
+        "en": "Turn off the oven, move the bread onto a rack and let it cool inside with the door ajar."
+      },
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel nome del file la mamma ha scritto «buono con eps L birra»: forse che è buono anche con il lievito di birra. Da chiarire.",
+      "en": "In the file name Mum wrote \"buono con eps L birra\": perhaps that it is also good with brewer's yeast. To be clarified."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/AAA _Pane integrale con semi di lino, girasole e zucca_buono con eps L birra.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-pane_integrale_con_semi_d...",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Cucina italiana e dintorni, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

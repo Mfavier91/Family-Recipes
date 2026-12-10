@@ -1,0 +1,135 @@
+{
+  "id": "risoni-risottati-alle-zucchine",
+  "title": {
+    "it": "Risoni risottati alle zucchine",
+    "en": "Risotto-style risoni with courgettes"
+  },
+  "description": {
+    "it": "Pasta formato risoni cotta come un risotto, aggiungendo il brodo poco per volta, con zucchine a fettine.",
+    "en": "Risoni pasta cooked like a risotto, adding the stock a little at a time, with thinly sliced courgettes."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pasta",
+      "grams": 300,
+      "note": {
+        "it": "risoni",
+        "en": "risoni (orzo)"
+      }
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "to_taste": true,
+      "original": "brodo"
+    },
+    {
+      "ingredient": "stock-cube",
+      "grams": 10,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un dado vegetale (nel procedimento)"
+    },
+    {
+      "ingredient": "shallot",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Scalogno o una cipolla piccola",
+      "note": {
+        "it": "o una cipolla piccola",
+        "en": "or a small onion"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 600,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 zucchine grandi o 4 medie"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 15,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Una noce di burro"
+    },
+    {
+      "ingredient": "grana-padano",
+      "to_taste": true,
+      "original": "Grana grattugiato (una manciata)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Affetta le zucchine con la mandolina e trita lo scalogno. Scalda il brodo.",
+        "en": "Slice the courgettes with a mandoline and chop the shallot. Heat the stock."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 6
+        },
+        {
+          "action": "chop-onion",
+          "units": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "In un tegame fai appassire lo scalogno nell'olio a fiamma dolce. Aggiungi i risoni e tostali leggermente come per un risotto.",
+        "en": "In a wide pan soften the shallot in the oil over a low heat. Add the risoni and toast them lightly, as for a risotto."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Bagna con poco brodo, unisci le zucchine e il dado e continua ad aggiungere brodo poco alla volta, mescolando, fino a cottura.",
+        "en": "Add a little stock, then the courgettes and the stock cube, and keep adding stock a little at a time, stirring, until the pasta is cooked."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Manteca con la noce di burro e una manciata di grana e servi.",
+        "en": "Stir in the knob of butter and a handful of Grana and serve."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Se vuoi, servi con scamorza o taleggio a tocchetti.",
+      "en": "If you like, serve with diced scamorza or taleggio."
+    },
+    {
+      "it": "È lo stesso procedimento del risotto alle zucchine, con la pasta al posto del riso.",
+      "en": "It is the same method as the courgette risotto, with pasta instead of rice."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo di verdure/Risoni risottati.doc"
+  },
+  "reviewed": false
+}

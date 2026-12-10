@@ -1,0 +1,94 @@
+{
+  "id": "girelle-di-crepes",
+  "title": {
+    "it": "Girelle di crêpes",
+    "en": "Crêpe pinwheels"
+  },
+  "description": {
+    "it": "Un rotolo di crêpes farcito di prosciutto cotto e sottilette, tagliato a girelle e gratinato con besciamella e formaggio.",
+    "en": "A roll of crêpes filled with cooked ham and cheese slices, cut into pinwheels and baked with béchamel and cheese."
+  },
+  "tags": [
+    "antipasto",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "rotolo",
+      "rotoli"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "recipe": "crepes-senza-glutine",
+      "grams": 130,
+      "estimated": true,
+      "original": "Crepes bianche grandi (4 crepes per ogni rettangolo)",
+      "note": {
+        "it": "grandi; o crêpes classiche",
+        "en": "large ones; or classic crêpes"
+      }
+    },
+    {
+      "ingredient": "cooked-ham",
+      "to_taste": true,
+      "original": "Prosciutto cotto a fette"
+    },
+    {
+      "ingredient": "cheese-slices",
+      "to_taste": true,
+      "original": "Sottilette (qualche sottiletta)"
+    },
+    {
+      "ingredient": "bechamel",
+      "to_taste": true,
+      "original": "Besciamella"
+    },
+    {
+      "ingredient": "parmigiano",
+      "to_taste": true,
+      "original": "Grana o altro formaggio tritato",
+      "note": {
+        "it": "o grana o altro formaggio tritato",
+        "en": "or Grana or another grated cheese"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Disponi 4 crêpes sovrapponendole un po' in modo da formare un rettangolo. Coprilo di prosciutto cotto e qualche sottiletta e arrotolalo stretto.",
+        "en": "Lay out 4 crêpes, overlapping them slightly to form a rectangle. Cover it with cooked ham and a few cheese slices and roll it up tightly."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Avvolgi il rotolo nella pellicola e lascialo compattare in frigo per qualche ora.",
+        "en": "Wrap the roll in cling film and let it firm up in the fridge for a few hours."
+      },
+      "passive_min": 180,
+      "original_time": "mettere in frigo a compattarsi per qualche ora"
+    },
+    {
+      "text": {
+        "it": "Taglia il rotolo a fette, disponi le girelle in una teglia antiaderente, cospargile di formaggio e besciamella e gratinale in forno.",
+        "en": "Slice the roll, arrange the pinwheels in a non-stick tin, top with cheese and béchamel and grill them in the oven until golden."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    }
+  ],
+  "source": {
+    "file": "Crepes/AAA Girelle di Crepes.doc"
+  },
+  "reviewed": false
+}

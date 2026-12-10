@@ -1,0 +1,265 @@
+{
+  "id": "torta-di-rose",
+  "title": {
+    "it": "Torta di rose",
+    "en": "Rose cake"
+  },
+  "description": {
+    "it": "Pasta lievitata arrotolata con crema di burro e zucchero, tagliata a rotolini che in forno si aprono come rose.",
+    "en": "Yeasted dough rolled up with a butter and sugar cream, cut into little rolls that open like roses as they bake."
+  },
+  "tags": [
+    "dolce",
+    "pane",
+    "colazione",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 27
+  },
+  "equipment": [
+    "springform",
+    "hand-mixer",
+    "rolling-pin"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 30,
+      "unit": "g",
+      "note": {
+        "it": "tiepida",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "mezzo cucchiaino di zucchero (preso dal totale)"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 50,
+      "estimated": true,
+      "original": "poca farina presa dal totale"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 450,
+      "original": "500 g farina bianca in tutto (può servirne di più, per spolverare e per aggiustare eccessi di liquidi)"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 162,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bicchiere di latte (uova o tuorli + latte devono fare circa 270 g)",
+      "note": {
+        "it": "tiepido",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 108,
+      "unit": "piece",
+      "estimated": true,
+      "original": "6 tuorli",
+      "note": {
+        "it": "oppure 3 o 4 uova intere con ½ bicchiere di latte",
+        "en": "or 3 or 4 whole eggs with ½ glass of milk"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 50
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 1,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 bustine vanillina"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "pizzico sale"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "heading": {
+        "it": "Crema al burro",
+        "en": "Butter cream"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 200,
+      "original": "il resto dei 250 g di burro, tolto dal frigo almeno 1 ora prima"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 198,
+      "estimated": true,
+      "original": "il resto dei 250 g di zucchero"
+    },
+    {
+      "heading": {
+        "it": "Finitura",
+        "en": "Finish"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "Volendo, spolverare di zucchero a velo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Togli il burro dal frigorifero almeno un'ora prima.",
+        "en": "Take the butter out of the fridge at least an hour ahead."
+      },
+      "passive_min": 60,
+      "original_time": "250g burro tolto dal frigo almeno 1 ora prima"
+    },
+    {
+      "text": {
+        "it": "Sciogli il lievito nei 30 g di acqua tiepida con mezzo cucchiaino di zucchero, impasta con un po' della farina e lascia riposare coperto in una ciotola per almeno 20 minuti.",
+        "en": "Dissolve the yeast in the 30 g of lukewarm water with half a teaspoon of sugar, work in a little of the flour and leave covered in a bowl for at least 20 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 20,
+      "original_time": "far riposare in una ciotola coperto per almeno 20 minuti"
+    },
+    {
+      "text": {
+        "it": "Sciogli nel latte tiepido 50 g di zucchero, la vanillina e il sale; unisci i tuorli, la farina e il lievitino. Per ultimi aggiungi 50 g di burro morbido. Lavora bene fino a un impasto liscio, aggiungendo un po' di farina se serve a renderlo maneggevole.",
+        "en": "Dissolve 50 g of sugar, the vanillin and salt in the lukewarm milk; add the yolks, the flour and the starter. Add 50 g of softened butter last. Knead well until smooth, adding a little flour if needed to make it manageable."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Se hai tempo, lascia riposare l'impasto coperto in una ciotola per circa 30 minuti. Intanto monta a crema con le fruste il burro e lo zucchero rimasti.",
+        "en": "If you have time, let the dough rest covered in a bowl for about 30 minutes. Meanwhile beat the remaining butter and sugar to a cream with the mixer."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "passive_min": 30,
+      "original_time": "Se si ha tempo, farlo riposare coperto in una ciotola per circa 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Stendi l'impasto in una sfoglia non troppo sottile e coprila con la crema al burro. La mamma lo fa in due volte: stende metà pasta, la copre con metà crema e poi ripete con il resto.",
+        "en": "Roll the dough into a not-too-thin sheet and cover it with the butter cream. Mum does this in two rounds: she rolls out half the dough, covers it with half the cream and then repeats with the rest."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 2
+        }
+      ],
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Arrotola la sfoglia in un unico rotolo e taglialo a tranci, oppure incidila in rettangoli e arrotola ciascuno in un rotolino. Sistema i rotoli in piedi, distanziati, in una tortiera da 26-28 cm a bordi alti coperta di carta forno.",
+        "en": "Either roll up the sheet into a single log and slice it, or cut it into rectangles and roll each into a small roll. Stand the rolls upright, spaced apart, in a deep 26–28 cm cake tin lined with baking paper."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 12
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare coperto da 2 a 4 ore, finché la tortiera è piena.",
+        "en": "Leave to rise, covered, for 2 to 4 hours, until the tin is full."
+      },
+      "passive_min": 180,
+      "original_time": "Far lievitare, coperto, da 2 a 4 ore (dipende dalla temperatura esterna, dalla freschezza del lievito, dalla temperatura degli ingredienti,…) finché la teglia non si sarà riempita"
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno caldo a 200 °C per circa 25-30 minuti (secondo il forno potrebbero non bastare). Volendo, spolvera di zucchero a velo.",
+        "en": "Bake in a hot oven at 200 °C for about 25–30 minutes (depending on your oven it may need longer). Dust with icing sugar if you like."
+      },
+      "active_min": 2,
+      "passive_min": 27.5,
+      "original_time": "Cuocere in forno caldo a 200° per circa 25/30 minuti (dipende dal forno, potrebbero non bastare)"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per il liquido ci sono due alternative: 1 bicchiere di latte con 6 tuorli, oppure ½ bicchiere di latte con 3 o 4 uova intere. In tutti e due i casi uova (o tuorli) e latte devono pesare circa 270 g.",
+      "en": "There are two options for the liquid: 1 glass of milk with 6 yolks, or ½ glass of milk with 3 or 4 whole eggs. Either way, eggs (or yolks) and milk together should weigh about 270 g."
+    },
+    {
+      "it": "La mamma preferisce tagliare la sfoglia in rettangoli e fare tanti rotolini: vengono più piccoli, anche se meno belli.",
+      "en": "Mum prefers to cut the sheet into rectangles and make lots of small rolls: they come out smaller, if less pretty."
+    },
+    {
+      "it": "Il tempo di lievitazione dipende dalla temperatura della stanza, dalla freschezza del lievito e dalla temperatura degli ingredienti.",
+      "en": "The rising time depends on the room temperature, how fresh the yeast is and the temperature of the ingredients."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/lievitati/AAA TORTA DI ROSE.doc"
+  },
+  "reviewed": false
+}

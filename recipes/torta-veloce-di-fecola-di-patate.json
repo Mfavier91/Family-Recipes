@@ -1,0 +1,113 @@
+{
+  "id": "torta-veloce-di-fecola-di-patate",
+  "title": {
+    "it": "Torta veloce di fecola di patate di Paola",
+    "en": "Paola's quick potato starch cake"
+  },
+  "description": {
+    "it": "Torta semplice ma buona, tutta montata insieme con le fruste: si mangia così o farcita. Senza glutine.",
+    "en": "A simple but good cake, everything whisked together at once: eat it plain or filled. Gluten-free."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "springform",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "potato-starch",
+      "grams": 250
+    },
+    {
+      "ingredient": "egg",
+      "grams": 275,
+      "unit": "piece",
+      "estimated": true,
+      "original": "5 uova"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 250
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 16,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina lievito per dolci"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di vanillina"
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 123,
+      "unit": "ml",
+      "estimated": true,
+      "original": "2/3 bicchiere di olio"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Monta tutti gli ingredienti insieme con le fruste elettriche per diversi minuti.",
+        "en": "Whisk all the ingredients together with an electric mixer for several minutes."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Versa in una tortiera e cuoci a 180 °C per 45 minuti (controlla la cottura).",
+        "en": "Pour into a cake tin and bake at 180 °C for 45 minutes (check it's done)."
+      },
+      "active_min": 2,
+      "passive_min": 45,
+      "original_time": "Cuocere in tortiera a 180° per 45 minuti (verifica!)"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Si può farcire con crema pasticcera o con un budino alla vaniglia arricchito da qualche cucchiaio di mascarpone o di formaggio spalmabile, o da un pezzetto di burro.",
+      "en": "You can fill it with pastry cream or with vanilla pudding enriched with a few spoonfuls of mascarpone or cream cheese, or a little butter."
+    },
+    {
+      "it": "Buona servita con qualche pezzo di fragola o altra frutta condita con pochissimo limone e zucchero.",
+      "en": "Good served with a few pieces of strawberry or other fruit dressed with a very little lemon and sugar."
+    },
+    {
+      "it": "Nel testo c'è solo «olio»: per i dolci va bene un olio di semi o un olio d'oliva delicato.",
+      "en": "The text just says \"oil\": a seed oil or a mild olive oil both work for cakes."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/Torta veloce di fecola di patate di Paola V..doc",
+    "credit": "Paola"
+  },
+  "reviewed": false
+}

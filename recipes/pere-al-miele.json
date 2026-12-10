@@ -1,0 +1,75 @@
+{
+  "id": "pere-al-miele",
+  "title": {
+    "it": "Pere al miele",
+    "en": "Grilled pears with honey"
+  },
+  "description": {
+    "it": "Mezze pere cotte sotto il grill con il miele nella fossetta del torsolo: un dolcetto senza pretese a base di frutta.",
+    "en": "Pear halves cooked under the grill with honey in the core hollow: a simple fruit dessert."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine",
+    "forno"
+  ],
+  "servings": 2,
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pear",
+      "grams": 270,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ pera (grossa) per ogni commensale"
+    },
+    {
+      "ingredient": "honey",
+      "to_taste": true,
+      "original": "miele di castagno o altro miele molto saporito"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia le pere a metà per il lungo e togli il torsolo con un cucchiaino.",
+        "en": "Cut the pears in half lengthways and scoop out the core with a teaspoon."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 2.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Appoggiale su una teglia con il lato tagliato verso il basso e cuocile sotto il grill per 10 minuti.",
+        "en": "Lay them on a baking tray cut side down and cook under the grill for 10 minutes."
+      },
+      "active_min": 1,
+      "passive_min": 10,
+      "original_time": "Cuocere sotto il grill per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Girale, mettile sul piattino da portata e riempi di miele la fossetta lasciata dal torsolo. Servi subito.",
+        "en": "Turn them over, place them on serving plates and fill the core hollow with honey. Serve at once."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Usa un miele saporito, come quello di castagno.",
+      "en": "Use a strongly flavoured honey, such as chestnut honey."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/dessert a base di frutta/AAA pere al miele.doc"
+  },
+  "reviewed": false
+}

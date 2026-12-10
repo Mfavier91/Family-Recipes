@@ -1,0 +1,202 @@
+{
+  "id": "bastoncini-di-pollo-al-sesamo",
+  "title": {
+    "it": "Bastoncini di pollo al sesamo con salsa agrodolce",
+    "en": "Sesame chicken strips with sweet and sour sauce"
+  },
+  "description": {
+    "it": "Striscioline di petto di pollo marinate nello yogurt al curry, impanate con corn flakes e sesamo e cotte in forno.",
+    "en": "Chicken breast strips marinated in curried yoghurt, coated in cornflakes and sesame and baked."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno"
+  ],
+  "servings": 4,
+  "equipment": [
+    "baking-tray",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Bastoncini",
+        "en": "Chicken strips"
+      }
+    },
+    {
+      "ingredient": "chicken-breast",
+      "grams": 1000,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 petti di pollo"
+    },
+    {
+      "ingredient": "yogurt",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di yogurt"
+    },
+    {
+      "ingredient": "curry-powder",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di curry"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "qualche goccia di succo di limone"
+    },
+    {
+      "ingredient": "corn-flakes",
+      "grams": 100,
+      "note": {
+        "it": "sbriciolati",
+        "en": "crushed"
+      }
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "grams": 40
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 40,
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poche gocce d'olio"
+    },
+    {
+      "heading": {
+        "it": "Salsa agrodolce",
+        "en": "Sweet and sour sauce"
+      }
+    },
+    {
+      "ingredient": "cornstarch",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di maizena"
+    },
+    {
+      "ingredient": "vinegar",
+      "grams": 126,
+      "unit": "ml",
+      "original": "125 ml di aceto bianco",
+      "note": {
+        "it": "bianco",
+        "en": "white"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 250,
+      "unit": "ml",
+      "original": "250 ml d'acqua"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 125
+    },
+    {
+      "ingredient": "tomato-passata",
+      "grams": 62,
+      "unit": "ml",
+      "original": "60 ml di passata di pomodoro"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "regolate di sale"
+    },
+    {
+      "recipe": "ketchup",
+      "to_taste": true,
+      "note": {
+        "it": "fatto in casa, al posto della salsa agrodolce",
+        "en": "homemade, instead of the sweet and sour sauce"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia i petti di pollo a striscioline sottili e lunghe. Mescolale con lo yogurt, il curry e qualche goccia di succo di limone, copri e lascia marinare in frigo per circa 12 ore.",
+        "en": "Cut the chicken breasts into long, thin strips. Mix them with the yoghurt, curry and a few drops of lemon juice, cover and leave to marinate in the fridge for about 12 hours."
+      },
+      "active_min": 12,
+      "passive_min": 720,
+      "original_time": "Far marinare in frigo per circa 12 ore"
+    },
+    {
+      "text": {
+        "it": "Mescola i corn flakes sbriciolati con il sesamo e il parmigiano e impana le striscioline in questa miscela.",
+        "en": "Mix the crushed cornflakes with the sesame seeds and Parmigiano and coat the strips in the mixture."
+      },
+      "actions": [
+        {
+          "action": "bread-meat",
+          "units": 40
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Disponile su una teglia rivestita di carta forno senza sovrapporle, spruzzale con poche gocce d'olio e cuocile in forno a 180-200 °C per 25 minuti, finché sono dorate.",
+        "en": "Lay them on a tray lined with baking paper without overlapping, sprinkle with a few drops of oil and bake at 180–200 °C for 25 minutes, until golden."
+      },
+      "active_min": 3,
+      "passive_min": 25,
+      "original_time": "infornarli per 25 minuti a 180-200°, fino a doratura"
+    },
+    {
+      "text": {
+        "it": "Intanto prepara la salsa: in un pentolino stempera la maizena nell'aceto, poi aggiungi l'acqua, lo zucchero e la passata e regola di sale. Porta a ebollizione e cuoci a fuoco medio finché si addensa.",
+        "en": "Meanwhile make the sauce: in a small pan mix the cornflour into the vinegar, then add the water, sugar and passata and season with salt. Bring to the boil and cook over a medium heat until it thickens."
+      },
+      "active_min": 5,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Servi il pollo con la salsa a parte, in una ciotolina.",
+        "en": "Serve the chicken with the sauce on the side, in a small bowl."
+      },
+      "active_min": 1
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le varianti della mamma: nella marinata più succo di limone, sale e pepe; la marinata può durare anche meno di 12 ore, anche solo un'ora.",
+      "en": "Mum's variations: more lemon juice, salt and pepper in the marinade; it can marinate for less than 12 hours, even just one."
+    },
+    {
+      "it": "La mamma usa anche il tacchino al posto del pollo.",
+      "en": "Mum also uses turkey instead of chicken."
+    },
+    {
+      "it": "La mamma non mette il parmigiano nella panatura: secondo lei non aggiunge sapore.",
+      "en": "Mum leaves the Parmigiano out of the coating: she finds it adds nothing to the flavour."
+    },
+    {
+      "it": "Al posto della salsa agrodolce la mamma serve il suo ketchup piccante fatto in casa (vedi la ricetta del ketchup).",
+      "en": "Instead of the sweet and sour sauce Mum serves her homemade spicy ketchup (see the ketchup recipe)."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA BASTONCINI DI POLLO AL SESAMO CON SALSA IN AGRODOLCE.doc"
+  },
+  "reviewed": false
+}

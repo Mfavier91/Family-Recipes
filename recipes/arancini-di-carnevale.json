@@ -1,0 +1,215 @@
+{
+  "id": "arancini-di-carnevale",
+  "title": {
+    "it": "Arancini di Carnevale",
+    "en": "Carnival orange swirls"
+  },
+  "description": {
+    "it": "Girelle fritte di pasta lievitata con zucchero profumato alla scorza d'arancia, tipiche del Carnevale marchigiano.",
+    "en": "Fried swirls of yeasted dough filled with orange-zest sugar, a Carnival speciality from the Marche."
+  },
+  "tags": [
+    "dolce",
+    "pane",
+    "vegetariano"
+  ],
+  "servings": 34,
+  "servings_unit": {
+    "it": [
+      "arancino",
+      "arancini"
+    ],
+    "en": [
+      "swirl",
+      "swirls"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Zucchero all'arancia",
+        "en": "Orange sugar"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200,
+      "note": {
+        "it": "semolato",
+        "en": "granulated"
+      }
+    },
+    {
+      "ingredient": "orange-zest",
+      "grams": 15,
+      "unit": "piece",
+      "estimated": true,
+      "original": "la buccia grattugiata di 3 arance"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 600,
+      "original": "600 gr di farina"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 60,
+      "original": "il resto dei 260 gr di zucchero semolato"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 258,
+      "unit": "ml",
+      "original": "250 ml di latte"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25,
+      "unit": "piece",
+      "original": "25 gr (un cubetto) di lievito di birra",
+      "note": {
+        "it": "o 7 g di lievito secco",
+        "en": "or 7 g dried yeast"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "note": {
+        "it": "a temperatura ambiente",
+        "en": "at room temperature"
+      }
+    },
+    {
+      "heading": {
+        "it": "Per friggere",
+        "en": "For frying"
+      }
+    },
+    {
+      "ingredient": "seed-oil",
+      "to_taste": true,
+      "original": "olio di arachidi per friggere",
+      "note": {
+        "it": "di arachidi",
+        "en": "peanut oil"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una ciotola mescola 200 g di zucchero con la scorza grattugiata delle arance e lasciala da parte: col tempo gli oli della scorza profumano lo zucchero.",
+        "en": "In a bowl mix 200 g of sugar with the grated orange zest and set aside: over time the oils in the zest perfume the sugar."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Intiepidisci il latte e scioglici il lievito.",
+        "en": "Warm the milk slightly and dissolve the yeast in it."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Metti la farina e il resto dello zucchero nella planetaria con il gancio e avvia a velocità bassa. Aggiungi il latte, le uova e il burro e impasta finché l'impasto è lucido e compatto.",
+        "en": "Put the flour and the remaining sugar in the stand mixer with the dough hook and start on low speed. Add the milk, eggs and butter and knead until the dough is glossy and firm."
+      },
+      "active_min": 5,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Trasferisci l'impasto in una ciotola leggermente unta, copri con pellicola e lascia lievitare in un luogo caldo per un paio d'ore (per esempio nel forno con solo la luce accesa).",
+        "en": "Move the dough to a lightly oiled bowl, cover with cling film and leave to rise somewhere warm for a couple of hours (for example in the oven with only the light on)."
+      },
+      "passive_min": 120,
+      "original_time": "lasciamo lievitare in luogo caldo e protetto per un paio d'ore"
+    },
+    {
+      "text": {
+        "it": "Rovescia l'impasto su un piano ben infarinato e lavoralo per un minuto con le mani infarinate. Stendilo con il mattarello infarinato in un rettangolo spesso circa ½ cm e cospargilo uniformemente con lo zucchero all'arancia.",
+        "en": "Turn the dough onto a well-floured surface and knead for a minute with floured hands. Roll it with a floured rolling pin into a rectangle about ½ cm thick and sprinkle the orange sugar evenly over it."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Arrotola la sfoglia ben stretta partendo da un lato lungo e tagliala a girelle spesse ½ cm (con il filo interdentale il taglio viene netto).",
+        "en": "Roll the sheet up tightly from a long side and cut it into ½ cm thick slices (dental floss gives a clean cut)."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 34
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Copri le girelle con un panno e lasciale riposare per una mezz'oretta.",
+        "en": "Cover the swirls with a cloth and let them rest for about half an hour."
+      },
+      "passive_min": 30,
+      "original_time": "le lasciamo riposare per una mezz'oretta"
+    },
+    {
+      "text": {
+        "it": "Scalda l'olio in una padella capiente e friggi poche girelle per volta, girandole quando sono ben dorate. Scolale su carta paglia e poi trasferiscile sul piatto da portata.",
+        "en": "Heat the oil in a large pan and fry a few swirls at a time, turning them when golden. Drain them on butcher's (straw) paper, then move them to a serving plate."
+      },
+      "active_min": 30
+    }
+  ],
+  "tips": [
+    {
+      "it": "Da non confondere con gli arancini siciliani salati: prendono il nome dal profumo di scorza d'arancia.",
+      "en": "Not to be confused with savoury Sicilian arancini: these take their name from the scent of orange zest."
+    },
+    {
+      "it": "Grattugia solo la parte colorata della buccia (una grattugia tipo Microplane è l'ideale): la parte bianca è amara.",
+      "en": "Grate only the coloured part of the peel (a Microplane-type grater is ideal): the white pith is bitter."
+    },
+    {
+      "it": "Con il lievito secco il rapporto è 1 a 3: al posto del cubetto da 25 g ne servono 7 g.",
+      "en": "Dried yeast is used at a 1 to 3 ratio: instead of the 25 g cube you need 7 g."
+    },
+    {
+      "it": "Per scolarli meglio la carta paglia della carta assorbente, a cui si attaccherebbero.",
+      "en": "Drain them on straw paper rather than kitchen paper, which they would stick to."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/lievitati/AAA pandispagna.net-Arancini di Carnevale.pdf",
+    "url": "https://www.pandispagna.net/blog/2018/02/05/arancini-di-carnevale/",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "pandispagna.net (blog)"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,113 @@
+{
+  "id": "labna",
+  "title": {
+    "it": "Labna (formaggio di yogurt)",
+    "en": "Labneh (strained yoghurt cheese)"
+  },
+  "description": {
+    "it": "Yogurt salato e lasciato sgocciolare finché diventa una crema morbida e spalmabile, da gustare semplice o condita.",
+    "en": "Salted yoghurt left to drain until it becomes a soft, spreadable cream, to eat plain or dressed."
+  },
+  "tags": [
+    "mondo",
+    "salsa",
+    "base",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 250,
+  "servings_unit": {
+    "it": [
+      "grammo",
+      "grammi"
+    ],
+    "en": [
+      "gram",
+      "grams"
+    ]
+  },
+  "yield_g": 250,
+  "equipment": [
+    "strainer",
+    "cheesecloth"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "yogurt",
+      "grams": 515,
+      "unit": "ml",
+      "original": "1/2 l yogurt"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di sale"
+    },
+    {
+      "heading": {
+        "it": "Per condire (facoltativo)",
+        "en": "To dress (optional)"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "paprika",
+      "to_taste": true,
+      "original": "paprica"
+    },
+    {
+      "ingredient": "mint",
+      "to_taste": true,
+      "original": "menta"
+    },
+    {
+      "ingredient": "dill",
+      "to_taste": true,
+      "original": "aneto"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola lo yogurt con il sale e versalo in un colino fine, oppure in un telo per formaggi appoggiato in uno scolapasta.",
+        "en": "Mix the yoghurt with the salt and pour it into a fine sieve, or into a cheesecloth set in a colander."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Lascia sgocciolare per 8 ore.",
+        "en": "Leave to drain for 8 hours."
+      },
+      "passive_min": 480,
+      "original_time": "Lasciare sgocciolare per 8 ore"
+    },
+    {
+      "text": {
+        "it": "Ottieni una pasta morbida da mangiare così com'è o condita con olio, sale e spezie.",
+        "en": "You get a soft paste to eat as it is or dressed with oil, salt and spices."
+      },
+      "active_min": 2
+    }
+  ],
+  "source": {
+    "file": "fai da te/Labna.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,121 @@
+{
+  "id": "scorzette-di-arancia-candite",
+  "title": {
+    "it": "Scorzette di arancia candite di Rossanina",
+    "en": "Rossanina's candied orange peel"
+  },
+  "description": {
+    "it": "Striscioline di scorza d'arancia sobbollite e poi candite in tre giorni con zucchero e glucosio. Vale anche per i limoni.",
+    "en": "Thin strips of orange peel simmered, then candied over three days with sugar and glucose. Works for lemons too."
+  },
+  "tags": [
+    "conserva",
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "arancia",
+      "arance"
+    ],
+    "en": [
+      "orange",
+      "oranges"
+    ]
+  },
+  "equipment": [
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "orange",
+      "grams": 200,
+      "unit": "piece",
+      "estimated": true,
+      "original": "per ogni arancia (di quelle a scorza spessa)",
+      "note": {
+        "it": "a scorza spessa; si usa solo la scorza",
+        "en": "thick-skinned; only the peel is used"
+      }
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua (a coprire)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 50
+    },
+    {
+      "ingredient": "glucose-syrup",
+      "grams": 50,
+      "original": "g. 50 di glucosio"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava e asciuga le arance. Taglia la scorza a strisce larghe 3 mm e lunghe 5 cm.",
+        "en": "Wash and dry the oranges. Cut the peel into strips 3 mm wide and 5 cm long."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Metti le strisce in una casseruola, coprile d'acqua e lasciale sobbollire per un'ora.",
+        "en": "Put the strips in a saucepan, cover with water and simmer for an hour."
+      },
+      "active_min": 2,
+      "passive_min": 60,
+      "original_time": "lasciate sobbollire per un'ora"
+    },
+    {
+      "text": {
+        "it": "Aggiungi lo zucchero e il glucosio e mescola finché si sono sciolti. Riporta a bollore, poi lascia raffreddare senza coprire fino al giorno dopo.",
+        "en": "Add the sugar and glucose and stir until dissolved. Bring back to the boil, then leave to cool uncovered until the next day."
+      },
+      "active_min": 5,
+      "passive_min": 1440,
+      "original_time": "Il giorno successivo"
+    },
+    {
+      "text": {
+        "it": "Il secondo giorno fai ribollire per un paio di minuti e lascia raffreddare di nuovo.",
+        "en": "On the second day boil again for a couple of minutes and leave to cool again."
+      },
+      "active_min": 5,
+      "passive_min": 1440,
+      "original_time": "fate ribollire per un paio di minuti"
+    },
+    {
+      "text": {
+        "it": "Il terzo giorno ripeti l'operazione.",
+        "en": "On the third day repeat."
+      },
+      "active_min": 5,
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con un po' più di zucchero e glucosio ottieni anche un'ottima salsina da mettere sopra i gelati.",
+      "en": "With a little more sugar and glucose you also get a lovely sauce to pour over ice cream."
+    },
+    {
+      "it": "Limoni canditi: stessa procedura con limoni a scorza spessa, ma l'acqua in cui li fai bollire (finché le scorze diventano trasparenti) va buttata perché è amara. Di solito ci vogliono 5 giorni perché la canditura sia completa.",
+      "en": "Candied lemons: same method with thick-skinned lemons, but throw away the water you boil them in (until the peel turns translucent) because it is bitter. It usually takes 5 days for the candying to be complete."
+    },
+    {
+      "it": "Rossanina di solito non taglia le scorze a filetti ma le lascia intere, le conserva in frigo e le taglia al momento di usarle.",
+      "en": "Rossanina usually leaves the peel whole rather than cutting it into strips, keeps it in the fridge and cuts it when needed."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/SCORZETTE DI ARANCIA CANDITE di Rossanina.doc",
+    "credit": "Rossanina"
+  },
+  "reviewed": false
+}

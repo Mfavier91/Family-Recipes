@@ -1,0 +1,89 @@
+{
+  "id": "pane-bianco-tipo-biova-senza-glutine",
+  "title": {
+    "it": "Pane bianco tipo biova senza glutine (macchina del pane)",
+    "en": "Gluten-free biova-style white bread (bread machine)"
+  },
+  "description": {
+    "it": "Pagnotta bianca senza glutine con farina Bi-Aglut, fatta interamente nella macchina del pane.",
+    "en": "Gluten-free white loaf with Bi-Aglut flour, made entirely in the bread machine."
+  },
+  "tags": [
+    "pane",
+    "senza-glutine",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "pagnotta",
+      "pagnotte"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "bread-machine"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "water",
+      "grams": 210,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 250
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 grossi pizzichi di sale fino"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 17,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2/3 cubetto di lievito di birra"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti tutti gli ingredienti nel cestello della macchina del pane.",
+        "en": "Put all the ingredients in the bread machine pan."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Avvia il programma Classico 1, dose ridotta, doratura media.",
+        "en": "Run the Classic 1 programme, small loaf size, medium crust."
+      },
+      "passive_min": 180
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Macchina del Pane/Mdp_biova.doc"
+  },
+  "reviewed": false
+}

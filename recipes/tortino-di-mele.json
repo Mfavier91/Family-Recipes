@@ -1,0 +1,143 @@
+{
+  "id": "tortino-di-mele",
+  "title": {
+    "it": "Tortino di mele",
+    "en": "Little apple cake"
+  },
+  "description": {
+    "it": "Tante mele affettate in poca pastella: un tortino semplice da servire tiepido.",
+    "en": "Lots of sliced apples in a little batter: a simple cake to serve warm."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "tortino",
+      "tortini"
+    ],
+    "en": [
+      "small cake",
+      "small cakes"
+    ]
+  },
+  "equipment": [
+    "oven-dish",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "apple",
+      "grams": 720,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 mele"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 120,
+      "original": "120 g di farina",
+      "note": {
+        "it": "o farina senza glutine (vedi consigli)",
+        "en": "or gluten-free flour (see tips)"
+      }
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di lievito in polvere"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 18,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 tuorlo"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 100
+    },
+    {
+      "ingredient": "milk",
+      "grams": 103,
+      "unit": "ml",
+      "original": "100 ml di latte"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 20,
+      "note": {
+        "it": "fuso",
+        "en": "melted"
+      }
+    },
+    {
+      "ingredient": "lemon-zest",
+      "to_taste": true,
+      "original": "Scorza di limone"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lavora a lungo l'uovo e il tuorlo con lo zucchero. Aggiungi il burro fuso, il latte e la farina setacciata con il lievito, e la scorza di limone.",
+        "en": "Beat the egg and yolk with the sugar for a long time. Add the melted butter, the milk, the flour sifted with the baking powder, and the lemon zest."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Sbuccia le mele, tagliale a fettine sottili e uniscile alla pastella.",
+        "en": "Peel the apples, slice them thinly and stir them into the batter."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 7.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Versa in uno stampo di vetro e cuoci in forno a 160 °C per 40 minuti. Lascia riposare 15 minuti e servi tiepido.",
+        "en": "Pour into a glass dish and bake at 160 °C for 40 minutes. Leave to rest for 15 minutes and serve warm."
+      },
+      "active_min": 2,
+      "passive_min": 55,
+      "original_time": "in forno a 160 gradi per 40 minuti. Lascio riposare per 15 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con farina senza glutine aggiungi un bicchierino di brandy o rum; a piacere anche uvetta ammollata nello stesso liquore.",
+      "en": "With gluten-free flour add a small glass of brandy or rum; raisins soaked in the same spirit are a nice addition too."
+    },
+    {
+      "it": "La mamma: con queste dosi usa la teglietta antiaderente del fornetto e cuoci a 160 °C nel fornetto.",
+      "en": "Mum: with these amounts use the small non-stick tin of the mini oven and bake it at 160 °C in the mini oven."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/AAA Tortino di mele.doc"
+  },
+  "reviewed": false
+}

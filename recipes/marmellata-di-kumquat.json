@@ -1,0 +1,102 @@
+{
+  "id": "marmellata-di-kumquat",
+  "title": {
+    "it": "Marmellata di kumquat veloce",
+    "en": "Quick kumquat marmalade"
+  },
+  "description": {
+    "it": "Kumquat a rondelle bolliti con i loro semi in un sacchetto di garza, poi pochi minuti con lo zucchero di canna.",
+    "en": "Sliced kumquats boiled with their pips in a muslin bag, then a few minutes with brown sugar."
+  },
+  "tags": [
+    "conserva",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 2,
+  "servings_unit": {
+    "it": [
+      "vasetto da 250 g",
+      "vasetti da 250 g"
+    ],
+    "en": [
+      "250 g jar",
+      "250 g jars"
+    ]
+  },
+  "equipment": [
+    "saucepan",
+    "jam-jars"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "kumquats",
+      "grams": 500
+    },
+    {
+      "ingredient": "brown-sugar",
+      "grams": 250,
+      "note": {
+        "it": "biologico",
+        "en": "organic"
+      }
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua (a coprire)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti i kumquat in una bacinella d'acqua fredda per almeno 2 ore: la scorza si idrata e sprigiona più sapore.",
+        "en": "Put the kumquats in a bowl of cold water for at least 2 hours: this rehydrates the skin and brings out its flavour."
+      },
+      "active_min": 2,
+      "passive_min": 120,
+      "original_time": "per almeno 2 ore"
+    },
+    {
+      "text": {
+        "it": "Lavali delicatamente con uno spazzolino morbido, togliendo bene lo sporco dalla scorza (anche le macchioline nere, che non fanno parte del frutto).",
+        "en": "Wash them gently with a soft brush, cleaning the skin well (including the little black specks, which are not part of the fruit)."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Tagliali a metà, togli i semi e tienili da parte. Taglia la polpa a rondelle o a pezzetti.",
+        "en": "Halve them, remove the pips and set them aside. Cut the fruit into rounds or small pieces."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 5
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti i kumquat in una pentola, coprili d'acqua, aggiungi i semi chiusi in una garzina e fai bollire.",
+        "en": "Put the kumquats in a pan, cover with water, add the pips tied in a piece of muslin and boil."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "fate bollire per circa 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci lo zucchero e fai bollire ancora, controllando di continuo. Dovrebbe essere pronta: togli la garzina e invasa.",
+        "en": "Add the sugar and boil again, keeping a constant eye on it. It should then be ready: remove the muslin bag and pour into jars."
+      },
+      "active_min": 10,
+      "passive_min": 5,
+      "original_time": "fate bollire per circa 5 minuti"
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/Marmellata di Kumquat ricetta veloce.doc"
+  },
+  "reviewed": false
+}

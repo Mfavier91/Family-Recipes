@@ -1,0 +1,129 @@
+{
+  "id": "pane-al-vapore",
+  "title": {
+    "it": "Pane al vapore",
+    "en": "Steamed bread rolls"
+  },
+  "description": {
+    "it": "Panini cotti al vapore e poi ripassati in forno per una leggera doratura.",
+    "en": "Rolls steamed and then finished in the oven for light browning."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 10,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "bread-machine",
+    "steamer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "water",
+      "grams": 270,
+      "unit": "ml",
+      "original": "270 ml di acqua"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 450
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "mezzo cubetto di lievito"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 7.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1.5 cucchiaini di sale"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di olio evo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti tutti gli ingredienti nella macchina del pane e lasciala impastare per 15 minuti.",
+        "en": "Put all the ingredients in the bread machine and let it knead for 15 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 15,
+      "original_time": "lasciato che impastasse per 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Togli l'impasto dal cestello e forma 10 panetti tondi.",
+        "en": "Take the dough out of the pan and shape 10 round rolls."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 10
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lasciali lievitare.",
+        "en": "Let them rise."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Spennellali con acqua a temperatura ambiente, mettili nel cestello per la cottura a vapore e cuocili per circa 20 minuti.",
+        "en": "Brush them with room-temperature water, put them in the steamer basket and steam for about 20 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 20,
+      "original_time": "lasciati cuocere per 20 minuti circa"
+    },
+    {
+      "text": {
+        "it": "Ripassali in forno a 220 °C per 10–15 minuti per dorarli leggermente.",
+        "en": "Finish them in the oven at 220 °C for 10–15 minutes to brown lightly."
+      },
+      "passive_min": 12.5,
+      "original_time": "ripassati in forno ... per 10-15 minuti circa a 220°"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il testo dice 10 panetti da circa 50 g, ma l'impasto pesa circa 750 g: vengono 10 panini da 75 g oppure 15 da 50 g.",
+      "en": "The text says 10 rolls of about 50 g, but the dough weighs about 750 g: it makes 10 rolls of 75 g or 15 of 50 g."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/PANE AL VAPORE.doc"
+  },
+  "reviewed": false
+}

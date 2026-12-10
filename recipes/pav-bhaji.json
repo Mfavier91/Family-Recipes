@@ -1,0 +1,156 @@
+{
+  "id": "pav-bhaji",
+  "title": {
+    "it": "Pav bhaji",
+    "en": "Pav bhaji"
+  },
+  "description": {
+    "it": "Il cibo di strada di Mumbai: verdure lessate e schiacciate in un sugo speziato, servite con un dadino di burro e i panini pav.",
+    "en": "Mumbai street food: boiled vegetables mashed into a spicy sauce, served with a little butter and pav rolls."
+  },
+  "tags": [
+    "mondo",
+    "secondo",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di olio"
+    },
+    {
+      "ingredient": "garlic-paste",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di pasta d'aglio"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 cipolle tritate"
+    },
+    {
+      "ingredient": "tomatoes",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 pomodori a pezzi (io una confezione piccola di polpa pronta o pelati)",
+      "note": {
+        "it": "o una confezione piccola di polpa o pelati",
+        "en": "or a small pack of chopped or peeled tomatoes"
+      }
+    },
+    {
+      "ingredient": "pav-bhaji-masala",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di spezie Pav Bhaji Masala"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "mixed-vegetables",
+      "grams": 500,
+      "original": "500 gr di vegetali misti bolliti quali patate, cavolfiori, peperoni (obbligatorio), fagiolini, carote ecc…",
+      "note": {
+        "it": "lessate: patate, cavolfiore, peperoni (obbligatori), fagiolini, carote…",
+        "en": "boiled: potatoes, cauliflower, peppers (a must), green beans, carrots…"
+      }
+    },
+    {
+      "ingredient": "fresh-coriander",
+      "to_taste": true,
+      "original": "foglie di coriandolo (io no)"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "un dadino di burro sulla porzione"
+    },
+    {
+      "recipe": "ladi-pav-senza-uova",
+      "to_taste": true,
+      "note": {
+        "it": "per servire",
+        "en": "to serve"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lessa le verdure miste finché sono tenere e scolale.",
+        "en": "Boil the mixed vegetables until tender and drain."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 5
+        }
+      ],
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "In un tegame scalda l'olio e soffriggi la pasta d'aglio e le cipolle tritate finché sono morbide.",
+        "en": "Heat the oil in a pan and fry the garlic paste and chopped onions until soft."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 2
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Aggiungi i pomodori, le spezie e il sale. Unisci le verdure lessate e cuoci ancora qualche minuto, schiacciandole un po'.",
+        "en": "Add the tomatoes, the spice mix and salt. Stir in the boiled vegetables and cook a few minutes more, mashing them a little."
+      },
+      "active_min": 5,
+      "passive_min": 5,
+      "original_time": "Cuocere ancora per qualche minuto"
+    },
+    {
+      "text": {
+        "it": "Servi cosparso di foglie di coriandolo, con un dadino di burro su ogni porzione e i panini pav.",
+        "en": "Serve sprinkled with coriander leaves, with a small knob of butter on each portion and pav rolls."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta viene dal retro della confezione di spezie Pav Bhaji Masala della Everest. Prevede anche peperoncino, ma la mamma non lo mette: le spezie sono già piccanti.",
+      "en": "The recipe comes from the back of the Everest Pav Bhaji Masala spice pack. It also calls for chilli, but Mum leaves it out: the spices are already hot."
+    },
+    {
+      "it": "La mamma usa una confezione piccola di polpa pronta o di pelati al posto dei pomodori freschi e non mette il coriandolo.",
+      "en": "Mum uses a small pack of chopped or peeled tomatoes instead of fresh ones and leaves out the coriander."
+    },
+    {
+      "it": "Per i panini pav vedi la ricetta degli Eggless Ladi Pav (panini di Mumbai).",
+      "en": "For the pav rolls see the Eggless Ladi Pav (Mumbai rolls) recipe."
+    }
+  ],
+  "source": {
+    "file": "cucina indiana/Pav Bhaji ricetta Everest.doc",
+    "credit": "Everest (confezione di spezie)"
+  },
+  "reviewed": false
+}

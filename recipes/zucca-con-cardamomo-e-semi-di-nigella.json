@@ -1,0 +1,260 @@
+{
+  "id": "zucca-con-cardamomo-e-semi-di-nigella",
+  "title": {
+    "it": "Zucca con cardamomo e semi di nigella",
+    "en": "Squash with cardamom and nigella seeds"
+  },
+  "description": {
+    "it": "Contorno speziato di Ottolenghi: zucca butternut rosolata con cipolla e spezie, poi cotta in forno nel brodo e servita con yogurt greco.",
+    "en": "A spiced side dish by Ottolenghi: butternut squash browned with onion and spices, then baked in stock and served with Greek yoghurt."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 4,
+  "pan": {
+    "equipment": "oven-dish",
+    "shape": "rect",
+    "w_cm": 25,
+    "l_cm": 30
+  },
+  "equipment": [
+    "frying-pan",
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "butter",
+      "grams": 20,
+      "note": {
+        "it": "non salato",
+        "en": "unsalted"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di olio extravergine di oliva"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 180,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 grossa cipolla rossa, tagliata sottile (media × 1,5)",
+      "note": {
+        "it": "rossa",
+        "en": "red"
+      }
+    },
+    {
+      "ingredient": "pumpkin",
+      "grams": 1000,
+      "original": "1 grossa zucca butternut, pelata e tagliata a tocchetti di 3cm (1kg)",
+      "note": {
+        "it": "butternut, pelata, a tocchetti di 3 cm",
+        "en": "butternut, peeled, in 3 cm chunks"
+      }
+    },
+    {
+      "ingredient": "pumpkin-seeds",
+      "grams": 30
+    },
+    {
+      "ingredient": "nigella-seeds",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di semi di nigella (dei 1¼)"
+    },
+    {
+      "ingredient": "cumin",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "½ cucchiaino di cumino in polvere"
+    },
+    {
+      "ingredient": "ground-coriander",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "½ cucchiaino di coriandolo in polvere"
+    },
+    {
+      "ingredient": "turmeric",
+      "grams": 0.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "¼ cucchiaino di curcuma in polvere"
+    },
+    {
+      "ingredient": "cardamom",
+      "grams": 1,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 capsule di cardamomo, leggermente schiacciate"
+    },
+    {
+      "ingredient": "cinnamon-stick",
+      "grams": 4.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 grossa stecca di cannella (media × 1,5)"
+    },
+    {
+      "ingredient": "chili",
+      "grams": 10,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 peperoncino verde, tagliato nel senso della lunghezza",
+      "note": {
+        "it": "verde",
+        "en": "green"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 3.75,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "3/4 di cucchiaino di sale"
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "grams": 200,
+      "unit": "ml",
+      "original": "200 ml di brodo vegetale"
+    },
+    {
+      "heading": {
+        "it": "Per servire",
+        "en": "To serve"
+      }
+    },
+    {
+      "ingredient": "fresh-coriander",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di coriandolo fresco tritato",
+      "note": {
+        "it": "o prezzemolo",
+        "en": "or parsley"
+      }
+    },
+    {
+      "ingredient": "nigella-seeds",
+      "grams": 0.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "il restante ¼ di cucchiaino di semi di nigella"
+    },
+    {
+      "ingredient": "yogurt",
+      "grams": 150,
+      "note": {
+        "it": "greco",
+        "en": "Greek"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Scalda il forno a 220 °C (200 °C ventilato). In una padella grande (anche un wok) scalda burro e olio a fuoco moderato, aggiungi la cipolla e cuocila per circa 8 minuti, finché è morbida, mescolando spesso perché non bruci.",
+        "en": "Heat the oven to 220 °C (200 °C fan). In a large frying pan (or a wok) heat the butter and oil over a moderate heat, add the onion and cook for about 8 minutes until soft, stirring often so it doesn't burn."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1.5
+        }
+      ],
+      "active_min": 8,
+      "original_time": "fatela cuocere per circa 8 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci la zucca e alza il fuoco. Cuocila per 10 minuti, mescolando ogni tanto, finché comincia a rosolare.",
+        "en": "Add the squash and turn up the heat. Cook for 10 minutes, stirring now and then, until it starts to brown."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 10
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 7,
+      "original_time": "Fatela cuocere per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Togli dal fuoco e aggiungi i semi di zucca, un cucchiaino di semi di nigella, cumino, coriandolo, curcuma, cardamomo, cannella, peperoncino, zucchero e sale. Mescola bene e trasferisci in una pirofila (circa 25 × 30 cm) dove la zucca stia in un solo strato.",
+        "en": "Take off the heat and add the pumpkin seeds, a teaspoon of nigella seeds, the cumin, coriander, turmeric, cardamom, cinnamon, chilli, sugar and salt. Mix well and transfer to a baking dish (about 25 × 30 cm) where the squash fits in a single layer."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Versa il brodo sulla zucca e inforna per circa 30 minuti, finché è morbida ma non sfatta.",
+        "en": "Pour the stock over the squash and bake for about 30 minutes, until soft but not mushy."
+      },
+      "active_min": 1,
+      "passive_min": 30,
+      "original_time": "infornate per circa 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Togli dal forno e lascia riposare 10 minuti: la zucca assorbe il liquido rimasto. Servi con il coriandolo tritato, il resto dei semi di nigella e cucchiaiate di yogurt.",
+        "en": "Take out of the oven and leave to rest for 10 minutes: the squash absorbs the remaining liquid. Serve topped with the chopped coriander, the rest of the nigella seeds and spoonfuls of yoghurt."
+      },
+      "active_min": 2,
+      "passive_min": 10,
+      "original_time": "lasciate riposare altri 10 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma usa cardamomo in polvere oppure pesta i semini nel mortaio: sotto i denti non sono piacevoli.",
+      "en": "Mum uses ground cardamom or crushes the seeds in a mortar: they are unpleasant to bite on."
+    },
+    {
+      "it": "Secondo la mamma il forno è inutile: si può fare tutto in padella, coperta, mescolando poco per non rompere la zucca.",
+      "en": "Mum finds the oven unnecessary: you can do it all in the pan, covered, stirring gently so the squash doesn't break up."
+    },
+    {
+      "it": "Per la mamma ha un sapore molto speziato e particolare, molto buono, e migliora a temperatura ambiente.",
+      "en": "Mum finds it very spicy and unusual, very good, and better at room temperature."
+    },
+    {
+      "it": "Chi non ama il coriandolo fresco può usare il prezzemolo. Cuoci la cipolla a fuoco minimo per non bruciarla e controlla la zucca già dopo 20 minuti di forno.",
+      "en": "If you don't like fresh coriander, use parsley. Cook the onion on the lowest heat so it doesn't burn and check the squash after 20 minutes in the oven."
+    },
+    {
+      "it": "Per i celiaci le spezie in polvere sono a rischio: usa prodotti certificati senza glutine o pesta direttamente i semi (molto più profumo).",
+      "en": "For coeliacs ground spices are a risk: use certified gluten-free ones or grind the seeds yourself (much more aroma)."
+    },
+    {
+      "it": "Come piatto unico vegetariano Ottolenghi la serve con riso al limone e foglie di curry.",
+      "en": "As a vegetarian main course Ottolenghi serves it with lemon rice and curry leaves."
+    }
+  ],
+  "source": {
+    "file": "verdure/AAA La zucca con cardamomo e semi di nigella.doc",
+    "credit": "Yotam Ottolenghi"
+  },
+  "reviewed": false
+}

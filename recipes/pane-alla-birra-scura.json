@@ -1,0 +1,178 @@
+{
+  "id": "pane-alla-birra-scura",
+  "title": {
+    "it": "Pane alla birra scura",
+    "en": "Dark beer bread rolls"
+  },
+  "description": {
+    "it": "Barilini di pane con birra scura avanzata, farine integrali e segale: ricetta della mamma.",
+    "en": "Small barrel-shaped rolls with leftover dark beer, wholemeal and rye flours: Mum's recipe."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 40
+    },
+    {
+      "ingredient": "sugar",
+      "to_taste": true,
+      "original": "poco zucchero"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ cubetto lievito"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "beer",
+      "grams": 400,
+      "original": "400 birra",
+      "note": {
+        "it": "scura, anche avanzata",
+        "en": "dark, leftover is fine"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 400,
+      "original": "400 manitoba"
+    },
+    {
+      "ingredient": "rye-flour",
+      "grams": 100,
+      "original": "100 segale integrale",
+      "note": {
+        "it": "integrale",
+        "en": "wholemeal"
+      }
+    },
+    {
+      "ingredient": "whole-wheat-flour",
+      "grams": 200,
+      "original": "200 integrale"
+    },
+    {
+      "ingredient": "honey",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 C miele (o acacia insapore o molto meno)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30
+    },
+    {
+      "ingredient": "sourdough-starter",
+      "to_taste": true,
+      "original": "pasta acida (se c'è)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Fai un lievitino con 40 g di acqua, un po' di farina presa dal totale, poco zucchero e il lievito; lascialo riposare.",
+        "en": "Make a starter with 40 g of water, a little of the flour, a pinch of sugar and the yeast; let it rest."
+      },
+      "active_min": 2,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Impasta il lievitino con tutti gli altri ingredienti e lascia riposare.",
+        "en": "Knead the starter with all the other ingredients and let it rest."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.4
+        }
+      ],
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Dividi in pezzi da 150 g e forma dei barilini.",
+        "en": "Divide into 150 g pieces and shape small barrels."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare.",
+        "en": "Let them rise."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Spennella bene con acqua, senza fare tagli, e cuoci a 200 °C per 15 minuti, poi altri 5 minuti a 180 °C.",
+        "en": "Brush well with water, without scoring, and bake at 200 °C for 15 minutes, then 5 more minutes at 180 °C."
+      },
+      "active_min": 2,
+      "passive_min": 20,
+      "original_time": "200° per 15', altri 5' a 180°"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ricetta della mamma, fatta con birra scura avanzata.",
+      "en": "Mum's recipe, made with leftover dark beer."
+    },
+    {
+      "it": "Se usi una lattina di birra da 330, riduci la farina totale di circa 100 g.",
+      "en": "If you use a 330 ml can of beer, use about 100 g less flour in total."
+    },
+    {
+      "it": "Il miele può essere di acacia (insapore), o se ne può mettere molto meno.",
+      "en": "The honey can be acacia (mild), or you can use much less."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Pane alla birra MIO.doc"
+  },
+  "reviewed": false
+}

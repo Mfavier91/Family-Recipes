@@ -1,0 +1,153 @@
+{
+  "id": "panini-semidolci-tipo-morato",
+  "title": {
+    "it": "Panini semidolci tipo Morato",
+    "en": "Semi-sweet rolls, Morato style"
+  },
+  "description": {
+    "it": "Prova della mamma per rifare i panini semidolci confezionati Morato partendo dagli ingredienti in etichetta.",
+    "en": "Mum's attempt to recreate Morato's packaged semi-sweet rolls from the ingredients on the label."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 20,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "immersion-blender",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-0",
+      "grams": 530,
+      "original": "530 farina"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 200,
+      "original": "200 latte",
+      "note": {
+        "it": "intero",
+        "en": "whole"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "original": "100 uova (2)"
+    },
+    {
+      "ingredient": "glucose-syrup",
+      "grams": 64,
+      "original": "64 sc glucosio"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 56
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 50,
+      "original": "50 olio girasole",
+      "note": {
+        "it": "di girasole",
+        "en": "sunflower"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "to_taste": true,
+      "original": "lievito"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "soy-lecithin",
+      "to_taste": true,
+      "original": "emulsionanti: lecitina frullata con latte e glucosio"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Frulla la lecitina con il latte e lo sciroppo di glucosio.",
+        "en": "Blend the lecithin with the milk and glucose syrup."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Impasta tutti gli ingredienti fino ad avere un impasto liscio ed elastico.",
+        "en": "Knead all the ingredients to a smooth, elastic dough."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.06
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare coperto fino al raddoppio.",
+        "en": "Let it rise, covered, until doubled."
+      },
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Forma dei panini piccoli (circa 50 g) a palla stretta e mettili su una teglia con carta forno.",
+        "en": "Shape small rolls (about 50 g) into tight balls and place them on a tray lined with baking paper."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 20
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare fino al raddoppio.",
+        "en": "Let them rise until doubled."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno caldo a circa 200 °C finché sono appena dorati.",
+        "en": "Bake in a hot oven at about 200 °C until lightly golden."
+      },
+      "passive_min": 12
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il documento contiene solo gli ingredienti (in etichetta: latte 20 %, glucosio e fruttosio 6,4 %, zucchero 5,6 %): il procedimento, le dosi di lievito e sale e i tempi sono stimati come per gli altri panini semidolci.",
+      "en": "The document only lists the ingredients (label: milk 20%, glucose-fructose syrup 6.4%, sugar 5.6%): the method, the yeast and salt amounts and the times are estimated as for the other semi-sweet rolls."
+    },
+    {
+      "it": "La mamma: buoni, stessa consistenza dei panini semidolci da buffet delle fornerie.",
+      "en": "Mum: good, the same texture as the semi-sweet buffet rolls from bakeries."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/panini dolci o semidolci/Panini semi dolci con Ingredienti Morato.doc"
+  },
+  "reviewed": false
+}

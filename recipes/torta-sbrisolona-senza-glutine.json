@@ -1,0 +1,174 @@
+{
+  "id": "torta-sbrisolona-senza-glutine",
+  "title": {
+    "it": "Torta sbrisolona senza glutine",
+    "en": "Gluten-free sbrisolona (crumbly almond cake)"
+  },
+  "description": {
+    "it": "La classica torta friabile di mandorle e farina di mais, in versione senza glutine: va spezzata con le mani.",
+    "en": "The classic crumbly almond and cornmeal cake in a gluten-free version: break it with your hands."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 28.5
+  },
+  "equipment": [
+    "springform",
+    "food-processor"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "butter",
+      "grams": 150,
+      "original": "burro 150 g (ancora meglio sarebbe 100 burro e 50 strutto)",
+      "note": {
+        "it": "ancora meglio 100 g di burro e 50 g di strutto",
+        "en": "even better 100 g butter and 50 g lard"
+      }
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 250
+    },
+    {
+      "ingredient": "corn-flour",
+      "grams": 150,
+      "note": {
+        "it": "finissima (ottima quella Nutri-Free)",
+        "en": "very fine (Nutri-Free is excellent)"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 84,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova piccole"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 1.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "scorza grattugiata di mezzo limone (buccia NON trattata)"
+    },
+    {
+      "ingredient": "almonds",
+      "grams": 200,
+      "note": {
+        "it": "una manciata da tenere intera",
+        "en": "keep a handful whole"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 160,
+      "original": "zucchero 160"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 busta di vanillina"
+    },
+    {
+      "ingredient": "limoncello",
+      "grams": 25,
+      "unit": "ml",
+      "estimated": true,
+      "original": "limoncello ½ bicchierino, se c'è, altrimenti un goccio di latte",
+      "note": {
+        "it": "solo se serve; oppure un goccio di latte",
+        "en": "only if needed; or a splash of milk"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "sale un pizzico"
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "abbondante zucchero a velo per lo spolvero finale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita grossolanamente le mandorle con la scorza di limone e lo zucchero, tenendo da parte una manciata di mandorle intere per decorare.",
+        "en": "Roughly chop the almonds with the lemon zest and sugar, keeping a handful of whole almonds aside for the top."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "In una terrina capiente metti le farine, il trito di mandorle e zucchero, il burro, la vanillina, le uova e il sale. Lavora velocemente per amalgamare senza compattare. Se è troppo secco aggiungi poco limoncello.",
+        "en": "In a large bowl put the flours, the almond and sugar mixture, the butter, vanillin, eggs and salt. Work quickly to combine without compacting. If too dry, add a little limoncello."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Imburra una tortiera di almeno 25 cm (meglio foderata di carta forno, o una teglia usa e getta in alluminio a bordo basso, da cui è più facile togliere la torta intera). Distribuisci l'impasto a pioggia, sbriciolandolo il più possibile con le mani senza compattarlo sul fondo. Decora con le mandorle intere.",
+        "en": "Butter a tin of at least 25 cm (better lined with baking paper, or a shallow disposable foil tin, which makes it easier to remove the cake whole). Scatter the dough in, crumbling it as much as possible with your hands without pressing it down. Top with the whole almonds."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Cuoci a 170 °C per 20 minuti, poi a 160 °C per altri 10 minuti. Lasciala nel forno spento per altri 10 minuti.",
+        "en": "Bake at 170 °C for 20 minutes, then at 160 °C for another 10 minutes. Leave it in the switched-off oven for 10 more minutes."
+      },
+      "passive_min": 40,
+      "original_time": "Cuocete nel forno a 170° per 20', poi abbassate la temperatura a 160° e cuocete per altri 10 minuti. Lasciare nel forno spento per altri 10"
+    },
+    {
+      "text": {
+        "it": "Lasciala raffreddare, staccala dalla tortiera con attenzione per non romperla e cospargila di zucchero a velo.",
+        "en": "Let it cool, remove it carefully from the tin so it doesn't break, and dust with icing sugar."
+      },
+      "active_min": 3,
+      "passive_min": 45
+    }
+  ],
+  "tips": [
+    {
+      "it": "La sbrisolona va rigorosamente spezzata con le mani, non tagliata col coltello.",
+      "en": "Sbrisolona must be broken with your hands, never cut with a knife."
+    },
+    {
+      "it": "Il documento dà anche un'altra cottura: 180 °C per circa 20 minuti, poi 160 °C per altri 10, senza il riposo nel forno spento.",
+      "en": "The document also gives another baking time: 180 °C for about 20 minutes, then 160 °C for 10 more, without the rest in the switched-off oven."
+    },
+    {
+      "it": "Dosi per una tortiera da 27-30 cm di diametro.",
+      "en": "Amounts for a 27–30 cm round tin."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/Torta sbrisolona sg.doc"
+  },
+  "reviewed": false
+}

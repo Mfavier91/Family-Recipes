@@ -1,0 +1,131 @@
+{
+  "id": "pane-veloce-con-olio-e-uovo",
+  "title": {
+    "it": "Pane veloce con olio e uovo",
+    "en": "Quick bread with olive oil and egg"
+  },
+  "description": {
+    "it": "Pane morbido pronto in un'ora e mezza, con un uovo nell'impasto, infornato a forno freddo con un pentolino d'acqua.",
+    "en": "A soft bread ready in an hour and a half, with an egg in the dough, put into a cold oven with a pan of water."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 6,
+  "equipment": [
+    "baking-tray",
+    "saucepan",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 630,
+      "note": {
+        "it": "50 g servono per la spianatoia",
+        "en": "50 g are for the board"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 320,
+      "note": {
+        "it": "tiepida",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 15
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 70
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 25
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 Uova"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il lievito nell'acqua tiepida con lo zucchero, aggiungi l'olio e mescola. Lascia riposare 10 minuti senza toccare.",
+        "en": "Dissolve the yeast in the lukewarm water with the sugar, add the oil and stir. Leave for 10 minutes without touching it."
+      },
+      "active_min": 2,
+      "passive_min": 10,
+      "original_time": "Lasciate riposare per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Aggiungi metà della farina (tenendone da parte 50 g), mescola e unisci uovo e sale; poi incorpora gradualmente la farina restante finché la pasta si stacca dalle pareti.",
+        "en": "Add half the flour (keeping 50 g aside), stir and add the egg and salt; then gradually work in the rest of the flour until the dough comes away from the sides."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Spolvera la spianatoia con i 50 g di farina, poco alla volta, e lavora l'impasto per 10 minuti: diventerà liscio e non appiccicoso. Intanto scalda il forno a 30-35 °C e spegnilo.",
+        "en": "Dust the board with the 50 g of flour, a little at a time, and knead the dough for 10 minutes: it will become smooth and no longer sticky. Meanwhile warm the oven to 30–35 °C and switch it off."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.26
+        }
+      ],
+      "original_time": "lavorate il composto per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Metti l'impasto in un contenitore infarinato sigillato con pellicola e lascialo nel forno tiepido spento per 15 minuti.",
+        "en": "Put the dough in a floured container sealed with cling film and leave it in the warm switched-off oven for 15 minutes."
+      },
+      "passive_min": 15,
+      "original_time": "Inserite nel forno spento, ormai tiepido, per 15 minuti."
+    },
+    {
+      "text": {
+        "it": "Rovescia l'impasto sulla spianatoia senza stropicciarlo e ripiegalo su se stesso per dare forza al glutine. Mettilo sulla leccarda con carta forno.",
+        "en": "Turn the dough onto the board without crumpling it and fold it over on itself to strengthen the gluten. Place it on a baking tray lined with paper."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti nel forno un contenitore di acqua bollente, inforna il pane a forno freddo e accendilo subito a 180 °C. Cuoci 45 minuti, togliendo l'acqua a metà cottura. Fai raffreddare su una griglia perché resti croccante anche sotto.",
+        "en": "Put a container of boiling water in the oven, put the bread into the cold oven and turn it on straight away to 180 °C. Bake for 45 minutes, removing the water halfway through. Cool on a rack so the bottom stays crisp too."
+      },
+      "active_min": 3,
+      "passive_min": 45,
+      "original_time": "Cuocete il pane veloce per 45 minuti."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Pane veloce_con olio e uovo.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-pane_veloce_4137.html",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "La Rica in cucina, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

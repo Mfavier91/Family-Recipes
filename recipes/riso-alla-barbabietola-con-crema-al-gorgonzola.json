@@ -1,0 +1,153 @@
+{
+  "id": "riso-alla-barbabietola-con-crema-al-gorgonzola",
+  "title": {
+    "it": "Riso alla barbabietola con crema al gorgonzola",
+    "en": "Beetroot risotto with gorgonzola cream"
+  },
+  "description": {
+    "it": "Un risotto rosa con crema di barbabietola, mantecato e decorato con una salsa di gorgonzola dolce e piccante.",
+    "en": "A pink risotto with beetroot purée, finished and topped with a sauce of mild and strong gorgonzola."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 2,
+  "equipment": [
+    "saucepan",
+    "tall-pan",
+    "immersion-blender"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Risotto",
+        "en": "Risotto"
+      }
+    },
+    {
+      "ingredient": "risotto-rice",
+      "grams": 150,
+      "original": "150 grammi di Riso a chicco medio, Varietà Rosa Marchetti",
+      "note": {
+        "it": "Rosa Marchetti, o Arborio",
+        "en": "Rosa Marchetti, or Arborio"
+      }
+    },
+    {
+      "ingredient": "cooked-beetroot",
+      "grams": 100
+    },
+    {
+      "ingredient": "shallot",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 Scalogno"
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "grams": 500,
+      "unit": "ml",
+      "original": "500 millilitri di Brodo vegetale"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 20,
+      "unit": "ml",
+      "estimated": true,
+      "original": "20 milligrammi di Vino bianco da tavola"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai da tavola di Olio extravergine d'oliva (EVO)"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 1.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "3 pizzichi di Sale"
+    },
+    {
+      "heading": {
+        "it": "Crema al gorgonzola",
+        "en": "Gorgonzola cream"
+      }
+    },
+    {
+      "ingredient": "gorgonzola",
+      "grams": 60,
+      "note": {
+        "it": "metà dolce, metà piccante",
+        "en": "half mild (dolce), half strong (piccante)"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 20
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 25,
+      "unit": "ml",
+      "estimated": true,
+      "original": "25 milligrammi di Panna, fresca"
+    },
+    {
+      "ingredient": "sichuan-pepper",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di Pepe del Sichuan"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sbuccia lo scalogno e fallo bollire per 10 minuti in poca acqua appena salata. Spella la barbabietola, tagliala a cubetti e frullala con lo scalogno e l'acqua rimasta (circa mezzo bicchiere) fino a ottenere una crema. Tienila da parte.",
+        "en": "Peel the shallot and boil it for 10 minutes in a little lightly salted water. Peel the beetroot, dice it and blend it with the shallot and the remaining water (about half a glass) to a smooth purée. Set aside."
+      },
+      "active_min": 5,
+      "passive_min": 10,
+      "original_time": "farlo bollire per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Scalda il brodo. In una casseruola tosta il riso con un velo d'olio, sfuma con il vino bianco e aggiungi il brodo poco alla volta, mescolando e alternandolo a cucchiaiate di crema di barbabietola. Controlla con attenzione gli ultimi minuti di cottura.",
+        "en": "Heat the stock. In a pan toast the rice in a thin film of oil, pour in the white wine and add the stock a little at a time, stirring and alternating it with spoonfuls of beetroot purée. Watch the last few minutes of cooking carefully."
+      },
+      "active_min": 10,
+      "passive_min": 27.5,
+      "original_time": "Questo riso particolare necessita di 25-30 minuti di cottura"
+    },
+    {
+      "text": {
+        "it": "Sciogli il burro con i due gorgonzola e la panna. Manteca il riso con metà della crema e una generosa macinata di pepe di Sichuan, disponi nei piatti e decora con il resto della crema al gorgonzola.",
+        "en": "Melt the butter with both gorgonzolas and the cream. Stir half of this cream into the rice with a generous grinding of Sichuan pepper, plate it and decorate with the rest of the gorgonzola cream."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il riso Rosa Marchetti è una varietà antica che cuoce lentamente (25-30 minuti) e assorbe bene il colore della barbabietola, ma supera facilmente il punto giusto di cottura. Se non lo trovi usa l'Arborio, che cuoce più in fretta.",
+      "en": "Rosa Marchetti is an old rice variety that cooks slowly (25–30 minutes) and takes up the beetroot colour well, but it easily overcooks. If you can't find it, use Arborio, which cooks faster."
+    },
+    {
+      "it": "Nel testo originale ci sono «20 milligrammi di vino» e «25 milligrammi di panna»: probabilmente sono millilitri.",
+      "en": "The original says \"20 milligrams of wine\" and \"25 milligrams of cream\": they are probably millilitres."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/riso risotto sformati di riso/Ricetta _Riso alla barbabietola con crema al gorgonzola.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-riso_alla_barbabietola_con..",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "La signora dei fornelli, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

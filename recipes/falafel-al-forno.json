@@ -1,0 +1,207 @@
+{
+  "id": "falafel-al-forno",
+  "title": {
+    "it": "Falafel al forno",
+    "en": "Baked falafel"
+  },
+  "description": {
+    "it": "Falafel di ceci in scatola cotti in forno invece che fritti, con una salsina allo yogurt e cetriolo.",
+    "en": "Falafel made from canned chickpeas and baked instead of fried, with a yoghurt and cucumber sauce."
+  },
+  "tags": [
+    "mondo",
+    "secondo",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 3,
+  "equipment": [
+    "food-processor",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Falafel",
+        "en": "Falafel"
+      }
+    },
+    {
+      "ingredient": "chickpeas",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Un barattolo di ceci in scatola",
+      "note": {
+        "it": "sgocciolati",
+        "en": "drained"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 60,
+      "unit": "piece",
+      "estimated": true,
+      "original": "mezza cipolla"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Uno (mezzo) spicchio d'aglio",
+      "note": {
+        "it": "o mezzo spicchio",
+        "en": "or half a clove"
+      }
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo tritato"
+    },
+    {
+      "ingredient": "cumin",
+      "grams": 2.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "Un cucchiaino abbondante di cumino in polvere"
+    },
+    {
+      "ingredient": "paprika",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "Un cucchiaino normale di paprika"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "Olio"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "flour-00",
+      "to_taste": true,
+      "original": "farina (opzionale)",
+      "note": {
+        "it": "facoltativa",
+        "en": "optional"
+      }
+    },
+    {
+      "heading": {
+        "it": "Salsina allo yogurt",
+        "en": "Yoghurt sauce"
+      }
+    },
+    {
+      "ingredient": "yogurt",
+      "to_taste": true,
+      "original": "yogurt"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 50,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pezzo di cetriolo (bastano 4 cm)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "aglio (opzionale)",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Se hai tempo, asciuga i ceci: scolali, stendili ben distribuiti su una teglia e lasciali in forno a 50-60 °C per circa un'ora.",
+        "en": "If you have time, dry the chickpeas: drain them, spread them out on a tray and leave them in the oven at 50–60 °C for about an hour."
+      },
+      "active_min": 3,
+      "passive_min": 60,
+      "original_time": "lasciarli nel forno a 50-60°C per un'oretta"
+    },
+    {
+      "text": {
+        "it": "Scalda il forno a 200 °C. Taglia la cipolla grossolanamente e mettila nel tritatutto con i ceci. Trita molto bene l'aglio a parte e aggiungilo con tutti gli altri ingredienti. Trita fino a un composto omogeneo ma non cremoso: deve essere malleabile e non troppo secco. Se è troppo umido aggiungi un po' di farina.",
+        "en": "Heat the oven to 200 °C. Roughly chop the onion and put it in the food processor with the chickpeas. Chop the garlic very finely separately and add it with all the other ingredients. Process until even but not creamy: the mixture should be pliable and not too dry. If it is too wet, add a little flour."
+      },
+      "actions": [
+        {
+          "action": "chop-garlic",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Forma delle palline, mettile su una teglia, condiscile con un altro filo d'olio e cuocile in forno per 15 minuti, finché sono dorate. Aprine una per controllare che sia cotta dentro.",
+        "en": "Shape into balls, put them on a tray, drizzle with a little more oil and bake for 15 minutes, until golden. Break one open to check it is cooked inside."
+      },
+      "actions": [
+        {
+          "action": "shape-small-pieces",
+          "units": 3.5
+        }
+      ],
+      "passive_min": 15,
+      "original_time": "mettete in forno per 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Salsina: taglia il cetriolo a pezzettini e mescolalo con lo yogurt, sale, pepe, un filo d'olio e, se ti piace, aglio tritato.",
+        "en": "Sauce: dice the cucumber and mix it with the yoghurt, salt, pepper, a drizzle of oil and, if you like, chopped garlic."
+      },
+      "active_min": 4
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta originale usa ceci secchi messi a bagno 24 ore. I ceci in scatola sono umidi e i falafel non restano compatti: per questo si asciugano in forno. Se salti questo passaggio può servire un po' di farina.",
+      "en": "The original recipe uses dried chickpeas soaked for 24 hours. Canned chickpeas are moist and the falafel don't hold together: that's why they are dried in the oven. If you skip this step you may need a little flour."
+    },
+    {
+      "it": "Senza farina (o con farina senza glutine) i falafel sono senza glutine.",
+      "en": "Without flour (or with gluten-free flour) the falafel are gluten-free."
+    },
+    {
+      "it": "Da mangiare in una pita (vedi la pita senza glutine) farcita con insalata, pomodori e salsina allo yogurt.",
+      "en": "Eat them in a pitta (see the gluten-free pitta) filled with salad, tomatoes and yoghurt sauce."
+    }
+  ],
+  "source": {
+    "file": "Kebab, tortillas e falafel/Falafel al forno.docx"
+  },
+  "reviewed": false
+}

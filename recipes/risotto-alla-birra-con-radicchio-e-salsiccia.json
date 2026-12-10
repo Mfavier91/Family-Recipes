@@ -1,0 +1,162 @@
+{
+  "id": "risotto-alla-birra-con-radicchio-e-salsiccia",
+  "title": {
+    "it": "Risotto alla birra con radicchio e salsiccia",
+    "en": "Beer risotto with radicchio and sausage"
+  },
+  "description": {
+    "it": "Un risotto rustico e saporito con radicchio di Chioggia, salsiccia sbriciolata e birra.",
+    "en": "A rustic, full-flavoured risotto with Chioggia radicchio, crumbled sausage and beer."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "risotto-rice",
+      "grams": 320,
+      "original": "320 grammi di Riso a chicco medio"
+    },
+    {
+      "ingredient": "radicchio",
+      "grams": 400,
+      "note": {
+        "it": "di Chioggia o trevigiano",
+        "en": "Chioggia or Treviso radicchio"
+      }
+    },
+    {
+      "ingredient": "sausage",
+      "grams": 250,
+      "note": {
+        "it": "o pancetta affumicata o speck",
+        "en": "or smoked pancetta or speck"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 40
+    },
+    {
+      "ingredient": "beer",
+      "grams": 202,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bicchiere di Birra",
+      "note": {
+        "it": "o vino bianco",
+        "en": "or white wine"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 20
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "grams": 1000,
+      "unit": "ml",
+      "original": "1 litro di Brodo vegetale"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai da tavola di Olio extravergine d'oliva (EVO)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "salate (nel procedimento)"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepate (nel procedimento)"
+    },
+    {
+      "ingredient": "parmigiano",
+      "to_taste": true,
+      "original": "a piacere del parmigiano (o grana) grattugiato",
+      "note": {
+        "it": "o grana",
+        "en": "or Grana"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia finemente il radicchio e trita la cipolla. Scalda il brodo.",
+        "en": "Finely shred the radicchio and chop the onion. Heat the stock."
+      },
+      "actions": [
+        {
+          "action": "clean-greens",
+          "units": 4
+        },
+        {
+          "action": "chop-onion",
+          "units": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "In un tegame sciogli il burro con l'olio, aggiungi la cipolla e lasciala appassire a fuoco basso per 10-15 minuti.",
+        "en": "In a wide pan melt the butter with the oil, add the onion and let it soften over a low heat for 10–15 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 12.5,
+      "original_time": "lasciatela appassire a fuoco basso per 10-15 minuti"
+    },
+    {
+      "text": {
+        "it": "Aggiungi la salsiccia sbriciolata e falla rosolare finché perde il colore rosa, poi unisci il radicchio e lascialo appassire a fuoco dolce, mescolando ogni tanto.",
+        "en": "Add the crumbled sausage and cook until it is no longer pink, then add the radicchio and let it wilt over a gentle heat, stirring now and then."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Aggiungi il riso, tostalo per un paio di minuti e sfuma con la birra. Quando è evaporata continua la cottura aggiungendo un mestolo di brodo alla volta, aspettando ogni volta che il precedente sia assorbito.",
+        "en": "Add the rice, toast it for a couple of minutes and pour in the beer. Once it has evaporated, carry on cooking, adding one ladleful of stock at a time and waiting each time until the previous one has been absorbed."
+      },
+      "active_min": 18
+    },
+    {
+      "text": {
+        "it": "A cottura ultimata sala, pepa e, se vuoi, aggiungi parmigiano (o grana) grattugiato mescolando bene. Lascia riposare un minuto e servi.",
+        "en": "When it is cooked, season with salt and pepper and, if you like, stir in grated Parmigiano (or Grana). Let it rest for a minute and serve."
+      },
+      "active_min": 2,
+      "passive_min": 1,
+      "original_time": "Lasciate riposare il risotto alla birra con radicchio e salsiccia per un minuto"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma lo fa anche con il vino bianco al posto della birra, e la salsiccia si può sostituire con pancetta affumicata o speck.",
+      "en": "Mum also makes it with white wine instead of beer, and the sausage can be replaced with smoked pancetta or speck."
+    },
+    {
+      "it": "In origine il piatto usa ingredienti tipici di Chioggia (radicchio, cipolla e la birra al radicchio prodotta sul posto); va bene anche con radicchio trevigiano e birra rossa.",
+      "en": "The dish originally uses typical Chioggia ingredients (radicchio, onion and the local radicchio beer); it also works with Treviso radicchio and red ale."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/riso risotto sformati di riso/Risotto alla birra o vino bianco con radicchio e salsiccia (sostituibile con pancetta aff o spek).pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-risotto_alla_birra_con_radi..",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "GialloZafferano.it, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,88 @@
+{
+  "id": "insalata-di-pollo-con-le-mele",
+  "title": {
+    "it": "Insalata di pollo con le mele",
+    "en": "Chicken and apple salad"
+  },
+  "description": {
+    "it": "Un modo per riutilizzare il pollo lesso o arrosto: sfilacciato con fettine di mela e condito con yogurt, maionese e ketchup.",
+    "en": "A way to use up boiled or roast chicken: shredded with apple slices and dressed with yoghurt, mayonnaise and ketchup."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "chicken",
+      "to_taste": true,
+      "original": "pollo lesso o arrosto disossato e sfilettato",
+      "note": {
+        "it": "lesso o arrosto, disossato",
+        "en": "boiled or roast, boned"
+      }
+    },
+    {
+      "ingredient": "apple",
+      "grams": 270,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 o 2 mele (dipende dalla quantità del pollo)"
+    },
+    {
+      "heading": {
+        "it": "Condimento",
+        "en": "Dressing"
+      }
+    },
+    {
+      "ingredient": "yogurt",
+      "to_taste": true,
+      "original": "yogurt"
+    },
+    {
+      "ingredient": "mayonnaise",
+      "to_taste": true,
+      "original": "maionese"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "poco succo di limone"
+    },
+    {
+      "ingredient": "ketchup",
+      "grams": 45,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "qualche cucchiaio di Ketchup"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Disossa il pollo e sfilaccialo. Sbuccia le mele e tagliale a fettine.",
+        "en": "Bone the chicken and shred it. Peel the apples and cut them into thin slices."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 2.7
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Mescola yogurt, maionese, poco succo di limone e qualche cucchiaio di ketchup e condisci pollo e mele.",
+        "en": "Mix the yoghurt, mayonnaise, a little lemon juice and a few spoonfuls of ketchup and dress the chicken and apples."
+      },
+      "active_min": 4
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/Insalata di pollo con le mele.doc"
+  },
+  "reviewed": false
+}

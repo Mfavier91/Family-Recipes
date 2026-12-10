@@ -1,0 +1,128 @@
+{
+  "id": "risotto-ai-porri-e-parmigiano",
+  "title": {
+    "it": "Risotto ai porri e parmigiano",
+    "en": "Leek and Parmigiano risotto"
+  },
+  "description": {
+    "it": "Un risotto vegetariano dal sapore delicato, con porri, parmigiano, noce moscata e foglioline di salvia.",
+    "en": "A delicately flavoured vegetarian risotto with leeks, Parmigiano, nutmeg and small sage leaves."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 3,
+  "equipment": [
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "risotto-rice",
+      "grams": 250,
+      "note": {
+        "it": "Vialone",
+        "en": "Vialone"
+      }
+    },
+    {
+      "ingredient": "leek",
+      "grams": 300,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Porro 2"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 80,
+      "original": "Burro 80 g (30 g per i porri, il resto per mantecare)"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 125
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "grams": 875,
+      "unit": "g",
+      "estimated": true,
+      "original": "Brodo vegetale 750 - 1000 g"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 50,
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "Pepe macinato fresco"
+    },
+    {
+      "ingredient": "nutmeg",
+      "to_taste": true,
+      "original": "Noce moscata grattuggiata fresca"
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "Salvia, fogliette"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava e pulisci i porri togliendo le foglie esterne. Taglia ad anelli la parte bianca e trita la parte verde. Scalda il brodo.",
+        "en": "Wash and trim the leeks, removing the outer leaves. Slice the white part into rings and chop the green part. Heat the stock."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Sciogli 30 g di burro in un tegame e fai rosolare i porri a fiamma moderata. Aggiungi il riso e mescolalo per un paio di minuti.",
+        "en": "Melt 30 g of butter in a wide pan and fry the leeks over a moderate heat. Add the rice and stir it for a couple of minutes."
+      },
+      "active_min": 7
+    },
+    {
+      "text": {
+        "it": "Bagna con il vino e lascialo evaporare un poco, poi aggiungi brodo quanto basta a coprire il riso. Cuoci a fiamma moderata per 15-20 minuti, mescolando di tanto in tanto e aggiungendo poco brodo alla volta quando serve. Il risotto deve restare cremoso, con i chicchi al dente.",
+        "en": "Pour in the wine and let it reduce a little, then add enough stock to cover the rice. Cook over a moderate heat for 15–20 minutes, stirring now and then and adding a little stock at a time as needed. The risotto should be creamy, with the grains still al dente."
+      },
+      "active_min": 6,
+      "passive_min": 17.5,
+      "original_time": "Fate cuocere per circa 15-20 minuti"
+    },
+    {
+      "text": {
+        "it": "Incorpora il resto del burro e insaporisci con il parmigiano, sale, pepe e noce moscata. Guarnisci con foglioline di salvia e servi subito.",
+        "en": "Stir in the rest of the butter and season with the Parmigiano, salt, pepper and nutmeg. Garnish with small sage leaves and serve at once."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il testo originale non dice quando aggiungere il riso: va unito ai porri prima del vino.",
+      "en": "The original doesn't say when to add the rice: add it to the leeks before the wine."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/riso risotto sformati di riso/AAA RISOTTO AI PORRI E PARMIGIANO.odt"
+  },
+  "reviewed": false
+}

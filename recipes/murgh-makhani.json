@@ -1,0 +1,187 @@
+{
+  "id": "murgh-makhani",
+  "title": {
+    "it": "Murgh makhani (pollo al burro)",
+    "en": "Murgh makhani (butter chicken)"
+  },
+  "description": {
+    "it": "Il pollo al burro del Punjab: bocconcini di sovracoscia in una salsa di pomodoro, yogurt e spezie.",
+    "en": "Butter chicken from the Punjab: pieces of chicken thigh in a sauce of tomato, yoghurt and spices."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "mondo"
+  ],
+  "servings": 2,
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chicken-thigh",
+      "grams": 400,
+      "unit": "piece",
+      "original": "2 sovracosce di pollo (circa 400 grammi)"
+    },
+    {
+      "ingredient": "ground-coriander",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di coriandolo in polvere"
+    },
+    {
+      "ingredient": "chili-powder",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di peperoncino in polvere"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale q.b."
+    },
+    {
+      "ingredient": "butter",
+      "grams": 30,
+      "note": {
+        "it": "possibilmente chiarificato",
+        "en": "clarified if possible"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla"
+    },
+    {
+      "ingredient": "garlic-powder",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di aglio in polvere"
+    },
+    {
+      "ingredient": "ground-ginger",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di zenzero in polvere"
+    },
+    {
+      "ingredient": "cinnamon",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di cannella"
+    },
+    {
+      "ingredient": "turmeric",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di curcuma"
+    },
+    {
+      "ingredient": "garam-masala",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di Garam Masala (in alternativa un buon Curry)",
+      "note": {
+        "it": "o un buon curry",
+        "en": "or a good curry powder"
+      }
+    },
+    {
+      "ingredient": "tomato-passata",
+      "grams": 200
+    },
+    {
+      "ingredient": "yogurt",
+      "grams": 22.5,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1-2 cucchiai di yogurt naturale (a seconda dei gusti)"
+    },
+    {
+      "ingredient": "cashews",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di anacardi (opzionali)",
+      "note": {
+        "it": "facoltativi",
+        "en": "optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia il pollo a cubetti, condiscilo con il coriandolo, il sale e il peperoncino e lascialo riposare 10 minuti.",
+        "en": "Cut the chicken into cubes, season with the coriander, salt and chilli and leave to rest for 10 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 10,
+      "original_time": "lasciare riposare 10 minuti"
+    },
+    {
+      "text": {
+        "it": "In una padella cuoci il pollo per qualche minuto, poi mettilo da parte.",
+        "en": "Cook the chicken in a frying pan for a few minutes, then set it aside."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Nella stessa padella sciogli il burro e fai dorare la cipolla tagliata a cubetti piccoli.",
+        "en": "In the same pan melt the butter and fry the finely diced onion until golden."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ],
+      "active_min": 4,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi aglio, zenzero, cannella, curcuma, garam masala, la passata e lo yogurt e lascia cuocere per 10 minuti.",
+        "en": "Add the garlic, ginger, cinnamon, turmeric, garam masala, passata and yoghurt and let it cook for 10 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 10,
+      "original_time": "Far mantecare il tutto per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci il pollo e gli anacardi e cuoci altri 5 minuti.",
+        "en": "Add the chicken and cashews and cook for another 5 minutes."
+      },
+      "active_min": 1,
+      "passive_min": 5,
+      "original_time": "far cuocere altri 5 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Da non confondere con il pollo tikka masala: il butter chicken viene dal Punjab, nel nord dell'India.",
+      "en": "Not to be confused with chicken tikka masala: butter chicken comes from the Punjab, in northern India."
+    },
+    {
+      "it": "Servilo con pane indiano (chapati, naan o roti) oppure con riso basmati.",
+      "en": "Serve it with Indian bread (chapati, naan or roti) or with basmati rice."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Murgh Makhani.doc"
+  },
+  "reviewed": false
+}

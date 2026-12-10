@@ -1,0 +1,110 @@
+{
+  "id": "pollo-arrosto-al-limone",
+  "title": {
+    "it": "Pollo arrosto al limone",
+    "en": "Roast lemon chicken"
+  },
+  "description": {
+    "it": "La ricetta della mamma: pollo al forno con limone fresco e limone sotto sale, vino bianco e rosmarino. Buono e leggero.",
+    "en": "Mum's own recipe: oven-roast chicken with fresh and preserved lemon, white wine and rosemary. Tasty and light."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno"
+  ],
+  "servings": 6,
+  "equipment": [
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chicken",
+      "grams": 1800,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 polli piccoli tagliati a pezzi (piccolo = medio × 0,6)",
+      "note": {
+        "it": "tagliati a pezzi",
+        "en": "cut into pieces"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 8,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 spicchi d'aglio"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "succo di un limone"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 180,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bicchiere scarso di vino bianco"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "rosmarino tritato"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "preserved-lemon",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 o 4 fette di limone sotto sale appena sgrondate dal sale in eccesso"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita il limone sotto sale e mettilo nella teglia appena unta d'olio insieme al pollo e a tutti gli altri ingredienti. Lascia marinare per almeno 30 minuti, girando i pezzi di pollo un paio di volte.",
+        "en": "Chop the preserved lemon and put it in the lightly oiled roasting dish with the chicken and all the other ingredients. Leave to marinate for at least 30 minutes, turning the chicken pieces a couple of times."
+      },
+      "active_min": 10,
+      "passive_min": 30,
+      "original_time": "Lasciar marinare per almeno 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno a 200 °C per circa un'ora. Controlla la cottura ed eventualmente prolungala.",
+        "en": "Roast at 200 °C for about an hour. Check whether it is done and cook a little longer if needed."
+      },
+      "active_min": 2,
+      "passive_min": 60,
+      "original_time": "Mettere in forno a 200' per circa un'ora"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Non aggiungere sale: se serve, usa altro sale preso dal barattolo dei limoni.",
+      "en": "Don't add salt: if needed, use a little more salt from the preserved lemon jar."
+    },
+    {
+      "it": "Le dosi della mamma sono per 6 persone affamate.",
+      "en": "Mum's amounts serve 6 hungry people."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Pollo arrosto al limone (il mio).doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,230 @@
+{
+  "id": "torta-crumble-di-ricotta-e-pere",
+  "title": {
+    "it": "Torta crumble di ricotta e pere",
+    "en": "Ricotta and pear crumble cake"
+  },
+  "description": {
+    "it": "Guscio di frolla con ripieno di ricotta, formaggio spalmabile e pere, coperto di frolla congelata grattugiata.",
+    "en": "A shortcrust shell filled with ricotta, cream cheese and pears, topped with grated frozen pastry."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "springform",
+    "food-processor",
+    "whisk",
+    "rolling-pin"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Frolla",
+        "en": "Pastry"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 350,
+      "original": "350 grammi di farina (Bi Aglut per il gf)",
+      "note": {
+        "it": "o Bi-Aglut per la versione senza glutine",
+        "en": "or Bi-Aglut for a gluten-free version"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 175
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 1.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Mezza fialetta di aroma limone Paneangeli (io ho usato la scorza di mezzo limone)",
+      "note": {
+        "it": "o mezza fialetta di aroma al limone",
+        "en": "or half a vial of lemon flavouring"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 125,
+      "note": {
+        "it": "freddo",
+        "en": "cold"
+      }
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 8,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Mezza bustina di lievito Pane degli Angeli"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200,
+      "original": "200 grammi di zucchero (io ne ho usati 150 grammi ed è sufficiente)",
+      "note": {
+        "it": "bastano anche 150 g",
+        "en": "150 g is enough"
+      }
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 500,
+      "note": {
+        "it": "di mucca, di latte intero",
+        "en": "whole cow's milk"
+      }
+    },
+    {
+      "ingredient": "cream-cheese",
+      "grams": 250,
+      "original": "250 grammi di philadelphia"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di vanillina Paneangeli (… può usare mezza bacca di vaniglia)",
+      "note": {
+        "it": "o mezza bacca di vaniglia",
+        "en": "or half a vanilla pod"
+      }
+    },
+    {
+      "ingredient": "cornstarch",
+      "grams": 30
+    },
+    {
+      "ingredient": "pear",
+      "grams": 360,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 pere tagliate a cubetti"
+    },
+    {
+      "heading": {
+        "it": "Finitura",
+        "en": "Finish"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "Zucchero a velo per spolverare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Frolla: metti tutti gli ingredienti nel mixer e aziona per qualche secondo finché si aggregano. Compatta brevemente a mano. Metti tre quarti del panetto in frigo per mezz'ora e il quarto restante in freezer, ben avvolto nella pellicola.",
+        "en": "Pastry: put all the ingredients in the food processor and pulse for a few seconds until they clump together. Briefly press together by hand. Put three quarters of the dough in the fridge for half an hour and the remaining quarter in the freezer, well wrapped in cling film."
+      },
+      "active_min": 5,
+      "passive_min": 30,
+      "original_time": "riposare in frigorifero per mezz'oretta"
+    },
+    {
+      "text": {
+        "it": "Ripieno: con la frusta a mano monta leggermente le uova con lo zucchero, poi aggiungi ricotta, formaggio spalmabile e vanillina. Sempre mescolando incorpora la maizena e le pere a cubetti.",
+        "en": "Filling: with a hand whisk lightly beat the eggs with the sugar, then add the ricotta, cream cheese and vanillin. Still stirring, add the cornflour and the diced pears."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 3.6
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Stendi la frolla del frigo a mezzo centimetro e fodera una tortiera apribile imburrata e infarinata, facendola salire sui bordi per 4-5 cm; rifila il bordo e bucherella il fondo. Versa il ripieno e livellalo.",
+        "en": "Roll the chilled pastry half a centimetre thick and line a buttered and floured springform tin, bringing it 4–5 cm up the sides; trim the edge and prick the base. Pour in the filling and level it."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Grattugia la frolla del freezer, che deve essere piuttosto dura, con una grattugia a fori grossi e distribuisci le briciole sul ripieno in modo uniforme.",
+        "en": "Grate the frozen pastry, which should be quite hard, on the coarse side of a grater and scatter the crumbs evenly over the filling."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Cuoci a 180 °C per 60-70 minuti. Lascia raffreddare completamente, togli dalla tortiera e cospargi di zucchero a velo.",
+        "en": "Bake at 180 °C for 60–70 minutes. Cool completely, remove from the tin and dust with icing sugar."
+      },
+      "active_min": 2,
+      "passive_min": 185,
+      "original_time": "Infornare per 60-70 minuti a 180 gradi"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ancora meglio se la lasci una notte in frigo prima di servirla: il ripieno si compatta e diventa sublime.",
+      "en": "Even better left in the fridge overnight before serving: the filling firms up and becomes sublime."
+    },
+    {
+      "it": "L'autrice la prossima volta metterebbe tre pere, per avere più frutta rispetto al formaggio.",
+      "en": "Next time the author would use three pears, for more fruit compared with the cheese."
+    },
+    {
+      "it": "Avanzata, si conserva in frigo in un contenitore ermetico per due giorni.",
+      "en": "Leftovers keep in the fridge in an airtight container for two days."
+    },
+    {
+      "it": "Con farina Bi-Aglut nella frolla diventa senza glutine.",
+      "en": "With Bi-Aglut flour in the pastry it becomes gluten-free."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/Torta crumble di ricotta e pere.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,209 @@
+{
+  "id": "spatzle-alla-canapa-con-verdure-alla-birra",
+  "title": {
+    "it": "Spätzle alla canapa con verdure alla birra",
+    "en": "Hemp spätzle with beer-braised vegetables"
+  },
+  "description": {
+    "it": "Spätzle con farina di semi di canapa, dal profumo di noci, saltati con melanzana, zucchina e pomodori sfumati alla birra.",
+    "en": "Spätzle made with hemp seed flour, with a nutty aroma, tossed with aubergine, courgette and tomatoes braised in beer."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 3,
+  "equipment": [
+    "whisk",
+    "spaetzle-maker",
+    "large-pot",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Spätzle",
+        "en": "Spätzle"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 180
+    },
+    {
+      "ingredient": "hemp-seed-flour",
+      "grams": 60,
+      "original": "60 g farina di semi di canapa bio",
+      "note": {
+        "it": "bio",
+        "en": "organic"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 100,
+      "unit": "ml",
+      "original": "un decilitro di acqua (più qualche cucchiaiata di acqua fredda)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un cucchiaio d'olio d'oliva"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 grosse uova"
+    },
+    {
+      "ingredient": "nutmeg",
+      "to_taste": true,
+      "original": "noce moscata grattata"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe di mulinello"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "ho salato poco l'acqua"
+    },
+    {
+      "heading": {
+        "it": "Verdure alla birra",
+        "en": "Beer-braised vegetables"
+      }
+    },
+    {
+      "ingredient": "eggplant",
+      "grams": 250,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una melanzana"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 150,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una zucchina"
+    },
+    {
+      "ingredient": "tomatoes",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un paio di pomodori privati di acquatta e semi"
+    },
+    {
+      "ingredient": "sun-dried-tomatoes",
+      "grams": 30,
+      "unit": "g",
+      "estimated": true,
+      "original": "una manciata di pomodori secchi"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio evo"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uno spicchio d'aglio ridotto in pasta"
+    },
+    {
+      "ingredient": "beer",
+      "grams": 200,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bel bicchiere di birra"
+    },
+    {
+      "ingredient": "chili",
+      "to_taste": true,
+      "original": "peperoncino"
+    },
+    {
+      "ingredient": "pecorino",
+      "to_taste": true,
+      "original": "una spolverata di pecorino"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Setaccia la farina 0, aggiungi la farina di canapa, noce moscata e pepe, l'acqua, l'olio e le uova. Mescola bene con la frusta per non fare grumi. Copri con un piattino e metti in frigo.",
+        "en": "Sift the flour type 0, add the hemp flour, nutmeg and pepper, the water, oil and eggs. Whisk well so there are no lumps. Cover with a saucer and refrigerate."
+      },
+      "active_min": 5,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Nel frattempo metti a bollire una pentola grande d'acqua. Taglia tutte le verdure a fettine sottilissime e soffriggile con l'aglio in una padella antiaderente finché sono quasi caramellate.",
+        "en": "Meanwhile bring a large pot of water to the boil. Slice all the vegetables very thinly and fry them with the garlic in a non-stick pan until almost caramelised."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 6.5
+        }
+      ],
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Sfuma con la birra e porta a cottura, lasciando evaporare l'alcol. Aggiungi peperoncino a piacere.",
+        "en": "Deglaze with the beer and finish cooking, letting the alcohol evaporate. Add chilli to taste."
+      },
+      "active_min": 2,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Riprendi la pastella, che nel frattempo si sarà rappresa troppo: aggiungi qualche cucchiaiata di acqua fredda e mescola bene, deve avere la consistenza della pasta choux. Sala poco l'acqua e fai cadere gli spätzle nell'acqua bollente con l'apposita grattugia.",
+        "en": "Take the batter, which will have become too stiff: add a few spoonfuls of cold water and stir well until it has the consistency of choux paste. Lightly salt the water and press the spätzle into the boiling water with the spätzle maker."
+      },
+      "active_min": 8,
+      "passive_min": 3
+    },
+    {
+      "text": {
+        "it": "Scolali e saltali qualche minuto con le verdure. Servi con una spolverata di pecorino.",
+        "en": "Drain them and toss them with the vegetables for a few minutes. Serve sprinkled with pecorino."
+      },
+      "active_min": 4
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta vale soprattutto per gli spätzle: poi si possono condire come si vuole.",
+      "en": "The recipe is really about the spätzle: you can dress them however you like."
+    },
+    {
+      "it": "La farina di semi di canapa è di canapa sativa, quella tessile, non quella allucinogena: profuma di noci ed erba.",
+      "en": "Hemp seed flour comes from Cannabis sativa, the fibre plant, not the psychoactive kind: it smells of walnuts and grass."
+    },
+    {
+      "it": "Assaggia i pomodori secchi prima di usarli: potrebbero essere molto salati.",
+      "en": "Taste the sun-dried tomatoes before using them: they can be very salty."
+    },
+    {
+      "it": "Sono piaciuti anche ai figli, che hanno detto che sanno di nocciole.",
+      "en": "The children liked them too, and said they taste of hazelnuts."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/gnocchi, canederli, spaetzle, rotoli di gnocco/AAA SPÄTZLE ALLA CANAPA CON VERDURE ALLA BIRRA.odt"
+  },
+  "reviewed": false
+}

@@ -20,3 +20,8 @@ address is unknown.
 | dead | www.masalakorb.com/easyrecipe-print/7801-0/ | 404; the normal page below works |
 | ok | www.masalakorb.com/eggless-ladi-pav-bread-buns-recipe-mumbai-pav-rolls/ | |
 | ok | zapbook.canalblog.com/ | blog home page only |
+| dead | lospaziodistaximo.com/2016/12/il-ragu-in-bianco.html | no server answers |
+| dead | www.pandispagna.net/blog/2018/02/05/arancini-di-carnevale/ | 404 |
+| dead | www.pandispagna.net/blog/2018/01/21/star-bread-alla-cannella/ | 404 |
+| redirect | la.repubblica.it/cucina/ricetta/mousse-allaquafaba/54214/ | now redirects to the Repubblica food home page: treat as dead |
+| ok | www.arabafeliceincucina.com/2011/01/candy-cane-marshmallows.html | |

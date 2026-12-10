@@ -1,0 +1,143 @@
+{
+  "id": "semifreddo-al-caffe",
+  "title": {
+    "it": "Semifreddo al caffè",
+    "en": "Coffee semifreddo"
+  },
+  "description": {
+    "it": "Semifreddo di pâte à bombe, caffè solubile, panna e albumi, in un anello su una base di biscotti al cioccolato, decorato con fili di cioccolato.",
+    "en": "Semifreddo of pâte à bombe, instant coffee, cream and egg whites, set in a ring on a chocolate-biscuit base and drizzled with chocolate."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "semifreddo",
+      "semifreddi"
+    ],
+    "en": [
+      "semifreddo",
+      "semifreddi"
+    ]
+  },
+  "equipment": [
+    "hand-mixer",
+    "cake-ring",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "recipe": "pate-a-bombe",
+      "grams": 380,
+      "estimated": true,
+      "original": "Pâte à bombe con 5 tuorli, 150 acqua, 200 zucchero"
+    },
+    {
+      "ingredient": "instant-coffee",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 bustine di nescafè"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 26,
+      "unit": "ml",
+      "estimated": true,
+      "original": "½ tazzina di latte"
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 400,
+      "original": "400 g panna montata"
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 105,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 chiare montate a neve"
+    },
+    {
+      "ingredient": "biscuits",
+      "to_taste": true,
+      "original": "Pochi biscotti al cioccolato (oppure una miscela di biscotti con poco cacao)",
+      "note": {
+        "it": "al cioccolato, o biscotti normali con poco cacao",
+        "en": "chocolate ones, or plain biscuits with a little cocoa"
+      }
+    },
+    {
+      "heading": {
+        "it": "Decorazione",
+        "en": "Decoration"
+      }
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "to_taste": true,
+      "original": "poco cioccolato fondente"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "poco latte o acqua (per sciogliere il cioccolato)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la pâte à bombe e falla raffreddare bene.",
+        "en": "Make the pâte à bombe and let it cool completely."
+      }
+    },
+    {
+      "text": {
+        "it": "Sciogli il caffè in poco latte caldo e lascialo raffreddare. Monta la panna e, a parte, gli albumi a neve ferma.",
+        "en": "Dissolve the coffee in a little hot milk and let it cool. Whip the cream and, separately, whisk the egg whites to stiff peaks."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 2
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Rivesti un anello per torte con stagnola, carta forno o pellicola e appoggialo su una base spolverata di biscotti tritati (ne bastano pochi: evitano che il dolce si attacchi al piatto e assorbono l'umidità).",
+        "en": "Line a cake ring with foil, baking paper or cling film and set it on a base sprinkled with crushed biscuits (a few are enough: they stop the dessert sticking to the plate and absorb moisture)."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Unisci alla pâte à bombe il caffè, la panna montata e gli albumi, mescolando delicatamente. Versa nell'anello e metti in freezer.",
+        "en": "Gently fold the coffee, whipped cream and egg whites into the pâte à bombe. Pour into the ring and freeze."
+      },
+      "active_min": 5,
+      "passive_min": 360
+    },
+    {
+      "text": {
+        "it": "Quando è solido decoralo con poco cioccolato sciolto in poco latte o acqua, fatto cadere a gocce o a fili.",
+        "en": "Once solid, decorate with a little chocolate melted in a splash of milk or water, drizzled in drops or threads."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per la pâte à bombe c'è anche una versione con meno zucchero nello sciroppo (vedi la ricetta): i restanti 80 g di zucchero servono per montare gli albumi.",
+      "en": "There is also a pâte à bombe version with less sugar in the syrup (see that recipe): the remaining 80 g of sugar is used to whisk the egg whites."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/semifreddi meringate/Semifreddo al caffè.doc"
+  },
+  "reviewed": false
+}

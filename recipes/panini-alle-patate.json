@@ -1,0 +1,175 @@
+{
+  "id": "panini-alle-patate",
+  "title": {
+    "it": "Panini alle patate",
+    "en": "Potato rolls"
+  },
+  "description": {
+    "it": "Panini morbidi e semidolci con la crosta sottilissima, simili a quelli da buffet ma più saporiti.",
+    "en": "Soft, slightly sweet rolls with a very thin crust, like buffet rolls but tastier."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 24,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 500
+    },
+    {
+      "ingredient": "potato",
+      "grams": 300,
+      "original": "300 g di patate pelate",
+      "note": {
+        "it": "peso da pelate",
+        "en": "peeled weight"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 45
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 20
+    },
+    {
+      "ingredient": "salt",
+      "grams": 7.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino e mezzo di sale"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12,
+      "unit": "piece",
+      "original": "12 g di lievito di birra (1/2 cubetto)"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua di cottura delle patate q.b.",
+      "note": {
+        "it": "acqua di cottura delle patate",
+        "en": "potato cooking water"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pela le patate, tagliale a pezzi, mettile in acqua fredda e cuocile.",
+        "en": "Peel the potatoes, cut them into pieces, put them in cold water and cook them."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 2
+        }
+      ],
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Scolale tenendo da parte l'acqua di cottura (è uno degli ingredienti!) e, ancora bollenti, schiacciale con una forchetta o lo schiacciapatate, senza grumi. Non usare frullatori o robot. Lascia intiepidire patate e acqua.",
+        "en": "Drain them, keeping the cooking water (it is one of the ingredients!), and mash them while still hot with a fork or potato ricer, without lumps. Do not use a blender or food processor. Let both the potatoes and the water cool to lukewarm."
+      },
+      "active_min": 5,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Prepara un lievitino con una parte della farina e dell'acqua delle patate e il lievito (presi dal totale) e lascialo lievitare.",
+        "en": "Make a starter with part of the flour and potato water and the yeast (taken from the totals) and let it rise."
+      },
+      "active_min": 3,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Impasta il lievitino con tutti gli altri ingredienti, aggiungendo solo l'acqua delle patate che serve. Lascia lievitare fino al raddoppio.",
+        "en": "Knead the starter with all the other ingredients, adding only as much potato water as needed. Let it rise until doubled."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ],
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Dividi in 24 panini piccoli (oppure 16 medi o 10 grandi per hamburger) e forma delle palline.",
+        "en": "Divide into 24 small rolls (or 16 medium or 10 large burger buns) and shape into balls."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 24
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare finché sono ben gonfi.",
+        "en": "Let them rise until well puffed."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Spennella con acqua e cuoci a 200 °C finché sono dorati.",
+        "en": "Brush with water and bake at 200 °C until golden."
+      },
+      "active_min": 2,
+      "passive_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il documento si ferma alla preparazione delle patate: lievitino, lievitazioni e cottura sono ricostruiti sul metodo degli altri panini della raccolta.",
+      "en": "The document stops after the potato preparation: the starter, rising and baking are reconstructed from the method of the other rolls in the collection."
+    },
+    {
+      "it": "L'acqua dipende da quanto sono farinose le patate e da come le hai scolate: mettine solo quanto serve.",
+      "en": "How much water you need depends on how floury the potatoes are and how well you drained them: add only what you need."
+    },
+    {
+      "it": "Senza patate fresche puoi usare i fiocchi per purè: 100 g di patate = 20 g di fiocchi + 80 g di acqua (normale). Non è la stessa cosa.",
+      "en": "Without fresh potatoes you can use instant mash flakes: 100 g of potato = 20 g of flakes + 80 g of (plain) water. It is not quite the same."
+    },
+    {
+      "it": "Ottimi con formaggi freschi e affettati, ma anche con il dolce.",
+      "en": "Great with fresh cheeses and cold cuts, but also with sweet fillings."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Panini alle Patate.doc"
+  },
+  "reviewed": false
+}

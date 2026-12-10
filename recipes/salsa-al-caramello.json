@@ -1,0 +1,94 @@
+{
+  "id": "salsa-al-caramello",
+  "title": {
+    "it": "Salsa al caramello",
+    "en": "Caramel sauce"
+  },
+  "description": {
+    "it": "Zucchero caramellato a secco e sciolto con acqua bollente: uno sciroppo che si conserva a lungo in frigo.",
+    "en": "Sugar caramelised dry and loosened with boiling water: a syrup that keeps for a long time in the fridge."
+  },
+  "tags": [
+    "dolce",
+    "salsa",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 300,
+  "servings_unit": {
+    "it": [
+      "grammo di salsa",
+      "grammi di salsa"
+    ],
+    "en": [
+      "gram of sauce",
+      "grams of sauce"
+    ]
+  },
+  "yield_g": 300,
+  "equipment": [
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "sugar",
+      "grams": 250
+    },
+    {
+      "ingredient": "water",
+      "grams": 200,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bicchiere di acqua (bollente)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una pentola dal fondo pesante fai fondere lo zucchero da solo a fuoco dolce. Quando è sciolto e comincia a caramellare, non lasciarlo bruciare: diventa immangiabile.",
+        "en": "In a heavy-based pan melt the sugar on its own over a gentle heat. Once melted and starting to caramelise, don't let it burn: it becomes inedible."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Togli dal fuoco e versa l'acqua bollente tutta in una volta, poi allontanati subito: lo zucchero schizza ed emana vapore bollente.",
+        "en": "Take it off the heat and pour in the boiling water all at once, then step back immediately: the sugar spits and gives off scalding steam."
+      },
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Quando il vapore si calma rimetti sul fuoco, sciogli i grumi di zucchero e fai evaporare l'acqua in eccesso finché ottieni uno sciroppo abbastanza denso.",
+        "en": "When the steam dies down put it back on the heat, dissolve the lumps of sugar and boil off the excess water until you have a fairly thick syrup."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Togli dal fuoco: raffreddando si indurisce. Se da freddo è troppo liquido, rimettilo sul fuoco a restringere. Conserva in frigo.",
+        "en": "Take off the heat: it thickens as it cools. If it is too runny once cold, put it back on the heat to reduce. Keep in the fridge."
+      },
+      "active_min": 1,
+      "passive_min": 30
+    }
+  ],
+  "tips": [
+    {
+      "it": "Attenzione quando versi l'acqua: usa un guanto che copra mano e braccio e, se puoi, versala con un pentolino dal manico lungo. Non è uno scherzo, ci si può scottare.",
+      "en": "Take care when adding the water: wear a glove covering your hand and whole arm and, if possible, pour from a long-handled pan. It's no joke, you can get burnt."
+    },
+    {
+      "it": "Contenendo solo zucchero dura a lungo.",
+      "en": "Since it is only sugar, it keeps for a long time."
+    },
+    {
+      "it": "Varianti: al posto dell'acqua usa latte o panna, oppure aggiungi burro salato. In questo caso non si conserva a lungo. Se alla fine è grumosa, frullala con il frullatore a immersione.",
+      "en": "Variations: use milk or cream instead of the water, or add salted butter. In that case it doesn't keep long. If it ends up lumpy, blend it with an immersion blender."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/salse/salsa al caramello.doc"
+  },
+  "reviewed": false
+}

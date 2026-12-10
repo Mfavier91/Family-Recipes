@@ -1,0 +1,144 @@
+{
+  "id": "hamburger-di-melanzane",
+  "title": {
+    "it": "Hamburger di melanzane",
+    "en": "Aubergine burgers"
+  },
+  "description": {
+    "it": "Hamburger senza carne di melanzana, pane e formaggi; fatti piccoli sono ottimi per l'aperitivo.",
+    "en": "Meat-free burgers made of aubergine, bread and cheese; made small they are great with drinks."
+  },
+  "tags": [
+    "secondo",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "eggplant",
+      "grams": 300,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 melanzana"
+    },
+    {
+      "ingredient": "sandwich-bread",
+      "grams": 100,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pane bianco in cassetta (unità non indicata)"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai da tavola di Parmigiano Reggiano, grattugiato"
+    },
+    {
+      "ingredient": "pecorino",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai da tavola di Pecorino romano, grattugiato"
+    },
+    {
+      "ingredient": "basil",
+      "grams": 5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "10 foglie di basilico"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 40,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai da tavola di olio extravergine d'oliva"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 spicchio di aglio"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava bene la melanzana e tagliala a dadini di circa 1 cm.",
+        "en": "Wash the aubergine well and cut it into roughly 1 cm dice."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "In una padella antiaderente scalda circa 3 cucchiai d'olio e cuoci la melanzana a fuoco lento finché è morbida.",
+        "en": "In a non-stick pan heat about 3 tablespoons of oil and cook the aubergine over a low heat until soft."
+      },
+      "active_min": 3,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Togli dal fuoco, schiaccia la melanzana con una forchetta e lasciala raffreddare.",
+        "en": "Take off the heat, mash the aubergine with a fork and let it cool."
+      },
+      "active_min": 2,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Sbriciola il pane in una ciotola. Lava, asciuga e trita grossolanamente il basilico. Mescola il pane con la melanzana, aggiungi i formaggi e il basilico e amalgama bene.",
+        "en": "Crumble the bread into a bowl. Wash, dry and roughly chop the basil. Mix the bread with the aubergine, add the cheeses and basil and combine well."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Dividi il composto in 4 parti uguali, compattale bene tra le mani e schiacciale dando la forma rotonda dell'hamburger.",
+        "en": "Divide the mixture into 4 equal parts, press each firmly between your hands and flatten into a round burger shape."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Scalda bene una padella antiaderente e cuoci gli hamburger un paio di minuti per lato. Servi.",
+        "en": "Heat a non-stick pan well and cook the burgers for a couple of minutes on each side. Serve."
+      },
+      "active_min": 5,
+      "original_time": "un paio di minuti per lato"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta originale indica «1 pane bianco in cassetta» senza unità: qui stimati circa 100 g (4 fette); regola in base alla consistenza.",
+      "en": "The original lists \"1 sandwich loaf\" with no unit: estimated here at about 100 g (4 slices); adjust to get a firm mixture."
+    },
+    {
+      "it": "L'aglio è tra gli ingredienti ma il procedimento non lo cita: mettilo in padella con la melanzana.",
+      "en": "Garlic is in the ingredient list but not in the method: add it to the pan with the aubergine."
+    },
+    {
+      "it": "Fatti piccoli sono un'ottima idea per l'aperitivo d'estate.",
+      "en": "Made small, they are a great idea for summer drinks."
+    }
+  ],
+  "source": {
+    "file": "verdure/melanzane/AAA _Hamburger di melanzane.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-hamburger_di_melanzane_",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

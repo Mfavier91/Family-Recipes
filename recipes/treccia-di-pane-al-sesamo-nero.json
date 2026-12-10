@@ -1,0 +1,155 @@
+{
+  "id": "treccia-di-pane-al-sesamo-nero",
+  "title": {
+    "it": "Treccia di pane al sesamo nero",
+    "en": "Black sesame bread braid"
+  },
+  "description": {
+    "it": "Treccia di pane morbido allo yogurt con semi di sesamo nero nell'impasto e in superficie. Resta soffice 2-3 giorni in un sacchetto di carta.",
+    "en": "A soft yoghurt bread braid with black sesame seeds in the dough and on top. It stays soft for 2–3 days in a paper bag."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "treccia",
+      "trecce"
+    ],
+    "en": [
+      "braid",
+      "braids"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-0",
+      "grams": 200
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 300
+    },
+    {
+      "ingredient": "water",
+      "grams": 230,
+      "unit": "ml",
+      "original": "230 ml di acqua tiepida"
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 5
+    },
+    {
+      "ingredient": "yogurt",
+      "grams": 125,
+      "note": {
+        "it": "bianco non zuccherato",
+        "en": "plain, unsweetened"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 8,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di sale"
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "grams": 18,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di sesamo nero",
+      "note": {
+        "it": "neri",
+        "en": "black"
+      }
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "to_taste": true,
+      "original": "semi di sesamo per decorare",
+      "note": {
+        "it": "neri, per decorare",
+        "en": "black, to decorate"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Nella planetaria metti le farine, il sesamo e lo yogurt. Sciogli il lievito nell'acqua tiepida con lo zucchero e versalo. Impasta con la foglia qualche minuto, poi aggiungi il sale e continua fino a un impasto liscio ed elastico.",
+        "en": "Put the flours, sesame seeds and yoghurt in the stand mixer. Dissolve the yeast in the lukewarm water with the sugar and pour it in. Mix with the paddle for a few minutes, then add the salt and keep going until smooth and elastic."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Lavora velocemente l'impasto a mano e arrotondalo a palla. Fallo lievitare in una ciotola coperta di pellicola fino al raddoppio.",
+        "en": "Knead briefly by hand and round it into a ball. Let it rise in a bowl covered with cling film until doubled."
+      },
+      "active_min": 2,
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Sgonfia l'impasto, dagli una forma rettangolare e dividilo in tre sezioni; volendo dividi ogni sezione in quattro strisce per una treccia più decorata. Intreccia le tre sezioni.",
+        "en": "Knock back the dough, shape it into a rectangle and divide it into three sections; if you like, split each section into four strips for a fancier braid. Braid the three sections together."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Spennella la superficie con acqua, cospargila di sesamo e lascia lievitare ancora un'ora.",
+        "en": "Brush the top with water, sprinkle with sesame seeds and let it rise for another hour."
+      },
+      "active_min": 2,
+      "passive_min": 60,
+      "original_time": "Fate lievitare ancora un'altra ora."
+    },
+    {
+      "text": {
+        "it": "Cuoci a 200 °C per circa 20 minuti, finché è ben dorata. Falla raffreddare su una gratella prima di affettarla.",
+        "en": "Bake at 200 °C for about 20 minutes, until nicely golden. Cool on a rack before slicing."
+      },
+      "passive_min": 20,
+      "original_time": "Infornate a 200°C per circa 20 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Non avere fretta: rispettare i tempi di lievitazione è fondamentale per la riuscita della treccia.",
+      "en": "Don't rush: keeping to the rising times is key to a good braid."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/blog.cookaround.com-TRECCIA DI PANE AL SESAMO NERO.pdf",
+    "url": "http://blog.cookaround.com/acasadivalep/2016/02/treccia-di-pane-al-sesamo-nero.html",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "A casa di Vale P (blog Cookaround)"
+  },
+  "reviewed": false
+}

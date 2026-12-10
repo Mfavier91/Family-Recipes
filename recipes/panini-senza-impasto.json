@@ -1,0 +1,127 @@
+{
+  "id": "panini-senza-impasto",
+  "title": {
+    "it": "Panini senza impasto",
+    "en": "No-knead rolls"
+  },
+  "description": {
+    "it": "Panini quasi senza lavorazione: solo pieghe, forma arrotolata e una lunga cottura.",
+    "en": "Rolls with almost no kneading: just folds, a rolled shape and a long bake."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 500,
+      "original": "500 farina"
+    },
+    {
+      "ingredient": "water",
+      "grams": 350,
+      "original": "350 acqua"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "original": "10 olio evo"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 8,
+      "original": "8 sale"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 10,
+      "original": "10 lievito birra"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola grossolanamente, solo per bagnare la farina. Lascia lievitare coperto per 2 ore.",
+        "en": "Mix roughly, just enough to wet the flour. Leave to rise, covered, for 2 hours."
+      },
+      "active_min": 3,
+      "passive_min": 120,
+      "original_time": "Lievitera coperto per 2 ore."
+    },
+    {
+      "text": {
+        "it": "Rovescia sul piano molto infarinato e ripiega più volte per dare forza.",
+        "en": "Turn out onto a well-floured surface and fold several times to build strength."
+      },
+      "actions": [
+        {
+          "action": "stretch-and-fold",
+          "units": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Dividi in 8 parti, chiudile a palla e lasciale riposare 15 minuti.",
+        "en": "Divide into 8 pieces, shape into balls and let them rest for 15 minutes."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ],
+      "passive_min": 15,
+      "original_time": "Riposo per 15 minuti."
+    },
+    {
+      "text": {
+        "it": "Schiaccia ogni pallina in un disco alto ½ cm, arrotolalo in un senso e poi nel senso opposto. Mettili sulla leccarda coperta di carta forno ben infarinata e infarina i panini.",
+        "en": "Flatten each ball into a disc ½ cm thick, roll it up one way and then the other way. Place them on a tray lined with well-floured baking paper and dust the rolls with flour."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare 1 ora.",
+        "en": "Let them rise for 1 hour."
+      },
+      "passive_min": 60,
+      "original_time": "Lievito per 1h."
+    },
+    {
+      "text": {
+        "it": "Cuoci a 200 °C per 35 minuti.",
+        "en": "Bake at 200 °C for 35 minutes."
+      },
+      "passive_min": 35,
+      "original_time": "Forno a 200° per 35'."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Panini senza impasto.odt",
+    "credit": "Un sorriso a tavola (blog)"
+  },
+  "reviewed": false
+}

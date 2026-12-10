@@ -1,0 +1,207 @@
+{
+  "id": "ragu-bianco-di-maiale-etnicamente-contaminato",
+  "title": {
+    "it": "Ragù bianco di maiale etnicamente contaminato",
+    "en": "Greek-inspired white pork ragù"
+  },
+  "description": {
+    "it": "Ragù bianco di maiale di ispirazione greca, con ginepro, pimento, cannella e arancia. Per le fettuccine all'uovo.",
+    "en": "A Greek-inspired white pork ragù with juniper, allspice, cinnamon and orange. For egg fettuccine."
+  },
+  "tags": [
+    "primo",
+    "carne",
+    "mondo"
+  ],
+  "servings": 5,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "minced-pork",
+      "grams": 500
+    },
+    {
+      "ingredient": "guanciale",
+      "grams": 50,
+      "note": {
+        "it": "a dadini",
+        "en": "diced"
+      }
+    },
+    {
+      "ingredient": "cherry-tomatoes",
+      "grams": 112,
+      "unit": "piece",
+      "estimated": true,
+      "original": "7-8 pomodorini (io omessi)",
+      "note": {
+        "it": "facoltativi",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "un rametto di rosmarino"
+    },
+    {
+      "ingredient": "juniper-berries",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "5 bacche di ginepro"
+    },
+    {
+      "ingredient": "allspice",
+      "grams": 1.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "10 grani di pepe greco (o pepe della Giamaica)"
+    },
+    {
+      "ingredient": "cinnamon",
+      "grams": 1.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "3 pizzichi di cannella"
+    },
+    {
+      "ingredient": "orange-juice",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "il succo di una grossa arancia (io omessa)",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "orange-zest",
+      "grams": 7.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "la scorza di una grossa arancia (io omessa)",
+      "note": {
+        "it": "facoltativa",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 198,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bicchiere di vino bianco secco",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una cipolla"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una carota"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 24,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un piccolo gambo di sedano"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "egg-pasta",
+      "to_taste": true,
+      "original": "fettuccine all'uovo",
+      "note": {
+        "it": "fettuccine",
+        "en": "fettuccine"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita finemente cipolla, carota e sedano. In un tegame dal fondo spesso rosola il guanciale a dadini con un filo d'olio, senza farlo diventare croccante, poi toglilo dal tegame.",
+        "en": "Finely chop the onion, carrot and celery. In a heavy-based pan fry the diced guanciale in a drizzle of oil without letting it crisp, then lift it out."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "chop-carrot",
+          "units": 1
+        }
+      ],
+      "active_min": 7
+    },
+    {
+      "text": {
+        "it": "Aggiungi altro olio, scaldalo e fai appassire il trito per qualche minuto senza colorirlo. Unisci la carne e rosolala a fuoco vivace.",
+        "en": "Add more oil, heat it and soften the chopped vegetables for a few minutes without browning. Add the meat and brown it over a high heat."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Sfuma con un goccio di vino e lascialo evaporare. Aggiungi ginepro, pimento e rosmarino e prosegui a fuoco medio, coperto, per circa 45 minuti, bagnando ogni tanto con il vino e, se serve, con altro olio (la carne tende ad assorbirlo).",
+        "en": "Splash in some of the wine and let it evaporate. Add the juniper, allspice and rosemary and continue over a medium heat, covered, for about 45 minutes, adding wine from time to time and more oil if needed (the meat tends to soak it up)."
+      },
+      "active_min": 5,
+      "passive_min": 45,
+      "original_time": "prosegure la cottura a fuoco medio, coperto, ... per circa 45 minuti"
+    },
+    {
+      "text": {
+        "it": "A metà cottura aggiungi i pomodorini tagliati a metà; dieci minuti prima della fine unisci la cannella e il succo d'arancia e regola di sale.",
+        "en": "Halfway through add the halved cherry tomatoes; ten minutes before the end add the cinnamon and orange juice and season with salt."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Condisci le fettuccine all'uovo e grattugia sul sugo la scorza d'arancia al momento.",
+        "en": "Toss with the egg fettuccine and grate the orange zest over the sauce at the last moment."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma omette i pomodorini e l'arancia. Nel titolo ha annotato «MOLTO BUONO».",
+      "en": "Mum leaves out the cherry tomatoes and the orange. In the title she noted \"VERY GOOD\"."
+    },
+    {
+      "it": "Il guanciale tolto all'inizio non viene più nominato nel testo: probabilmente va rimesso nel sugo insieme alla carne.",
+      "en": "The guanciale removed at the start is not mentioned again in the text: presumably it goes back into the sauce with the meat."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/AAA Ragù bianco di maiale etnicamente contaminato.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,181 @@
+{
+  "id": "libretti-e-ventagli-di-semola",
+  "title": {
+    "it": "Libretti e ventagli di semola",
+    "en": "Semolina 'booklet' and 'fan' rolls"
+  },
+  "description": {
+    "it": "Panini sfogliati di semola rimacinata, manitoba e farina 0, a forma di libretto o di ventaglio.",
+    "en": "Layered rolls of durum semolina, strong flour and type 0 flour, shaped like little books or fans."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 16,
+  "servings_unit": {
+    "it": [
+      "libretto",
+      "libretti"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100
+    },
+    {
+      "ingredient": "water",
+      "grams": 60,
+      "unit": "ml",
+      "original": "60 ml acqua"
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 8,
+      "original": "8 g malto (o zucchero o miele insapore)",
+      "note": {
+        "it": "o zucchero o miele insapore",
+        "en": "or sugar or mild honey"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 10,
+      "original": "10 g lievito birra"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 150
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 250,
+      "original": "250 manitoba"
+    },
+    {
+      "ingredient": "semolina",
+      "grams": 250
+    },
+    {
+      "ingredient": "salt",
+      "grams": 8
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 25
+    },
+    {
+      "ingredient": "water",
+      "grams": 390,
+      "unit": "ml",
+      "original": "390 ml di acqua tiepida (da aggiungere poco x volta)",
+      "note": {
+        "it": "tiepida, poco per volta",
+        "en": "lukewarm, a little at a time"
+      }
+    },
+    {
+      "heading": {
+        "it": "Per sfogliare",
+        "en": "For the layers"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 25
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il lievitino: sciogli malto e lievito nell'acqua, aggiungi la farina e lascia riposare fino al raddoppio.",
+        "en": "Make the starter: dissolve the malt and yeast in the water, add the flour and leave until doubled."
+      },
+      "active_min": 3,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Impasta in ciotola con il resto degli ingredienti, aggiungendo l'acqua poco per volta. Continua sul piano, aiutandoti con la semola, finché l'impasto è sostenuto e non si attacca alle mani né alla spianatoia.",
+        "en": "Mix in a bowl with the rest of the ingredients, adding the water a little at a time. Continue on the worktop, dusting with semolina, until the dough is firm and no longer sticks to your hands or the board."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Rimetti in ciotola, copri e lascia lievitare circa un'ora.",
+        "en": "Put it back in the bowl, cover and let it rise for about an hour."
+      },
+      "passive_min": 60,
+      "original_time": "lasciate lievitare circa un'ora poi formate"
+    },
+    {
+      "text": {
+        "it": "Dividi l'impasto in 8 parti uguali (pesale!). Stendi ogni parte in un ovale, arrotolala lungo il lato lungo a salamino e stendila col mattarello in una striscia lunga e sottile. Ungila con pochissimo olio e arrotolala stretta, evitando punte alle estremità.",
+        "en": "Divide the dough into 8 equal parts (weigh them!). Roll each into an oval, roll it up along the long side into a sausage and roll it out into a long thin strip. Brush with very little oil and roll it up tightly, avoiding pointed ends."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ],
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Quando hai fatto tutti i pezzi, taglia i cilindri a metà nel senso dell'altezza. Per i ventagli appoggia le metà sulla carta forno con la parte sfogliata in alto. Per i libretti taglia ogni pezzo in due lungo il lato corto senza incidere l'ultimo strato, apri delicatamente i due lembi e fai «cadere» nel mezzo gli strati superiori, come un libro aperto.",
+        "en": "When all the pieces are done, cut the cylinders in half through their height. For fans, place the halves on baking paper, layered side up. For booklets, cut each piece in two along the short side without cutting through the last layer, gently open the two flaps and let the top layers 'fall' into the middle, like an open book."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare in teglia al massimo 90 minuti.",
+        "en": "Let them rise on the tray for at most 90 minutes."
+      },
+      "passive_min": 90,
+      "original_time": "Mettere a lievitare in teglia per un massimo di 90'."
+    },
+    {
+      "text": {
+        "it": "Spennella d'acqua e cuoci a 220 °C per 20–25 minuti (controlla: dipende dal forno).",
+        "en": "Brush with water and bake at 220 °C for 20–25 minutes (check: it depends on the oven)."
+      },
+      "active_min": 2,
+      "passive_min": 22.5,
+      "original_time": "cuocere a 220° per 20/25 minuti (controllare, dipende dal forno)"
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Libretti_ventagli di grano duro.doc"
+  },
+  "reviewed": false
+}

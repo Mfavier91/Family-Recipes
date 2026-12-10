@@ -1,0 +1,141 @@
+{
+  "id": "pate-di-lenticchie-rosse",
+  "title": {
+    "it": "Paté di lenticchie rosse",
+    "en": "Red lentil pâté"
+  },
+  "description": {
+    "it": "Lenticchie rosse cotte nel brodo con pepe rosa e maggiorana, frullate con il burro e rassodate in frigo: da spalmare sul pane.",
+    "en": "Red lentils cooked in stock with pink peppercorns and marjoram, blended with butter and set in the fridge: for spreading on bread."
+  },
+  "tags": [
+    "antipasto",
+    "salsa",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 6,
+  "yield_g": 450,
+  "equipment": [
+    "saucepan",
+    "immersion-blender",
+    "loaf-tin"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "red-lentils",
+      "grams": 180
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "grams": 500,
+      "unit": "ml",
+      "original": "½ L di brodo vegetale"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 30,
+      "original": "30g di burro (irrinunciabile!)"
+    },
+    {
+      "ingredient": "shallot",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 scalogno"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 8,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 spicchi d'aglio"
+    },
+    {
+      "ingredient": "pink-pepper",
+      "grams": 3,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaio di pepe rosa (meglio un cucchiaino, magari colmo)",
+      "note": {
+        "it": "un cucchiaino colmo invece del cucchiaio",
+        "en": "a heaped teaspoon rather than a tablespoon"
+      }
+    },
+    {
+      "ingredient": "marjoram",
+      "grams": 1,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 rametto di maggiorana"
+    },
+    {
+      "ingredient": "marsala",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio abbondante di marsala"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio extravergine d'oliva"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una pentola soffriggi in poco olio l'aglio e lo scalogno tritati. Aggiungi le lenticchie, la maggiorana e il pepe rosa e mescola per insaporire.",
+        "en": "In a pan fry the chopped garlic and shallot in a little oil. Add the lentils, marjoram and pink pepper and stir to coat."
+      },
+      "actions": [
+        {
+          "action": "chop-garlic",
+          "units": 2
+        },
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Abbassa la fiamma, aggiungi il brodo caldo poco alla volta e cuoci per 15 minuti, finché le lenticchie sono tenerissime. Alza la fiamma per asciugare il liquido rimasto, poi unisci il marsala e fallo evaporare.",
+        "en": "Lower the heat, add the hot stock a little at a time and cook for 15 minutes, until the lentils are very soft. Raise the heat to dry off any remaining liquid, then add the Marsala and let it evaporate."
+      },
+      "active_min": 5,
+      "passive_min": 15,
+      "original_time": "fate cuocere per 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare, frulla fino a una crema liscia e incorpora il burro frullando ancora. Versa in uno stampo piccolo da plumcake o in stampini monoporzione e lascia in frigo un paio d'ore prima di servire.",
+        "en": "Let it cool, blend to a smooth cream and blend in the butter. Pour into a small loaf tin or individual moulds and chill for a couple of hours before serving."
+      },
+      "active_min": 5,
+      "passive_min": 150,
+      "original_time": "lasciarlo riposare in frigo per un paio d'ore"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La dose non riempie uno stampo da plumcake normale: usane uno piccolo o degli stampini monoporzione.",
+      "en": "This amount doesn't fill a standard loaf tin: use a small one or individual moulds."
+    },
+    {
+      "it": "Come ogni patè è ottimo spalmato sul pane.",
+      "en": "Like any pâté it is excellent spread on bread."
+    }
+  ],
+  "source": {
+    "file": "patè hummus guacamole pesto  mousse salate/AAA Paté di lenticchie rosse.doc"
+  },
+  "reviewed": false
+}

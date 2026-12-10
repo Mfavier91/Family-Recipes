@@ -1,0 +1,156 @@
+{
+  "id": "pagnotta-alle-arachidi",
+  "title": {
+    "it": "Pagnotta alle arachidi",
+    "en": "Peanut loaf"
+  },
+  "description": {
+    "it": "Pagnotta con lievitino e arachidi spezzettate nell'impasto, formata stretta come per il banneton.",
+    "en": "A loaf made with a starter and broken peanuts in the dough, shaped tightly as for a banneton."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 8,
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino (preso dal totale)",
+        "en": "Starter (taken from the total)"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di zucchero"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 400,
+      "original": "½ kg di farina tipo 00 (meno i 100 g del lievitino; 50 g si aggiungono alla fine)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200,
+      "estimated": true,
+      "original": "250 / 270 g acqua (meno i 60 g del lievitino)"
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di malto"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "peanuts",
+      "grams": 120,
+      "original": "120 g di arachidi sgusciate non salate in superficie",
+      "note": {
+        "it": "sgusciate, non salate",
+        "en": "shelled, unsalted"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Fai il lievitino con il lievito, 60 g di acqua, 100 g di farina e lo zucchero presi dal totale. Lascialo riposare circa 15 minuti.",
+        "en": "Make the starter with the yeast, 60 g of the water, 100 g of the flour and the sugar. Leave it for about 15 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "Riposo per 15' circa."
+    },
+    {
+      "text": {
+        "it": "Impasta il lievitino con gli altri ingredienti tranne 50 g di farina, l'olio e le arachidi. Lascia riposare circa 30 minuti.",
+        "en": "Knead the starter with the other ingredients except 50 g of flour, the oil and the peanuts. Leave to rest for about 30 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 30,
+      "original_time": "Riposo per circa 30'."
+    },
+    {
+      "text": {
+        "it": "Unisci le arachidi spezzettate, il resto della farina e l'olio e impasta molto bene, aggiungendo altra farina se serve. Lascia riposare circa 45 minuti.",
+        "en": "Add the broken peanuts, the rest of the flour and the oil and knead very well, adding more flour if needed. Leave to rest for about 45 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ],
+      "passive_min": 45,
+      "original_time": "Riposo per 45' circa."
+    },
+    {
+      "text": {
+        "it": "Appiattisci l'impasto, arrotolalo due volte nei due sensi, riappiattiscilo e, nello stesso senso dell'ultima arrotolata, forma un pane stretto arrotolando e stringendo, come per il banneton. Lascialo lievitare circa 45 minuti o finché è ben gonfio.",
+        "en": "Flatten the dough, roll it up twice in both directions, flatten again and, in the same direction as the last roll, shape a tight loaf by rolling and tightening, as for a banneton. Let it rise for about 45 minutes or until well risen."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 1
+        }
+      ],
+      "passive_min": 45,
+      "original_time": "Riposo per 45' circa o fino a quando è ben gonfio."
+    },
+    {
+      "text": {
+        "it": "Bagnalo d'acqua e cuoci a 200 °C per i primi 20 minuti, poi abbassa a 180 °C per altri 20. Lascialo ancora un po' nel forno spento.",
+        "en": "Brush with water and bake at 200 °C for the first 20 minutes, then lower to 180 °C for another 20. Leave it a little longer in the switched-off oven."
+      },
+      "active_min": 2,
+      "passive_min": 45,
+      "original_time": "cuocere a 200° per primi 20' poi abbassare a 180° e proseguire per altri 20 (COTTURA 45 minuti)"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma gli ha dato una forma diversa da quella della foto della ricetta originale.",
+      "en": "Mum shaped it differently from the photo in the original recipe."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Pagnotta alle arachidi.doc"
+  },
+  "reviewed": false
+}

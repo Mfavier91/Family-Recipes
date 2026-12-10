@@ -1,0 +1,210 @@
+{
+  "id": "pane-a-pasta-dura-a-lievitazione-naturale",
+  "title": {
+    "it": "Pane a pasta dura a lievitazione naturale",
+    "en": "Firm-dough sourdough braid"
+  },
+  "description": {
+    "it": "Treccia di pane con lievito madre solido, in due impasti (sera e mattina) e con la cilindratura col mattarello: crosta croccante e mollica fitta a piccoli alveoli.",
+    "en": "A braided loaf with stiff sourdough starter, made in two doughs (evening and morning) and sheeted with a rolling pin: a crisp crust and a fine, close crumb."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "lievito-madre"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "treccia",
+      "trecce"
+    ],
+    "en": [
+      "braided loaf",
+      "braided loaves"
+    ]
+  },
+  "yield_g": 820,
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "baking-tray",
+    "proofing-basket",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Primo impasto (la sera)",
+        "en": "First dough (evening)"
+      }
+    },
+    {
+      "ingredient": "sourdough-starter",
+      "grams": 40,
+      "original": "40 gr. di lievito madre rinfrescato (al 50% di idratazione)",
+      "note": {
+        "it": "solido, al 50% di idratazione, rinfrescato",
+        "en": "stiff, 50% hydration, refreshed"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 70
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 135,
+      "original": "135 gr. di farina forte (io ho usato una farina con W 330)",
+      "note": {
+        "it": "farina forte, W 330",
+        "en": "strong flour, W 330"
+      }
+    },
+    {
+      "heading": {
+        "it": "Secondo impasto (il mattino)",
+        "en": "Second dough (morning)"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 370,
+      "original": "370 gr. di farina 0 per pane (io ho usato una bio 0 con 11% di proteine)"
+    },
+    {
+      "ingredient": "spelt-flour",
+      "grams": 50
+    },
+    {
+      "ingredient": "water",
+      "grams": 265,
+      "original": "265 gr. di acqua (per errore mio 100 in più quindi aggiunta più farina)"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 16
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di malto"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "La sera (verso le 21.30) sciogli il lievito madre nell'acqua, aggiungi la farina e impasta fino a ottenere una pallina piuttosto compatta. Mettila in una ciotola coperta con pellicola e lasciala a temperatura ambiente fino al mattino.",
+        "en": "In the evening (around 9.30 pm) dissolve the starter in the water, add the flour and knead into a fairly firm ball. Put it in a bowl covered with cling film and leave at room temperature until the morning."
+      },
+      "active_min": 5,
+      "passive_min": 660,
+      "original_time": "sera alle 21.30 … mattino ore 8.30"
+    },
+    {
+      "text": {
+        "it": "Al mattino metti in una ciotola 200 g di acqua e 300 g di farina, mescola e lascia da parte (autolisi). Nella planetaria con la foglia lavora il primo impasto con l'acqua rimasta, in cui avrai sciolto bene il malto; aggiungi piano piano la farina restante, l'autolisi e il sale.",
+        "en": "In the morning mix 200 g of the water with 300 g of the flour in a bowl and set aside (autolyse). In the stand mixer with the paddle, work the first dough with the remaining water, in which you have dissolved the malt well; slowly add the rest of the flour, the autolyse and the salt."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Quando l'impasto prende consistenza passa al gancio e lascia lavorare finché la massa è liscia e omogenea: sarà molto compatta e la macchina faticherà un po'. Si può fare anche a mano, con un po' di forza.",
+        "en": "When the dough firms up switch to the hook and knead until smooth and even: it will be very stiff and the machine will struggle a bit. It can also be done by hand, with some effort."
+      },
+      "active_min": 5,
+      "original_time": "Inizio l'impasto alle ore 8.30 e finito intorno alle ore 9.00"
+    },
+    {
+      "text": {
+        "it": "Metti l'impasto in una ciotola, copri con pellicola e lascia riposare 30 minuti.",
+        "en": "Put the dough in a bowl, cover with cling film and leave to rest for 30 minutes."
+      },
+      "passive_min": 30,
+      "original_time": "lasciate riposare per 30 min."
+    },
+    {
+      "text": {
+        "it": "Cilindra: stendi l'impasto col mattarello in un rettangolo spesso circa 1 cm, ripiega i due lati verso il centro e poi ancora a metà. Ripeti almeno 3 volte, lasciando riposare almeno 5 minuti tra una volta e l'altra.",
+        "en": "Sheet the dough: roll it with the rolling pin into a rectangle about 1 cm thick, fold the two sides to the centre and then in half again. Repeat at least 3 times, resting the dough for at least 5 minutes in between."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 3
+        }
+      ],
+      "passive_min": 15,
+      "original_time": "almeno 3 volte … riposare l'impasto per almeno 5 min. (Inizio a cilindrare alle 9.30 … alle 10.30 finito)"
+    },
+    {
+      "text": {
+        "it": "Con l'ultima stesura fai un rettangolo regolare, lascialo riposare 10 minuti e arrotolalo a cilindro. Copri con un canovaccio, aspetta altri 10 minuti, poi allunga il rotolo fino a circa un metro.",
+        "en": "With the last sheeting make a neat rectangle, let it rest for 10 minutes and roll it up into a log. Cover with a tea towel, wait another 10 minutes, then stretch the log to about a metre long."
+      },
+      "active_min": 5,
+      "passive_min": 20,
+      "original_time": "lasciate riposare per 10 min … aspettiamo 10 min."
+    },
+    {
+      "text": {
+        "it": "Forma la treccia a tre capi con un solo rotolo: dividilo idealmente in tre parti, porta il terzo di destra verso l'interno formando un'asola, infila l'estremità di sinistra nell'asola, gira l'asola su se stessa e infilaci l'estremità libera di destra.",
+        "en": "Make a three-strand braid from a single log: divide it mentally into three, bring the right-hand third inwards to form a loop, thread the left end through the loop, twist the loop over itself and thread the free right end through it."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti la treccia su carta forno dentro un cesto e lasciala lievitare fino al raddoppio.",
+        "en": "Place the braid on baking paper inside a basket and let it rise until doubled."
+      },
+      "passive_min": 330,
+      "original_time": "Alle 10.30 fatta la treccia … alle 16.00 - almeno - inforno"
+    },
+    {
+      "text": {
+        "it": "Scalda il forno a 230 °C con un pentolino di acqua bollente dentro per il vapore. Poco prima di infornare spolvera il pane di farina e fai un taglio deciso per il lungo.",
+        "en": "Heat the oven to 230 °C with a small pan of boiling water inside for steam. Just before baking dust the loaf with flour and make one firm lengthwise slash."
+      },
+      "active_min": 3,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Cuoci circa 50 minuti: 20 minuti a 220 °C, 10 minuti a 200 °C, poi togli il pentolino e prosegui 20 minuti a 190 °C. Gli ultimi 10 minuti tieni lo sportello appena aperto con un cucchiaio di legno.",
+        "en": "Bake for about 50 minutes: 20 minutes at 220 °C, 10 minutes at 200 °C, then remove the pan of water and bake 20 minutes more at 190 °C. For the last 10 minutes keep the door slightly open with a wooden spoon."
+      },
+      "active_min": 2,
+      "passive_min": 50,
+      "original_time": "occorreranno circa 50 min: 20' a 220°, 10 a 200°, togliere il pentolino, 20' a 190°. ultimi 10 min cuocere con forno in fessura"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il lievito madre della ricetta originale è al 50% di idratazione, rinfrescato una volta al giorno per 3-4 giorni fuori frigo e 3 volte nelle ultime 24 ore, l'ultima 3 ore prima dell'uso.",
+      "en": "The starter in the original recipe is at 50% hydration, refreshed once a day for 3–4 days outside the fridge and 3 times in the last 24 hours, the last time 3 hours before use."
+    },
+    {
+      "it": "Partendo la sera, il pane è pronto per pranzo se ci si alza presto, altrimenti per cena. La mamma lo ha segnato come «buonissimo».",
+      "en": "Starting in the evening, the bread is ready for lunch if you get up early, otherwise for dinner. Mum marked it as \"excellent\"."
+    },
+    {
+      "it": "Nel documento c'è la nota «per errore mio 100 in più quindi aggiunta più farina»: se metti troppa acqua, aggiungi farina fino alla consistenza giusta.",
+      "en": "The document notes \"by mistake 100 more [water], so added more flour\": if you add too much water, add flour until the texture is right."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/LIEVITO solo naturale/PM Pane a pasta dura a lievitazione naturale BUONISSIMO.doc",
+    "credit": "Paoletta (ricetta di base), da un blog"
+  },
+  "reviewed": false
+}

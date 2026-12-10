@@ -1,0 +1,190 @@
+{
+  "id": "pane-dei-morti",
+  "title": {
+    "it": "Pane dei morti (ricetta bresciana)",
+    "en": "Pane dei morti (Brescian All Souls' cake)"
+  },
+  "description": {
+    "it": "Dolce tipico bresciano dei Morti: briciole di biscotti, mandorle, cacao, cioccolato e marmellata con uno strato di canditi in mezzo. Va fatto qualche giorno prima.",
+    "en": "A typical Brescian sweet for All Souls' Day: biscuit crumbs, almonds, cocoa, chocolate and jam with a layer of candied fruit in the middle. Make it a few days ahead."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 20,
+  "servings_unit": {
+    "it": [
+      "pezzo",
+      "pezzi"
+    ],
+    "en": [
+      "piece",
+      "pieces"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "biscuits",
+      "grams": 500,
+      "original": "500 gr. di briciole",
+      "note": {
+        "it": "briciole di biscotti secchi, savoiardi o avanzi di torta seccati",
+        "en": "crumbs of plain biscuits, ladyfingers or dried leftover cake"
+      }
+    },
+    {
+      "ingredient": "almonds",
+      "grams": 100,
+      "note": {
+        "it": "pelate, tritate grossolanamente",
+        "en": "blanched, roughly chopped"
+      }
+    },
+    {
+      "ingredient": "cocoa",
+      "grams": 30
+    },
+    {
+      "ingredient": "jam",
+      "grams": 200
+    },
+    {
+      "ingredient": "rum",
+      "grams": 95,
+      "unit": "ml",
+      "estimated": true,
+      "original": "½ bicchiere di rum"
+    },
+    {
+      "ingredient": "cinnamon",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "½ cucchiaino di cannella in polvere e chiodi di garofano (facoltativa)"
+    },
+    {
+      "ingredient": "cloves",
+      "to_taste": true,
+      "original": "chiodi di garofano (facoltativi)",
+      "note": {
+        "it": "in polvere, facoltativi",
+        "en": "ground, optional"
+      }
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 200,
+      "note": {
+        "it": "fuso",
+        "en": "melted"
+      }
+    },
+    {
+      "ingredient": "baking-ammonia",
+      "grams": 15
+    },
+    {
+      "heading": {
+        "it": "Strato centrale",
+        "en": "Middle layer"
+      }
+    },
+    {
+      "ingredient": "candied-fruit",
+      "grams": 400,
+      "note": {
+        "it": "lasciata a pezzi grossi",
+        "en": "in large pieces"
+      }
+    },
+    {
+      "ingredient": "raisins",
+      "grams": 27.5,
+      "estimated": true,
+      "original": "25/30 gr, di uvetta sultanina",
+      "note": {
+        "it": "ammollata nel rum o in acqua tiepida",
+        "en": "soaked in rum or warm water"
+      }
+    },
+    {
+      "heading": {
+        "it": "Finitura",
+        "en": "Finish"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "a vostro piacere … zucchero a velo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti a bagno l'uvetta nel rum o in acqua tiepida. Mescola briciole, mandorle, cacao, marmellata, rum e spezie: deve venire un impasto morbido ma non troppo.",
+        "en": "Soak the raisins in rum or warm water. Mix the crumbs, almonds, cocoa, jam, rum and spices: you want a dough that is soft but not too soft."
+      },
+      "active_min": 10,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Fondi il cioccolato e aggiungilo all'impasto con l'ammoniaca.",
+        "en": "Melt the chocolate and add it to the dough with the baker's ammonia."
+      },
+      "active_min": 5,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Fodera una teglia rettangolare con carta forno e stendici metà dell'impasto. Copri con la frutta candita a pezzi grossi e l'uvetta scolata, poi con l'altra metà dell'impasto.",
+        "en": "Line a rectangular tray with baking paper and spread half the dough in it. Cover with the large pieces of candied fruit and the drained raisins, then with the other half of the dough."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno già caldo a 160 °C per circa 50 minuti.",
+        "en": "Bake in a preheated oven at 160 °C for about 50 minutes."
+      },
+      "passive_min": 50,
+      "original_time": "infornare a forno già caldo 160° per 50 minuti circa"
+    },
+    {
+      "text": {
+        "it": "Quando è freddo taglialo a grossi rettangoli e, a piacere, cospargili di zucchero a velo. È meglio prepararlo almeno 4 o 5 giorni prima, perché gli aromi si amalgamino.",
+        "en": "When cold, cut into large rectangles and dust with icing sugar if you like. It's best made at least 4 or 5 days ahead, so the flavours blend."
+      },
+      "active_min": 5,
+      "passive_min": 6480,
+      "original_time": "E' meglio preparali almeno 4 o 5 giorni prima"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Se non hai briciole usa biscotti assortiti secchi, savoiardi o avanzi di torte fatti seccare.",
+      "en": "If you have no crumbs, use assorted plain biscuits, ladyfingers or leftover cake left to dry out."
+    },
+    {
+      "it": "Con i canditi puoi mettere anche fichi secchi, a piacere.",
+      "en": "You can add dried figs along with the candied fruit if you like."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/PANE DEI MORTI RICETTA TIPICA DEL BRESCIANO.doc"
+  },
+  "reviewed": false
+}

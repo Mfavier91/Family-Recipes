@@ -1,0 +1,175 @@
+{
+  "id": "best-burger-buns",
+  "title": {
+    "it": "Panini per hamburger (Best Burger Buns)",
+    "en": "Best burger buns"
+  },
+  "description": {
+    "it": "Panini morbidi per hamburger con sesamo, dal libro «Buon Appetito America!» di Laurel Evans.",
+    "en": "Soft sesame burger buns from Laurel Evans's book 'Buon Appetito America!'."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "mondo"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "panino per hamburger",
+      "panini per hamburger"
+    ],
+    "en": [
+      "bun",
+      "buns"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 180,
+      "unit": "ml",
+      "original": "180 ml d'acqua calda",
+      "note": {
+        "it": "calda",
+        "en": "warm"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 30,
+      "note": {
+        "it": "ammorbidito",
+        "en": "softened"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 450,
+      "original": "450 g di farina"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 50
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di sale"
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 7,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di lievito di birra istantanea"
+    },
+    {
+      "heading": {
+        "it": "Copertura",
+        "en": "Topping"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo sbattuto con un cucchiaino d'acqua"
+    },
+    {
+      "ingredient": "water",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino d'acqua"
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "to_taste": true,
+      "original": "semi di sesamo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola tutti gli ingredienti dell'impasto e lavoralo per circa 10 minuti, finché è morbido e liscio.",
+        "en": "Mix all the dough ingredients and knead for about 10 minutes, until soft and smooth."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.9
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Mettilo in una ciotola leggermente unta d'olio, copri con un canovaccio e lascialo lievitare 1–2 ore, finché raddoppia.",
+        "en": "Put it in a lightly oiled bowl, cover with a tea towel and let it rise for 1–2 hours, until doubled."
+      },
+      "passive_min": 90,
+      "original_time": "Lasciatelo lievitare per 1 o 2 ore, finche' raddoppia di volume."
+    },
+    {
+      "text": {
+        "it": "Sgonfialo leggermente, forma un panetto e taglialo in 8 pezzi. Fai con ciascuno un disco spesso circa 2,5 cm e largo 8 cm e mettili su una teglia leggermente unta.",
+        "en": "Knock it back gently, shape a block and cut it into 8 pieces. Shape each into a disc about 2.5 cm thick and 8 cm wide and place them on a lightly oiled tray."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Copri e lascia lievitare ancora circa un'ora, finché sono ben gonfi.",
+        "en": "Cover and let them rise for about another hour, until well puffed."
+      },
+      "passive_min": 60,
+      "original_time": "lasciateli lievitare per un'altra ora, finche' sono bene gonfi"
+    },
+    {
+      "text": {
+        "it": "Accendi il forno a 190 °C. Spennella i panini con l'uovo sbattuto con il cucchiaino d'acqua e cospargili di sesamo.",
+        "en": "Heat the oven to 190 °C. Brush the buns with the egg beaten with the teaspoon of water and sprinkle with sesame seeds."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Cuocili circa 15 minuti, finché sono dorati.",
+        "en": "Bake for about 15 minutes, until golden."
+      },
+      "passive_min": 15,
+      "original_time": "Cuocete nel forno finche' sono dorati, per circa 15 minuti."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Best Burger Buns.doc",
+    "credit": "Laurel Evans, «Buon Appetito America!»"
+  },
+  "reviewed": false
+}

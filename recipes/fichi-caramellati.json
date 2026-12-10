@@ -1,0 +1,119 @@
+{
+  "id": "fichi-caramellati",
+  "title": {
+    "it": "Fichi caramellati",
+    "en": "Caramelised figs"
+  },
+  "description": {
+    "it": "Fichi interi cotti piano in uno sciroppo di zucchero e aceto: ottimi con formaggi freschi o stagionati.",
+    "en": "Whole figs cooked slowly in a sugar and vinegar syrup: great with fresh or mature cheeses."
+  },
+  "tags": [
+    "conserva",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 2,
+  "servings_unit": {
+    "it": [
+      "vaso da 500 ml",
+      "vasi da 500 ml"
+    ],
+    "en": [
+      "500 ml jar",
+      "500 ml jars"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "jam-jars"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "figs",
+      "grams": 1000,
+      "original": "1 kg di fichi, preferibilmente verdi",
+      "note": {
+        "it": "preferibilmente verdi",
+        "en": "preferably green figs"
+      }
+    },
+    {
+      "ingredient": "brown-sugar",
+      "grams": 750,
+      "note": {
+        "it": "o zucchero normale",
+        "en": "or white sugar"
+      }
+    },
+    {
+      "ingredient": "vinegar",
+      "grams": 303,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1+1/2 bicchiere di aceto (uno che non abbia un sapore importante)",
+      "note": {
+        "it": "dal sapore delicato",
+        "en": "a mild-tasting one"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 400,
+      "unit": "ml",
+      "estimated": true,
+      "original": "2 bicchieri di acqua"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pulisci i fichi con uno straccetto umido, con delicatezza per non rovinarli.",
+        "en": "Wipe the figs with a damp cloth, gently so as not to damage them."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Disponili in una pentola in un solo strato, appoggiati sul fondo. Coprili con lo zucchero, l'aceto e l'acqua e porta a ebollizione.",
+        "en": "Stand them upright in a pot in a single layer. Cover with the sugar, vinegar and water and bring to the boil."
+      },
+      "active_min": 5,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Abbassa la fiamma al minimo e continua a cuocere finché una goccia di liquido, fatta raffreddare su un piattino, ha la consistenza del miele.",
+        "en": "Turn the heat right down and keep cooking until a drop of the liquid, cooled on a saucer, has the consistency of honey."
+      },
+      "active_min": 5,
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Invasa i fichi bollenti e chiudi subito i vasi.",
+        "en": "Pour the boiling figs into jars and seal them straight away."
+      },
+      "active_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ottimi con formaggi freschi (stracchino, mascarpone, ricotta) o con formaggi stagionati saporiti ed erborinati (castelmagno, stilton).",
+      "en": "Excellent with fresh cheeses (stracchino, mascarpone, ricotta) or with strong mature and blue cheeses (Castelmagno, Stilton)."
+    },
+    {
+      "it": "L'aceto deve avere un sapore neutro: non deve sentirsi, serve solo a evitare che lo sciroppo si solidifichi troppo.",
+      "en": "Use a neutral vinegar: it should not be noticeable, it just stops the syrup from setting too hard."
+    },
+    {
+      "it": "La mamma usa zucchero normale e conserva i vasetti in frigo: non si fida a tenerli in dispensa anche se il vasetto è integro.",
+      "en": "Mum uses ordinary white sugar and keeps the jars in the fridge: she doesn't trust them in the larder even when the seal is intact."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/AAA fichi caramellati.doc",
+    "credit": "Mamma Puzzola (Kucinare.it)"
+  },
+  "reviewed": false
+}

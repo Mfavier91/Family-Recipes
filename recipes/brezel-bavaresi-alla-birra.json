@@ -1,0 +1,176 @@
+{
+  "id": "brezel-bavaresi-alla-birra",
+  "title": {
+    "it": "Brezel bavaresi alla birra",
+    "en": "Bavarian beer pretzels"
+  },
+  "description": {
+    "it": "Brezel con birra chiara e bagno nel bicarbonato, cosparsi di sale grosso.",
+    "en": "Pretzels made with lager and a bicarbonate bath, topped with coarse salt."
+  },
+  "tags": [
+    "pane",
+    "mondo",
+    "vegetariano"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "brezel",
+      "brezel"
+    ],
+    "en": [
+      "pretzel",
+      "pretzels"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 500,
+      "original": "500g bread flour (all purpose is fine)",
+      "note": {
+        "it": "farina forte; va bene anche una farina 0",
+        "en": "bread flour; all-purpose is fine"
+      }
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 7,
+      "unit": "piece",
+      "original": "7g of dried yeast (usually 1 pack)"
+    },
+    {
+      "ingredient": "malt-flour",
+      "grams": 15,
+      "original": "15g baking malt"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10,
+      "unit": "g"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 30,
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "ingredient": "beer",
+      "grams": 300,
+      "unit": "ml",
+      "original": "300ml Bavarian white beer (Helles), other beer or water",
+      "note": {
+        "it": "chiara bavarese (Helles), altra birra o acqua",
+        "en": "Bavarian Helles, other beer or water"
+      }
+    },
+    {
+      "ingredient": "coarse-salt",
+      "to_taste": true,
+      "original": "rock salt"
+    },
+    {
+      "heading": {
+        "it": "Bagno",
+        "en": "Bath"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 1500,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "baking-soda",
+      "grams": 50,
+      "original": "50g baking soda (soda!! not powder!!)",
+      "note": {
+        "it": "bicarbonato, NON lievito in polvere",
+        "en": "bicarbonate of soda, NOT baking powder"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Impasta farina, lievito, malto, sale, burro e birra per circa 10 minuti, finché l'impasto è liscio ed elastico.",
+        "en": "Knead the flour, yeast, malt, salt, butter and beer for about 10 minutes, until smooth and elastic."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare coperto per circa un'ora.",
+        "en": "Let it rise, covered, for about an hour."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Dividi in 8 pezzi, allungali in cordoni sottili con la parte centrale più spessa e forma i brezel.",
+        "en": "Divide into 8 pieces, roll into thin ropes with a thicker middle and twist into pretzels."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Lasciali riposare scoperti 20 minuti, così si forma una pellicina. Intanto porta a bollore l'acqua con il bicarbonato e accendi il forno a 210 °C.",
+        "en": "Leave them uncovered for 20 minutes so a skin forms. Meanwhile bring the water and bicarbonate to the boil and heat the oven to 210 °C."
+      },
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Immergi un brezel alla volta nel bagno per circa 30 secondi, scolalo sulla teglia, incidi la parte spessa e cospargi di sale grosso.",
+        "en": "Dip one pretzel at a time in the bath for about 30 seconds, drain it onto the tray, slash the thick part and sprinkle with coarse salt."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Cuoci 15-18 minuti finché sono ben bruniti.",
+        "en": "Bake for 15–18 minutes until deep brown."
+      },
+      "passive_min": 17
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    },
+    {
+      "it": "Per il bagno serve bicarbonato di sodio, non lievito in polvere.",
+      "en": "The bath needs bicarbonate of soda, not baking powder."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/pretzel.txt"
+  },
+  "reviewed": false
+}

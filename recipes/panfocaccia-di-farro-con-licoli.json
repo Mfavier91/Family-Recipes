@@ -1,0 +1,155 @@
+{
+  "id": "panfocaccia-di-farro-con-licoli",
+  "title": {
+    "it": "PanFocaccia di farro con licoli",
+    "en": "Spelt bread-focaccia with licoli"
+  },
+  "description": {
+    "it": "Focaccia (o panini di panfocaccia) con farina di farro o farina debole e lievito liquido: impasto digeribile grazie alla maturazione breve.",
+    "en": "Focaccia (or bread-focaccia rolls) with spelt or weak flour and liquid starter: an easy-to-digest dough thanks to its short maturation."
+  },
+  "tags": [
+    "pizza-focaccia",
+    "pane",
+    "forno",
+    "vegetariano",
+    "lievito-madre"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "teglia di focaccia",
+      "teglie di focaccia"
+    ],
+    "en": [
+      "tray of focaccia",
+      "trays of focaccia"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "immersion-blender"
+  ],
+  "ingredients": [
+    {
+      "recipe": "licoli-con-uva",
+      "grams": 300,
+      "original": "300 gr di lievito liquido maturo"
+    },
+    {
+      "ingredient": "spelt-flour",
+      "grams": 300,
+      "original": "300 gr di farina di farro o tipo 0",
+      "note": {
+        "it": "o farina tipo 0 debole (W 180-220)",
+        "en": "or weak type 0 flour (W 180–220)"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 30,
+      "original": "30 gr di olio leggero",
+      "note": {
+        "it": "olio leggero",
+        "en": "a light oil"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "original": "4 gr di zucchero, malto o miele",
+      "note": {
+        "it": "o malto o miele",
+        "en": "or malt or honey"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10
+    },
+    {
+      "ingredient": "soy-lecithin",
+      "grams": 3,
+      "original": "3 gr di lecitina di soia (per una morbidezza estrema)",
+      "note": {
+        "it": "facoltativa",
+        "en": "optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una ciotola frulla l'acqua con il lievito, lo zucchero, la lecitina e l'olio fino a formare una bella schiuma.",
+        "en": "In a bowl blend the water with the starter, sugar, lecithin and oil until frothy."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Versa a pioggia la farina con il sale e mescola energicamente perché assorba il liquido. Copri e lascia riposare 20 minuti.",
+        "en": "Sprinkle in the flour mixed with the salt and stir vigorously so it absorbs the liquid. Cover and leave to rest for 20 minutes."
+      },
+      "active_min": 4,
+      "passive_min": 20,
+      "original_time": "lasciare riposare 20 minuti coperto"
+    },
+    {
+      "text": {
+        "it": "Riprendi l'impasto nella ciotola o su un piano appena oliato e piegalo alcune volte fino a formare una palla. Rimettilo nella ciotola coperto e lascialo lievitare finché è quasi raddoppiato. Se fa freddo, metti la ciotola nel forno spento con un tegame di acqua bollente.",
+        "en": "Take the dough in the bowl or on a lightly oiled surface and fold it a few times into a ball. Put it back in the covered bowl and let it rise until almost doubled. If it is cold, put the bowl in the switched-off oven with a pan of boiling water."
+      },
+      "active_min": 3,
+      "passive_min": 180
+    },
+    {
+      "text": {
+        "it": "Rovescia l'impasto sulla placca oliata e allargalo con le dita, sgonfiandolo appena senza rovinarlo. Se vuoi fare dei panini, dividilo direttamente in teglia con un tagliapasta oliato e distanzia i pezzi perché abbiano spazio per gonfiarsi.",
+        "en": "Turn the dough onto the oiled tray and spread it with your fingers, deflating it slightly without spoiling it. To make rolls, cut it directly in the tray with an oiled cutter and space the pieces apart so they have room to rise."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare fino al raddoppio.",
+        "en": "Let it rise until doubled."
+      },
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Spruzza la superficie con acqua e inforna nella parte bassa del forno (elettrico) a 200 °C, alzando subito a 240 °C, per circa 25 minuti in tutto.",
+        "en": "Spray the surface with water and bake on the lowest shelf (electric oven) at 200 °C, turning it straight up to 240 °C, for about 25 minutes in total."
+      },
+      "active_min": 2,
+      "passive_min": 25,
+      "original_time": "per un tempo totale di 25 minuti circa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma l'ha trovata buonissima, fatta con qualsiasi farina. I panini si possono decorare con semi, ma secondo lei sono meglio senza. La ricetta originale dice di rifare i buchi con le dita oliate prima di infornare: la mamma non li fa.",
+      "en": "Mum found it excellent, made with any flour. The rolls can be topped with seeds, but she thinks they are better without. The original recipe says to make dimples again with oiled fingers before baking: Mum doesn't."
+    },
+    {
+      "it": "Con un lievito liquido o un prefermento idratati al 100% le proporzioni sono 1 : 1 : ½: stessa quantità di farina del lievito e metà di acqua.",
+      "en": "With a liquid starter or pre-ferment at 100% hydration the ratio is 1 : 1 : ½: the same weight of flour as starter, and half that of water."
+    },
+    {
+      "it": "Con pasta madre solida: usane 20 g per un prefermento con 140 g di farina e 140 g di acqua. Con lievito di birra: 1 g in un prefermento con 150 g di farina e 150 g di acqua. Con lievito liquido all'80% di idratazione: usane 270 g e aggiungi 30 g di acqua alla ricetta.",
+      "en": "With a stiff sourdough starter: use 20 g for a pre-ferment with 140 g flour and 140 g water. With brewer's yeast: 1 g in a pre-ferment with 150 g flour and 150 g water. With a liquid starter at 80% hydration: use 270 g and add 30 g of water to the recipe."
+    },
+    {
+      "it": "La lecitina di soia rende l'impasto più estensibile e morbido, esalta i sapori e dà una crosta sottile e fragrante. I panini di panfocaccia si prestano a essere farciti.",
+      "en": "Soy lecithin makes the dough softer and more extensible, enhances the flavour and gives a thin, crisp crust. The bread-focaccia rolls are good for filling."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/LIEVITO solo naturale/LICOLI Ricetta PanFocaccia con farro.doc"
+  },
+  "reviewed": false
+}

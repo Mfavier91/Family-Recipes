@@ -1,0 +1,110 @@
+{
+  "id": "impasto-per-pizza-a-lunga-lievitazione",
+  "title": {
+    "it": "Impasto per pizza a lunga lievitazione",
+    "en": "Long-rise pizza dough"
+  },
+  "description": {
+    "it": "Impasto per pizza al 60% di idratazione, con pochissimo lievito.",
+    "en": "Pizza dough at 60% hydration, with very little yeast."
+  },
+  "tags": [
+    "pizza-focaccia",
+    "base",
+    "vegetariano"
+  ],
+  "servings": 6,
+  "servings_unit": {
+    "it": [
+      "pizza",
+      "pizze"
+    ],
+    "en": [
+      "pizza",
+      "pizzas"
+    ]
+  },
+  "yield_g": 1620,
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 1000,
+      "original": "1 kg farina"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600,
+      "unit": "g"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 20,
+      "original": "2%(della farina) sale"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 3,
+      "unit": "g",
+      "original": "3 gr lievito"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il lievito nell'acqua, aggiungi la farina e impasta; unisci il sale e lavora finché l'impasto è liscio.",
+        "en": "Dissolve the yeast in the water, add the flour and knead; add the salt and work until smooth."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare l'impasto coperto in frigo per circa 24 ore.",
+        "en": "Let the dough rise, covered, in the fridge for about 24 hours."
+      },
+      "passive_min": 1440
+    },
+    {
+      "text": {
+        "it": "Dividi in 6 panetti e lasciali lievitare a temperatura ambiente per circa 4 ore.",
+        "en": "Divide into 6 balls and let them rise at room temperature for about 4 hours."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 6
+        }
+      ],
+      "passive_min": 240
+    },
+    {
+      "text": {
+        "it": "Stendi a mano, condisci e cuoci nel forno più caldo possibile (almeno 250 °C) per 8-10 minuti per pizza.",
+        "en": "Stretch by hand, add the toppings and bake in the hottest possible oven (at least 250 °C) for 8–10 minutes per pizza."
+      },
+      "active_min": 20,
+      "passive_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    },
+    {
+      "it": "«3 gr lievito»: inteso come lievito di birra fresco; la quantità così bassa fa pensare a una lievitazione lunga, come qui sopra. Con lievito secco ne basta circa 1 g.",
+      "en": "\"3 gr lievito\": read as fresh yeast; such a small amount suggests a long rise, as above. With dried yeast about 1 g is enough."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/pizza.txt"
+  },
+  "reviewed": false
+}

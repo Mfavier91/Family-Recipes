@@ -1,0 +1,146 @@
+{
+  "id": "crema-catalana",
+  "title": {
+    "it": "Crema catalana",
+    "en": "Crema catalana"
+  },
+  "description": {
+    "it": "Crema al limone con latte e panna, in vasetti monoporzione, con la superficie di zucchero caramellata al cannello.",
+    "en": "Lemon-scented milk and cream custard in individual pots, with a sugar top caramelised with a blowtorch."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 15,
+  "equipment": [
+    "saucepan",
+    "hand-mixer",
+    "strainer",
+    "ramekins",
+    "blowtorch"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "milk",
+      "grams": 1030,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 litro latte intero",
+      "note": {
+        "it": "intero",
+        "en": "whole"
+      }
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 250,
+      "original": "250 panna liquida"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200,
+      "original": "200 zucchero (anche meno, dipende dai gusti)"
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 144,
+      "unit": "piece",
+      "estimated": true,
+      "original": "8 tuorli"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "to_taste": true,
+      "original": "buccia di limone",
+      "note": {
+        "it": "a scorzette",
+        "en": "in strips"
+      }
+    },
+    {
+      "ingredient": "vanillin",
+      "to_taste": true,
+      "original": "vanillina"
+    },
+    {
+      "ingredient": "cornstarch",
+      "grams": 70
+    },
+    {
+      "heading": {
+        "it": "Per caramellare",
+        "en": "To caramelise"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "to_taste": true,
+      "original": "zucchero per caramellare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Fai bollire una parte del latte con le scorze di limone.",
+        "en": "Boil some of the milk with the strips of lemon peel."
+      },
+      "active_min": 2,
+      "passive_min": 8
+    },
+    {
+      "text": {
+        "it": "Monta i tuorli con lo zucchero e unisci l'amido. Aggiungi il latte caldo filtrato, poi il latte rimasto e la panna.",
+        "en": "Whisk the yolks with the sugar and add the cornflour. Pour in the hot milk through a strainer, then the rest of the milk and the cream."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 8
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Metti sul fuoco e cuoci mescolando: è pronta quando si addensa definitivamente. Fuori dal fuoco aggiungi la vanillina.",
+        "en": "Put it on the heat and cook, stirring: it is ready when it has thickened for good. Off the heat stir in the vanillin."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Versa nei vasetti, circa 80 g ciascuno, e metti in frigo.",
+        "en": "Pour into pots, about 80 g each, and refrigerate."
+      },
+      "active_min": 10,
+      "passive_min": 180
+    },
+    {
+      "text": {
+        "it": "Appena prima di servire cospargi di zucchero e caramella con il cannello.",
+        "en": "Just before serving, sprinkle with sugar and caramelise with the blowtorch."
+      },
+      "active_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "La crema è ottima anche servita da sola, senza caramellarla.",
+      "en": "The cream is excellent on its own too, without caramelising."
+    },
+    {
+      "it": "Con vasetti da circa 80 g ne vengono 14 o 15.",
+      "en": "With pots of about 80 g it makes 14 or 15."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/creme - budini - panna cotta -creme brulè/Crema catalana.docx"
+  },
+  "reviewed": false
+}

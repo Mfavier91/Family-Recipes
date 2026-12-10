@@ -1,0 +1,149 @@
+{
+  "id": "canditi-di-arancia-sotto-sciroppo",
+  "title": {
+    "it": "Scorze d'arancia candite sotto sciroppo",
+    "en": "Candied orange peel in syrup"
+  },
+  "description": {
+    "it": "Canditura lenta in circa dieci giorni, ribollendo ogni giorno lo stesso sciroppo: scorze morbide come gelatine, conservate in vasetti.",
+    "en": "Slow candying over about ten days, reboiling the same syrup daily: peel as soft as jelly sweets, stored in jars."
+  },
+  "tags": [
+    "conserva",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 500,
+  "servings_unit": {
+    "it": [
+      "grammo di scorze",
+      "grammi di scorze"
+    ],
+    "en": [
+      "gram of peel",
+      "grams of peel"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "strainer",
+    "jam-jars"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "orange-peel",
+      "grams": 500,
+      "original": "ca 500 gr. di bucce"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua per l'ammollo e la bollitura delle bucce"
+    },
+    {
+      "heading": {
+        "it": "Sciroppo",
+        "en": "Syrup"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000,
+      "original": "1kg di acqua"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 1000,
+      "original": "1kg di zucchero"
+    },
+    {
+      "ingredient": "glucose-syrup",
+      "to_taste": true,
+      "original": "una piccola parte di glucosio"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Incidi le bucce e tagliale a spicchi (4 o 5 per arancia). Lasciale un giorno, meglio due, in una bacinella sotto l'acqua corrente, oppure cambiando spesso l'acqua.",
+        "en": "Score the peel and cut it into segments (4 or 5 per orange). Leave it for a day, better two, in a bowl under running water, or change the water often."
+      },
+      "active_min": 15,
+      "passive_min": 2160,
+      "original_time": "Si lasciano un giorno (meglio due)"
+    },
+    {
+      "text": {
+        "it": "Fai bollire le bucce in acqua finché sono morbide (prova con uno stecchino): meglio dieci minuti in più che in meno.",
+        "en": "Boil the peel in water until soft (test with a cocktail stick): better ten minutes too long than too short."
+      },
+      "active_min": 3,
+      "passive_min": 110,
+      "original_time": "fatte bollire quasi due ore"
+    },
+    {
+      "text": {
+        "it": "Toglile con una schiumarola e mettile su carta da cucina ad asciugare l'acqua in eccesso, con delicatezza per non romperle.",
+        "en": "Lift them out with a slotted spoon and lay them on kitchen paper to drain, handling them gently so they don't break."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Prepara lo sciroppo: porta a bollore acqua e zucchero e fai bollire 3-4 minuti. Versalo caldo sulle bucce e lascia riposare 24 ore, controllando che siano ben coperte.",
+        "en": "Make the syrup: bring the water and sugar to the boil and boil for 3–4 minutes. Pour it hot over the peel and leave for 24 hours, checking it stays well covered."
+      },
+      "active_min": 5,
+      "passive_min": 1440,
+      "original_time": "si mantiene per 3/4 minuti … Lasciare riposare 24 ore"
+    },
+    {
+      "text": {
+        "it": "Ogni giorno scola lo sciroppo (con una schiumarola o versando delicatamente in un colapasta sopra una pentola), fallo ribollire e riversalo sulle bucce. Continua per circa 10 giorni, finché sulla superficie dello sciroppo compare un velo, come quello del tè caldo: è il segno che la canditura è avvenuta.",
+        "en": "Every day drain off the syrup (with a slotted spoon, or by gently pouring through a colander set over a pan), bring it back to the boil and pour it over the peel again. Keep going for about 10 days, until a film appears on the surface of the syrup, like the one on hot tea: this shows the candying is complete."
+      },
+      "active_min": 50,
+      "passive_min": 12960,
+      "original_time": "Operazione da eseguire per circa 10 giorni"
+    },
+    {
+      "text": {
+        "it": "Taglia le scorze a cubetti e sistemale nei vasetti premendo bene. Aggiungi un po' di glucosio allo sciroppo rimasto (evita la cristallizzazione), versalo nei vasetti e chiudi.",
+        "en": "Cut the peel into cubes and pack it tightly into jars. Add a little glucose to the remaining syrup (it prevents crystallisation), pour it into the jars and seal."
+      },
+      "active_min": 20
+    },
+    {
+      "text": {
+        "it": "Sterilizza i vasetti in acqua bollente.",
+        "en": "Sterilise the jars in boiling water."
+      },
+      "active_min": 5,
+      "passive_min": 20,
+      "original_time": "Sterilizzare in acqua al bollore per 20 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Metodo del maestro pasticcere Rolando Morandin, ripreso da un blog: canditi morbidi, grossi e profumati, ben diversi da quelli industriali.",
+      "en": "Method of master pastry chef Rolando Morandin, taken from a blog: soft, big, fragrant candied peel, quite unlike the industrial kind."
+    },
+    {
+      "it": "L'autrice del blog cambiava l'acqua dell'ammollo tre volte al giorno.",
+      "en": "The blog author changed the soaking water three times a day."
+    },
+    {
+      "it": "In casa conviene partire con molto sciroppo (così non rischi di caramellarlo) e far bollire sempre lo stesso. A fine canditura lo sciroppo è intorno ai 70 °Brix, misurabili con un rifrattometro.",
+      "en": "At home it is best to start with plenty of syrup (so there's no risk of caramelising it) and keep reboiling the same one. At the end the syrup is around 70 °Brix, which you can measure with a refractometer."
+    },
+    {
+      "it": "Nella canditura artigianale si misurano ogni giorno i gradi Brix e si aggiunge un po' di sciroppo nuovo con la stessa proporzione zucchero/acqua (dai 50 °Brix iniziali, 47 dopo il primo giorno, 62 dopo una settimana): la canditura è più uniforme.",
+      "en": "In professional candying the Brix is measured daily and a little fresh syrup with the same sugar/water ratio is added (from 50 °Brix at the start, 47 after the first day, 62 after a week): the candying is more even."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/Scorze arancia candite sotto sciroppo.doc",
+    "credit": "Rolando Morandin (via un blog)"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,156 @@
+{
+  "id": "panini-semidolci-di-kucinare",
+  "title": {
+    "it": "Panini semidolci di kucinare",
+    "en": "Semi-sweet rolls (kucinare)"
+  },
+  "description": {
+    "it": "Panini morbidi semidolci con burro e strutto, lucidati con il latte.",
+    "en": "Soft semi-sweet rolls with butter and lard, glazed with milk."
+  },
+  "tags": [
+    "pane",
+    "forno"
+  ],
+  "servings": 18,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 250,
+      "original": "250 g farina 00"
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 250,
+      "original": "250 g manitoba"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200
+    },
+    {
+      "ingredient": "butter",
+      "grams": 70,
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "ingredient": "lard",
+      "grams": 25,
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 75,
+      "estimated": true,
+      "original": "50-100 g zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 7
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "poco latte per lucidare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Fai un lievitino con 60 g di acqua, 100 g di farina e il lievito, presi dal totale, e lascialo riposare.",
+        "en": "Make a starter with 60 g of the water, 100 g of the flour and the yeast and let it rest."
+      },
+      "active_min": 2,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Impasta il lievitino con tutti gli altri ingredienti, lavorando energicamente per una decina di minuti.",
+        "en": "Knead the starter with all the other ingredients, working vigorously for about ten minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Forma una palla e lasciala lievitare in una ciotola coperta fino al raddoppio (circa 1 ora).",
+        "en": "Shape a ball and let it rise in a covered bowl until doubled (about 1 hour)."
+      },
+      "passive_min": 60,
+      "original_time": "fino al raddoppio (circa 1 ora)"
+    },
+    {
+      "text": {
+        "it": "Dividi in porzioni da circa 50 g (o 25 g per panini piccoli) e forma delle palline lisce. Mettile su una teglia con carta forno e lucidale con poco latte.",
+        "en": "Divide into portions of about 50 g (or 25 g for small rolls) and shape into smooth balls. Place them on a tray lined with baking paper and brush with a little milk."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 18
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare finché sono più che raddoppiati (circa un'ora). Intanto scalda il forno a 200–220 °C.",
+        "en": "Let them rise until more than doubled (about an hour). Meanwhile heat the oven to 200–220 °C."
+      },
+      "passive_min": 60,
+      "original_time": "devono piu' che raddoppiare (ancora circa un'ora)"
+    },
+    {
+      "text": {
+        "it": "Lucidali di nuovo e cuocili 10–12 minuti: devono colorirsi sopra e restare più chiari intorno. Fai raffreddare su una gratella.",
+        "en": "Glaze them again and bake for 10–12 minutes: they should colour on top and stay paler around the sides. Cool on a rack."
+      },
+      "active_min": 2,
+      "passive_min": 11,
+      "original_time": "Farli cuocere per 10-12 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Si può impastare con la macchina del pane, programma «impasto».",
+      "en": "You can make the dough in the bread machine, on the 'dough' programme."
+    },
+    {
+      "it": "Zucchero da 50 a 100 g, secondo quanto li vuoi dolci.",
+      "en": "Use 50 to 100 g of sugar, depending on how sweet you want them."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/panini dolci o semidolci/Panini semidolci di kucinare.doc",
+    "credit": "kucinare.it"
+  },
+  "reviewed": false
+}

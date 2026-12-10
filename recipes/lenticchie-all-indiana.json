@@ -1,0 +1,126 @@
+{
+  "id": "lenticchie-all-indiana",
+  "title": {
+    "it": "Lenticchie all'indiana con uova",
+    "en": "Indian-style lentils with eggs"
+  },
+  "description": {
+    "it": "Lenticchie cotte con cipolle e pomodoro, profumate al curry, da servire volendo con uova barzotte.",
+    "en": "Lentils cooked with onions and tomato, flavoured with curry, served if you like with soft-boiled eggs."
+  },
+  "tags": [
+    "secondo",
+    "vegetariano",
+    "mondo"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot",
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentils",
+      "grams": 400,
+      "note": {
+        "it": "ammollate",
+        "en": "soaked"
+      }
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "un mazzetto di prezzemolo"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 350
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "grams": 200
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe (molto)"
+    },
+    {
+      "ingredient": "curry-powder",
+      "grams": 10
+    },
+    {
+      "ingredient": "chili",
+      "to_taste": true,
+      "original": "anche peperoncino?",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "to_taste": true,
+      "original": "uova barzotte (se si vuole)",
+      "note": {
+        "it": "facoltative, barzotte",
+        "en": "optional, soft-boiled"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lessa le lenticchie in acqua aromatizzata con il prezzemolo, lasciandole al dente. Tieni da parte un po' di acqua di cottura.",
+        "en": "Boil the lentils in water flavoured with the parsley, leaving them al dente. Keep some of the cooking water."
+      },
+      "active_min": 2,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Affetta le cipolle e cuocile nell'olio. Quando sono cotte aggiungi il pomodoro, sale e pepe e cuoci per 15 minuti.",
+        "en": "Slice the onions and cook them in the oil. When soft, add the tomato, salt and pepper and cook for 15 minutes."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 3
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 25,
+      "original_time": "cuocere per 15'"
+    },
+    {
+      "text": {
+        "it": "Unisci le lenticchie scolate e porta a cottura aggiungendo acqua di cottura quanto basta. Verso la fine aggiungi il curry e molto pepe (e volendo peperoncino).",
+        "en": "Add the drained lentils and finish cooking, adding cooking water as needed. Towards the end add the curry and plenty of pepper (and chilli if you like)."
+      },
+      "active_min": 3,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Se vuoi servi con uova barzotte.",
+        "en": "Serve with soft-boiled eggs if you like."
+      },
+      "active_min": 2,
+      "passive_min": 6
+    }
+  ],
+  "source": {
+    "file": "verdure/AAA Lenticchie all indiana.doc"
+  },
+  "reviewed": false
+}

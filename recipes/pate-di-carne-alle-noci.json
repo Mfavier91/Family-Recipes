@@ -1,0 +1,207 @@
+{
+  "id": "pate-di-carne-alle-noci",
+  "title": {
+    "it": "Patè di carne alle noci",
+    "en": "Meat and walnut pâté"
+  },
+  "description": {
+    "it": "Patè di maiale e tacchino con noci, burro e marsala, rassodato in frigo in uno stampo da plumcake, volendo con un involucro di gelatina.",
+    "en": "Pork and turkey pâté with walnuts, butter and Marsala, set in the fridge in a loaf tin, optionally in a jelly casing."
+  },
+  "tags": [
+    "antipasto",
+    "salsa",
+    "carne"
+  ],
+  "servings": 10,
+  "pan": {
+    "equipment": "loaf-tin",
+    "shape": "rect",
+    "w_cm": 11,
+    "l_cm": 25
+  },
+  "equipment": [
+    "loaf-tin",
+    "food-processor",
+    "hand-mixer",
+    "frying-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Gelatina",
+        "en": "Jelly"
+      }
+    },
+    {
+      "ingredient": "aspic-gelatine",
+      "grams": 20,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 compresse di gelatina da mezzo litro"
+    },
+    {
+      "ingredient": "water",
+      "grams": 800,
+      "unit": "g",
+      "original": "800 gr. di acqua, anziché un litro"
+    },
+    {
+      "ingredient": "marsala",
+      "grams": 80,
+      "unit": "g",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "heading": {
+        "it": "Patè",
+        "en": "Pâté"
+      }
+    },
+    {
+      "ingredient": "pork",
+      "grams": 200,
+      "note": {
+        "it": "polpa magra",
+        "en": "lean"
+      }
+    },
+    {
+      "ingredient": "turkey-breast",
+      "grams": 200
+    },
+    {
+      "ingredient": "butter",
+      "grams": 165,
+      "original": "165 gr. burro (45 g per la cipolla, il resto morbido nel patè)",
+      "note": {
+        "it": "o metà burro e metà ricotta",
+        "en": "or half butter, half ricotta"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla"
+    },
+    {
+      "ingredient": "walnuts",
+      "grams": 100,
+      "original": "100 gr. gherigli di noci"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 100,
+      "unit": "g",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "stock-cube",
+      "grams": 10,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 dado da brodo"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "walnuts",
+      "to_taste": true,
+      "original": "noci per decorare",
+      "note": {
+        "it": "per decorare",
+        "en": "to decorate"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la gelatina secondo la confezione ma con meno liquido (800 g di acqua invece di un litro). Fuori dal fuoco aggiungi il marsala e lasciala intiepidire.",
+        "en": "Make the jelly following the packet but with less liquid (800 g of water instead of a litre). Off the heat add the Marsala and let it cool a little."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Spennella uno stampo da plumcake di 25 cm con la gelatina e mettilo in frigo 5 minuti; ripeti tre volte. Tieni da parte un bicchiere di gelatina liquida per il patè e versa il resto in un altro stampo a cassetta un po' più grande.",
+        "en": "Brush a 25 cm loaf tin with the jelly and chill for 5 minutes; repeat three times. Keep a glass of liquid jelly aside for the pâté and pour the rest into another, slightly larger loaf tin."
+      },
+      "active_min": 5,
+      "passive_min": 15,
+      "original_time": "mettere in frigo per 5 minuti. Ripetere l'operazione per tre volte"
+    },
+    {
+      "text": {
+        "it": "Stufa la cipolla affettata sottile in 45 g di burro, aggiungi le carni a pezzi e falle colorire. Unisci il vino bianco con il dado sciolto dentro e lascia asciugare bene.",
+        "en": "Gently cook the thinly sliced onion in 45 g of butter, add the meat in pieces and brown it. Add the white wine with the stock cube dissolved in it and let it reduce completely."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ],
+      "active_min": 10,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Frulla il composto fino a ridurlo in pasta e aggiungi il bicchiere di gelatina tenuto da parte (scioglila se si è rappresa). Trita le noci e uniscile, poi incorpora il burro rimasto ammorbidito.",
+        "en": "Blend the mixture to a paste and add the reserved glass of jelly (melt it if it has set). Chop the walnuts and add them, then work in the remaining softened butter."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Sbatti tutto con l'impastatrice o le fruste elettriche fino a un composto morbido. Riempi lo stampo spennellato di gelatina battendolo sul tavolo perché non restino vuoti, liscia la superficie, copri con pellicola e lascia in frigo da 12 ore a due giorni.",
+        "en": "Beat everything with a stand mixer or hand mixer until soft. Fill the jelly-lined tin, tapping it on the table so no gaps remain, smooth the top, cover with cling film and refrigerate for 12 hours to two days."
+      },
+      "active_min": 8,
+      "passive_min": 720,
+      "original_time": "lasciatelo in frigo da un minimo di dodici ore a un massimo di due giorni"
+    },
+    {
+      "text": {
+        "it": "Per servire, sforma su un piatto la base di gelatina e mettici sopra il patè, sformato dopo aver immerso lo stampo per qualche secondo in acqua calda. Asciugalo bene e decoralo con i gherigli di noce.",
+        "en": "To serve, turn the jelly base out onto a plate and set the pâté on it, unmoulded after dipping the tin in hot water for a few seconds. Pat it dry and decorate with walnut halves."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma lo fa senza coprirlo di gelatina.",
+      "en": "Mum makes it without the jelly casing."
+    },
+    {
+      "it": "Con metà burro e metà ricotta viene più saporito e meno calorico.",
+      "en": "With half butter and half ricotta it is tastier and lighter."
+    },
+    {
+      "it": "Trucco per l'involucro di gelatina: versa un dito di gelatina sul fondo di uno stampo grande e falla rapprendere in frigo; appoggiaci dentro uno stampo più piccolo e cola la gelatina rimasta lungo i bordi. Quando è solida togli lo stampo piccolo (aiutati con un coltello), riempi il vuoto con il patè e sigilla con altra gelatina.",
+      "en": "Trick for the jelly casing: pour a finger of jelly into the bottom of a large tin and let it set in the fridge; stand a smaller tin inside and pour the rest of the jelly down the sides. Once set, remove the small tin (a knife helps), fill the hollow with the pâté and seal with more jelly."
+    },
+    {
+      "it": "Tempo totale: circa 2 ore, più 12 di frigorifero.",
+      "en": "Total time: about 2 hours, plus 12 in the fridge."
+    }
+  ],
+  "source": {
+    "file": "patè hummus guacamole pesto  mousse salate/AAA Patè di carne alle noci.doc",
+    "credit": "Le ricette della suocera (blog), da La Cucina Italiana"
+  },
+  "reviewed": false
+}

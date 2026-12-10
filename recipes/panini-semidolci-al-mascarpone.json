@@ -1,0 +1,188 @@
+{
+  "id": "panini-semidolci-al-mascarpone",
+  "title": {
+    "it": "Panini semidolci al mascarpone",
+    "en": "Semi-sweet mascarpone rolls"
+  },
+  "description": {
+    "it": "Panini morbidi dolci o semidolci con mascarpone e uova, fatti con il lievitino.",
+    "en": "Soft sweet or semi-sweet rolls with mascarpone and eggs, made with a starter."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 16,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100
+    },
+    {
+      "ingredient": "malt-flour",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 c farina di malto"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/4 di cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12
+    },
+    {
+      "heading": {
+        "it": "Impasto (più tutto il lievitino)",
+        "en": "Dough (plus all the starter)"
+      }
+    },
+    {
+      "ingredient": "sourdough-starter",
+      "to_taste": true,
+      "original": "avanzi dal rinfresco del lievito madre (se ci sono)"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500
+    },
+    {
+      "ingredient": "mascarpone",
+      "grams": 100
+    },
+    {
+      "ingredient": "egg",
+      "grams": 82.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "250 g tra 1 o 2 uova e acqua"
+    },
+    {
+      "ingredient": "water",
+      "grams": 167.5,
+      "estimated": true,
+      "original": "250 g tra 1 o 2 uova e acqua"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 45,
+      "estimated": true,
+      "original": "da 30 a 60 g di zucchero a seconda che si vogliano realizzare panini dolci o semi dolci"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 12
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il lievitino mescolando farina, farina di malto, acqua, zucchero e lievito e lascialo lievitare finché è gonfio e pieno di bolle.",
+        "en": "Make the starter by mixing the flour, malt flour, water, sugar and yeast and let it rise until puffy and bubbly."
+      },
+      "active_min": 3,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Nella ciotola del lievitino unisci, nell'ordine, mascarpone, uova e acqua, zucchero, gli eventuali avanzi di lievito madre e la farina, mescolando con un cucchiaio di legno. Aggiungi il sale. Se l'impasto è troppo sostenuto aggiungi poca acqua. Quando si forma una palla, rovescia sulla spianatoia infarinata e lavora bene a mano.",
+        "en": "Add to the starter, in this order, the mascarpone, eggs and water, sugar, any leftover sourdough starter and the flour, stirring with a wooden spoon. Add the salt. If the dough is too stiff, add a little water. When a ball forms, turn it onto a floured board and knead well by hand."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti l'impasto nella ciotola leggermente unta, copri e lascia riposare circa un'ora.",
+        "en": "Put the dough in the lightly oiled bowl, cover and leave for about an hour."
+      },
+      "passive_min": 60,
+      "original_time": "lasciar riposare per circa un'ora"
+    },
+    {
+      "text": {
+        "it": "Rovescia sulla spianatoia, porziona da 50 a 80 g e forma delle palline strette.",
+        "en": "Turn out onto the board, divide into 50–80 g portions and shape into tight balls."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 16
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare fino al raddoppio, circa 1 ora. Intanto accendi il forno a 200 °C, statico.",
+        "en": "Let them rise until doubled, about 1 hour. Meanwhile heat the oven to 200 °C, static."
+      },
+      "passive_min": 60,
+      "original_time": "Far lievitare fino al raddoppio del volume (circa 1 ora)."
+    },
+    {
+      "text": {
+        "it": "Spennella con acqua, metti sul fondo del forno una teglia piena di acqua bollente e cuoci per circa 13 minuti; controlla ed eventualmente prosegui altri 2. Fai raffreddare su una gratella.",
+        "en": "Brush with water, put a tray of boiling water on the oven floor and bake for about 13 minutes; check and bake 2 more minutes if needed. Cool on a rack."
+      },
+      "active_min": 3,
+      "passive_min": 14,
+      "original_time": "infornare a forno statico per circa 13 minuti, controllare ed eventualmente proseguire per altri 2"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel procedimento originale si parla di «panna» (è copiato dai panini alla panna): al suo posto metti mascarpone, uova e acqua.",
+      "en": "The original method mentions 'cream' (copied from the cream rolls): use the mascarpone, eggs and water instead."
+    },
+    {
+      "it": "«1 c» di farina di malto è stato letto come 1 cucchiaino.",
+      "en": "'1 c' of malt flour has been read as 1 teaspoon."
+    },
+    {
+      "it": "Idea annotata nella ricetta: provare con un po' di vaniglia.",
+      "en": "An idea noted in the recipe: try adding a little vanilla."
+    },
+    {
+      "it": "30 g di zucchero per panini semidolci, 60 g per panini dolci.",
+      "en": "30 g of sugar for semi-sweet rolls, 60 g for sweet rolls."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/panini dolci o semidolci/Panini semi dolci al mascarpone.doc"
+  },
+  "reviewed": false
+}

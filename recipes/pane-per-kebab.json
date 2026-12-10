@@ -1,0 +1,168 @@
+{
+  "id": "pane-per-kebab",
+  "title": {
+    "it": "Pane per kebab",
+    "en": "Kebab bread"
+  },
+  "description": {
+    "it": "Panini piatti e morbidi al sesamo, da tagliare e farcire con la carne del kebab.",
+    "en": "Soft, flat sesame rolls to split and fill with kebab meat."
+  },
+  "tags": [
+    "pane",
+    "mondo",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "yield_g": 1070,
+  "equipment": [
+    "hand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 700,
+      "original": "700 g di farina"
+    },
+    {
+      "ingredient": "water",
+      "grams": 350,
+      "unit": "ml",
+      "note": {
+        "it": "calda",
+        "en": "warm"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 10
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 10.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 pacchetto e mezzo di lievito in polvere"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 23,
+      "unit": "ml",
+      "original": "25 ml di olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 15
+    },
+    {
+      "heading": {
+        "it": "Per la superficie",
+        "en": "For the top"
+      }
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 18,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 tuorlo"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 15,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di latte"
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "to_taste": true,
+      "original": "Un poco di sesamo bianco e nero",
+      "note": {
+        "it": "bianco e nero",
+        "en": "white and black"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti la farina in una ciotola capiente e fai una conca al centro. Sciogli zucchero e lievito nell'acqua calda, versali nella conca e, senza mescolare, lascia lievitare per 10 minuti.",
+        "en": "Put the flour in a large bowl and make a well in the centre. Dissolve the sugar and yeast in the warm water, pour into the well and, without mixing, leave to activate for 10 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 10,
+      "original_time": "lasciare che gli ingredienti lievitino per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Aggiungi uovo, burro, olio e sale e impasta con le fruste elettriche a gancio fino a un impasto morbido. Copri e lascia riposare per un'ora.",
+        "en": "Add the egg, butter, oil and salt and knead with the dough hooks of the hand mixer until soft. Cover and leave to rest for an hour."
+      },
+      "active_min": 8,
+      "passive_min": 60,
+      "original_time": "lasciarlo riposare per un'ora"
+    },
+    {
+      "text": {
+        "it": "Forma dei panini piatti e mettili sulla teglia. Spennellali con il tuorlo sbattuto con il latte, premi la superficie in modo uniforme con la punta delle dita e cospargi di sesamo. Lasciali lievitare.",
+        "en": "Shape flat rolls and put them on the tray. Brush with the yolk beaten with the milk, press the surface evenly with your fingertips and sprinkle with sesame. Leave to rise."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno a 190 °C per 25 minuti.",
+        "en": "Bake at 190 °C for 25 minutes."
+      },
+      "passive_min": 25,
+      "original_time": "Cuocere in forno a 190 °C per 25 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "«Lievito in polvere» qui è lievito di birra secco (1 bustina = 7 g): l'impasto deve lievitare.",
+      "en": "\"Lievito in polvere\" here means dried yeast (1 sachet = 7 g): the dough has to rise."
+    }
+  ],
+  "source": {
+    "file": "Kebab, tortillas e falafel/AAA Pane e Rotolo di Kebab fatto in casa (video).odt"
+  },
+  "reviewed": false
+}

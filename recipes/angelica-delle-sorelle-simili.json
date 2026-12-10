@@ -1,0 +1,256 @@
+{
+  "id": "angelica-delle-sorelle-simili",
+  "title": {
+    "it": "Angelica delle Sorelle Simili",
+    "en": "The Simili sisters' Angelica"
+  },
+  "description": {
+    "it": "Treccia a ciambella di pasta brioche farcita di uvetta e arancia candita, tagliata per il lungo perché si veda il ripieno.",
+    "en": "Brioche dough plaited into a ring, filled with sultanas and candied orange and cut lengthways so the filling shows."
+  },
+  "tags": [
+    "dolce",
+    "pane",
+    "colazione",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "angelica",
+      "angeliche"
+    ],
+    "en": [
+      "plaited ring",
+      "plaited rings"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 135,
+      "original": "135 gr di farina di forza",
+      "note": {
+        "it": "farina di forza (W alto, oppure 70% farina 00 + 30% Manitoba)",
+        "en": "strong flour (high W, or 70% flour type 00 + 30% Manitoba)"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 13
+    },
+    {
+      "ingredient": "water",
+      "grams": 75,
+      "unit": "g"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 400,
+      "original": "400 gr di farina di forza",
+      "note": {
+        "it": "farina di forza",
+        "en": "strong flour"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 75
+    },
+    {
+      "ingredient": "milk",
+      "grams": 120,
+      "unit": "g",
+      "note": {
+        "it": "tiepido",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 54,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 tuorli"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di sale"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 120,
+      "note": {
+        "it": "morbido, a pomata",
+        "en": "very soft"
+      }
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "raisins",
+      "grams": 75,
+      "note": {
+        "it": "uva sultanina",
+        "en": "sultanas"
+      }
+    },
+    {
+      "ingredient": "candied-orange-peel",
+      "grams": 75,
+      "note": {
+        "it": "tritata",
+        "en": "chopped"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "note": {
+        "it": "fuso",
+        "en": "melted"
+      }
+    },
+    {
+      "heading": {
+        "it": "Glassa velante",
+        "en": "Thin glaze"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "grams": 32,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai di zucchero a velo (io ne ho messi 6)"
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 chiara d'uovo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola gli ingredienti del lievitino e lascialo lievitare coperto per 30 minuti. Metti l'uvetta a bagno in acqua tiepida.",
+        "en": "Mix the starter ingredients and leave covered to rise for 30 minutes. Soak the sultanas in lukewarm water."
+      },
+      "active_min": 3,
+      "passive_min": 30,
+      "original_time": "lasciare lievitare per 30 minuti (io ho lasciato lievitare per 1 ora)"
+    },
+    {
+      "text": {
+        "it": "Fai la fontana con la farina e metti al centro il latte tiepido, i tuorli, lo zucchero e il sale; amalgama. Unisci il burro poco alla volta e lavora finché l'impasto si stacca dalle pareti della ciotola. Aggiungi il lievitino e batti finché i due impasti sono ben amalgamati. Nella planetaria: 10 minuti a velocità 1, poi 5 minuti con il burro e altri 5 con il lievitino.",
+        "en": "Make a well in the flour and put the lukewarm milk, yolks, sugar and salt in the centre; mix. Add the butter a little at a time and work until the dough comes away from the sides of the bowl. Add the starter and beat until the two doughs are fully combined. In a stand mixer: 10 minutes on speed 1, then 5 minutes with the butter and another 5 with the starter."
+      },
+      "active_min": 5,
+      "passive_min": 20,
+      "original_time": "ho messo tutto nel Ken e lavorato per 10 minuti su velocità 1 … altri 5 minuti … altri 5 minuti su vel. 1"
+    },
+    {
+      "text": {
+        "it": "Metti l'impasto in una ciotola unta di burro e lascialo lievitare circa 1 ora, finché raddoppia.",
+        "en": "Put the dough in a buttered bowl and let it rise for about 1 hour, until doubled."
+      },
+      "passive_min": 60,
+      "original_time": "lievitare 1 ora finchè sarà raddoppiato (io ho lasciato lievitare 2 ore in forno spento)"
+    },
+    {
+      "text": {
+        "it": "Senza lavorarlo, rovescia l'impasto sul piano infarinato e stendilo in un rettangolo spesso 2-3 mm. Spennellalo abbondantemente di burro fuso e cospargilo con l'uvetta strizzata e asciugata e l'arancia candita.",
+        "en": "Without kneading it again, turn the dough onto a floured surface and roll it into a rectangle 2–3 mm thick. Brush generously with melted butter and scatter over the squeezed, dried sultanas and the candied orange."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Arrotola dal lato lungo. Taglia il rotolo a metà per il lungo con un coltello affilato e sottile, unto o infarinato. Separa i due pezzi, girali con il taglio verso l'alto e intrecciali tenendo il più possibile il ripieno all'esterno. Mettili su una teglia con carta forno e chiudi la treccia a ciambella.",
+        "en": "Roll up from the long side. Cut the roll in half lengthways with a thin sharp knife, buttered or floured. Separate the two pieces, turn them cut side up and plait them, keeping the cut side facing out as much as possible. Place on a lined tray and close the plait into a ring."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Spennella con burro fuso e lascia lievitare 30-40 minuti sotto una campana o una ciotola, finché quasi raddoppia.",
+        "en": "Brush with melted butter and leave to rise for 30–40 minutes under a cover or upturned bowl, until almost doubled."
+      },
+      "passive_min": 35,
+      "original_time": "fare lievitare 30 –40 minuti a campana (deve quasi raddoppiare)"
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno statico a 200 °C per 20-25 minuti. Intanto diluisci lo zucchero a velo con la chiara fino a una glassa semidensa. Appena sfornata, spennella l'angelica con la glassa e rimettila in forno caldo per 30 secondi perché asciughi.",
+        "en": "Bake in a conventional oven at 200 °C for 20–25 minutes. Meanwhile thin the icing sugar with the egg white to a fairly thick glaze. As soon as the Angelica comes out, brush it with the glaze and return it to the hot oven for 30 seconds to dry."
+      },
+      "active_min": 4,
+      "passive_min": 22.5,
+      "original_time": "Cuocere in forno 200° per 20-25 minuti (statico)"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le Simili intendono per farina di forza una farina con W alto oppure 70% farina 00 e 30% Manitoba.",
+      "en": "By strong flour the Simili sisters mean a high-W flour, or 70% flour type 00 and 30% Manitoba."
+    },
+    {
+      "it": "Conosci il tuo forno: a una delle autrici del testo, dopo 25 minuti l'angelica era ancora mezza cruda e l'ha lasciata circa 35 minuti.",
+      "en": "Know your oven: for one of the authors of the text, the Angelica was still half raw after 25 minutes and she left it in for about 35."
+    },
+    {
+      "it": "La glassa a una delle autrici non è venuta (doveva restare bianca e opaca); alla fine ha usato zucchero a velo. Ha anche saltato la spennellata di burro prima dell'ultima lievitazione, che non le sembrava necessaria.",
+      "en": "One of the authors could not get the glaze to set (it should stay white and opaque); in the end she used icing sugar. She also skipped brushing with butter before the last rise, which she found unnecessary."
+    },
+    {
+      "it": "Al posto di uvetta e canditi puoi usare noci, nocciole, mandorle, pinoli o scaglie di cioccolato fondente.",
+      "en": "Instead of sultanas and candied peel you can use walnuts, hazelnuts, almonds, pine nuts or dark chocolate chips."
+    },
+    {
+      "it": "Per una versione che si conserva più a lungo, con lievitazione di una notte in frigo, vedi l'Angelica con l'impasto di Glutine.",
+      "en": "For a version that keeps longer, with an overnight rise in the fridge, see the Angelica with Glutine's dough."
+    },
+    {
+      "it": "Si può anche sostituire il lievitino con 140 g di lievito madre, seguendo la ricetta di Glutine.",
+      "en": "You can also replace the starter with 140 g of sourdough starter, following Glutine's recipe."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/lievitati/Angelica delle Sorelle Simili.doc",
+    "credit": "Sorelle Simili"
+  },
+  "reviewed": false
+}

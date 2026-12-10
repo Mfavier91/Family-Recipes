@@ -1,0 +1,133 @@
+{
+  "id": "crema-di-champignon-e-patata-dolce",
+  "title": {
+    "it": "Crema di champignon e patata dolce",
+    "en": "Button mushroom and sweet potato soup"
+  },
+  "description": {
+    "it": "Vellutata di funghi freschi e secchi con patata dolce, servita con grana grattugiato.",
+    "en": "A smooth soup of fresh and dried mushrooms with sweet potato, served with grated Grana."
+  },
+  "tags": [
+    "primo",
+    "zuppa",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "saucepan",
+    "immersion-blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "mushrooms",
+      "to_taste": true,
+      "original": "Funghi champignon"
+    },
+    {
+      "ingredient": "dried-mushrooms",
+      "to_taste": true,
+      "original": "Funghi secchi"
+    },
+    {
+      "ingredient": "sweet-potato",
+      "to_taste": true,
+      "original": "Patata dolce"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio"
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "to_taste": true,
+      "original": "brodo leggero (ho usato vegetale, un altro darà altre sfumature al sapore finale)"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "Aglio"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "latte e maizena per correggere"
+    },
+    {
+      "ingredient": "cornstarch",
+      "to_taste": true,
+      "original": "latte e maizena per correggere"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "grana-padano",
+      "to_taste": true,
+      "original": "formaggio grattugiato per servire"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti a bagno i funghi secchi in acqua tiepida finché sono morbidi, poi tritali tenendo da parte tutta l'acqua di ammollo.",
+        "en": "Soak the dried mushrooms in warm water until soft, then chop them, keeping all the soaking water."
+      },
+      "active_min": 3,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Soffriggi l'aglio in poco olio e toglilo. Aggiungi il prezzemolo tritato e dopo qualche istante i funghi secchi con tutto il loro liquido. Cuoci per circa un quarto d'ora.",
+        "en": "Fry the garlic in a little oil, then remove it. Add the chopped parsley and, after a moment, the dried mushrooms with all their liquid. Cook for about a quarter of an hour."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "Far cuocere per circa ¼ d'ora"
+    },
+    {
+      "text": {
+        "it": "Aggiungi il brodo e la patata dolce a pezzettini. Poco dopo unisci gli champignon puliti e tagliati a pezzi e cuoci finché tutto è tenero.",
+        "en": "Add the stock and the sweet potato cut into small pieces. Shortly after add the cleaned button mushrooms, cut into pieces, and cook until everything is tender."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 5
+        }
+      ],
+      "active_min": 2,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Frulla con il frullatore a immersione e regola la densità con un po' di latte (per allungare) o di maizena sciolta nel latte (per addensare). Aggiusta di sale e pepe e servi con grana grattugiato.",
+        "en": "Blend with an immersion blender and adjust the thickness with a little milk (to thin) or cornflour mixed with milk (to thicken). Season with salt and pepper and serve with grated Grana."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma ha usato brodo vegetale leggero; con un altro brodo il sapore finale cambia.",
+      "en": "Mum used a light vegetable stock; a different stock gives the soup a different flavour."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/primi in brodo/AAA CREMA DI  CHAMPIGNON e patate dolci.DOC"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,97 @@
+{
+  "id": "anelli-di-calamari-al-forno",
+  "title": {
+    "it": "Anelli di calamari al forno",
+    "en": "Oven-baked squid rings"
+  },
+  "description": {
+    "it": "Anelli di calamaro passati in pangrattato e paprica e cotti in forno: croccanti come i fritti, ma molto più leggeri.",
+    "en": "Squid rings coated in breadcrumbs and paprika and baked: crisp like fried ones, but much lighter."
+  },
+  "tags": [
+    "secondo",
+    "pesce",
+    "forno"
+  ],
+  "servings": 4,
+  "equipment": [
+    "baking-tray",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "squid",
+      "grams": 600
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "grams": 200
+    },
+    {
+      "ingredient": "paprika",
+      "grams": 20
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai da tè di Olio extravergine d'oliva (EVO)"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 presa di Sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciacqua i calamari sotto l'acqua corrente, puliscili e tagliali ad anelli di circa 1 cm.",
+        "en": "Rinse the squid under running water, clean them and cut them into rings about 1 cm thick."
+      },
+      "actions": [
+        {
+          "action": "clean-fish",
+          "units": 6
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "In una ciotola mescola pangrattato, paprica e sale. Aggiungi gli anelli e girali perché la panatura aderisca da tutte le parti, poi passali in un setaccio a maglie larghe per togliere quella in eccesso.",
+        "en": "In a bowl mix the breadcrumbs, paprika and salt. Add the rings and toss so the coating sticks all over, then shake them in a wide-mesh sieve to remove the excess."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Ungi una teglia con un cucchiaio d'olio e foderala con carta da forno, premendo perché aderisca. Disponi i calamari, cospargili con il resto dell'olio e cuoci in forno ventilato a 160 °C per 15-20 minuti. Servili ben caldi.",
+        "en": "Grease a baking tray with a tablespoon of oil and line it with baking paper, pressing so it sticks. Spread out the squid, drizzle with the rest of the oil and bake in a fan oven at 160 °C for 15–20 minutes. Serve piping hot."
+      },
+      "active_min": 4,
+      "passive_min": 18,
+      "original_time": "cuocete in forno ventilato a 160° per circa 15-20 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per la panatura puoi sbizzarrirti con le spezie: curry, menta, coriandolo…",
+      "en": "Feel free to play with the spices in the coating: curry powder, mint, coriander…"
+    },
+    {
+      "it": "Tra gli ingredienti l'olio è indicato in «2 cucchiai da tè», ma il procedimento usa un cucchiaio solo per ungere la teglia più altro olio sopra: qui si contano 2 cucchiai.",
+      "en": "The ingredient list says \"2 teaspoons\" of oil, but the method uses a tablespoon just to grease the tray plus more on top: 2 tablespoons are assumed here."
+    }
+  ],
+  "source": {
+    "file": "PESCE/AAA Ricetta _Anelli di calamari al forno_.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-anelli_di_calamari_al_forn...",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Storie d'olio, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

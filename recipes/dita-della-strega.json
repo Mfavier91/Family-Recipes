@@ -1,0 +1,164 @@
+{
+  "id": "dita-della-strega",
+  "title": {
+    "it": "Dita della strega",
+    "en": "Witch's fingers"
+  },
+  "description": {
+    "it": "Biscotti al burro a forma di dito, con una mandorla per unghia: un dolcetto per Halloween.",
+    "en": "Finger-shaped butter biscuits with an almond for a fingernail: a Halloween treat."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 22,
+  "servings_unit": {
+    "it": [
+      "dito",
+      "dita"
+    ],
+    "en": [
+      "finger",
+      "fingers"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 280,
+      "original": "280 gr farina"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 100,
+      "note": {
+        "it": "freddo, a pezzetti",
+        "en": "cold, diced"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "grams": 100
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo medio"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di vanillina"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino raso di lievito chimico in polvere"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di sale"
+    },
+    {
+      "heading": {
+        "it": "Per guarnire",
+        "en": "To decorate"
+      }
+    },
+    {
+      "ingredient": "almonds",
+      "grams": 26,
+      "unit": "piece",
+      "estimated": true,
+      "original": "22 mandorle intere pelate"
+    },
+    {
+      "ingredient": "jam",
+      "to_taste": true,
+      "original": "marmellata chiara (pesche, albicocche, arance, ecc.) q.b."
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una ciotola capiente metti la farina, il burro freddo a pezzetti, l'uovo, lo zucchero a velo, la vanillina, il sale e il lievito. Impasta nella ciotola fino a formare una palla, poi continua sulla spianatoia finché l'impasto è liscio e omogeneo.",
+        "en": "In a large bowl put the flour, cold diced butter, egg, icing sugar, vanillin, salt and baking powder. Knead in the bowl until it forms a ball, then carry on on the board until the dough is smooth."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.56
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Forma un salsicciotto e dividilo in pezzetti da circa 25 g. Rotola ogni pezzetto tra i palmi in un bastoncino lungo 10-12 cm.",
+        "en": "Roll the dough into a log and divide it into pieces of about 25 g. Roll each piece between your palms into a stick 10–12 cm long."
+      },
+      "actions": [
+        {
+          "action": "shape-small-pieces",
+          "units": 5.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Modella le nocche assottigliando la pasta appena prima e dopo, e rigale leggermente con un coltellino a lama liscia. Premi una mandorla pelata in cima a ogni dito come unghia. Disponi le dita su una teglia rivestita di carta forno, a circa 3 cm l'una dall'altra.",
+        "en": "Shape the knuckles by thinning the dough just before and after them, and score them lightly with a small plain knife. Press a blanched almond onto the tip of each finger as a nail. Lay the fingers on a tray lined with baking paper, about 3 cm apart."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno già caldo a 180 °C per circa 20 minuti, poi lasciale raffreddare.",
+        "en": "Bake in a preheated oven at 180 °C for about 20 minutes, then let them cool."
+      },
+      "passive_min": 20,
+      "original_time": "Infornate i biscotti a 180° C in forno già caldo, per circa 20 minuti"
+    },
+    {
+      "text": {
+        "it": "Se qualche mandorla si stacca, intingi la parte che poggiava sul biscotto nella marmellata e rimettila al suo posto. Lascia asciugare.",
+        "en": "If some almonds come off, dip the side that touched the biscuit in the jam and put them back in place. Let them dry."
+      },
+      "active_min": 3,
+      "passive_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per dita ancora più macabre, «insanguinale» con colorante alimentare rosso oppure con marmellata o topping di fragole.",
+      "en": "For even creepier fingers, \"bloody\" them with red food colouring or strawberry jam or topping."
+    },
+    {
+      "it": "Il testo dice circa 22 dita, ma con pezzetti da 25 g se ne ottengono circa 20.",
+      "en": "The text says about 22 fingers, but pieces of 25 g give about 20."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Halloween/Dita della strega.doc"
+  },
+  "reviewed": false
+}

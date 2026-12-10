@@ -1,0 +1,108 @@
+{
+  "id": "torta-di-mandorle-di-laura",
+  "title": {
+    "it": "Torta di mandorle (o nocciole) di Laura",
+    "en": "Laura's almond (or hazelnut) cake"
+  },
+  "description": {
+    "it": "Solo tre ingredienti: mandorle, zucchero e uova montate. Senza farina e senza glutine.",
+    "en": "Just three ingredients: almonds, sugar and whisked eggs. No flour, gluten-free."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "springform",
+    "food-processor",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "almonds",
+      "grams": 300,
+      "original": "300 g mandorle ( o nocciole) sgusciate non pelate",
+      "note": {
+        "it": "sgusciate, con la pellicina; oppure nocciole",
+        "en": "shelled, skin on; or hazelnuts"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 300,
+      "note": {
+        "it": "in tre parti da 100 g",
+        "en": "in three 100 g portions"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 330,
+      "unit": "piece",
+      "estimated": true,
+      "original": "6 uova"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita le mandorle con 100 g di zucchero.",
+        "en": "Grind the almonds with 100 g of the sugar."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Separa le uova. Monta i tuorli con 100 g di zucchero e, a parte, gli albumi con gli ultimi 100 g in una neve fermissima.",
+        "en": "Separate the eggs. Whisk the yolks with 100 g of sugar and, separately, the whites with the last 100 g to very stiff peaks."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 6
+        },
+        {
+          "action": "whip",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Unisci ai tuorli la farina di mandorle alternandola agli albumi. Versa in una tortiera e cuoci a 180 °C per almeno 45 minuti, senza aprire il forno prima.",
+        "en": "Fold the ground almonds into the yolks alternately with the whites. Pour into a cake tin and bake at 180 °C for at least 45 minutes, without opening the oven before then."
+      },
+      "active_min": 5,
+      "passive_min": 45,
+      "original_time": "Infornare a 180° per almeno 45 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con le nocciole, tostale prima qualche minuto in forno caldo e falle raffreddare, poi tritale.",
+      "en": "If using hazelnuts, toast them for a few minutes in a hot oven and let them cool before grinding."
+    },
+    {
+      "it": "È normale che verso fine cottura la torta si sgonfi.",
+      "en": "It's normal for the cake to sink towards the end of baking."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/Torta di Mandorle di Laura Peroni.doc",
+    "credit": "Laura"
+  },
+  "reviewed": false
+}

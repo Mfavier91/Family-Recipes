@@ -1,0 +1,154 @@
+{
+  "id": "baguette-piccole-con-biga",
+  "title": {
+    "it": "Baguette piccole con biga (di FaVa)",
+    "en": "Small baguettes with biga (FaVa's)"
+  },
+  "description": {
+    "it": "Due baguette piccole con una biga veloce, pasta madre o pasta avanzata, cinque lievitazioni brevi e due giri di pieghe.",
+    "en": "Two small baguettes with a quick biga, sourdough or leftover dough, five short rises and two rounds of folds."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "lievito-madre"
+  ],
+  "servings": 2,
+  "servings_unit": {
+    "it": [
+      "baguette",
+      "baguette"
+    ],
+    "en": [
+      "baguette",
+      "baguettes"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 150,
+      "original": "300 gr. di Farina bianca (1/2 00 e ½ Manitoba)",
+      "note": {
+        "it": "50 g servono per la biga",
+        "en": "50 g go into the biga"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 150,
+      "original": "300 gr. di Farina bianca (1/2 00 e ½ Manitoba)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200,
+      "unit": "ml",
+      "original": "2dl di Acqua 67%"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 6,
+      "original": "6 g Lievito di birra 2%"
+    },
+    {
+      "ingredient": "sourdough-starter",
+      "grams": 50,
+      "original": "50 g pasta madre o pasta avanzata da una precedente panificazione",
+      "note": {
+        "it": "o pasta avanzata da una panificazione precedente",
+        "en": "or dough left over from a previous bake"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "acqua salata per spennellare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Biga: impasta 50 g di farina con il lievito e l'acqua necessaria, per al massimo 5 minuti. Lasciala riposare 20 minuti a non più di 20-22 °C.",
+        "en": "Biga: mix 50 g of the flour with the yeast and enough water, for 5 minutes at most. Leave it for 20 minutes at no more than 20–22 °C."
+      },
+      "active_min": 5,
+      "passive_min": 20,
+      "original_time": "lasciare riposare per 20 minuti temperatura massima 20 – 22 °C"
+    },
+    {
+      "text": {
+        "it": "Lavora la biga con la pasta madre, il resto della farina e l'acqua; verso la fine aggiungi il sale. Non impastare più di 10 minuti: l'impasto non deve superare i 25 °C.",
+        "en": "Work the biga with the starter, the rest of the flour and the water; add the salt towards the end. Knead for no more than 10 minutes: the dough must not go above 25 °C."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.6
+        }
+      ],
+      "original_time": "Lavorazione massima 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Copri e lascia gonfiare 30 minuti. Dai un giro di pieghe, copri e lascia gonfiare 30 minuti; un altro giro di pieghe e altri 30 minuti.",
+        "en": "Cover and let it puff up for 30 minutes. Give it a round of folds, cover and leave 30 minutes; another round of folds and another 30 minutes."
+      },
+      "actions": [
+        {
+          "action": "stretch-and-fold",
+          "units": 2
+        }
+      ],
+      "passive_min": 90,
+      "original_time": "lasciare gonfiare (30 minuti) … (30 minuti) … (30 minuti)"
+    },
+    {
+      "text": {
+        "it": "Forma: dividi in due, stendi ogni pezzo a ovale, ripiegalo a metà sul lato lungo e salda; ripiega ancora a metà e salda, poi una terza volta (sempre sul lato lungo). Metti la chiusura sotto e affusola le punte.",
+        "en": "Shape: divide in two, flatten each piece into an oval, fold it in half along the long side and seal; fold in half again and seal, then a third time (always along the long side). Turn seam side down and taper the ends."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia riposare un'ultima volta, coperte da un canovaccio, per 40-50 minuti: non farle lievitare troppo.",
+        "en": "Leave to rest one last time, covered with a tea towel, for 40–50 minutes: don't let them over-rise."
+      },
+      "passive_min": 45,
+      "original_time": "Non far lievitare troppo, 40/50' circa."
+    },
+    {
+      "text": {
+        "it": "Taglia la superficie, spennella con acqua salata e cuoci a 250 °C per 20 minuti.",
+        "en": "Slash the tops, brush with salted water and bake at 250 °C for 20 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 20,
+      "original_time": "Prima di infornare (250°) … Cottura 20'"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Video sulla formatura: http://www.youtube.com/watch?v=uOKYFZPGimg (nel video le baguette sono molto più grandi).",
+      "en": "Shaping video: http://www.youtube.com/watch?v=uOKYFZPGimg (the baguettes in the video are much larger)."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Baguette.doc",
+    "credit": "FaVa, gennarino.org"
+  },
+  "reviewed": false
+}

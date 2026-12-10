@@ -1,0 +1,101 @@
+{
+  "id": "crepes",
+  "title": {
+    "it": "Crêpes classiche",
+    "en": "Classic crêpes"
+  },
+  "description": {
+    "it": "Crêpes bianche con farina di frumento, da farcire dolci o salate.",
+    "en": "Plain wheat-flour crêpes, for sweet or savoury fillings."
+  },
+  "tags": [
+    "base",
+    "vegetariano"
+  ],
+  "servings": 25,
+  "servings_unit": {
+    "it": [
+      "crêpe",
+      "crêpes"
+    ],
+    "en": [
+      "crêpe",
+      "crêpes"
+    ]
+  },
+  "yield_g": 850,
+  "equipment": [
+    "whisk",
+    "crepe-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 250,
+      "original": "250 farina"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 500,
+      "unit": "g",
+      "original": "500 latte"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 165,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 uova"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un cucchiaio di olio di semi"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sbatti le uova con un pizzico di sale e l'olio, poi aggiungi a poco a poco la farina e il latte, mescolando con la frusta fino a ottenere una pastella liscia e senza grumi.",
+        "en": "Beat the eggs with a pinch of salt and the oil, then gradually add the flour and milk, whisking until the batter is smooth and free of lumps."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Lascia riposare la pastella in frigo.",
+        "en": "Let the batter rest in the fridge."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Ungi appena la padella calda, versa un mestolino di pastella, stendila ruotando la padella e cuoci la crêpe da entrambi i lati.",
+        "en": "Lightly grease the hot pan, pour in a small ladle of batter, spread it by tilting the pan and cook the crêpe on both sides."
+      },
+      "actions": [
+        {
+          "action": "cook-crepe",
+          "units": 25
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il foglio della mamma dà solo gli ingredienti: procedimento e riposo sono quelli abituali delle crêpes. Per la versione senza glutine vedi le crêpes senza glutine.",
+      "en": "Mum's sheet only lists the ingredients: the method and resting time are the usual ones for crêpes. For a gluten-free version see the gluten-free crêpes."
+    }
+  ],
+  "source": {
+    "file": "Crepes/AAA Crepes.doc"
+  },
+  "reviewed": false
+}

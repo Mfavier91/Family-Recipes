@@ -1,0 +1,223 @@
+{
+  "id": "agnello-con-la-fregola-carciofi-e-pomodori-secchi",
+  "title": {
+    "it": "Agnello con la fregola, carciofi e pomodori secchi",
+    "en": "Lamb with fregola, artichokes and sun-dried tomatoes"
+  },
+  "description": {
+    "it": "Spezzatino d'agnello brodoso con pomodori secchi; nel suo sugo si cuoce la fregola sarda come un risotto. Carciofi a parte.",
+    "en": "A brothy lamb stew with sun-dried tomatoes; Sardinian fregola is cooked in its juices like a risotto. Artichokes on the side."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Agnello",
+        "en": "Lamb"
+      }
+    },
+    {
+      "ingredient": "lamb",
+      "grams": 1000,
+      "original": "Kg 1 di agnello sgrassato a pezzi non troppo grossi",
+      "note": {
+        "it": "sgrassato, a pezzi non troppo grossi",
+        "en": "trimmed of fat, in not too large pieces"
+      }
+    },
+    {
+      "ingredient": "sun-dried-tomatoes",
+      "grams": 50,
+      "unit": "piece",
+      "estimated": true,
+      "original": "10 pomodori secchi (circa 20 metà)"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 95,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla medio piccola"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 spicchio di aglio"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "un ciuffetto di prezzemolo"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 carota"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 gambo di sedano"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "1 rametto di rosmarino"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "to_taste": true,
+      "original": "alloro"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 198,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bicchiere di vino bianco"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio extra verg oliva"
+    },
+    {
+      "ingredient": "stock-cube",
+      "grams": 10,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 dado vegetale",
+      "note": {
+        "it": "vegetale",
+        "en": "vegetable"
+      }
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua bollente fino a coprire"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "heading": {
+        "it": "Fregola e carciofi",
+        "en": "Fregola and artichokes"
+      }
+    },
+    {
+      "ingredient": "pasta",
+      "grams": 320,
+      "original": "gr 320 di fregola grossa (pasta tipica sarda fatta con semola di grano duro)",
+      "note": {
+        "it": "fregola sarda grossa",
+        "en": "large Sardinian fregola"
+      }
+    },
+    {
+      "ingredient": "frozen-artichokes",
+      "grams": 200,
+      "estimated": true,
+      "original": "½ confezione di carciofi surgelati"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "controllare di sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti in ammollo i pomodori secchi in poca acqua bollente. Taglia l'agnello a pezzi eliminando il grasso e le schegge d'osso.",
+        "en": "Soak the sun-dried tomatoes in a little boiling water. Cut the lamb into pieces, removing the fat and any bone splinters."
+      },
+      "active_min": 15,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Trita cipolla, prezzemolo, sedano, carota e i pomodori scolati (tieni da parte l'acqua). In un tegame metti l'olio, il trito e l'aglio intero e cuoci a fuoco dolce per alcuni minuti.",
+        "en": "Chop the onion, parsley, celery, carrot and the drained tomatoes (keep the soaking water). Put the oil, chopped vegetables and the whole garlic clove in a pan and cook gently for a few minutes."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "chop-carrot",
+          "units": 1
+        }
+      ],
+      "active_min": 5,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi la carne e rosolala su tutti i lati. Versa il vino, lascialo evaporare e pepa.",
+        "en": "Add the meat and brown it on all sides. Pour in the wine, let it evaporate and season with pepper."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Togli l'aglio, aggiungi l'acqua dei pomodori e altra acqua bollente fino a coprire, il dado, il rosmarino e l'alloro. Copri e cuoci per circa un'ora, controllando. Il sugo deve restare molto brodoso.",
+        "en": "Remove the garlic and add the tomato soaking water plus enough boiling water to cover, the stock cube, rosemary and bay. Cover and cook for about an hour, checking now and then. The stew should stay very brothy."
+      },
+      "active_min": 5,
+      "passive_min": 60,
+      "original_time": "cuocere per circa 1ora controllando"
+    },
+    {
+      "text": {
+        "it": "Tosta la fregola in un tegame, poi aggiungi il sugo dell'agnello (lasciane un po' nella pentola della carne) e cuocila come un risotto, aggiungendo acqua calda quando serve. Controlla di sale. Ci vogliono circa 20-30 minuti.",
+        "en": "Toast the fregola in a pan, then add the lamb's cooking liquid (leave a little in the meat pan) and cook it like a risotto, adding hot water as needed. Check the salt. It takes about 20–30 minutes."
+      },
+      "active_min": 15,
+      "passive_min": 10,
+      "original_time": "Occorreranno 20/30 minuti circa affinché sia cotta"
+    },
+    {
+      "text": {
+        "it": "Nel frattempo cuoci i carciofi in un'altra pentola con un po' del sugo dell'agnello.",
+        "en": "Meanwhile cook the artichokes in another pan with a little of the lamb's cooking liquid."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Servi la fregola con i pezzi di agnello e, a parte, i carciofi per chi li vuole.",
+        "en": "Serve the fregola with the pieces of lamb, and the artichokes separately for those who want them."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel titolo la mamma ha annotato: «buonissimo!!!».",
+      "en": "In the title Mum noted: \"delicious!!!\"."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/AAA Agnello con la fregola carciofi e pomodori secchi.odt"
+  },
+  "reviewed": false
+}

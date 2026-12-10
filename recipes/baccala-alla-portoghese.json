@@ -1,0 +1,141 @@
+{
+  "id": "baccala-alla-portoghese",
+  "title": {
+    "it": "Baccalà alla portoghese",
+    "en": "Portuguese-style salt cod bake"
+  },
+  "description": {
+    "it": "Baccalà lessato e sfilacciato con porri, cipolla e carota stufati, patatine e latte, gratinato in forno.",
+    "en": "Boiled, flaked salt cod with stewed leeks, onion and carrot, potato crisps and milk, browned in the oven."
+  },
+  "tags": [
+    "secondo",
+    "pesce",
+    "forno"
+  ],
+  "servings": 6,
+  "equipment": [
+    "frying-pan",
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "salt-cod",
+      "grams": 1000,
+      "note": {
+        "it": "già dissalato; va bene anche semplice merluzzo",
+        "en": "already desalted; plain cod works too"
+      }
+    },
+    {
+      "ingredient": "leek",
+      "grams": 400,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 porri"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 180,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla grande"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 113,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 carota grande"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 412,
+      "unit": "ml",
+      "original": "400 cc di latte (oppure 200 panna e 200 latte)",
+      "note": {
+        "it": "oppure metà panna e metà latte",
+        "en": "or half cream, half milk"
+      }
+    },
+    {
+      "ingredient": "potato-crisps",
+      "grams": 175,
+      "original": "un pacchetto da 175 g di patatine (meglio se a bastoncini sottili)",
+      "note": {
+        "it": "meglio a bastoncini sottili",
+        "en": "thin sticks are best"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pangrattato"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lessa il baccalà, poi sfilaccialo.",
+        "en": "Boil the salt cod, then flake it."
+      },
+      "active_min": 8,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Stufa cipolla e porri affettati in poco olio, poi unisci la carota tritata.",
+        "en": "Gently stew the sliced onion and leeks in a little oil, then add the chopped carrot."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "chop-vegetables",
+          "units": 4
+        },
+        {
+          "action": "chop-carrot",
+          "units": 1
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 12
+    },
+    {
+      "text": {
+        "it": "Aggiungi il baccalà sfilacciato, le patatine e il latte, sala e pepa. Versa tutto in una teglia e spolvera di pangrattato.",
+        "en": "Add the flaked cod, the crisps and the milk and season with salt and pepper. Tip everything into a baking dish and sprinkle with breadcrumbs."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Gratina in forno finché la superficie è dorata.",
+        "en": "Bake until the top is golden."
+      },
+      "passive_min": 20
+    }
+  ],
+  "source": {
+    "file": "PESCE/Baccalà alla portoghese.docx"
+  },
+  "reviewed": false
+}

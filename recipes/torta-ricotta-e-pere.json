@@ -1,0 +1,200 @@
+{
+  "id": "torta-ricotta-e-pere",
+  "title": {
+    "it": "Torta ricotta e pere",
+    "en": "Ricotta and pear cake"
+  },
+  "description": {
+    "it": "Due dischi di massa giapponese alle nocciole racchiudono una crema di ricotta, panna e pere sciroppate.",
+    "en": "Two hazelnut meringue (Japanese sponge) discs filled with a ricotta, cream and pear cream."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "food-processor",
+    "hand-mixer",
+    "piping-bag",
+    "baking-tray",
+    "saucepan",
+    "meat-thermometer",
+    "springform"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Massa giapponese",
+        "en": "Hazelnut meringue discs"
+      }
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 150
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 150
+    },
+    {
+      "ingredient": "hazelnuts",
+      "grams": 150
+    },
+    {
+      "heading": {
+        "it": "Crema di ricotta e pere",
+        "en": "Ricotta and pear cream"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 120
+    },
+    {
+      "ingredient": "water",
+      "grams": 30,
+      "unit": "g"
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 80
+    },
+    {
+      "ingredient": "gelatine-sheets",
+      "grams": 17
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 400
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 400
+    },
+    {
+      "ingredient": "pears-in-syrup",
+      "grams": 200,
+      "note": {
+        "it": "a pezzetti",
+        "en": "diced"
+      }
+    },
+    {
+      "heading": {
+        "it": "Decorazione",
+        "en": "Decoration"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "zucchero al velo"
+    },
+    {
+      "ingredient": "pear",
+      "grams": 180,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 pera fresca o sciroppata",
+      "note": {
+        "it": "fresca o sciroppata",
+        "en": "fresh or in syrup"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Massa giapponese: frulla le nocciole nel mixer con metà dello zucchero fino a ridurle in polvere fine. Monta gli albumi a neve fermissima con il resto dello zucchero e incorpora delicatamente le polveri.",
+        "en": "Hazelnut meringue: grind the hazelnuts to a fine powder in the food processor with half the sugar. Whisk the egg whites to very stiff peaks with the rest of the sugar and gently fold in the nut powder."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Con la sac à poche forma due dischi su una teglia coperta di carta forno e cuocili a 200 °C per 15-20 minuti.",
+        "en": "With a piping bag pipe two discs on a tray lined with baking paper and bake at 200 °C for 15–20 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 17.5,
+      "original_time": "Cuocere a 200 gradi per 15-20 minuti"
+    },
+    {
+      "text": {
+        "it": "Crema: metti la colla di pesce a mollo in acqua fredda. Cuoci lo zucchero con l'acqua fino a 121 °C. Comincia a montare i tuorli e versaci a filo lo sciroppo, continuando a montare finché il composto è chiaro e spumoso.",
+        "en": "Cream: soak the gelatine in cold water. Cook the sugar and water to 121 °C. Start whisking the yolks and pour in the syrup in a thin stream, whisking until pale and foamy."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Strizza la colla di pesce, scioglila 10-15 secondi nel microonde e, sempre montando, aggiungila ai tuorli. Unisci la ricotta e lavora fino a ottenere una crema liscia. Monta la panna e incorporala delicatamente con le pere a pezzetti.",
+        "en": "Squeeze out the gelatine, melt it for 10–15 seconds in the microwave and, still whisking, add it to the yolks. Add the ricotta and beat until smooth. Whip the cream and fold it in gently with the diced pears."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Montaggio: con un cerchio di metallo ritaglia due dischi regolari dalle basi. Metti il primo sul fondo di un cerchio apribile, riempi con la crema e copri con il secondo disco. Metti in frigo a rapprendere per almeno 4-5 ore.",
+        "en": "Assembly: with a metal ring cut two neat discs from the bases. Put the first in the bottom of an adjustable ring, fill with the cream and cover with the second disc. Refrigerate for at least 4–5 hours to set."
+      },
+      "active_min": 8,
+      "passive_min": 270,
+      "original_time": "Mettere in frigo a rapprendere almeno 4-5 ore"
+    },
+    {
+      "text": {
+        "it": "Al momento di servire togli il cerchio, spolvera con zucchero a velo e decora con qualche spicchio di pera.",
+        "en": "When serving, remove the ring, dust with icing sugar and decorate with a few slices of pear."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 1.8
+        }
+      ],
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Si possono sostituire le pere con dadini di ananas, ma allora per addensare usa l'agar agar e non la colla di pesce, che con l'ananas non funziona.",
+      "en": "You can replace the pears with diced pineapple, but then set it with agar agar rather than gelatine, which does not work with pineapple."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Cheese cake -Brownie cheesecake - Tarte au fromage/Torta ricotta e pere(Kucinare).doc",
+    "credit": "Kucinare"
+  },
+  "reviewed": false
+}

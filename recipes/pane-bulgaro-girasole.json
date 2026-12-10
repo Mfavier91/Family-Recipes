@@ -1,0 +1,193 @@
+{
+  "id": "pane-bulgaro-girasole",
+  "title": {
+    "it": "Pane bulgaro a girasole",
+    "en": "Bulgarian sunflower bread"
+  },
+  "description": {
+    "it": "Pane sfogliato a forma di girasole: dischi di pasta al latte spennellati di burro, arrotolati e tagliati a triangoli. Salato con semi di papavero o dolce con zucchero a velo.",
+    "en": "A layered sunflower-shaped bread: discs of milk dough brushed with butter, rolled up and cut into triangles. Savoury with poppy seeds or sweet with icing sugar."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "mondo"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "girasole",
+      "girasoli"
+    ],
+    "en": [
+      "sunflower loaf",
+      "sunflower loaves"
+    ]
+  },
+  "equipment": [
+    "bread-machine",
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "milk",
+      "grams": 200
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 25,
+      "original": "25 g zucchero (50 per versione dolce)",
+      "note": {
+        "it": "50 g per la versione dolce",
+        "en": "50 g for the sweet version"
+      }
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 busta vanillina (per la versione dolce)",
+      "note": {
+        "it": "solo nella versione dolce",
+        "en": "sweet version only"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500,
+      "original": "500 g farina"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 20,
+      "original": "20 g lievito birra (meno se si ha più tempo per la lievitazione)"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro fuso per sfogliare",
+      "note": {
+        "it": "fuso, per sfogliare",
+        "en": "melted, for layering"
+      }
+    },
+    {
+      "heading": {
+        "it": "Versione salata (facoltativo)",
+        "en": "Savoury version (optional)"
+      }
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 15,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "i cucchiaio di succo di limone nell'impasto"
+    },
+    {
+      "ingredient": "poppy-seeds",
+      "to_taste": true,
+      "original": "semi di papavero per spolverare"
+    },
+    {
+      "heading": {
+        "it": "Versione dolce",
+        "en": "Sweet version"
+      }
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "zucchero a velo"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "latte o acqua per spennellare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti tutti gli ingredienti dell'impasto nella macchina del pane e avvia il programma «impasto». Se alla fine la pasta non è gonfia, lasciala lievitare ancora.",
+        "en": "Put all the dough ingredients in the bread machine and run the \"dough\" programme. If the dough hasn't risen by the end, let it rise longer."
+      },
+      "active_min": 5,
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Dividi l'impasto in 16 palline dello stesso peso. Stendi 4 palline a disco, spennellale di burro fuso, sovrapponile e arrotolale strette a salsicciotto. Ripeti con le altre, 4 alla volta: avrai 4 rotoli di 4 strati ciascuno.",
+        "en": "Divide the dough into 16 equal balls. Roll out 4 balls into discs, brush with melted butter, stack them and roll up tightly into a sausage. Repeat with the rest, 4 at a time: you will have 4 rolls of 4 layers each."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 16
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Taglia ogni rotolo in parecchi triangoli e fai delle palline con le estremità. Disponi i triangoli in cerchio su un piatto da forno tondo, con le punte verso l'interno, e le palline al centro. Lascia lievitare.",
+        "en": "Cut each roll into several triangles and make little balls from the ends. Arrange the triangles in a circle on a round baking dish with the points facing in, and the balls in the middle. Let rise."
+      },
+      "active_min": 15,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Spennella con latte o acqua, cospargi di semi di papavero (versione salata) e cuoci circa 30 minuti. La versione dolce si spolvera di zucchero a velo dopo la cottura.",
+        "en": "Brush with milk or water, sprinkle with poppy seeds (savoury version) and bake for about 30 minutes. Dust the sweet version with icing sugar after baking."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "cuocere circa 30 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La temperatura del forno non è indicata: circa 180 °C dovrebbe andare bene (da verificare).",
+      "en": "The oven temperature isn't given: about 180 °C should work (to be checked)."
+    },
+    {
+      "it": "Si può impastare a mano o con un robot: in questo caso sostituisci 60 g di latte con acqua e fai prima un lievitino con quell'acqua, 100 g di farina e un cucchiaino di zucchero.",
+      "en": "You can knead by hand or in a food processor: then replace 60 g of the milk with water and first make a starter with that water, 100 g of flour and a teaspoon of sugar."
+    },
+    {
+      "it": "Nel testo c'è «i cucchiaio di succo di limone»: probabilmente 1 cucchiaio.",
+      "en": "The text says \"i cucchiaio\" of lemon juice: probably 1 tablespoon."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Pane Bulgaro Girasole.doc",
+    "url": "http://zapbook.canalblog.com/",
+    "url_status": "ok",
+    "checked": "2026-12-09",
+    "credit": "Zapbook (canalblog)"
+  },
+  "reviewed": false
+}

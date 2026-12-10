@@ -1,0 +1,122 @@
+{
+  "id": "crepes-serious-eats",
+  "title": {
+    "it": "Crêpes (Serious Eats)",
+    "en": "Crêpes (Serious Eats)"
+  },
+  "description": {
+    "it": "Piccola dose di crêpes con un uovo: neutre, oppure dolci con un po' di zucchero.",
+    "en": "A small one-egg batch of crêpes: plain, or sweet with a little sugar."
+  },
+  "tags": [
+    "base",
+    "vegetariano"
+  ],
+  "servings": 6,
+  "servings_unit": {
+    "it": [
+      "crêpe",
+      "crêpes"
+    ],
+    "en": [
+      "crêpe",
+      "crêpes"
+    ]
+  },
+  "equipment": [
+    "crepe-pan",
+    "whisk"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 50,
+      "unit": "piece",
+      "original": "1 uovo circa 50 gr"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 140,
+      "unit": "g",
+      "note": {
+        "it": "intero",
+        "en": "whole"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 70,
+      "original": "farina 70 gr"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 7,
+      "original": "olio/burro fuso 7 gr",
+      "note": {
+        "it": "fuso, oppure olio",
+        "en": "melted, or oil"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale qb"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "original": "zucchero 4 gr se dolci",
+      "note": {
+        "it": "solo per crêpes dolci",
+        "en": "only for sweet crêpes"
+      }
+    },
+    {
+      "recipe": "salsa-al-grand-marnier-per-crepes",
+      "to_taste": true,
+      "note": {
+        "it": "per crêpes Suzette, facoltativa",
+        "en": "for crêpes Suzette, optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Frulla o sbatti tutti gli ingredienti fino a ottenere una pastella liscia.",
+        "en": "Blend or whisk all the ingredients into a smooth batter."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Lascia riposare la pastella in frigo.",
+        "en": "Let the batter rest in the fridge."
+      },
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Scalda bene una padella per crêpes leggermente imburrata, versa un mestolino di pastella ruotando la padella per stenderla sottile e cuoci circa un minuto per lato.",
+        "en": "Heat a lightly buttered crêpe pan well, pour in a small ladle of batter, tilting the pan to spread it thin, and cook for about a minute per side."
+      },
+      "actions": [
+        {
+          "action": "cook-crepe",
+          "units": 6
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti originali contengono solo gli ingredienti: il procedimento è quello standard per questo tipo di ricetta, ricostruito e da verificare.",
+      "en": "The original notes only list the ingredients: the method is the standard one for this kind of recipe, reconstructed and to be checked."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/crepes.txt",
+    "credit": "Serious Eats"
+  },
+  "reviewed": false
+}

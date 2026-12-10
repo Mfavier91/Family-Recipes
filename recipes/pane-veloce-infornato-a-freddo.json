@@ -1,0 +1,140 @@
+{
+  "id": "pane-veloce-infornato-a-freddo",
+  "title": {
+    "it": "Pane veloce infornato a freddo, con strutto e Enkir",
+    "en": "Quick cold-oven bread with lard and einkorn"
+  },
+  "description": {
+    "it": "Pagnotta con farina 00 ed Enkir, lievito secco e un po' di lievito madre essiccato, incisa a croce e cotta partendo dal forno freddo.",
+    "en": "A round loaf of type 00 and einkorn flour, dried yeast and a little dried sourdough, slashed with a cross and baked from a cold oven."
+  },
+  "tags": [
+    "pane",
+    "forno"
+  ],
+  "servings": 8,
+  "equipment": [
+    "stand-mixer",
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 200,
+      "note": {
+        "it": "bio, macinata a pietra",
+        "en": "organic, stone-ground"
+      }
+    },
+    {
+      "ingredient": "einkorn-flour",
+      "grams": 200,
+      "note": {
+        "it": "bio, macinata a pietra",
+        "en": "organic, stone-ground"
+      }
+    },
+    {
+      "ingredient": "dried-sourdough",
+      "grams": 3,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaio da tè di Lievito madre, essiccato"
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 7,
+      "original": "7 grammi di Lievito in polvere"
+    },
+    {
+      "ingredient": "lard",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio da tavola di Strutto"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaio da tè di Zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiai da tè di Sale"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200,
+      "unit": "ml",
+      "original": "200 millilitri di Acqua, tiepida"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di olio evo (per la ciotola)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Nella ciotola della planetaria mescola col gancio, a bassa velocità, le farine, i lieviti e lo zucchero. Aggiungi poco alla volta metà dell'acqua tiepida.",
+        "en": "In the stand mixer bowl mix the flours, both yeasts and the sugar with the hook on low speed. Gradually add half the lukewarm water."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Quando la massa prende consistenza aggiungi strutto e sale e impasta a media velocità, finendo l'acqua (può servirne un po' meno o un po' di più): l'impasto deve essere elastico, morbido come il lobo dell'orecchio ma non appiccicoso. Impasta almeno 10 minuti.",
+        "en": "When the dough comes together add the lard and salt and knead on medium speed, adding the rest of the water (you may need a little less or more): the dough should be elastic, as soft as an earlobe but not sticky. Knead for at least 10 minutes."
+      },
+      "active_min": 5,
+      "original_time": "Continuate ad impastare per almeno 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Forma una sfera e girala in una ciotola ampia non metallica con 2 cucchiai d'olio, così si unge tutta. Copri e lascia lievitare nel forno spento con la luce accesa per 45 minuti.",
+        "en": "Shape a ball and turn it in a wide non-metal bowl with 2 tablespoons of oil to coat it all over. Cover and let it rise in the switched-off oven with the light on for 45 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 45,
+      "original_time": "mettete a lievitare in forno spento, con la luce accesa, per 45 minuti"
+    },
+    {
+      "text": {
+        "it": "Forma un rotolo ben chiuso, giralo in verticale e arrotolalo su se stesso fino a ottenere una sfera; falla scivolare sul piano premendo appena perché la base diventi liscia.",
+        "en": "Shape a tightly sealed log, turn it upright and roll it up on itself into a ball; slide it across the work surface, pressing lightly, so the base becomes smooth."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Mettila sulla teglia con carta forno e incidi una croce ampia, profonda almeno 1,5 cm. Inforna subito a forno freddo con una ciotolina di acqua bollente sul fondo, accendi a 200 °C e cuoci 45 minuti. Fai raffreddare su una gratella.",
+        "en": "Put it on the tray lined with baking paper and cut a wide cross at least 1.5 cm deep. Put it straight into the cold oven with a small bowl of boiling water on the bottom, turn on to 200 °C and bake for 45 minutes. Cool on a rack."
+      },
+      "active_min": 3,
+      "passive_min": 45,
+      "original_time": "Accendete a 200°C e regolate il timer a 45 minuti."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Pane veloce infornato a freddo_con strutto.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-pane_veloce_infornato_a_f...",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Is Cooking Passion, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

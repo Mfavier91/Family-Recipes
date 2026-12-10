@@ -1,0 +1,95 @@
+{
+  "id": "cavolo-cappuccio-o-verza-al-forno",
+  "title": {
+    "it": "Cavolo cappuccio o verza al forno",
+    "en": "Oven-roasted cabbage"
+  },
+  "description": {
+    "it": "Cavolo tagliato sottile, condito con olio, sale e pepe e cotto in forno finché è un po' bruno e croccante.",
+    "en": "Finely shredded cabbage dressed with oil, salt and pepper and roasted until slightly browned and crisp."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 5,
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "cabbage",
+      "grams": 1000,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cavolo cappuccio (verde o viola) o un cavolo verza",
+      "note": {
+        "it": "verde o viola, o un cavolo verza",
+        "en": "green or red, or a Savoy cabbage"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "qualche cucchiaio di olio E.V.O."
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale e pepe q.b."
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "sale e pepe q.b."
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Togli le 2 foglie esterne del cavolo e taglialo a metà (per controllare che non ci siano ospiti indesiderati). Sciacqualo velocemente sotto l'acqua corrente e sgocciolalo il più possibile.",
+        "en": "Remove the 2 outer leaves of the cabbage and cut it in half (to check for unwanted guests). Rinse it quickly under running water and drain it as well as possible."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Taglia la parte fogliosa a striscioline sottili e condiscila a crudo con olio, sale e pepe.",
+        "en": "Cut the leafy part into fine shreds and dress it raw with oil, salt and pepper."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 10
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Stendilo in uno strato sottile su una teglia larga e cuoci in forno già caldo a 180 °C per circa mezz'ora, mescolando a metà cottura. È pronto quando è leggermente brunito e un po' croccante.",
+        "en": "Spread it in a thin layer on a wide tray and roast in a preheated oven at 180 °C for about half an hour, stirring halfway. It is ready when slightly browned and a little crisp."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "per circa mezz'ora a 180 gradi"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel microonde: potenza al 40% combinata con il grill, per una ventina di minuti, mescolando a metà cottura.",
+      "en": "In the microwave: 40% power combined with the grill, for about twenty minutes, stirring halfway."
+    },
+    {
+      "it": "Il testo dice per 4-6 persone.",
+      "en": "The original says it serves 4–6."
+    }
+  ],
+  "source": {
+    "file": "verdure/AAA Cavolo verza al forno.doc"
+  },
+  "reviewed": false
+}

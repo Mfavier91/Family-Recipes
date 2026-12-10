@@ -1,0 +1,170 @@
+{
+  "id": "meringata-allo-zabaione",
+  "title": {
+    "it": "Meringata allo zabaione",
+    "en": "Zabaione meringue gateau"
+  },
+  "description": {
+    "it": "Due dischi di meringa racchiudono una spuma di zabaione dello zio Piero, panna e albumi montati, con briciole di meringa in mezzo. Si tiene in freezer.",
+    "en": "Two meringue discs enclosing a mousse of Uncle Piero's zabaione, whipped cream and egg whites, with meringue crumbs in the middle. Kept in the freezer."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "meringata",
+      "meringate"
+    ],
+    "en": [
+      "gateau",
+      "gateaux"
+    ]
+  },
+  "equipment": [
+    "hand-mixer",
+    "baking-tray",
+    "cake-ring"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Dischi di meringa",
+        "en": "Meringue discs"
+      }
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 105,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 albumi"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 150,
+      "original": "150 zucchero"
+    },
+    {
+      "heading": {
+        "it": "Spuma allo zabaione",
+        "en": "Zabaione mousse"
+      }
+    },
+    {
+      "recipe": "zabaione",
+      "grams": 405,
+      "estimated": true,
+      "original": "Zabaione dello Zio Piero con 6 tuorli, 120 g zucchero, 170 g marsala, 18 g amido di mais"
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 600,
+      "original": "600 g di panna montata (oppure 400 di panna e 200 di mascarpone)",
+      "note": {
+        "it": "oppure 400 g di panna e 200 g di mascarpone",
+        "en": "or 400 g cream and 200 g mascarpone"
+      }
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 busta di vanillina"
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 105,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 chiare montate a neve"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai abbondanti di zucchero"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Monta gli albumi con lo zucchero a neve fermissima e forma 2 dischi di meringa sulla carta forno, un po' più grandi del dolce.",
+        "en": "Whisk the egg whites with the sugar to very stiff peaks and shape 2 meringue discs on baking paper, a little larger than the finished dessert."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Cuoci a 100 °C finché sono asciutti, senza farli colorare, e lasciali raffreddare.",
+        "en": "Bake at 100 °C until dry, without letting them colour, and leave to cool."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Ritaglia i dischi con l'anello d'acciaio della misura del dolce, tenendo da parte ritagli e briciole. Metti un disco sul piatto da dolce, sul fondo dell'anello, e mettilo in freezer.",
+        "en": "Trim the discs with the steel ring the size of the dessert, keeping the offcuts and crumbs. Place one disc on the cake plate, inside the ring, and put it in the freezer."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Prepara lo zabaione dello zio Piero (con 6 tuorli) e lascialo raffreddare.",
+        "en": "Make Uncle Piero's zabaione (with 6 yolks) and let it cool."
+      },
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Monta la panna e, a parte, i 3 albumi a neve con lo zucchero. Unisci allo zabaione la panna, la vanillina e gli albumi, mescolando delicatamente.",
+        "en": "Whip the cream and, separately, whisk the 3 egg whites with the sugar. Gently fold the cream, vanillin and egg whites into the zabaione."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 2
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Versa metà della spuma nell'anello, cospargi con le briciole di meringa e versa il resto. Copri con il secondo disco e metti in freezer.",
+        "en": "Pour half the mousse into the ring, scatter with the meringue crumbs and pour in the rest. Cover with the second disc and freeze."
+      },
+      "active_min": 5,
+      "passive_min": 360
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per lo zabaione il foglio rimanda allo zabaione dello zio Piero (in internet c'è il video), qui in dose e mezza.",
+      "en": "For the zabaione the sheet refers to Uncle Piero's zabaione (there is a video online), here at one and a half times the quantity."
+    },
+    {
+      "it": "Il foglio non dice come cuocere i dischi: tempo e temperatura sono presi dalla meringata (100 °C per almeno 1 ora).",
+      "en": "The sheet doesn't say how to bake the discs: time and temperature come from the meringue gateau recipe (100 °C for at least 1 hour)."
+    },
+    {
+      "it": "Per gli albumi usa quelli avanzati dai tuorli dello zabaione.",
+      "en": "Use the whites left over from the zabaione yolks."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/semifreddi meringate/meringata allo zabaione.doc"
+  },
+  "reviewed": false
+}

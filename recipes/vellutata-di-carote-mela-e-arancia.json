@@ -1,0 +1,137 @@
+{
+  "id": "vellutata-di-carote-mela-e-arancia",
+  "title": {
+    "it": "Vellutata di carote, mela e arancia",
+    "en": "Carrot, apple and orange soup"
+  },
+  "description": {
+    "it": "Una vellutata invernale dolce e profumata, con zenzero, miele e un pizzico di peperoncino.",
+    "en": "A sweet, fragrant winter soup with ginger, honey and a pinch of chilli."
+  },
+  "tags": [
+    "primo",
+    "zuppa",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot",
+    "immersion-blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 1000,
+      "original": "1 chilo di Carote"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 400
+    },
+    {
+      "ingredient": "orange",
+      "grams": 250,
+      "original": "250 grammi di Arance, bio, scorza e succo",
+      "note": {
+        "it": "biologiche: servono scorza e succo",
+        "en": "organic: you need both zest and juice"
+      }
+    },
+    {
+      "ingredient": "honey",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaio da tè di Miele"
+    },
+    {
+      "ingredient": "ground-ginger",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "0.5 cucchiaio da tè di Zenzero macinato"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 40
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "grams": 1000,
+      "unit": "ml",
+      "original": "1 litro di Brodo vegetale"
+    },
+    {
+      "ingredient": "chili",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 presa di Peperoncino in polvere",
+      "note": {
+        "it": "in polvere",
+        "en": "ground"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pulisci e taglia a cubetti le carote e le mele; trita finemente la cipolla.",
+        "en": "Peel and dice the carrots and apples; finely chop the onion."
+      },
+      "actions": [
+        {
+          "action": "chop-carrot",
+          "units": 13
+        },
+        {
+          "action": "peel-fruit",
+          "units": 4
+        },
+        {
+          "action": "chop-onion",
+          "units": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti tutto in una pentola capiente con la scorza d'arancia grattugiata, lo zenzero e il peperoncino. Copri con il brodo fino a un dito sopra le verdure, porta a bollore a fuoco medio e cuoci per circa mezz'ora, finché le carote sono ben cotte.",
+        "en": "Put everything in a large pot with the grated orange zest, the ginger and the chilli. Cover with stock to a finger's depth above the vegetables, bring to the boil over a medium heat and cook for about half an hour, until the carrots are very soft."
+      },
+      "active_min": 5,
+      "passive_min": 35,
+      "original_time": "raggiunto il bollore, lasciate cuocere per circa mezz'ora"
+    },
+    {
+      "text": {
+        "it": "Aggiungi il succo d'arancia e il miele e cuoci ancora 5-7 minuti.",
+        "en": "Add the orange juice and honey and cook for another 5–7 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 6,
+      "original_time": "lasciate cuocere per altri 5-7 minuti"
+    },
+    {
+      "text": {
+        "it": "Spegni e frulla con il frullatore a immersione, aggiungendo acqua se la vuoi più liquida. Servi ben calda.",
+        "en": "Turn off the heat and blend with an immersion blender, adding water if you want it thinner. Serve piping hot."
+      },
+      "active_min": 4
+    }
+  ],
+  "tips": [
+    {
+      "it": "Accompagnala con qualche crostino di pane.",
+      "en": "Serve with a few croutons."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/primi in brodo/AAA Ricetta _Vellutata di carote, mela e arancia_.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-vellutata_di_carote_mela_e..",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Quantobasta, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,105 @@
+{
+  "id": "gamberi-marinati-al-finocchio-con-pompelmo",
+  "title": {
+    "it": "Gamberi marinati al finocchio con pompelmo",
+    "en": "Fennel-marinated prawns with grapefruit"
+  },
+  "description": {
+    "it": "Code di gamberone marinate a crudo con limone, aglio, peperoncino e semi di finocchio, servite su fette sottili di pompelmo.",
+    "en": "Raw king prawn tails marinated with lemon, garlic, chilli and fennel seeds, served on thin slices of grapefruit."
+  },
+  "tags": [
+    "antipasto",
+    "pesce",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "king-prawns",
+      "grams": 300,
+      "estimated": true,
+      "original": "Gamberoni",
+      "note": {
+        "it": "code sgusciate e pulite",
+        "en": "tails, peeled and deveined"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "Olio buono",
+      "note": {
+        "it": "di ottima qualità, anche per finire",
+        "en": "a really good one, also for finishing"
+      }
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "Succo di limone"
+    },
+    {
+      "ingredient": "fennel-seeds",
+      "to_taste": true,
+      "original": "Semi di finocchio"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale"
+    },
+    {
+      "ingredient": "chili",
+      "to_taste": true,
+      "original": "Peperoncino"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "Aglio"
+    },
+    {
+      "ingredient": "grapefruit",
+      "grams": 350,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Un pompelmo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Togli il carapace e il filo nero alle code di gambero. Mettile in un contenitore con olio, succo di limone, aglio, sale, peperoncino e semi di finocchio, mescola e copri.",
+        "en": "Remove the shells and the dark vein from the prawn tails. Put them in a container with oil, lemon juice, garlic, salt, chilli and fennel seeds, stir and cover."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Lascia marinare in frigorifero per almeno 6 ore.",
+        "en": "Leave to marinate in the fridge for at least 6 hours."
+      },
+      "passive_min": 360,
+      "original_time": "Lasciar marinare i gamberi per almeno 6 ore"
+    },
+    {
+      "text": {
+        "it": "Taglia il pompelmo a fette sottili e disponile su un piatto. Appoggia sopra le code di gambero e completa con un filo d'olio.",
+        "en": "Cut the grapefruit into thin slices and lay them on a plate. Arrange the prawn tails on top and finish with a drizzle of oil."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Una ricetta inventata da Adeline.",
+      "en": "A recipe invented by Adeline."
+    }
+  ],
+  "source": {
+    "file": "Antipasti/Pesce/Gamberi marinati al finocchio con pompelmo (Ricetta inventata da Adeline).docx",
+    "credit": "Adeline"
+  },
+  "reviewed": false
+}

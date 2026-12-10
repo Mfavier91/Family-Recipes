@@ -1,0 +1,190 @@
+{
+  "id": "torta-cacao-e-cocco",
+  "title": {
+    "it": "Torta cacao e cocco",
+    "en": "Cocoa and coconut cake"
+  },
+  "description": {
+    "it": "Torta al cacao senza glutine con un cuore di cocco e meringa, trovata in rete e rivista dalla mamma.",
+    "en": "A gluten-free cocoa cake with a coconut-meringue centre, found online and reworked by Mum."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "springform",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto al cacao",
+        "en": "Cocoa batter"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 165,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 uova intere"
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 54,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 tuorli"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200
+    },
+    {
+      "ingredient": "cocoa",
+      "grams": 75
+    },
+    {
+      "ingredient": "butter",
+      "grams": 80,
+      "note": {
+        "it": "morbido, poi fuso",
+        "en": "softened, then melted"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 45,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "qualche cucchiaio di latte"
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 150,
+      "original": "150 g di farina (Bi-Aglut per dolci)"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 16,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di lievito"
+    },
+    {
+      "ingredient": "rum",
+      "grams": 57,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bicchierino abbondante di rum"
+    },
+    {
+      "heading": {
+        "it": "Ripieno al cocco",
+        "en": "Coconut filling"
+      }
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 105,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 albumi"
+    },
+    {
+      "ingredient": "desiccated-coconut",
+      "grams": 150,
+      "original": "150 g di cocco disidratato"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 100
+    },
+    {
+      "ingredient": "vanilla",
+      "to_taste": true,
+      "original": "aroma vaniglia"
+    },
+    {
+      "ingredient": "potato-starch",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di fecola"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 155,
+      "unit": "ml",
+      "estimated": true,
+      "original": "da ½ a 1 bicchiere di latte"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Ripieno: bagna il cocco con il latte e lascialo riposare, aggiungendo altro latte se serve.",
+        "en": "Filling: moisten the coconut with the milk and let it stand, adding more milk if needed."
+      },
+      "active_min": 2,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Torta: monta le uova e i tuorli con lo zucchero. Aggiungi, setacciandoli, il cacao e la farina, alternandoli con il latte, il rum e il burro fuso. Per ultimo unisci il lievito.",
+        "en": "Cake: whisk the eggs and yolks with the sugar. Sift in the cocoa and flour, alternating with the milk, rum and melted butter. Add the baking powder last."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 3
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Monta gli albumi con lo zucchero e la vaniglia e, quando sono quasi pronti, aggiungi la fecola. Unisci il cocco.",
+        "en": "Whisk the whites with the sugar and vanilla and, when almost stiff, add the potato starch. Fold in the coconut."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "In uno stampo imburrato e infarinato versa metà dell'impasto al cacao, poi il ripieno al cocco e infine il resto dell'impasto. Cuoci a 180 °C per 50 minuti.",
+        "en": "In a buttered and floured tin pour half the cocoa batter, then the coconut filling, then the rest of the batter. Bake at 180 °C for 50 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 50,
+      "original_time": "Ho cotto a 180° per 50'"
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/AAA_Torta cacao e cocco.doc"
+  },
+  "reviewed": false
+}

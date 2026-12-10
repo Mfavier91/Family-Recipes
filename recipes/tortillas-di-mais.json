@@ -1,0 +1,103 @@
+{
+  "id": "tortillas-di-mais",
+  "title": {
+    "it": "Tortillas di mais",
+    "en": "Corn tortillas"
+  },
+  "description": {
+    "it": "Tortillas semplicissime con farina di mais precotta, cotte su piastra rovente.",
+    "en": "Very simple tortillas made with precooked maize flour, cooked on a scorching-hot griddle."
+  },
+  "tags": [
+    "mondo",
+    "pane",
+    "senza-glutine",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "servings_unit": {
+    "it": [
+      "tortilla",
+      "tortillas"
+    ],
+    "en": [
+      "tortilla",
+      "tortillas"
+    ]
+  },
+  "equipment": [
+    "rolling-pin",
+    "grill-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "precooked-corn-flour",
+      "grams": 100,
+      "original": "100 g farina PAN"
+    },
+    {
+      "ingredient": "water",
+      "grams": 150,
+      "unit": "g"
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di olio di semi"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "poco sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Impasta la farina con l'acqua, l'olio e un po' di sale e forma delle palline.",
+        "en": "Mix the flour with the water, oil and a little salt and shape into small balls."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Stendi le palline in dischi sottili.",
+        "en": "Roll the balls out into thin discs."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Cuoci le tortillas su una piastra rovente, girandole, finché sono cotte da entrambi i lati.",
+        "en": "Cook the tortillas on a scorching-hot griddle, turning them, until cooked on both sides."
+      },
+      "actions": [
+        {
+          "action": "cook-crepe",
+          "units": 4
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "it": "Servile con fagioli alla messicana: un soffritto con peperoncino, pomodoro e fagioli in scatola.",
+      "en": "Serve with Mexican-style beans: a soffritto with chilli, tomato and canned beans."
+    },
+    {
+      "it": "La farina PAN è farina di mais bianco precotta (quella delle arepas), non la normale farina da polenta.",
+      "en": "P.A.N. is precooked white maize flour (the one used for arepas), not ordinary polenta flour."
+    }
+  ],
+  "source": {
+    "file": "Kebab, tortillas e falafel/AAA Tortillas.odt"
+  },
+  "reviewed": false
+}

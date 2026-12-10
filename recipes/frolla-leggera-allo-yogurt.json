@@ -1,0 +1,112 @@
+{
+  "id": "frolla-leggera-allo-yogurt",
+  "title": {
+    "it": "Frolla leggera allo yogurt (senza glutine)",
+    "en": "Light gluten-free yoghurt pastry"
+  },
+  "description": {
+    "it": "Finta frolla con yogurt e olio, molto più leggera di quella vera: buona base per crostate con vari ripieni.",
+    "en": "A mock shortcrust made with yoghurt and oil, much lighter than the real thing: a good base for tarts with many fillings."
+  },
+  "tags": [
+    "dolce",
+    "base",
+    "senza-glutine",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "dose di frolla",
+      "dosi di frolla"
+    ],
+    "en": [
+      "batch of pastry",
+      "batches of pastry"
+    ]
+  },
+  "yield_g": 560,
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredient": "yogurt",
+      "grams": 100,
+      "note": {
+        "it": "naturale o al limone",
+        "en": "plain or lemon"
+      }
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 46,
+      "unit": "ml",
+      "estimated": true,
+      "original": "¼ di bicchiere di olio"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 100
+    },
+    {
+      "ingredient": "egg",
+      "grams": 33,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo piccolino"
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 280
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di lievito"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "la scorza grattugiata di un limone"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lavora l'uovo con lo zucchero, poi unisci lo yogurt, l'olio e la scorza di limone e amalgama.",
+        "en": "Beat the egg with the sugar, then add the yoghurt, oil and lemon zest and mix."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Incorpora la farina setacciata con il lievito e impasta a mano fino a ottenere un impasto liscio e morbido. Avvolgilo nella pellicola e lascialo in frigo per circa mezz'ora.",
+        "en": "Work in the flour sifted with the baking powder and knead by hand into a smooth, soft dough. Wrap in cling film and chill for about half an hour."
+      },
+      "active_min": 5,
+      "passive_min": 30,
+      "original_time": "lasciare in frigorifero per mezz'oretta"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Non è buona come la vera frolla, ovviamente, ma è molto più leggera e si può usare con tanti ripieni.",
+      "en": "It's not as good as real shortcrust, of course, but it is much lighter and works with many fillings."
+    },
+    {
+      "it": "Per stenderla facilmente mettila tra un foglio di carta forno infarinato e un foglio di pellicola.",
+      "en": "To roll it out easily, put it between a sheet of floured baking paper and a sheet of cling film."
+    },
+    {
+      "it": "Varianti della mamma (dalla torta di mele coperta): 100 g di vino bianco al posto dello yogurt, burro al posto dell'olio, farina Mix C al posto della Bi-Aglut per una versione senza lattosio. Lì scrive anche «¼ di bicchiere di olio (100 g)», il doppio della stima usata qui.",
+      "en": "Mum's variations (from the covered apple pie): 100 g of white wine instead of the yoghurt, butter instead of the oil, Mix C flour instead of Bi-Aglut for a lactose-free version. There she also writes \"¼ glass of oil (100 g)\", twice the estimate used here."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Crostate con frutta marmellata crema riso grano/CROSTATA DI RISO AL LIMONE (contiene buona base finta frolla  leggera per ripieni).doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,236 @@
+{
+  "id": "strudel-di-mele",
+  "title": {
+    "it": "Strudel di mele della sorella di Marcello",
+    "en": "Marcello's sister's apple strudel"
+  },
+  "description": {
+    "it": "Strudel con la pasta tirata sottilissima a mano e un ripieno di mele, uvetta e liquore. Ricetta arrivata per posta nel 1975.",
+    "en": "Strudel with hand-stretched paper-thin pastry and a filling of apples, raisins and liqueur. A recipe that arrived by post in 1975."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "strudel grande",
+      "strudel grandi"
+    ],
+    "en": [
+      "large strudel",
+      "large strudels"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "rolling-pin",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "apple",
+      "grams": 1000
+    },
+    {
+      "ingredient": "raisins",
+      "grams": 100
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 188,
+      "estimated": true,
+      "original": "200 g di zucchero meno 1 cucchiaio"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 limone"
+    },
+    {
+      "ingredient": "rum",
+      "grams": 48,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bicchierino di brandy o di rum",
+      "note": {
+        "it": "o brandy",
+        "en": "or brandy"
+      }
+    },
+    {
+      "ingredient": "walnuts",
+      "to_taste": true,
+      "original": "pinoli, noci, frutta secca in genere e a piacere (si può omettere se non c'è)",
+      "note": {
+        "it": "o pinoli o altra frutta secca; facoltativi",
+        "en": "or pine nuts or other nuts; optional"
+      }
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai abbondanti di pan grattato"
+    },
+    {
+      "heading": {
+        "it": "Pasta",
+        "en": "Pastry"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 250,
+      "original": "farina 250g"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50
+    },
+    {
+      "ingredient": "water",
+      "grams": 90,
+      "unit": "ml",
+      "estimated": true,
+      "original": "½ bicchiere scarso di acqua"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di zucchero (preso dai 200 g)"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di sale"
+    },
+    {
+      "heading": {
+        "it": "Per la superficie",
+        "en": "For the top"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "un poco di burro per pennellare lo strudel"
+    },
+    {
+      "ingredient": "sugar",
+      "to_taste": true,
+      "original": "zucchero per cospargere"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sbuccia le mele, tagliale a pezzetti e mettile a macerare con lo zucchero (tranne 1 cucchiaio), il succo di limone, il liquore, l'uvetta e l'eventuale frutta secca.",
+        "en": "Peel the apples, cut them into small pieces and leave them to steep with the sugar (except 1 tablespoon), the lemon juice, liqueur, raisins and any nuts."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 10
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Per la pasta scalda in un tegame il burro con l'acqua finché il burro è sciolto. Versalo nella farina con l'uovo, il cucchiaio di zucchero e il sale, e impasta molto bene. Sbatti a lungo la pasta contro il tavolo perché diventi elastica.",
+        "en": "For the pastry, warm the butter with the water in a pan until the butter has melted. Pour it into the flour with the egg, the tablespoon of sugar and the salt, and knead very well. Slap the dough against the table for a long time so it becomes elastic."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.5
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Lascia riposare la pasta coperta da una zuppiera calda per almeno mezz'ora.",
+        "en": "Let the dough rest under a warm upturned bowl for at least half an hour."
+      },
+      "passive_min": 30,
+      "original_time": "Far riposare la pasta coperta da una zuppiera calda per almeno ½ ora"
+    },
+    {
+      "text": {
+        "it": "Stendi la pasta con il mattarello su una tovaglia infarinata e tirala in una sfoglia sottilissima: attraverso la pasta si deve vedere il disegno della tovaglia.",
+        "en": "Roll the dough out on a floured tablecloth and stretch it into a paper-thin sheet: you should see the pattern of the cloth through it."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Unisci il pangrattato al ripieno per assorbire il sugo che si è formato. Distribuisci il ripieno sulla sfoglia lasciando tutto intorno un bordo di qualche centimetro.",
+        "en": "Stir the breadcrumbs into the filling to soak up the juice that has formed. Spread the filling over the pastry, leaving a border of a few centimetres all round."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Aiutandoti con la tovaglia, arrotola lo strudel e chiudi bene le estremità. Sempre con la tovaglia, trasferiscilo su una teglia rivestita di carta forno. Spennellalo di burro e cospargilo di zucchero.",
+        "en": "Using the cloth to help you, roll up the strudel and seal the ends well. Again with the cloth, move it onto a tray lined with baking paper. Brush with butter and sprinkle with sugar."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Cuoci a 180 °C per circa un'ora.",
+        "en": "Bake at 180 °C for about an hour."
+      },
+      "passive_min": 60,
+      "original_time": "Cuocere a 180° per circa un'ora"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma ha ricevuto questa ricetta per posta nel 1975 da una sua coetanea mai conosciuta, sorella di Marcello, uno studente di medicina che in campeggio al mare aveva fatto amicizia con i suoi genitori e aveva saputo della sua passione di bambina per la pasticceria.",
+      "en": "Mum received this recipe by post in 1975 from a girl her own age she never met, the sister of Marcello, a medical student who had befriended her parents at a seaside campsite and heard about her childhood passion for baking."
+    },
+    {
+      "it": "La mamma di solito divide a metà sia il ripieno sia la pasta e fa 2 strudel piccoli: li trova più maneggevoli.",
+      "en": "Mum usually halves both the filling and the pastry and makes 2 small strudels: she finds them easier to handle."
+    },
+    {
+      "it": "Volendo si può ungere la sfoglia di burro fuso prima di farcirla; la mamma lo evita per motivi dietetici. L'esterno dello strudel invece va imburrato.",
+      "en": "If you like, brush the pastry sheet with melted butter before filling it; Mum skips this to keep it lighter. The outside of the strudel, though, must be buttered."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Rotoli Tronchetti Strudel/AAA Lo Strudel di mele della sorella di Marcello.doc",
+    "credit": "La sorella di Marcello"
+  },
+  "reviewed": false
+}

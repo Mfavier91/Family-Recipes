@@ -1,0 +1,149 @@
+{
+  "id": "risotto-ai-topinambur",
+  "title": {
+    "it": "Risotto ai topinambur",
+    "en": "Jerusalem artichoke risotto"
+  },
+  "description": {
+    "it": "Risotto con topinambur a dadini, mantecato con le sottilette e profumato con prezzemolo e buccia di limone.",
+    "en": "Risotto with diced Jerusalem artichokes, made creamy with cheese slices and scented with parsley and lemon zest."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan",
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "jerusalem-artichoke",
+      "grams": 400,
+      "note": {
+        "it": "peso da puliti",
+        "en": "trimmed weight"
+      }
+    },
+    {
+      "ingredient": "risotto-rice",
+      "grams": 315,
+      "estimated": true,
+      "original": "9 pugni di riso"
+    },
+    {
+      "ingredient": "shallot",
+      "grams": 45,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 scalogno grande o 2 piccoli"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "poco burro"
+    },
+    {
+      "ingredient": "white-wine",
+      "to_taste": true,
+      "original": "vino bianco"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "succo limone"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "poco prezzemolo tritato con poca buccia di limone"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "to_taste": true,
+      "original": "poca buccia di limone"
+    },
+    {
+      "ingredient": "cheese-slices",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un paio di sottilette"
+    },
+    {
+      "ingredient": "grana-padano",
+      "to_taste": true,
+      "original": "grana (per chi lo desidera)"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "stock-cube",
+      "to_taste": true,
+      "original": "dadi"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pela i topinambur e tienili in acqua acidulata con succo di limone. Tagliali a dadini e saltali in poco olio. Sfuma con vino bianco, aggiungi acqua bollente e cuocili bene.",
+        "en": "Peel the Jerusalem artichokes and keep them in water acidulated with lemon juice. Dice them and sauté them in a little oil. Add a splash of white wine, then boiling water, and cook them through."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 4
+        }
+      ],
+      "active_min": 5,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "In un tegame soffriggi lo scalogno tritato in olio e burro con poco pepe. Aggiungi il riso, tostalo e sfuma con il vino.",
+        "en": "In a wide pan fry the chopped shallot in oil and butter with a little pepper. Add the rice, toast it and pour in some wine."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 0.4
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Unisci il dado, i topinambur cotti e acqua calda poco alla volta e porta a cottura.",
+        "en": "Add the stock cube, the cooked Jerusalem artichokes and hot water a little at a time, and cook until done."
+      },
+      "active_min": 16
+    },
+    {
+      "text": {
+        "it": "Manteca con le sottilette, aggiungi un po' di prezzemolo tritato con la buccia di limone e servi, con grana grattugiato a parte per chi lo vuole.",
+        "en": "Stir in the cheese slices until creamy, add a little parsley chopped with lemon zest and serve, with grated Grana on the side for anyone who wants it."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Giudizio della mamma: «BUONO».",
+      "en": "Mum's verdict: \"GOOD\"."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/riso risotto sformati di riso/AAA Risotto ai topinambur.odt"
+  },
+  "reviewed": false
+}

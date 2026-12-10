@@ -1,0 +1,117 @@
+{
+  "id": "uccellini-scappati",
+  "title": {
+    "it": "Uccellini scappati (involtini di lonza classici)",
+    "en": "Uccellini scappati (classic pork loin rolls)"
+  },
+  "description": {
+    "it": "Involtini di fettine di lonza o coppa con salvia e affettato, rosolati con aglio e rosmarino e cotti nel vino bianco. Da servire con la polenta.",
+    "en": "Rolls of thin pork loin or neck slices with sage and cured meat, browned with garlic and rosemary and cooked in white wine. Serve with polenta."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-loin-slices",
+      "grams": 480,
+      "unit": "piece",
+      "estimated": true,
+      "original": "fettine sottili di lonza o coppa",
+      "note": {
+        "it": "o di coppa",
+        "en": "or pork neck"
+      }
+    },
+    {
+      "ingredient": "cooked-ham",
+      "grams": 100,
+      "estimated": true,
+      "original": "prosciutto cotto o mortadella o pancetta tritata",
+      "note": {
+        "it": "o mortadella o pancetta tritata",
+        "en": "or mortadella or chopped pancetta"
+      }
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "salvia"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "aglio"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "rosmarino (solo nel procedimento)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 100,
+      "unit": "ml",
+      "estimated": true,
+      "original": "vino bianco"
+    },
+    {
+      "ingredient": "meat-stock",
+      "to_taste": true,
+      "original": "Se asciugasse troppo unire altro vino e brodo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Su ogni fettina di carne metti un pezzetto di salvia, un po' di affettato, sale e pepe. Arrotola e ferma gli involtini a coppie con uno stuzzicadenti.",
+        "en": "On each slice of meat put a small piece of sage, a little cured meat, salt and pepper. Roll up and secure the rolls in pairs with a cocktail stick."
+      },
+      "actions": [
+        {
+          "action": "roll-involtini",
+          "units": 16
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Rosola gli involtini in poco olio con aglio e rosmarino, poi togli l'aglio.",
+        "en": "Brown the rolls in a little oil with garlic and rosemary, then remove the garlic."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Bagna con il vino bianco, copri e porta a cottura. Se si asciuga troppo aggiungi altro vino e un po' di brodo. Servi con la polenta.",
+        "en": "Pour in the white wine, cover and cook through. If it dries out too much, add more wine and a little stock. Serve with polenta."
+      },
+      "active_min": 3,
+      "passive_min": 20
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA Involtini di lonza classici o uccellini scappati.doc"
+  },
+  "reviewed": false
+}

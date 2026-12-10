@@ -1,0 +1,106 @@
+{
+  "id": "crema-yogurt-e-ricotta-al-limone",
+  "title": {
+    "it": "Crema di yogurt e ricotta al limone",
+    "en": "Lemon yoghurt and ricotta cream"
+  },
+  "description": {
+    "it": "Crema fredda e leggera di yogurt e ricotta profumata al limone, rassodata con un po' di colla di pesce.",
+    "en": "A light, cold cream of yoghurt and ricotta scented with lemon, set with a little gelatine."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine"
+  ],
+  "servings": 15,
+  "equipment": [
+    "microwave",
+    "ramekins"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "yogurt",
+      "grams": 500,
+      "note": {
+        "it": "già zuccherato",
+        "en": "sweetened"
+      }
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 500
+    },
+    {
+      "ingredient": "gelatine-sheets",
+      "grams": 5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 o 3 fogli di colla di pesce (dipende dalla marca: paneangeli 2, altre 3)"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "buccia di 1 limone non trattato"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di zucchero"
+    },
+    {
+      "ingredient": "vanillin",
+      "to_taste": true,
+      "original": "vanillina"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Frulla lo zucchero con la buccia del limone (solo la parte gialla), oppure grattugia la buccia. Mettili in una ciotola con la ricotta e la vanillina e lavora bene finché è uniforme.",
+        "en": "Blend the sugar with the lemon peel (yellow part only), or grate the zest. Put them in a bowl with the ricotta and vanillin and work until smooth."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Ammolla la colla di pesce in poca acqua in un contenitore adatto al microonde e abbastanza grande da contenere poi lo yogurt.",
+        "en": "Soak the gelatine in a little water in a microwave-safe container large enough to take the yoghurt later."
+      },
+      "active_min": 1,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Quando è morbida elimina l'acqua in eccesso (lasciane qualche cucchiaio) e scaldala nel microonde a poco a poco finché si scioglie, senza farla bollire o si rovina.",
+        "en": "When it is soft pour off the excess water (leave a few spoonfuls) and heat it in the microwave a little at a time until it dissolves, without letting it boil or it will spoil."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Unisci lo yogurt alla gelatina un po' alla volta, mescolando bene, poi versa tutto nella ricotta e amalgama. Distribuisci nelle coppette e metti in frigo a rassodare.",
+        "en": "Stir the yoghurt into the gelatine a little at a time, mixing well, then add it all to the ricotta and combine. Divide between small dishes and chill to set."
+      },
+      "active_min": 10,
+      "passive_min": 240
+    }
+  ],
+  "tips": [
+    {
+      "it": "Calcola 70-80 g a testa: ne vengono 14-15 porzioni.",
+      "en": "Allow 70–80 g per person: it makes 14–15 servings."
+    },
+    {
+      "it": "Servi con frutta fresca, caramello, cioccolato o marmellata.",
+      "en": "Serve with fresh fruit, caramel, chocolate or jam."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/creme - budini - panna cotta -creme brulè/AAA Crema yogurt e ricotta al limone.docx"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,172 @@
+{
+  "id": "lonzino-speziato",
+  "title": {
+    "it": "Lonzino speziato",
+    "en": "Spiced cured pork loin"
+  },
+  "description": {
+    "it": "Un salume fatto in casa: lonza di maiale messa sotto sale e zucchero per due giorni, poi ricoperta di erbe e spezie in polvere e lasciata stagionare in frigorifero per una settimana.",
+    "en": "A homemade cured meat: pork loin buried in salt and sugar for two days, then coated in powdered herbs and spices and left to cure in the fridge for a week."
+  },
+  "tags": [
+    "antipasto",
+    "carne",
+    "senza-glutine"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "lonzino",
+      "lonzini"
+    ],
+    "en": [
+      "cured loin",
+      "cured loins"
+    ]
+  },
+  "ingredients": [
+    {
+      "ingredient": "pork-loin",
+      "grams": 1200
+    },
+    {
+      "heading": {
+        "it": "Per la salatura",
+        "en": "For the cure"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 500,
+      "note": {
+        "it": "fino",
+        "en": "fine"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 700
+    },
+    {
+      "heading": {
+        "it": "Misto di aromi secchi in polvere",
+        "en": "Powdered dried herbs and spices"
+      }
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "rosmarino",
+      "note": {
+        "it": "secco",
+        "en": "dried"
+      }
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "salvia",
+      "note": {
+        "it": "secca",
+        "en": "dried"
+      }
+    },
+    {
+      "ingredient": "bay-leaf",
+      "to_taste": true,
+      "original": "alloro",
+      "note": {
+        "it": "secco",
+        "en": "dried"
+      }
+    },
+    {
+      "ingredient": "thyme",
+      "to_taste": true,
+      "original": "timo",
+      "note": {
+        "it": "secco",
+        "en": "dried"
+      }
+    },
+    {
+      "ingredient": "marjoram",
+      "to_taste": true,
+      "original": "maggiorana",
+      "note": {
+        "it": "secca",
+        "en": "dried"
+      }
+    },
+    {
+      "ingredient": "tarragon",
+      "to_taste": true,
+      "original": "dragoncello",
+      "note": {
+        "it": "secco",
+        "en": "dried"
+      }
+    },
+    {
+      "ingredient": "allspice",
+      "to_taste": true,
+      "original": "pimento oppue un peperoncino",
+      "note": {
+        "it": "oppure un peperoncino",
+        "en": "or a chilli"
+      }
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un bel cucchiaio di pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sgrassa la carne e togli tutte le pellicine.",
+        "en": "Trim the fat off the meat and remove all the membranes."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Mescola sale e zucchero, copri completamente la carne con la miscela e lasciala in frigorifero per 2 giorni.",
+        "en": "Mix the salt and sugar, cover the meat completely with the mixture and leave it in the fridge for 2 days."
+      },
+      "active_min": 5,
+      "passive_min": 2880,
+      "original_time": "lasciare in frigorifero per 2 giorni"
+    },
+    {
+      "text": {
+        "it": "Lava la carne, butta il liquido che si è formato e asciugala con cura. Trita molto finemente le erbe e le spezie fino a ridurle in polvere.",
+        "en": "Rinse the meat, discard the liquid that has formed and dry it carefully. Grind the herbs and spices very finely to a powder."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Massaggia la carne con il misto di aromi, che deve ricoprirla tutta. Avvolgila nella carta da cucina e mettila in frigorifero per una settimana.",
+        "en": "Rub the spice mix all over the meat so it is completely covered. Wrap it in kitchen paper and put it in the fridge for a week."
+      },
+      "active_min": 5,
+      "passive_min": 10080,
+      "original_time": "ponete in frigorigero per una settimana"
+    }
+  ],
+  "tips": [
+    {
+      "it": "È un classico di casa e un esercizio divertente: fare in casa qualcosa che assomiglia a un salume. Va assolutamente provato!",
+      "en": "A household classic and a fun exercise: making something like a cured sausage at home. You really must try it!"
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA Il Lonzino Speziato.doc",
+    "credit": "Filippo (da un blog)"
+  },
+  "reviewed": false
+}

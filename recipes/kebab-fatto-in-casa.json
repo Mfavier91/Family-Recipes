@@ -1,0 +1,222 @@
+{
+  "id": "kebab-fatto-in-casa",
+  "title": {
+    "it": "Kebab fatto in casa",
+    "en": "Homemade kebab"
+  },
+  "description": {
+    "it": "Un rotolo di vitello speziato cotto in forno, tagliato a striscioline e servito nel pane con salsa allo yogurt e verdure.",
+    "en": "A spiced veal roll baked in the oven, cut into thin strips and served in bread with yoghurt sauce and vegetables."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "mondo",
+    "forno"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "sandwich",
+      "sandwiches"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Per la carne",
+        "en": "For the meat"
+      }
+    },
+    {
+      "ingredient": "veal-fillet",
+      "grams": 300,
+      "note": {
+        "it": "a fette",
+        "en": "sliced"
+      }
+    },
+    {
+      "ingredient": "minced-veal",
+      "grams": 200
+    },
+    {
+      "ingredient": "cumin",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di cumino"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 15,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di sale"
+    },
+    {
+      "ingredient": "thyme",
+      "grams": 3,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di timo",
+      "note": {
+        "it": "secco",
+        "en": "dried"
+      }
+    },
+    {
+      "ingredient": "paprika",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di paprika piccante",
+      "note": {
+        "it": "piccante",
+        "en": "hot"
+      }
+    },
+    {
+      "ingredient": "rosemary",
+      "grams": 3,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di rosmarino",
+      "note": {
+        "it": "secco, tritato",
+        "en": "dried, chopped"
+      }
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di pepe"
+    },
+    {
+      "ingredient": "paprika",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di paprika dolce",
+      "note": {
+        "it": "dolce",
+        "en": "sweet"
+      }
+    },
+    {
+      "heading": {
+        "it": "Pane",
+        "en": "Bread"
+      }
+    },
+    {
+      "recipe": "pane-per-kebab",
+      "grams": 1070,
+      "estimated": true,
+      "original": "il pane (700 g di farina)"
+    },
+    {
+      "heading": {
+        "it": "Per il ripieno",
+        "en": "For the filling"
+      }
+    },
+    {
+      "ingredient": "yogurt",
+      "to_taste": true,
+      "original": "Salsa allo yogurt",
+      "note": {
+        "it": "come salsa allo yogurt",
+        "en": "as yoghurt sauce"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "to_taste": true,
+      "original": "Anelli di cipolla",
+      "note": {
+        "it": "ad anelli",
+        "en": "in rings"
+      }
+    },
+    {
+      "ingredient": "lettuce",
+      "to_taste": true,
+      "original": "Insalata"
+    },
+    {
+      "ingredient": "red-cabbage",
+      "to_taste": true,
+      "original": "Cavolo rosso"
+    },
+    {
+      "ingredient": "tomatoes",
+      "to_taste": true,
+      "original": "Pomodori"
+    },
+    {
+      "ingredient": "cucumber",
+      "to_taste": true,
+      "original": "Cetrioli"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola tutte le spezie in una ciotola. Su un foglio di pellicola disponi le fette di filetto accostate, a formare un rettangolo, e spolverale con metà delle spezie. Distribuisci sopra la carne macinata e cospargila con le spezie rimaste.",
+        "en": "Mix all the spices in a bowl. On a sheet of cling film lay the fillet slices side by side to form a rectangle and dust with half the spices. Spread the minced veal on top and sprinkle with the remaining spices."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Con l'aiuto della pellicola arrotola la carne, chiudi bene le estremità e metti il rotolo in congelatore per un'ora.",
+        "en": "Using the film, roll up the meat, seal the ends well and put the roll in the freezer for an hour."
+      },
+      "active_min": 3,
+      "passive_min": 60,
+      "original_time": "messa in congelatore per un'ora"
+    },
+    {
+      "text": {
+        "it": "Togli la pellicola e cuoci il rotolo in forno a 175 °C per 35 minuti.",
+        "en": "Remove the film and bake the roll at 175 °C for 35 minutes."
+      },
+      "passive_min": 35,
+      "original_time": "cuocerla in forno, a 175 °C per 35 minuti"
+    },
+    {
+      "text": {
+        "it": "Taglia a metà il rotolo cotto e riducilo a striscioline sottili con un coltello affilato.",
+        "en": "Cut the cooked roll in half and slice it into thin strips with a sharp knife."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Apri i panini e farciscili: prima la salsa allo yogurt, poi la carne e infine le verdure.",
+        "en": "Split the rolls and fill them: first the yoghurt sauce, then the meat and finally the vegetables."
+      },
+      "active_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il documento rimanda a un video. Per la salsa allo yogurt puoi usare quella dei falafel al forno.",
+      "en": "The document refers to a video. For the yoghurt sauce you can use the one from the baked falafel."
+    }
+  ],
+  "source": {
+    "file": "Kebab, tortillas e falafel/AAA Pane e Rotolo di Kebab fatto in casa (video).odt"
+  },
+  "reviewed": false
+}

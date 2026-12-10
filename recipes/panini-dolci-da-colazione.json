@@ -1,0 +1,214 @@
+{
+  "id": "panini-dolci-da-colazione",
+  "title": {
+    "it": "Panini dolci da colazione",
+    "en": "Sweet breakfast rolls"
+  },
+  "description": {
+    "it": "Panini dolci e morbidi alla vaniglia con un preimpasto caldo di acqua, zucchero e burro.",
+    "en": "Soft, sweet vanilla rolls made with a hot pre-dough of water, sugar and butter."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "colazione"
+  ],
+  "servings": 16,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Preimpasto caldo",
+        "en": "Hot pre-dough"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 125,
+      "unit": "ml",
+      "original": "125 ml di acqua bollente",
+      "note": {
+        "it": "bollente",
+        "en": "boiling"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 60
+    },
+    {
+      "ingredient": "butter",
+      "grams": 30,
+      "note": {
+        "it": "a pezzetti",
+        "en": "in small pieces"
+      }
+    },
+    {
+      "heading": {
+        "it": "Preimpasto freddo",
+        "en": "Cold pre-dough"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 9
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "water",
+      "grams": 25,
+      "unit": "ml",
+      "original": "25 ml di acqua tiepida",
+      "note": {
+        "it": "tiepida",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "heading": {
+        "it": "Impasto finale",
+        "en": "Final dough"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di sale"
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 212.5,
+      "original": "425 gr. di farina di forza (metà Manitoba, metà 00)"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 212.5,
+      "original": "425 gr. di farina di forza (metà Manitoba, metà 00)"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Una busta di vanillina"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "Burro fuso per spennellare q.b."
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti gli ingredienti del preimpasto caldo nella ciotola dell'impastatrice e lascia riposare una decina di minuti: burro e zucchero si sciolgono e l'acqua si intiepidisce.",
+        "en": "Put the hot pre-dough ingredients in the mixer bowl and leave for about ten minutes: the butter and sugar melt and the water cools down."
+      },
+      "active_min": 2,
+      "passive_min": 10,
+      "original_time": "lasciar riposare una decina di minuti"
+    },
+    {
+      "text": {
+        "it": "A parte mescola il lievito, i 25 ml di acqua e il cucchiaino di zucchero. Quando comincia a fermentare, aggiungilo nella ciotola.",
+        "en": "Separately mix the yeast, the 25 ml of water and the teaspoon of sugar. When it starts to ferment, add it to the bowl."
+      },
+      "active_min": 2,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Aggiungi l'uovo e mescola circa 1 minuto a velocità media. Con l'impastatrice in movimento aggiungi gradualmente la farina, la vanillina e il sale, fino ad avere un impasto molto morbido e non troppo asciutto.",
+        "en": "Add the egg and mix for about 1 minute on medium speed. With the mixer running, gradually add the flour, vanillin and salt until the dough is very soft and not too dry."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Trasferisci l'impasto sul piano e lavoralo a mano per una decina di minuti.",
+        "en": "Move the dough to the worktop and knead by hand for about ten minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Dividilo in due, forma due pagnotte tonde, copri e lascia riposare mezz'ora.",
+        "en": "Divide it in two, shape two round loaves, cover and leave for half an hour."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "far riposare per una mezz'ora"
+    },
+    {
+      "text": {
+        "it": "Dividi ogni pagnotta in 8 porzioni (12 per panini più piccoli), forma i panini e mettili su una teglia foderata di carta forno. Lasciali lievitare fino al raddoppio.",
+        "en": "Divide each loaf into 8 portions (12 for smaller rolls), shape the rolls and place them on a tray lined with baking paper. Let them rise until doubled."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 16
+        }
+      ],
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Scalda il forno a 180 °C, spennella i panini con burro fuso e cuocili finché sono ben dorati (il tempo varia molto da forno a forno).",
+        "en": "Heat the oven to 180 °C, brush the rolls with melted butter and bake until golden (the time varies a lot between ovens)."
+      },
+      "active_min": 2,
+      "passive_min": 18
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per una crosta più morbida spennellali con altro burro fuso appena sfornati.",
+      "en": "For a softer crust, brush them with more melted butter as soon as they come out of the oven."
+    },
+    {
+      "it": "Per una versione più dolce, a fine cottura spennellali di albume, cospargili di zucchero semolato e rimettili in forno un istante ad asciugare.",
+      "en": "For a sweeter version, at the end brush them with egg white, sprinkle with granulated sugar and put them back in the oven for a moment to dry."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/panini dolci o semidolci/Panini Dolci da colazione.doc",
+    "credit": "panefattoincasa.net"
+  },
+  "reviewed": false
+}

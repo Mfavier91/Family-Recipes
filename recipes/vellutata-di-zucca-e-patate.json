@@ -1,0 +1,84 @@
+{
+  "id": "vellutata-di-zucca-e-patate",
+  "title": {
+    "it": "Vellutata di zucca e patate",
+    "en": "Pumpkin and potato soup"
+  },
+  "description": {
+    "it": "La vellutata più semplice: zucca e patate in parti uguali, cotte in acqua con un dado e frullate.",
+    "en": "The simplest smooth soup: equal parts pumpkin and potato, cooked in water with a stock cube and blended."
+  },
+  "tags": [
+    "primo",
+    "zuppa",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot",
+    "immersion-blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pumpkin",
+      "to_taste": true,
+      "original": "zucca (a pari volume con le patate; io metto un po' di zucca in più, ma veramente di poco)"
+    },
+    {
+      "ingredient": "potato",
+      "to_taste": true,
+      "original": "patate (a pari volume con la zucca)"
+    },
+    {
+      "ingredient": "stock-cube",
+      "grams": 10,
+      "unit": "piece",
+      "estimated": true,
+      "original": "dado vegetale (un dado veg nel procedimento)"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua fino a coprire (a filo)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia a cubetti la zucca e le patate e mettile nella pentola in cui cuocerai la vellutata. Aggiungi acqua fino a coprirle a filo.",
+        "en": "Dice the pumpkin and potatoes and put them in the pot you will cook the soup in. Add water to just cover them."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 10
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti sul fuoco, aggiungi il dado e cuoci finché zucca e patate sono cotte e si sfaldano.",
+        "en": "Put the pot on the heat, add the stock cube and cook until the pumpkin and potatoes are cooked and falling apart."
+      },
+      "active_min": 2,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Frulla tutto e servi.",
+        "en": "Blend everything and serve."
+      },
+      "active_min": 4
+    }
+  ],
+  "tips": [
+    {
+      "it": "Usa zucca e patate in volumi uguali; la mamma mette un po' più di zucca, ma davvero di poco.",
+      "en": "Use equal volumes of pumpkin and potato; Mum puts in a little more pumpkin, but only very slightly."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/primi in brodo/Vellutata di zucca e patate.docx"
+  },
+  "reviewed": false
+}

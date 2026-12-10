@@ -1,0 +1,151 @@
+{
+  "id": "candelotti-con-pesto-di-zucchine-noci-e-mandorle",
+  "title": {
+    "it": "Candelotti con pesto di zucchine, noci e mandorle",
+    "en": "Candelotti with courgette, walnut and almond pesto"
+  },
+  "description": {
+    "it": "Un pesto delicato di zucchine cotte frullate con basilico, noci, mandorle e parmigiano, per la pasta o le bruschette.",
+    "en": "A delicate pesto of cooked courgettes blended with basil, walnuts, almonds and Parmigiano, for pasta or bruschetta."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan",
+    "food-processor",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pasta",
+      "grams": 320,
+      "note": {
+        "it": "candelotti",
+        "en": "candelotti (long tube pasta)"
+      }
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 300
+    },
+    {
+      "ingredient": "onion",
+      "to_taste": true,
+      "original": "della cipolla (solo nel procedimento)"
+    },
+    {
+      "ingredient": "basil",
+      "grams": 30
+    },
+    {
+      "ingredient": "walnuts",
+      "grams": 30,
+      "note": {
+        "it": "più qualcuna tritata per servire",
+        "en": "plus a few chopped for serving"
+      }
+    },
+    {
+      "ingredient": "almonds",
+      "grams": 40,
+      "note": {
+        "it": "più qualcuna tritata per servire",
+        "en": "plus a few chopped for serving"
+      }
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 40,
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 46,
+      "unit": "ml",
+      "estimated": true,
+      "original": "50 millilitri di Olio di oliva (3 cucchiai per cuocere le zucchine)"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di Sale"
+    },
+    {
+      "ingredient": "dried-mint",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 presa di Menta essiccata"
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di Pepe nero"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava le zucchine e tagliale a dadini. Mettile in padella con 3 cucchiai d'olio e un po' di cipolla e cuocile per 10 minuti, poi aggiungi un po' d'acqua, sale e pepe.",
+        "en": "Wash the courgettes and dice them. Put them in a pan with 3 tablespoons of oil and a little onion and cook for 10 minutes, then add a little water, salt and pepper."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 3
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 10,
+      "original_time": "facciamo cuocere per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare le zucchine e frullale con l'olio rimasto, il basilico, la menta, le mandorle e le noci sgusciate. Alla fine unisci il parmigiano grattugiato e mescola bene.",
+        "en": "Let the courgettes cool, then blend them with the remaining oil, the basil, the mint, the almonds and the shelled walnuts. Finally stir in the grated Parmigiano and mix well."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Cuoci i candelotti in abbondante acqua salata, scolali e saltali in padella con il pesto. Servi con una granella di noci e mandorle.",
+        "en": "Cook the candelotti in plenty of salted water, drain them and toss them in the pan with the pesto. Serve sprinkled with chopped walnuts and almonds."
+      },
+      "active_min": 5,
+      "passive_min": 12
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per un pesto più profumato aggiungi qualche fogliolina di menta fresca.",
+      "en": "For a more fragrant pesto add a few fresh mint leaves."
+    },
+    {
+      "it": "Il pesto di zucchine è ottimo anche sulle bruschette.",
+      "en": "The courgette pesto is also very good on bruschetta."
+    },
+    {
+      "it": "La cipolla compare solo nel procedimento, senza quantità; l'elenco non dice se i 3 cucchiai d'olio per la padella facciano parte dei 50 ml.",
+      "en": "The onion appears only in the method, with no amount; the list doesn't say whether the 3 tablespoons of oil for the pan are part of the 50 ml."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo di verdure/AAA _Candelotti con pesto di zucchine noci e mandorle_.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-candelotti_con_pesto_di_zu..",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Fatto in casa è più buono, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

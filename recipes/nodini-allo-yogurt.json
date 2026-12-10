@@ -1,0 +1,144 @@
+{
+  "id": "nodini-allo-yogurt",
+  "title": {
+    "it": "Nodini allo yogurt",
+    "en": "Yoghurt knot rolls"
+  },
+  "description": {
+    "it": "Panini morbidi allo yogurt a forma di nodo, a impasto diretto; dosi per 4 persone.",
+    "en": "Soft yoghurt rolls tied into knots, straight dough method; amounts for 4 people."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 8,
+  "servings_unit": {
+    "it": [
+      "nodino",
+      "nodini"
+    ],
+    "en": [
+      "knot",
+      "knots"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-0",
+      "grams": 200
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 50
+    },
+    {
+      "ingredient": "butter",
+      "grams": 15,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "burro 1 cucchiaio",
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "ingredient": "yogurt",
+      "grams": 75,
+      "note": {
+        "it": "dolce e cremoso",
+        "en": "sweet and creamy"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 75
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 10
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di sale"
+    },
+    {
+      "ingredient": "flour-0",
+      "to_taste": true,
+      "original": "farina e burro per la spianatoia e lo stampo"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Fai la fontana con la farina sulla spianatoia e versa al centro tutti gli ingredienti tranne il burro. Lavora energicamente per circa 15 minuti, aggiungi il burro morbido e lavora ancora una decina di minuti.",
+        "en": "Make a well with the flour on the board and pour all the ingredients except the butter into the centre. Knead vigorously for about 15 minutes, add the soft butter and knead for about 10 more minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.5
+        }
+      ],
+      "active_min": 20
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare 2–3 ore, finché è almeno raddoppiato.",
+        "en": "Let it rise for 2–3 hours, until at least doubled."
+      },
+      "passive_min": 150,
+      "original_time": "lasciare lievitare l'impasto per due-tre ore"
+    },
+    {
+      "text": {
+        "it": "Senza reimpastare, dividi in 8 porzioni circa uguali, allungale a cilindro e annodale.",
+        "en": "Without kneading again, divide into 8 roughly equal portions, roll them into cylinders and tie into knots."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 8
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare ancora 30–40 minuti.",
+        "en": "Let them rise for another 30–40 minutes."
+      },
+      "passive_min": 35,
+      "original_time": "lasciate lievitare ancora mezz'ora-quaranta minuti"
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno caldo a circa 220 °C finché sono ben dorati. Fai raffreddare su una gratella.",
+        "en": "Bake in a hot oven at about 220 °C until golden. Cool on a rack."
+      },
+      "passive_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il documento dice «per quattro persone»: circa 2 nodini a testa.",
+      "en": "The document says 'for four people': about 2 knots each."
+    },
+    {
+      "it": "Lo yogurt dev'essere del tipo dolce e cremoso.",
+      "en": "Use a sweet, creamy yoghurt."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Nodini allo yogurt.doc"
+  },
+  "reviewed": false
+}

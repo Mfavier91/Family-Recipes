@@ -1,0 +1,102 @@
+{
+  "id": "zabaione",
+  "title": {
+    "it": "Zabaione dello zio Piero",
+    "en": "Uncle Piero's zabaione"
+  },
+  "description": {
+    "it": "Zabaione al marsala con un po' di amido: le uova montate si versano nel marsala bollente e si addensano in pochi secondi.",
+    "en": "Marsala zabaione with a little starch: the whipped eggs are poured into boiling Marsala and thicken in seconds."
+  },
+  "tags": [
+    "dolce",
+    "base",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "yield_g": 270,
+  "equipment": [
+    "saucepan",
+    "hand-mixer",
+    "whisk"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "egg-yolk",
+      "grams": 72,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 tuorli"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 80
+    },
+    {
+      "ingredient": "marsala",
+      "grams": 115
+    },
+    {
+      "ingredient": "cornstarch",
+      "grams": 12,
+      "original": "12 amido di mais"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Monta i tuorli con lo zucchero, aggiungi l'amido e continua a montare.",
+        "en": "Whisk the yolks with the sugar, add the cornflour and keep whisking."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 4
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Porta il marsala a ebollizione, abbassa la fiamma e versaci sopra le uova montate. Rialza la fiamma.",
+        "en": "Bring the Marsala to the boil, lower the heat and pour the whipped eggs on top. Turn the heat back up."
+      },
+      "active_min": 2,
+      "passive_min": 3
+    },
+    {
+      "text": {
+        "it": "Quando il marsala comincia a far capolino dai lati tieniti pronto con la frusta: a un certo punto il marsala buca le uova da sotto. È il momento di girare velocemente: bastano 20-30 secondi e lo zabaione è pronto.",
+        "en": "When the Marsala starts peeping up around the sides, have the whisk ready: at some point it will break through the eggs from underneath. That's the moment to whisk fast: 20–30 seconds and the zabaione is ready."
+      },
+      "active_min": 2,
+      "original_time": "Basteranno 20-30 secondi"
+    },
+    {
+      "text": {
+        "it": "Servilo caldo, oppure fallo raffreddare rapidamente.",
+        "en": "Serve it warm, or cool it quickly."
+      },
+      "active_min": 1
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il procedimento è quello dello zio Piero; cercalo in internet, c'è il video.",
+      "en": "This is Uncle Piero's method; look it up online, there is a video."
+    },
+    {
+      "it": "Freddo, incorporato a 250 g di panna montata, diventa una chantilly. La mamma una volta ci ha aggiunto 200 g di panna montata.",
+      "en": "Once cold, folded into 250 g of whipped cream, it becomes a chantilly. Mum once added 200 g of whipped cream."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/creme - budini - panna cotta -creme brulè/Zabaione dello zio Piero.doc",
+    "credit": "Zio Piero"
+  },
+  "reviewed": false
+}

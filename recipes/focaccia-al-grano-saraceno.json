@@ -1,0 +1,111 @@
+{
+  "id": "focaccia-al-grano-saraceno",
+  "title": {
+    "it": "Focaccia al grano saraceno",
+    "en": "Buckwheat focaccia"
+  },
+  "description": {
+    "it": "La focaccia senza glutine della mamma, con farina Bi-Aglut e grano saraceno: una pastella densa che si impasta con la forchetta.",
+    "en": "Mum's gluten-free focaccia with Bi-Aglut and buckwheat flour: a thick batter you mix with a fork."
+  },
+  "tags": [
+    "pizza-focaccia",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "focaccia",
+      "focacce"
+    ],
+    "en": [
+      "focaccia",
+      "focaccias"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "Acqua qb"
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 150,
+      "original": "150 gr. di farina Bi-Aglut sacchetto da 1 Kg"
+    },
+    {
+      "ingredient": "buckwheat-flour",
+      "grams": 150
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 grossi pizzichi di sale fino"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cubetto di lievito di birra"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola tutti gli ingredienti con acqua quanto basta per ottenere una pastella densa, da lavorare con una forchetta.",
+        "en": "Mix all the ingredients with enough water to make a thick batter that you work with a fork."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Stendila nella teglia unta e lasciala lievitare coperta per circa un'ora.",
+        "en": "Spread it in the oiled tray and let it rise, covered, for about an hour."
+      },
+      "active_min": 2,
+      "passive_min": 60,
+      "original_time": "lasciar lievitare coperto per circa un'ora"
+    },
+    {
+      "text": {
+        "it": "Cuoci a 180 °C per 20-30 minuti circa.",
+        "en": "Bake at 180 °C for about 20–30 minutes."
+      },
+      "passive_min": 25,
+      "original_time": "Cuocere a 180° per 20-30 minuti circa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ricetta della mamma.",
+      "en": "Mum's own recipe."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Focaccia al grano saraceno(mia).doc"
+  },
+  "reviewed": false
+}

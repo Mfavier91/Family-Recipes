@@ -1,0 +1,136 @@
+{
+  "id": "gelato-fiordilatte-con-farina-di-carrube",
+  "title": {
+    "it": "Gelato fiordilatte con sciroppo di glucosio e farina di carrube",
+    "en": "Fior di latte ice cream with glucose syrup and carob bean gum"
+  },
+  "description": {
+    "it": "Base di latte e panna cotta con glucosio e farina di semi di carrube, lasciata maturare una notte in frigo prima di mantecarla.",
+    "en": "A milk and cream base cooked with glucose and carob bean gum, matured overnight in the fridge before churning."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 2,
+  "servings_unit": {
+    "it": [
+      "tornata in gelatiera da 800 g",
+      "tornate in gelatiera da 800 g"
+    ],
+    "en": [
+      "800 g ice-cream maker batch",
+      "800 g ice-cream maker batches"
+    ]
+  },
+  "equipment": [
+    "saucepan",
+    "meat-thermometer",
+    "ice-cream-maker"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "milk",
+      "grams": 1030,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 litro di latte intero",
+      "note": {
+        "it": "intero",
+        "en": "whole"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 120,
+      "original": "120 grammi di zucchero semolato"
+    },
+    {
+      "ingredient": "glucose-syrup",
+      "grams": 50,
+      "original": "50 grammi di sciroppo di glucosio (o miele di acacia)",
+      "note": {
+        "it": "o miele di acacia",
+        "en": "or acacia honey"
+      }
+    },
+    {
+      "ingredient": "carob-bean-gum",
+      "grams": 7
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 busta di vanillina"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 1.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ buccia di limone, grattugiato (meglio intera)",
+      "note": {
+        "it": "meglio a scorza intera, si toglie più facilmente",
+        "en": "better in one piece, it is easier to remove"
+      }
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 200,
+      "unit": "ml",
+      "estimated": true,
+      "original": "200 centilitri di panna liquida"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola le polveri: zucchero e farina di carrube.",
+        "en": "Mix the dry ingredients: sugar and carob bean gum."
+      },
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Porta a ebollizione il latte con lo sciroppo di glucosio (o il miele), aggiungi il mix di polveri, poi la vanillina e la scorza di limone.",
+        "en": "Bring the milk to the boil with the glucose syrup (or honey), add the dry mix, then the vanillin and lemon peel."
+      },
+      "active_min": 5,
+      "passive_min": 8
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare fino a 70 °C, poi aggiungi la panna.",
+        "en": "Let it cool to 70 °C, then add the cream."
+      },
+      "active_min": 2,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Fai riposare in frigorifero (togli la scorza di limone se è intera), poi manteca nella gelatiera in due tornate.",
+        "en": "Leave to rest in the fridge (remove the lemon peel if left whole), then churn in the ice-cream maker in two batches."
+      },
+      "active_min": 5,
+      "passive_min": 780,
+      "original_time": "Fate riposare per almeno 12 ore in frigorifero"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La dose basta per 2 tornate in una gelatiera da 800 g.",
+      "en": "This makes 2 batches in an 800 g ice-cream maker."
+    },
+    {
+      "it": "Nel testo originale c'è «200 centilitri» di panna (2 litri): quasi certamente sono 200 ml.",
+      "en": "The original says «200 centilitri» of cream (2 litres): it almost certainly means 200 ml."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/gelati/Fiordilatte con sciroppo glucosio e farina carrube.odt"
+  },
+  "reviewed": false
+}

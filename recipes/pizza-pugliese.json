@@ -1,0 +1,176 @@
+{
+  "id": "pizza-pugliese",
+  "title": {
+    "it": "Pizza pugliese con patate e pomodorini",
+    "en": "Apulian potato focaccia with cherry tomatoes"
+  },
+  "description": {
+    "it": "Focaccia alta con le patate nell'impasto, condita con pomodorini, origano e olio abbondante. Ottima calda con un formaggio fresco.",
+    "en": "A thick focaccia with potatoes in the dough, topped with cherry tomatoes, oregano and plenty of oil. Excellent hot with a fresh cheese."
+  },
+  "tags": [
+    "pizza-focaccia",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 6,
+  "equipment": [
+    "baking-tray",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500
+    },
+    {
+      "ingredient": "potato",
+      "grams": 500,
+      "note": {
+        "it": "lessate e schiacciate",
+        "en": "boiled and mashed"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 7.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino e mezzo di sale"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 18,
+      "unit": "piece",
+      "original": "18 g di lievito di birra (2/3 cubetto)"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua di cottura delle patate q.b.",
+      "note": {
+        "it": "acqua di cottura delle patate",
+        "en": "the potato cooking water"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pizzico di zucchero"
+    },
+    {
+      "heading": {
+        "it": "Condimento",
+        "en": "Topping"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio e.v.o. (abbondante, anche per la teglia)"
+    },
+    {
+      "ingredient": "cherry-tomatoes",
+      "to_taste": true,
+      "original": "pomodorini"
+    },
+    {
+      "ingredient": "oregano",
+      "to_taste": true,
+      "original": "origano",
+      "note": {
+        "it": "meglio quello pugliese a mazzi",
+        "en": "ideally Apulian oregano sold in bunches"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lessa le patate, sbucciale e schiacciale; tieni da parte l'acqua di cottura.",
+        "en": "Boil the potatoes, peel and mash them; keep the cooking water."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 3
+        }
+      ],
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Mentre le patate intiepidiscono prepara un lievitino con il lievito, lo zucchero e un po' di farina e acqua presi dal totale, e lascialo raddoppiare.",
+        "en": "While the potatoes cool, make a starter with the yeast, sugar and a little of the flour and water, and let it double."
+      },
+      "active_min": 3,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Unisci le patate e, poco alla volta, tanta farina quanta l'impasto ne assorbe. Lavora bene, metti in una ciotola unta, copri e lascia riposare fino al raddoppio.",
+        "en": "Add the potatoes and, a little at a time, as much flour as the dough will take. Work it well, put it in an oiled bowl, cover and leave until doubled."
+      },
+      "active_min": 5,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Aggiungi tutta la farina rimasta e il sale e impasta unendo l'acqua delle patate necessaria per un impasto sodo. Lavoralo molto bene e lascialo riposare quanto basta a rilassare il glutine.",
+        "en": "Add the rest of the flour and the salt and knead, adding as much potato water as needed for a firm dough. Knead very well and let it rest long enough for the gluten to relax."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ],
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Stendilo in una teglia rettangolare da lasagne antiaderente (o coperta di carta forno) ben unta: l'olio deve essere abbondante e saporito. Copri e lascia lievitare circa un'ora.",
+        "en": "Spread it in a well-oiled non-stick rectangular lasagne tin (or one lined with baking paper): use plenty of good-tasting oil. Cover and let it rise for about an hour."
+      },
+      "active_min": 5,
+      "passive_min": 60,
+      "original_time": "Coprire e lasciar lievitare circa un'ora."
+    },
+    {
+      "text": {
+        "it": "Quando è ben gonfia condiscila con i pomodorini tagliati a metà, origano, olio e sale. Cuoci a 200 °C per circa 30 minuti: è pronta quando in superficie compaiono i primi segni di bruciacchiatura. Servila appena sfornata.",
+        "en": "When well risen, top with the halved cherry tomatoes, oregano, oil and salt. Bake at 200 °C for about 30 minutes: it is ready when the first scorch marks appear on top. Serve straight from the oven."
+      },
+      "active_min": 8,
+      "passive_min": 30,
+      "original_time": "Mettere in forno a 200° per circa 30 minuti."
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il testo dice di preparare le patate «come nella ricetta precedente», che non è nel documento: qui si intendono lessate e schiacciate.",
+      "en": "The text says to prepare the potatoes \"as in the previous recipe\", which isn't in the document: here they are taken to be boiled and mashed."
+    },
+    {
+      "it": "Gustata calda con una crescenza fredda è sublime. Il sapore dipende tutto dalla qualità degli ingredienti: con pomodori invernali, olio leggero e origano in bustina non vale la fatica.",
+      "en": "Eaten hot with cold crescenza cheese it is sublime. The flavour depends entirely on the ingredients: with winter tomatoes, mild oil and packet oregano it isn't worth the effort."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/Pizza Pugliese.doc"
+  },
+  "reviewed": false
+}

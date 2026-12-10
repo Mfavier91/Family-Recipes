@@ -1,0 +1,183 @@
+{
+  "id": "melanzane-alla-senape",
+  "title": {
+    "it": "Melanzane alla senape",
+    "en": "Aubergines with mustard"
+  },
+  "description": {
+    "it": "Dadini di melanzana fritti e conditi con una salsa di pomodoro e cipolle al vino bianco e senape, da servire fredda.",
+    "en": "Fried diced aubergine dressed with a tomato and onion sauce with white wine and mustard, served cold."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano"
+  ],
+  "servings": 2,
+  "equipment": [
+    "frying-pan",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "eggplant",
+      "grams": 450,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 grossa melanzana (media × 1,5)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale fine (per gli strati)"
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 35,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3-4 cucchiai di olio di semi"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 spicchio d'aglio"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 cipolle dorate medie",
+      "note": {
+        "it": "dorate",
+        "en": "golden"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di olio extravergine"
+    },
+    {
+      "ingredient": "tomato-passata",
+      "grams": 250,
+      "unit": "g",
+      "estimated": true,
+      "original": "1/2 barattolo di passata di pomodoro",
+      "note": {
+        "it": "o pomodoro fresco pelato e senza semi",
+        "en": "or fresh tomato, peeled and deseeded"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino da the di zucchero"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 99,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1/2 bicchiere di vino bianco"
+    },
+    {
+      "ingredient": "mustard",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino da the di senape forte",
+      "note": {
+        "it": "forte",
+        "en": "hot"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sbuccia la melanzana, tagliala a fette e mettile a strati in uno scolapasta, cospargendo ogni strato di sale fine.",
+        "en": "Peel the aubergine, slice it and layer the slices in a colander, sprinkling each layer with fine salt."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 4.5
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Dopo circa 30 minuti sciacquale, tamponale con carta da cucina e tagliale a dadini.",
+        "en": "After about 30 minutes rinse them, pat dry with kitchen paper and dice them."
+      },
+      "active_min": 5,
+      "passive_min": 30,
+      "original_time": "Dopo circa 30'"
+    },
+    {
+      "text": {
+        "it": "In un tegame antiaderente friggi i dadini nell'olio di semi con l'aglio tritato finemente, girandoli di tanto in tanto finché sono dorati. Scolali su un piatto con carta da cucina.",
+        "en": "In a non-stick pan fry the diced aubergine in the seed oil with the finely chopped garlic, turning now and then until golden. Drain on a plate lined with kitchen paper."
+      },
+      "actions": [
+        {
+          "action": "chop-garlic",
+          "units": 1
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Elimina l'olio di semi e nello stesso tegame soffriggi dolcemente nell'olio extravergine le cipolle tritate non troppo fini, finché sono appassite e leggermente dorate.",
+        "en": "Discard the seed oil and in the same pan gently fry the onions, chopped not too finely, in the olive oil until soft and lightly golden."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 2
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Aggiungi la passata (o pomodoro fresco pelato e senza semi) e lo zucchero e cuoci ancora per 15-20 minuti.",
+        "en": "Add the passata (or fresh tomato, peeled and deseeded) and the sugar and cook for another 15–20 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 17.5,
+      "original_time": "cuocere ancora per circa 15'/20'"
+    },
+    {
+      "text": {
+        "it": "In una ciotolina mescola il vino bianco con la senape, versalo nella salsa e lascia insaporire ancora qualche minuto.",
+        "en": "In a small bowl mix the white wine with the mustard, pour it into the sauce and let it cook for a few more minutes."
+      },
+      "active_min": 2,
+      "passive_min": 3
+    },
+    {
+      "text": {
+        "it": "Metti le melanzane in una scodella, aggiungi la salsa e mescola con cura. Quando è fredda copri con pellicola e lascia in frigo per qualche ora perché si insaporisca.",
+        "en": "Put the aubergines in a bowl, add the sauce and mix carefully. When cold, cover with cling film and leave in the fridge for a few hours to let the flavours develop."
+      },
+      "active_min": 2,
+      "passive_min": 180,
+      "original_time": "porre in frigo per qualche ora"
+    }
+  ],
+  "source": {
+    "file": "verdure/melanzane/AAA Melanzane alla senape.doc"
+  },
+  "reviewed": false
+}

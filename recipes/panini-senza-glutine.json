@@ -1,0 +1,132 @@
+{
+  "id": "panini-senza-glutine",
+  "title": {
+    "it": "Panini senza glutine",
+    "en": "Gluten-free rolls"
+  },
+  "description": {
+    "it": "Panini con il mix di Felix e Cappera, in due versioni: rotondi e regolari, oppure a cucchiaiate, butterati e più croccanti.",
+    "en": "Rolls made with Felix and Cappera's mix, two ways: round and even, or dropped by the spoonful, craggy and crisper."
+  },
+  "tags": [
+    "pane",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 10,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "water",
+      "grams": 400,
+      "unit": "g"
+    },
+    {
+      "recipe": "mix-per-pane-di-felix-e-cappera",
+      "grams": 500,
+      "original": "Mix per pane di Felix e Cappera 500 g"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di sale fino"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/2 cubetto di lievito di birra"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara un lievitino con parte degli ingredienti: 100 g di mix, 80 g di acqua, lo zucchero e il lievito. Lascialo lievitare circa 15 minuti.",
+        "en": "Make a starter with part of the ingredients: 100 g of the mix, 80 g of the water, the sugar and the yeast. Let it rise for about 15 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "Far levare per circa 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci tutto il resto e impasta molto bene, meglio con un'impastatrice o un robot. Lascia lievitare per circa un'ora e mezza.",
+        "en": "Add everything else and knead very well, preferably with a stand mixer or food processor. Let it rise for about an hour and a half."
+      },
+      "active_min": 8,
+      "passive_min": 90,
+      "original_time": "Far lievitare per circa 1 ora e mezza"
+    },
+    {
+      "text": {
+        "it": "Versione 1, panini regolari: reimpasta a mano sulla spianatoia infarinata per sgonfiare l'impasto, forma dei panini rotondi e mettili sulla carta forno. Lasciali lievitare circa 1 ora.",
+        "en": "Version 1, even rolls: knead by hand on a floured board to knock back the dough, shape round rolls and put them on baking paper. Let them rise for about 1 hour."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 10
+        }
+      ],
+      "passive_min": 60,
+      "original_time": "far lievitare per circa 1 ora"
+    },
+    {
+      "text": {
+        "it": "Spennellali d'acqua e cuocili a 200 °C per circa 15 minuti.",
+        "en": "Brush them with water and bake at 200 °C for about 15 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 15,
+      "original_time": "cuocere a 200° per 15 minuti circa"
+    },
+    {
+      "text": {
+        "it": "Versione 2, panini rustici: senza sgonfiare l'impasto (o sgonfiandolo il meno possibile), prendilo a cucchiaiate dalla ciotola e mettilo direttamente sulla carta forno. Cuoci sulla placca già calda o sulla pietra refrattaria bollente.",
+        "en": "Version 2, rustic rolls: without knocking back the dough (or as little as possible), scoop it out of the bowl by the spoonful straight onto baking paper. Bake on a preheated oven tray or a very hot baking stone."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "La prima versione dà panini con crosta e alveolatura regolari; la seconda panini tutti butterati con la crosta più croccante.",
+      "en": "The first version gives rolls with an even crust and crumb; the second gives craggy rolls with a crisper crust."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Panini.doc"
+  },
+  "reviewed": false
+}

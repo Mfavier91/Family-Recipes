@@ -1,0 +1,76 @@
+{
+  "id": "meringhe-vegane-all-aquafaba",
+  "title": {
+    "it": "Meringhe vegane all'aquafaba",
+    "en": "Vegan aquafaba meringues"
+  },
+  "description": {
+    "it": "Meringhe senza uova fatte montando il liquido di cottura dei legumi con lo zucchero di canna.",
+    "en": "Egg-free meringues made by whipping the cooking liquid of pulses with brown sugar."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine",
+    "forno"
+  ],
+  "servings": 8,
+  "equipment": [
+    "stand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "aquafaba",
+      "grams": 100,
+      "original": "100 grammi di acqua di governo dei legumi"
+    },
+    {
+      "ingredient": "brown-sugar",
+      "grams": 133
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti l'aquafaba nella planetaria e montala a velocità sostenuta: schiuma subito e arriva presto alla consistenza di un albume semimontato, ancora un po' colante.",
+        "en": "Put the aquafaba in the stand mixer and whip at high speed: it foams straight away and soon looks like half-whipped egg white, still slightly runny."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Senza fermare la macchina, aggiungi lo zucchero poco alla volta, facendo attenzione che non si depositi sulle pareti. Continua finché la montata è ben ferma, come per gli albumi: servono diversi minuti.",
+        "en": "Without stopping the machine, add the sugar a little at a time, making sure it does not stick to the sides. Keep going until the mixture holds stiff peaks, as you would for egg whites: it takes several minutes."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Forma le meringhe su una teglia rivestita di carta forno e cuocile a 100 °C per circa 1 ora e 40 minuti, regolandoti sul tuo forno.",
+        "en": "Pipe or spoon the meringues onto a lined tray and bake at 100 °C for about 1 hour 40 minutes, adjusting to your oven."
+      },
+      "active_min": 8,
+      "passive_min": 100,
+      "original_time": "fatele cuocere a 100° C per circa 1h e 40 minuti, ma valutate in base al vostro forno la tempistica più adatta"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La proporzione è 1 parte di liquido e 1,33 parti di zucchero.",
+      "en": "The ratio is 1 part liquid to 1.33 parts sugar."
+    },
+    {
+      "it": "Puoi assaggiare la montata prima di formare le meringhe: non ci sono i rischi dell'albume crudo e non si sente nessun retrogusto di legumi.",
+      "en": "You can taste the mixture before shaping: there are none of the risks of raw egg white, and there is no aftertaste of beans."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Aquafaba/(Ricetta _“Meringhe” vegane con la tecnica dell’aquafaba_).pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-meringhe_vegane_con_la_te...",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Golosamente Intollerante, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

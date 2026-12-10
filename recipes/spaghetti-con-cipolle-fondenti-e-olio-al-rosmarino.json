@@ -1,0 +1,125 @@
+{
+  "id": "spaghetti-con-cipolle-fondenti-e-olio-al-rosmarino",
+  "title": {
+    "it": "Spaghetti con cipolle fondenti e olio al rosmarino",
+    "en": "Spaghetti with melting onions and rosemary oil"
+  },
+  "description": {
+    "it": "Spaghetti conditi con cipolle di Tropea stufate lentamente e un olio profumato al rosmarino.",
+    "en": "Spaghetti dressed with slowly stewed Tropea onions and a rosemary-scented oil."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pasta",
+      "grams": 250,
+      "note": {
+        "it": "spaghetti",
+        "en": "spaghetti"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 Cipolle, di Tropea",
+      "note": {
+        "it": "di Tropea (rosse)",
+        "en": "Tropea (red) onions"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 Aglio, tritato"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 Alloro, tritato"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 80,
+      "original": "80 grammi di Olio extravergine d'oliva (EVO) (30 g per le cipolle, 50 g per l'olio aromatizzato)"
+    },
+    {
+      "ingredient": "rosemary",
+      "grams": 15,
+      "note": {
+        "it": "fresco",
+        "en": "fresh"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 1,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 pizzichi di Sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita finemente l'aglio e fallo rosolare a fuoco moderato in una padella con 30 g d'olio. Aggiungi le cipolle tagliate a fette sottili, sala e cuoci a fuoco basso finché sono del tutto appassite, aggiungendo ogni tanto un po' d'acqua. A metà cottura unisci l'alloro tritato.",
+        "en": "Finely chop the garlic and fry it gently in a pan with 30 g of oil. Add the thinly sliced onions, salt them and cook over a low heat until completely soft, adding a little water now and then. Halfway through add the chopped bay leaf."
+      },
+      "actions": [
+        {
+          "action": "chop-garlic",
+          "units": 1
+        },
+        {
+          "action": "chop-onion",
+          "units": 2
+        }
+      ],
+      "active_min": 5,
+      "passive_min": 25
+    },
+    {
+      "text": {
+        "it": "Nel frattempo prepara l'olio aromatizzato: metti i 50 g d'olio rimasti in un bicchiere con le foglie di rosmarino e scaldalo nel microonde a 90 watt per circa 20 minuti.",
+        "en": "Meanwhile make the flavoured oil: put the remaining 50 g of oil in a glass with the rosemary leaves and heat it in the microwave at 90 watts for about 20 minutes."
+      },
+      "active_min": 2,
+      "original_time": "cuocete nel microonde a 90 watt per circa 20 minuti"
+    },
+    {
+      "text": {
+        "it": "Cuoci gli spaghetti in acqua salata e scolali bene. Condiscili con le cipolle fondenti, aggiungi l'olio al rosmarino e servi.",
+        "en": "Cook the spaghetti in salted water and drain them well. Toss them with the melting onions, add the rosemary oil and serve."
+      },
+      "active_min": 3,
+      "passive_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta indica un tempo totale di circa 30 minuti.",
+      "en": "The recipe gives a total time of about 30 minutes."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo di verdure/AAA Ricetta _Spaghetti con cipolle fondenti e olio al rosmarino_.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-spaghetti_con_cipolle_fonde..",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Fantasia in cucina con Valentina, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,197 @@
+{
+  "id": "ropa-vieja",
+  "title": {
+    "it": "Ropa vieja alla cubana",
+    "en": "Cuban ropa vieja"
+  },
+  "description": {
+    "it": "Il modo cubano di riciclare la carne del brodo: sfilacciata e cotta con peperone, cipolla, pomodoro, cumino e vino bianco. Si serve con riso bianco.",
+    "en": "The Cuban way to use up the meat from making stock: shredded and cooked with pepper, onion, tomato, cumin and white wine. Served with white rice."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "mondo"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "beef",
+      "grams": 800,
+      "original": "800 gr. di carne da brodo (già cotta)",
+      "note": {
+        "it": "carne da brodo già lessata",
+        "en": "already boiled stock meat"
+      }
+    },
+    {
+      "ingredient": "meat-stock",
+      "grams": 500,
+      "unit": "ml",
+      "original": "½ l. di brodo"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 spicchio d'aglio"
+    },
+    {
+      "ingredient": "bell-pepper",
+      "grams": 200,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 peperone rosso",
+      "note": {
+        "it": "rosso",
+        "en": "red"
+      }
+    },
+    {
+      "ingredient": "chili",
+      "grams": 5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 ají (ho sostituito con un pezzo di peperoncino)",
+      "note": {
+        "it": "ají; la mamma usa un pezzo di peperoncino",
+        "en": "ají; Mum uses a piece of chilli"
+      }
+    },
+    {
+      "ingredient": "tomato-passata",
+      "grams": 200
+    },
+    {
+      "ingredient": "cumin",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiano di cumino in polvere (io 1/2 cucchiaino)",
+      "note": {
+        "it": "in polvere; la mamma ne mette mezzo cucchiaino",
+        "en": "ground; Mum uses half a teaspoon"
+      }
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 foglia di alloro"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 50,
+      "unit": "ml",
+      "estimated": true,
+      "original": "¼ di bicchiere di vino bianco"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe nero in polvere (a gusto)"
+    },
+    {
+      "ingredient": "seed-oil",
+      "to_taste": true,
+      "original": "olio di semi q.b. (io evo)",
+      "note": {
+        "it": "la mamma usa olio extravergine",
+        "en": "Mum uses extra virgin olive oil"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale q.b."
+    },
+    {
+      "recipe": "tortillas-di-mais",
+      "to_taste": true,
+      "note": {
+        "it": "per farcirle",
+        "en": "to fill them"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sfilaccia con le mani la carne lessa e tienila da parte.",
+        "en": "Shred the boiled meat with your hands and set it aside."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Taglia a cubetti di circa 1 cm peperone, cipolla e ají (o peperoncino) e falli dorare in un po' d'olio in una padella antiaderente.",
+        "en": "Cut the pepper, onion and ají (or chilli) into roughly 1 cm dice and fry them until golden in a little oil in a non-stick pan."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "chop-vegetables",
+          "units": 2
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Aggiungi la carne sfilacciata, il pepe, il cumino e l'alloro e sfuma con il vino bianco.",
+        "en": "Add the shredded meat, pepper, cumin and bay leaf and deglaze with the white wine."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Quando l'alcol è evaporato aggiungi la passata e circa metà del brodo, regola di sale e cuoci a fuoco medio per 20-25 minuti, mescolando ogni tanto e aggiungendo altro brodo se la carne si asciuga troppo. Alla fine non deve essere né troppo brodosa né troppo asciutta.",
+        "en": "Once the alcohol has evaporated, add the passata and about half the stock, season with salt and cook over a medium heat for 20–25 minutes, stirring now and then and adding more stock if the meat gets too dry. In the end it should be neither too soupy nor too dry."
+      },
+      "active_min": 4,
+      "passive_min": 23,
+      "original_time": "lasciamo cuocere a fuoco medio per circa 20-25 minuti"
+    },
+    {
+      "text": {
+        "it": "Servi caldo con riso bianco (circa 50 g a persona) o platano fritto.",
+        "en": "Serve hot with white rice (about 50 g per person) or fried plantain."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "«Ropa vieja» significa «vestiti vecchi»: è un piatto di recupero diffuso in molti paesi dell'America Latina e in Spagna, con nomi e varianti diverse. A Cuba si serve come piatto unico.",
+      "en": "\"Ropa vieja\" means \"old clothes\": it's a leftovers dish found across Latin America and Spain under different names and variations. In Cuba it's served as a one-dish meal."
+    },
+    {
+      "it": "Facendo restringere di più il sugo diventa un ripieno per le arepas venezuelane (con formaggio si chiamano «arepas pelúas»).",
+      "en": "Reduced further, it becomes a filling for Venezuelan arepas (with cheese they're called \"arepas pelúas\")."
+    },
+    {
+      "it": "Nota della mamma: con il sugo ben ristretto, formaggio e un po' di insalata è ottima per farcire tortillas di mais o di grano. Per le tortillas c'è una ricetta nella raccolta (Kebab, tortillas e falafel).",
+      "en": "Mum's note: with the sauce well reduced, plus cheese and a little salad, it makes an excellent filling for corn or wheat tortillas. There is a tortilla recipe in the collection (Kebab, tortillas and falafel)."
+    }
+  ],
+  "source": {
+    "file": "CARNE/manzo/Ropa Vieja.docx",
+    "credit": "Madame Jo Jo (blog)"
+  },
+  "reviewed": false
+}

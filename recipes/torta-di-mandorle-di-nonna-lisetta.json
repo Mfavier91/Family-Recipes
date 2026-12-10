@@ -1,0 +1,133 @@
+{
+  "id": "torta-di-mandorle-di-nonna-lisetta",
+  "title": {
+    "it": "Torta di mandorle di nonna Lisetta",
+    "en": "Nonna Lisetta's almond cake"
+  },
+  "description": {
+    "it": "Torta di famiglia, compatta e burrosa, con mandorle tritate nell'impasto e mandorle intere in superficie, cotta a lungo a forno basso.",
+    "en": "A family cake, dense and buttery, with chopped almonds in the dough and whole almonds on top, baked slowly in a low oven."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "springform",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 500,
+      "original": "500 g farina"
+    },
+    {
+      "ingredient": "almonds",
+      "grams": 300,
+      "note": {
+        "it": "pelate, tritate grossolanamente",
+        "en": "blanched, roughly chopped"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 165,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 uova"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 250,
+      "note": {
+        "it": "fuso",
+        "en": "melted"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 250
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 1,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 buste vanillina"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "pizzico di sale"
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pangrattato per la tortiera"
+    },
+    {
+      "heading": {
+        "it": "Per decorare",
+        "en": "To decorate"
+      }
+    },
+    {
+      "ingredient": "almonds",
+      "grams": 30,
+      "note": {
+        "it": "intere, pelate",
+        "en": "whole, blanched"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita grossolanamente le mandorle e fondi il burro. Impasta tutti gli ingredienti.",
+        "en": "Roughly chop the almonds and melt the butter. Mix all the ingredients into a dough."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Metti l'impasto in una tortiera imburrata e cosparsa di pangrattato, premendolo bene senza lasciare aria sotto. Decora con le mandorle intere.",
+        "en": "Press the dough into a tin buttered and dusted with breadcrumbs, leaving no air pockets underneath. Decorate with the whole almonds."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Cuoci a 160 °C in forno statico per 1 ora e mezza. Controlla comunque: non deve dorare troppo.",
+        "en": "Bake at 160 °C in a conventional (non-fan) oven for 1½ hours. Keep an eye on it: it must not brown too much."
+      },
+      "passive_min": 90,
+      "original_time": "Cuocere a 160° in forno statico per 1h e 30'"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La nonna a volte aggiungeva pochissimo lievito.",
+      "en": "Nonna sometimes added a very little baking powder."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/AAA_Torta di mandorle nonna Lisetta.doc",
+    "credit": "nonna Lisetta"
+  },
+  "reviewed": false
+}

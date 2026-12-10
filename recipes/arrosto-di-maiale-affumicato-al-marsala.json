@@ -1,0 +1,142 @@
+{
+  "id": "arrosto-di-maiale-affumicato-al-marsala",
+  "title": {
+    "it": "Arrosto di maiale affumicato al marsala",
+    "en": "Pork roast with smoked pancetta and Marsala"
+  },
+  "description": {
+    "it": "Arrosto morto di maiale rosolato con cipolla e pancetta affumicata, cotto coperto nel marsala e servito a fettine nel suo sugo addensato.",
+    "en": "Pot-roasted pork browned with onion and smoked pancetta, cooked covered in Marsala and served thinly sliced in its thickened sauce."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-loin",
+      "grams": 1000,
+      "original": "1 Kg di carne di maiale già legata",
+      "note": {
+        "it": "o altro taglio di maiale da arrosto, già legato",
+        "en": "or another pork roasting joint, already tied"
+      }
+    },
+    {
+      "ingredient": "smoked-pancetta",
+      "grams": 100,
+      "unit": "g",
+      "estimated": true,
+      "original": "uno scatolino di pancetta affumicata"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 50
+    },
+    {
+      "ingredient": "marsala",
+      "grams": 150,
+      "unit": "ml",
+      "original": "150 cc di marsala"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bicchiere di acqua"
+    },
+    {
+      "ingredient": "stock-cube",
+      "grams": 5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ dado",
+      "note": {
+        "it": "vegetale o di carne",
+        "en": "vegetable or meat"
+      }
+    },
+    {
+      "ingredient": "cornstarch",
+      "to_taste": true,
+      "original": "poca maizena"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 100,
+      "unit": "ml",
+      "estimated": true,
+      "original": "½ bicchiere di vino bianco"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita finemente la cipolla. Metti l'olio in un tegame con la cipolla, la pancetta, la carne e il pepe e rosola bene il maiale, finché prende colore senza che il resto bruci.",
+        "en": "Finely chop the onion. Put the oil in a pan with the onion, pancetta, meat and pepper and brown the pork well, until it colours without the rest burning."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ],
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Bagna con il marsala, poi unisci un bicchiere d'acqua e mezzo dado. Cuoci coperto 13 minuti per lato.",
+        "en": "Pour in the Marsala, then add a glass of water and half a stock cube. Cook covered for 13 minutes on each side."
+      },
+      "active_min": 3,
+      "passive_min": 26,
+      "original_time": "Cuocere 13 minuti, coperto, per lato"
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare la carne nel sugo.",
+        "en": "Let the meat cool in its sauce."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Togli la carne dalla pentola e tagliala a fettine sottili. Scalda il sugo e addensalo con un po' di maizena sciolta nel vino bianco, poi rimetti le fettine con il liquido che hanno perso. Servi con polenta o purè.",
+        "en": "Take the meat out of the pan and cut it into thin slices. Heat the sauce and thicken it with a little cornflour dissolved in the white wine, then return the slices with any juices they have released. Serve with polenta or mashed potatoes."
+      },
+      "active_min": 12
+    }
+  ],
+  "tips": [
+    {
+      "it": "Lo «scatolino» di pancetta affumicata è stimato in circa 100 g.",
+      "en": "The \"small pack\" of smoked pancetta is taken as about 100 g."
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA Arrosto affumicato al marsala.doc"
+  },
+  "reviewed": false
+}

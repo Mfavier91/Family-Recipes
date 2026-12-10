@@ -1,0 +1,188 @@
+{
+  "id": "panini-alle-noci",
+  "title": {
+    "it": "Panini alle noci",
+    "en": "Walnut rolls"
+  },
+  "description": {
+    "it": "Panini con lievitino e noci tostate nell'olio con il miele.",
+    "en": "Rolls made with a starter and walnuts toasted in oil with honey."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 18,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "frying-pan",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/4 cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12,
+      "unit": "piece",
+      "original": "12 g lievito di birra fresco (1/2 cubetto)"
+    },
+    {
+      "heading": {
+        "it": "Impasto finale (più tutto il lievitino)",
+        "en": "Final dough (plus all the starter)"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 500,
+      "note": {
+        "it": "tienine da parte un paio di cucchiai",
+        "en": "keep a couple of tablespoons aside"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 130
+    },
+    {
+      "ingredient": "milk",
+      "grams": 150,
+      "note": {
+        "it": "o latte e yogurt",
+        "en": "or milk and yoghurt"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di sale"
+    },
+    {
+      "ingredient": "honey",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di miele"
+    },
+    {
+      "ingredient": "walnuts",
+      "grams": 120,
+      "original": "120 g gherigli di noci"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Scalda l'olio in un padellino antiaderente, aggiungi le noci spezzate grossolanamente e cuocile a fuoco bassissimo per qualche minuto. Togli dal fuoco, aggiungi il miele e metti da parte.",
+        "en": "Heat the oil in a small non-stick pan, add the roughly broken walnuts and cook on a very low heat for a few minutes. Take off the heat, add the honey and set aside."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Prepara il lievitino mescolando farina, acqua, zucchero e lievito e lascialo lievitare finché è gonfio e pieno di bolle.",
+        "en": "Make the starter by mixing the flour, water, sugar and yeast and let it rise until puffy and bubbly."
+      },
+      "active_min": 3,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Nella ciotola del lievitino unisci, nell'ordine, il latte, l'acqua e la farina (tienine da parte un paio di cucchiai), mescolando con un cucchiaio di legno. Aggiungi il sale. Quando l'impasto si forma, rovescialo sulla spianatoia infarinata e lavoralo bene a mano.",
+        "en": "Add to the starter, in this order, the milk, water and flour (keep a couple of tablespoons aside), stirring with a wooden spoon. Add the salt. When a dough forms, turn it onto a floured board and knead well by hand."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Fai una palla e lasciala riposare coperta nella ciotola leggermente unta per circa 20 minuti.",
+        "en": "Shape a ball and let it rest, covered, in the lightly oiled bowl for about 20 minutes."
+      },
+      "passive_min": 20,
+      "original_time": "lasciar riposare per circa 20 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci le noci al miele e impasta bene con la farina tenuta da parte. Lascia riposare almeno mezz'ora.",
+        "en": "Add the honeyed walnuts and knead well with the reserved flour. Let it rest for at least half an hour."
+      },
+      "active_min": 5,
+      "passive_min": 30,
+      "original_time": "Far riposare almeno una mezzora."
+    },
+    {
+      "text": {
+        "it": "Dividi in porzioni da 60 g e forma delle palline strette.",
+        "en": "Divide into 60 g portions and shape into tight balls."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 18
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare circa 1 ora.",
+        "en": "Let them rise for about 1 hour."
+      },
+      "passive_min": 60,
+      "original_time": "Lasciar lievitare per circa 1 ora."
+    },
+    {
+      "text": {
+        "it": "Spennella con acqua e cuoci a 200 °C per 10–15 minuti.",
+        "en": "Brush with water and bake at 200 °C for 10–15 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 12.5,
+      "original_time": "infornare a 200° per 10/15 minuti"
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Panini alle noci.doc"
+  },
+  "reviewed": false
+}

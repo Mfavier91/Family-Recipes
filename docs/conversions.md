@@ -7,7 +7,9 @@ used is a middle one. **Unverified** means no source gave a number and the value
 kitchen convention: weigh one at home if it matters.
 
 When a document says e.g. "1 cipolla grande", scale from the medium value (grande ≈ ×1.5, piccola ≈ ×0.6)
-and say so in the line's `original`.
+and say so in the line's `original`. Eggs are the exception: use the large/small weights below.
+Many more piece weights (chicken legs, peppers, cloves…) were added to `data/ingredients.json` during the
+conversion; those without a source are listed in [review-notes.md](review-notes.md).
 
 ## Spoons
 
@@ -25,12 +27,16 @@ Italian recipes usually mean a level-ish household spoon, not a measuring spoon.
 | Tomato paste, curry paste | 15 g | 5 g | unverified |
 | Baking powder, bicarbonate | 10 g | 4 g | unverified |
 | Ground spices | 6 g | 2 g | unverified |
+| Cocoa powder | 6 g | 2 g | unverified |
+| Breadcrumbs | 8 g | 3 g | unverified |
+| Grated cheese | 6 g | 2 g | unverified |
 
 ## Pieces
 
 | Item | Weight | Sources say |
 |---|---|---|
 | Egg, medium, without shell | 55 g | 50–63 g |
+| Egg, large / small, without shell | 62 g / 42 g | EU sizes L and S (eggs don't follow the ×1.5 / ×0.6 rule) |
 | Egg yolk | 18 g | unverified (17–20 g) |
 | Egg white | 35 g | unverified |
 | Onion, medium | 120 g | 50–150 g (wide range) |
@@ -43,6 +49,9 @@ Italian recipes usually mean a level-ish household spoon, not a measuring spoon.
 | Lemon juice, 1 lemon | 35 g | 30–60 ml, medium 30–40 ml |
 | Fresh bay leaf | 0.3 g | unverified |
 | Celery stalk | 40 g | unverified |
+| Apple or pear, medium | 180 g | unverified |
+| Orange juice, 1 orange | 80 g | unverified |
+| Grated zest of 1 lemon / 1 orange | 3 g / 5 g | unverified |
 
 ## Packets and household measures
 
@@ -56,6 +65,7 @@ Italian recipes usually mean a level-ish household spoon, not a measuring spoon.
 | Vanillin sachet | 0.5 g | 0.5–0.6 g |
 | Bicchierino (liqueur glass) | 50 ml | ≈ 50 ml |
 | Bicchiere (glass) | 200 ml | unverified convention |
+| Tazzina da caffè (espresso cup) | 30–50 ml | unverified; recipes so far used 30 ml (coffee) and 50 ml (honey, milk) |
 | Bottle of wine | 750 ml | standard |
 | dl | 100 ml | definition |
 

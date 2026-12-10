@@ -1,0 +1,118 @@
+{
+  "id": "focaccia-bassa-classica",
+  "title": {
+    "it": "Focaccia bassa classica",
+    "en": "Classic thin focaccia"
+  },
+  "description": {
+    "it": "La classica focaccia da aperitivo, unta e salata, fatta con l'impasto base molto idratato e una salamoia di olio, acqua e sale.",
+    "en": "The classic aperitivo focaccia, oily and salty, made with the very wet basic dough and an oil, water and salt brine."
+  },
+  "tags": [
+    "pizza-focaccia",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "teglia",
+      "teglie"
+    ],
+    "en": [
+      "tray",
+      "trays"
+    ]
+  },
+  "pan": {
+    "equipment": "baking-tray",
+    "shape": "rect",
+    "w_cm": 30,
+    "l_cm": 36
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "recipe": "impasto-base-pizza-e-focaccia",
+      "grams": 792,
+      "estimated": true,
+      "original": "farina: superficie x 5 : 12 (teglia 30 × 36: 450 g di farina)"
+    },
+    {
+      "heading": {
+        "it": "Salamoia",
+        "en": "Brine"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 36,
+      "original": "per 500 g di farina, 40 g di olio"
+    },
+    {
+      "ingredient": "water",
+      "grams": 72,
+      "original": "per 500 g di farina, 80 di acqua"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 6.8,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "per 500 g di farina, un cucchiaino e mezzo di sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Ungi bene una teglia antiaderente con i bordi non troppo bassi (oppure coprila di carta forno). Rovesciaci l'impasto appena fatto e allargalo con le mani unte.",
+        "en": "Oil a non-stick tray with not-too-low sides well (or line it with baking paper). Turn the freshly mixed dough into it and spread it with oiled hands."
+      },
+      "active_min": 5,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Stendilo fino ai bordi in modo uniforme e lascialo lievitare coperto finché è gonfio.",
+        "en": "Spread it evenly to the edges and let it rise, covered, until puffy."
+      },
+      "active_min": 3,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Emulsiona olio, acqua e sale. Fai i buchi con le dita, versa la salamoia su tutta la superficie e lascia lievitare ancora; intanto scalda il forno a 220 °C.",
+        "en": "Whisk the oil, water and salt together. Dimple the dough with your fingers, pour the brine all over and let it rise again; meanwhile heat the oven to 220 °C."
+      },
+      "active_min": 3,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Cuoci finché è dorata.",
+        "en": "Bake until golden."
+      },
+      "passive_min": 20
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il documento rimanda a un procedimento dettagliato pubblicato altrove (link non conservato): i passaggi qui sopra sono quelli classici e i tempi sono stimati.",
+      "en": "The document refers to a detailed method published elsewhere (link not kept): the steps above are the classic ones and the times are estimates."
+    },
+    {
+      "it": "La salamoia originale era più abbondante; quella proposta qui (per 500 g di farina: 40 g di olio, 80 g di acqua, un cucchiaino e mezzo di sale) si può ridurre ancora.",
+      "en": "The original brine was richer; the one given here (per 500 g flour: 40 g oil, 80 g water, 1½ teaspoons salt) can be reduced further."
+    },
+    {
+      "it": "Per un'altra teglia: grammi di farina = superficie in cm² × 5 ÷ 12. Nella teglia da lasagne 24 × 34 della mamma: 340 g di farina, 27 g di olio e 54 g di acqua nella salamoia.",
+      "en": "For another tray: grams of flour = area in cm² × 5 ÷ 12. In Mum's 24 × 34 lasagne tin: 340 g flour, with 27 g oil and 54 g water in the brine."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/Pizza Focaccia alta e bassa.doc"
+  },
+  "reviewed": false
+}

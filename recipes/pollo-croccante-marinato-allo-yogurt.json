@@ -1,0 +1,167 @@
+{
+  "id": "pollo-croccante-marinato-allo-yogurt",
+  "title": {
+    "it": "Pollo croccante marinato allo yogurt",
+    "en": "Crispy yoghurt-marinated chicken"
+  },
+  "description": {
+    "it": "Pollo a pezzi marinato una notte nello yogurt, impanato con pangrattato e paprika e cotto in forno: tenero dentro e croccante fuori, senza friggere.",
+    "en": "Chicken pieces marinated overnight in yoghurt, coated with breadcrumbs and paprika and baked: tender inside and crisp outside, without frying."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno"
+  ],
+  "servings": 4,
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Marinata",
+        "en": "Marinade"
+      }
+    },
+    {
+      "ingredient": "chicken",
+      "grams": 1500,
+      "unit": "g",
+      "estimated": true,
+      "original": "il pollo a pezzi (quantità non indicata; per un barattolo da 500 g di yogurt)",
+      "note": {
+        "it": "già tagliato a pezzi",
+        "en": "already cut into pieces"
+      }
+    },
+    {
+      "ingredient": "yogurt",
+      "grams": 500,
+      "original": "un barattolo da 500g di yogurt bianco"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 18,
+      "unit": "piece",
+      "estimated": true,
+      "original": "mezzo limone spremuto"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "una macinata di pepe fresco (pepe misto creolo)",
+      "note": {
+        "it": "misto, in bacche colorate",
+        "en": "mixed coloured peppercorns"
+      }
+    },
+    {
+      "heading": {
+        "it": "Panatura",
+        "en": "Coating"
+      }
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pangrattato (uno strato spesso)"
+    },
+    {
+      "ingredient": "paprika",
+      "to_taste": true,
+      "original": "paprika dolce",
+      "note": {
+        "it": "dolce",
+        "en": "sweet"
+      }
+    },
+    {
+      "ingredient": "curry-powder",
+      "to_taste": true,
+      "original": "se vi piace potete aggiungere anche curry in polvere",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "altro sale e del pepe"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "un filo d'olio"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una ciotola condisci lo yogurt con il succo di mezzo limone, sale e una macinata di pepe. Lava il pollo, asciugalo con carta da cucina e immergilo nello yogurt in modo che tutti i pezzi siano ben coperti.",
+        "en": "In a bowl season the yoghurt with the juice of half a lemon, salt and a grinding of pepper. Wash the chicken, pat it dry with kitchen paper and immerse it in the yoghurt so that every piece is well covered."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Copri con pellicola e lascia in frigorifero la notte (o dalla mattina): bastano 10 ore, ma puoi lasciarlo anche fino al giorno dopo.",
+        "en": "Cover with cling film and leave in the fridge overnight (or from the morning): 10 hours is enough, but you can leave it until the next day."
+      },
+      "passive_min": 600,
+      "original_time": "In realtà bastano 10 ore"
+    },
+    {
+      "text": {
+        "it": "Accendi il forno a 180 °C (ventilato). Su un foglio di alluminio mescola il pangrattato con la paprika dolce (e, se ti piace, un po' di curry).",
+        "en": "Heat the oven to 180 °C (fan). On a sheet of foil mix the breadcrumbs with the sweet paprika (and some curry powder if you like)."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Scola i pezzi dalla marinata senza sgocciolarli del tutto, perché uno strato di yogurt sotto la panatura evita che si secchino. Impanali con uno strato spesso.",
+        "en": "Lift the pieces out of the marinade without draining them completely, since a layer of yoghurt under the coating keeps them from drying out. Coat them thickly."
+      },
+      "actions": [
+        {
+          "action": "bread-meat",
+          "units": 10
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Disponi i pezzi su una teglia con carta forno, sala, pepa, aggiungi un filo d'olio e inforna per 30 minuti; poi passa qualche minuto sotto il grill per colorire.",
+        "en": "Arrange the pieces on a tray lined with baking paper, season with salt and pepper, drizzle with oil and bake for 30 minutes; then put them under the grill for a few minutes to brown."
+      },
+      "active_min": 3,
+      "passive_min": 35,
+      "original_time": "30 minuti, poi qualche minuto sotto il grill per colorare"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La marinata acida (yogurt, ma anche aceto, limone, vino o birra) con spezie e olio ammorbidisce, insaporisce e idrata la carne; in forno lo yogurt la protegge e la mantiene tenera.",
+      "en": "An acidic marinade (yoghurt, but also vinegar, lemon, wine or beer) with spices and oil tenderises, flavours and moistens the meat; in the oven the yoghurt protects it and keeps it tender."
+    },
+    {
+      "it": "Si trovano versioni più speziate, di ispirazione indiana.",
+      "en": "You can find spicier, Indian-inspired versions."
+    },
+    {
+      "it": "Con il petto di pollo tagliato a dadi e lo stesso procedimento ottieni ottimi chicken nuggets.",
+      "en": "With diced chicken breast and the same method you get excellent chicken nuggets."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Pollo impanato marinato allo yogurt.doc"
+  },
+  "reviewed": false
+}

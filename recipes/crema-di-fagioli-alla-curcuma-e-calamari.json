@@ -1,0 +1,211 @@
+{
+  "id": "crema-di-fagioli-alla-curcuma-e-calamari",
+  "title": {
+    "it": "Crema di fagioli alla curcuma e calamari",
+    "en": "Turmeric bean purée with squid"
+  },
+  "description": {
+    "it": "Crema liscia di fagioli bianchi insaporita con aglio, alloro e curcuma, servita con rondelle di calamaro saltate e sfumate al vino bianco.",
+    "en": "A smooth white bean purée flavoured with garlic, bay and turmeric, topped with squid rings sautéed and splashed with white wine."
+  },
+  "tags": [
+    "zuppa",
+    "pesce",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot",
+    "frying-pan",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Crema di fagioli",
+        "en": "Bean purée"
+      }
+    },
+    {
+      "ingredient": "white-beans",
+      "grams": 300,
+      "note": {
+        "it": "secchi, da mettere a bagno",
+        "en": "dried, to be soaked"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 Spicchio di aglio (uno per padella)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai da tavola di Olio extravergine d'oliva (EVO), metà per padella"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.9,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 prese di Alloro"
+    },
+    {
+      "ingredient": "turmeric",
+      "grams": 1,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 prese di Curcuma macinata"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 prese di Sale (una per padella)"
+    },
+    {
+      "heading": {
+        "it": "Calamari",
+        "en": "Squid"
+      }
+    },
+    {
+      "ingredient": "squid",
+      "grams": 300,
+      "note": {
+        "it": "freschi",
+        "en": "fresh"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 Spicchio di aglio (uno per padella)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai da tavola di Olio extravergine d'oliva (EVO), metà per padella"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 50,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bicchierino di Vino bianco"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 prese di Sale (una per padella)"
+    },
+    {
+      "heading": {
+        "it": "Per servire",
+        "en": "To serve"
+      }
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 1,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 pizzichi di Pepe nero"
+    },
+    {
+      "ingredient": "white-pepper",
+      "grams": 1,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 pizzichi di Pepe bianco"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "un filo di olio extravergine di oliva"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti a bagno i fagioli, meglio per tutta la notte.",
+        "en": "Soak the beans, ideally overnight."
+      },
+      "active_min": 2,
+      "passive_min": 720,
+      "original_time": "mettere a bagno (meglio tutta la notte) i fagioli"
+    },
+    {
+      "text": {
+        "it": "Cuoci i fagioli come fai di solito e tieni da parte un po' dell'acqua di cottura.",
+        "en": "Cook the beans the way you usually do and keep some of the cooking water."
+      },
+      "active_min": 5,
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "In una padella rosola uno spicchio d'aglio nell'olio con l'alloro. Aggiungi i fagioli e la curcuma e lasciali insaporire per almeno 10 minuti. Regola di sale e pepe.",
+        "en": "In a frying pan fry a garlic clove in oil with the bay leaves. Add the beans and turmeric and let them take on the flavours for at least 10 minutes. Season with salt and pepper."
+      },
+      "active_min": 4,
+      "passive_min": 10,
+      "original_time": "fate insaporire per almeno 10 minuti"
+    },
+    {
+      "text": {
+        "it": "In un'altra padella rosola l'altro spicchio d'aglio nell'olio, aggiungi i calamari puliti e tagliati a rondelle o listarelle e cuoci per circa 5 minuti. Sfuma con il vino bianco, regola di sale e pepe e tieni da parte.",
+        "en": "In another pan fry the other garlic clove in oil, add the cleaned squid cut into rings or strips and cook for about 5 minutes. Splash in the white wine, season with salt and pepper and set aside."
+      },
+      "actions": [
+        {
+          "action": "clean-fish",
+          "units": 3
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 5,
+      "original_time": "Lasciateli cuocere per circa 5 minuti"
+    },
+    {
+      "text": {
+        "it": "Togli l'alloro e passa i fagioli al colino cinese per avere una crema liscia; se è troppo densa allungala con l'acqua di cottura dei fagioli.",
+        "en": "Remove the bay leaves and press the beans through a fine conical sieve for a smooth purée; if it is too thick, thin it with the bean cooking water."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Versa la crema nei piatti e adagia sopra i calamari. Completa con una spolverata di pepe bianco e nero e un filo d'olio.",
+        "en": "Pour the purée into bowls and arrange the squid on top. Finish with a sprinkling of white and black pepper and a drizzle of oil."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le «3 prese di alloro» sono intese come 3 foglie.",
+      "en": "The \"3 pinches of bay\" are taken to mean 3 leaves."
+    }
+  ],
+  "source": {
+    "file": "PESCE/AAA Ricetta _Crema di fagioli alla curcuma e calamari_.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-crema_di_fagioli_alla_cur...",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Gustosa Passione, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

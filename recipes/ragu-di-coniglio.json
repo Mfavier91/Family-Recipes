@@ -1,0 +1,244 @@
+{
+  "id": "ragu-di-coniglio",
+  "title": {
+    "it": "Ragù di coniglio",
+    "en": "Rabbit ragù"
+  },
+  "description": {
+    "it": "Coniglio marinato nel vino rosso, brasato, disossato e tritato, poi finito con polpa di pomodoro. Per condire la pasta.",
+    "en": "Rabbit marinated in red wine, braised, boned and chopped, then finished with chopped tomatoes. A sauce for pasta."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Marinata",
+        "en": "Marinade"
+      }
+    },
+    {
+      "ingredient": "rabbit",
+      "grams": 1000,
+      "estimated": true,
+      "original": "Coniglio 1 intero da 1 kg circa"
+    },
+    {
+      "ingredient": "red-wine",
+      "to_taste": true,
+      "original": "Vino rosso per macerare il coniglio q.b."
+    },
+    {
+      "ingredient": "juniper-berries",
+      "grams": 0.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Bacche di ginepro 3"
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 0.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Pepe nero in grani 6"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 8,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 dei 3 spicchi d'aglio"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 90,
+      "unit": "piece",
+      "estimated": true,
+      "original": "mezza delle Cipolle rosse grossa 1",
+      "note": {
+        "it": "rossa",
+        "en": "red"
+      }
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "Rosmarino 1 rametto"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.9,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Alloro 3 foglie"
+    },
+    {
+      "ingredient": "sage",
+      "grams": 2.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Salvia 5 foglie"
+    },
+    {
+      "heading": {
+        "it": "Ragù",
+        "en": "Ragù"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 90,
+      "unit": "piece",
+      "estimated": true,
+      "original": "l'altra metà della cipolla rossa grossa",
+      "note": {
+        "it": "rossa",
+        "en": "red"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "il terzo spicchio d'aglio"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Carote 1"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Sedano costa 1"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 50,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "Olio extravergine d'oliva 5 cucchiai"
+    },
+    {
+      "ingredient": "red-wine",
+      "grams": 396,
+      "unit": "ml",
+      "estimated": true,
+      "original": "Vino rosso 2 bicchieri"
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "to_taste": true,
+      "original": "Brodo vegetale q.b."
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "grams": 400
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale fino q.b."
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "aggiustando di sale e di pepe"
+    },
+    {
+      "ingredient": "pasta",
+      "to_taste": true,
+      "original": "la pasta prescelta"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Elimina dal coniglio testa, interiora e grasso, lavalo sotto l'acqua fredda e taglialo a pezzi.",
+        "en": "Remove the head, offal and fat from the rabbit, rinse it under cold water and cut it into pieces."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Metti i pezzi in un contenitore con ginepro, pepe in grani, due spicchi d'aglio, mezza cipolla, rosmarino, alloro e salvia. Copri con vino rosso e lascia marinare almeno due ore in un luogo fresco, o tutta la notte in frigo.",
+        "en": "Put the pieces in a container with the juniper, peppercorns, two garlic cloves, half the onion, the rosemary, bay and sage. Cover with red wine and leave to marinate for at least two hours somewhere cool, or overnight in the fridge."
+      },
+      "active_min": 5,
+      "passive_min": 120,
+      "original_time": "lasciate macerare per almeno due ore in luogo fresco (o tutta la notte in frigorifero)"
+    },
+    {
+      "text": {
+        "it": "Scola il coniglio e butta il vino della marinata. Trita la cipolla rimasta, l'aglio, la carota e il sedano e falli imbiondire nell'olio. Aggiungi il coniglio e rosolalo a fuoco medio con gli aromi.",
+        "en": "Drain the rabbit and discard the marinade wine. Chop the remaining onion, the garlic, carrot and celery and fry them in the oil until golden. Add the rabbit and brown it over a medium heat with the aromatics."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 0.5
+        },
+        {
+          "action": "chop-carrot",
+          "units": 1
+        }
+      ],
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Versa un bicchiere di vino e lascialo sfumare, sala, aggiungi il secondo bicchiere e copri. Cuoci a fuoco dolce finché la carne si sfalda, aggiungendo brodo caldo quando serve.",
+        "en": "Pour in one glass of wine and let it evaporate, salt, add the second glass and cover. Cook over a low heat until the meat falls apart, adding hot stock when needed."
+      },
+      "active_min": 5,
+      "passive_min": 50
+    },
+    {
+      "text": {
+        "it": "Lascia intiepidire, poi disossa tutta la carne con le mani, tritala al coltello e rimettila nel suo fondo di cottura.",
+        "en": "Let it cool a little, then strip all the meat from the bones by hand, chop it with a knife and return it to its cooking juices."
+      },
+      "active_min": 20,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Aggiungi la polpa di pomodoro e cuoci ancora 10 minuti, regolando di sale e pepe. Condisci la pasta lessata.",
+        "en": "Add the chopped tomatoes and cook for another 10 minutes, adjusting the salt and pepper. Toss with the cooked pasta."
+      },
+      "active_min": 3,
+      "passive_min": 10,
+      "original_time": "cuocete ancora per 10 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Cuocere il coniglio a pezzi lo rende più saporito e molto più facile da disossare e tritare una volta cotto.",
+      "en": "Cooking the rabbit in pieces makes it tastier and much easier to bone and chop once cooked."
+    },
+    {
+      "it": "È una ricetta di base: per arricchirla puoi aggiungere funghi, salsiccia o pancetta a cubetti. Si può usare anche come ripieno.",
+      "en": "This is a basic recipe: to enrich it you can add mushrooms, sausage or diced pancetta. It also works as a filling."
+    },
+    {
+      "it": "Nel nome del file la mamma l'ha segnato come «BUONISSIMO».",
+      "en": "Mum marked it \"DELICIOUS\" in the file name."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/AAA GZRic-Ragu-di-coniglio BUONISSIMO.pdf",
+    "credit": "GialloZafferano"
+  },
+  "reviewed": false
+}

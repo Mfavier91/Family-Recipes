@@ -1,0 +1,176 @@
+{
+  "id": "rotolini-freddi-di-crepes-agli-spinaci",
+  "title": {
+    "it": "Rotolini freddi di crêpes agli spinaci",
+    "en": "Cold spinach crêpe rolls"
+  },
+  "description": {
+    "it": "Crêpes verdissime agli spinaci, spalmate di formaggio fresco, arrotolate e tagliate a tocchetti per l'aperitivo.",
+    "en": "Bright green spinach crêpes spread with cream cheese, rolled up and cut into pieces for aperitifs."
+  },
+  "tags": [
+    "antipasto",
+    "vegetariano"
+  ],
+  "servings": 15,
+  "servings_unit": {
+    "it": [
+      "crêpe",
+      "crêpes"
+    ],
+    "en": [
+      "crêpe",
+      "crêpes"
+    ]
+  },
+  "equipment": [
+    "steamer",
+    "food-processor",
+    "crepe-pan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Crêpes",
+        "en": "Crêpes"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100
+    },
+    {
+      "ingredient": "buckwheat-flour",
+      "grams": 50
+    },
+    {
+      "ingredient": "spinach",
+      "grams": 150,
+      "note": {
+        "it": "freschi, senza gambi (peso netto)",
+        "en": "fresh, stalks removed (net weight)"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2,
+      "unit": "g",
+      "estimated": true,
+      "original": "4 pizzichi di sale fino"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 412,
+      "unit": "ml",
+      "original": "40 cl di latte"
+    },
+    {
+      "ingredient": "cooking-cream",
+      "grams": 60,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai di panna liquida"
+    },
+    {
+      "ingredient": "seed-oil",
+      "to_taste": true,
+      "original": "olio per la padella"
+    },
+    {
+      "heading": {
+        "it": "Farcitura",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "cream-cheese",
+      "grams": 150,
+      "original": "150 g di formaggio fresco tipo Philadelphia, naturale o aglio e fini erbe (per circa 8 crêpes arrotolate)",
+      "note": {
+        "it": "naturale o aglio e fini erbe",
+        "en": "plain or garlic and herbs"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Cuoci gli spinaci al vapore finché sono ben teneri.",
+        "en": "Steam the spinach until very tender."
+      },
+      "actions": [
+        {
+          "action": "clean-greens",
+          "units": 1.5
+        }
+      ],
+      "active_min": 2,
+      "passive_min": 8
+    },
+    {
+      "text": {
+        "it": "Mettili nel frullatore con latte e panna e frulla; aggiungi le uova e frulla ancora; infine unisci le farine e il sale e frulla fino a una pastella liscia.",
+        "en": "Put them in the blender with the milk and cream and blend; add the eggs and blend again; finally add the flours and salt and blend until the batter is smooth."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Copri e lascia riposare in frigo per 20 minuti.",
+        "en": "Cover and leave in the fridge for 20 minutes."
+      },
+      "passive_min": 20,
+      "original_time": "riporre in frigo per 20 minuti"
+    },
+    {
+      "text": {
+        "it": "Ungi una padella con poco olio, scaldala, versa un mestolo di pastella e cuoci come le crêpes normali.",
+        "en": "Grease a pan with a little oil, heat it, pour in a ladle of batter and cook like ordinary crêpes."
+      },
+      "actions": [
+        {
+          "action": "cook-crepe",
+          "units": 15
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare le crêpes, spalmale di formaggio fresco con un coltello da burro, arrotolale strette e tagliale a tocchetti.",
+        "en": "Let the crêpes cool, spread them with cream cheese using a butter knife, roll them up tightly and cut them into short pieces."
+      },
+      "active_min": 10,
+      "passive_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Puoi arrotolarle in anticipo, avvolgerle nella pellicola e tagliarle a tocchetti appena prima di servire.",
+      "en": "You can roll them in advance, wrap them in cling film and cut them just before serving."
+    },
+    {
+      "it": "Sono buone anche al naturale, calde: tienile al caldo su un piatto sopra una pentola d'acqua che sobbolle, oppure in forno a 150 °C.",
+      "en": "They are also good plain and warm: keep them hot on a plate over a pan of simmering water, or in the oven at 150 °C."
+    },
+    {
+      "it": "Il formaggio basta per circa 8 crêpes; per farcirle tutte serve circa il doppio.",
+      "en": "The cheese is enough for about 8 crêpes; to fill them all you need about twice as much."
+    },
+    {
+      "it": "Ricetta tratta dal blog francese «C'est moi qui l'ai fait» (le quantità originali sono tradotte).",
+      "en": "Recipe from the French blog \"C'est moi qui l'ai fait\" (the original amounts are translated)."
+    }
+  ],
+  "source": {
+    "file": "Crepes/AAA rotolini freddi di crepes agli spinaci.doc",
+    "credit": "C'est moi qui l'ai fait (blog)"
+  },
+  "reviewed": false
+}

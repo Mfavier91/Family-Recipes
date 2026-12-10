@@ -1,0 +1,116 @@
+{
+  "id": "semifreddo-base",
+  "title": {
+    "it": "Semifreddo base",
+    "en": "Basic semifreddo"
+  },
+  "description": {
+    "it": "Pâte à bombe alleggerita con panna montata e albumi a neve, su una base di biscotti tritati. Da servire con la salsa al caramello.",
+    "en": "Pâte à bombe lightened with whipped cream and beaten egg whites, on a base of crushed biscuits. Serve with caramel sauce."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "semifreddo",
+      "semifreddi"
+    ],
+    "en": [
+      "semifreddo",
+      "semifreddi"
+    ]
+  },
+  "equipment": [
+    "hand-mixer",
+    "cake-ring"
+  ],
+  "ingredients": [
+    {
+      "recipe": "pate-a-bombe",
+      "grams": 380,
+      "estimated": true,
+      "original": "Pâte à bombe con 5 tuorli, 150 acqua, 200 zucchero"
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 105,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 chiare montate a neve"
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 500,
+      "original": "500 g panna montata"
+    },
+    {
+      "ingredient": "vanillin",
+      "to_taste": true,
+      "original": "vanillina"
+    },
+    {
+      "ingredient": "biscuits",
+      "to_taste": true,
+      "original": "pochi biscotti tritati"
+    },
+    {
+      "heading": {
+        "it": "Per servire",
+        "en": "To serve"
+      }
+    },
+    {
+      "recipe": "salsa-al-caramello",
+      "to_taste": true,
+      "original": "Servire con salsa al caramello"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la pâte à bombe e lasciala raffreddare.",
+        "en": "Make the pâte à bombe and let it cool."
+      }
+    },
+    {
+      "text": {
+        "it": "Monta la panna e, a parte, gli albumi a neve fermissima.",
+        "en": "Whip the cream and, separately, whisk the egg whites to very stiff peaks."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Unisci alla pâte à bombe la vanillina, la panna montata e gli albumi, mescolando delicatamente. Versa su una base spolverata di biscotti tritati e metti in freezer.",
+        "en": "Fold the vanillin, whipped cream and egg whites gently into the pâte à bombe. Pour onto a base sprinkled with crushed biscuits and freeze."
+      },
+      "active_min": 10,
+      "passive_min": 360
+    },
+    {
+      "text": {
+        "it": "Servi con la salsa al caramello.",
+        "en": "Serve with caramel sauce."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli albumi sono quelli avanzati dalle uova della pâte à bombe.",
+      "en": "The egg whites are the ones left over from the pâte à bombe eggs."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/semifreddi meringate/Semifreddo base.doc"
+  },
+  "reviewed": false
+}

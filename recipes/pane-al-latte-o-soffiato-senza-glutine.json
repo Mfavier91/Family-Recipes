@@ -1,0 +1,103 @@
+{
+  "id": "pane-al-latte-o-soffiato-senza-glutine",
+  "title": {
+    "it": "Pane al latte (o soffiato) senza glutine (macchina del pane)",
+    "en": "Gluten-free milk (or puffed) bread (bread machine)"
+  },
+  "description": {
+    "it": "Pagnotta senza glutine con Bi-Aglut e Mix B nella macchina del pane: con il latte è pane al latte, con l'acqua diventa pane soffiato.",
+    "en": "Gluten-free loaf with Bi-Aglut and Mix B in the bread machine: with milk it is milk bread, with water it becomes puffed bread."
+  },
+  "tags": [
+    "pane",
+    "senza-glutine",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "pagnotta",
+      "pagnotte"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "bread-machine"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "milk",
+      "grams": 206,
+      "unit": "ml",
+      "original": "200 ml. latte (acqua per il pane soffiato)",
+      "note": {
+        "it": "o acqua per il pane soffiato",
+        "en": "or water for puffed bread"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 150
+    },
+    {
+      "ingredient": "gf-flour-mix-b",
+      "grams": 120
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 grossi pizzichi di sale fino"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ cubetto di lievito di birra"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti tutti gli ingredienti nel cestello della macchina del pane.",
+        "en": "Put all the ingredients in the bread machine pan."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Avvia il programma Classico 1, dose ridotta, doratura normale, e alla fine prolunga la cottura di 10 minuti.",
+        "en": "Run the Classic 1 programme, small loaf size, normal crust, and at the end bake for 10 minutes more."
+      },
+      "passive_min": 190,
+      "original_time": "Cuocere 10 minuti in più rispetto al programma"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il pane soffiato (con acqua al posto del latte) gonfia moltissimo: non aumentare la dose.",
+      "en": "The puffed bread (with water instead of milk) rises a lot: don't increase the amounts."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Macchina del Pane/Mdp_pane al latte o soffiato.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,165 @@
+{
+  "id": "micca-di-parma",
+  "title": {
+    "it": "Micca di Parma",
+    "en": "Micca di Parma (three-horned Parma rolls)"
+  },
+  "description": {
+    "it": "Panini parmensi a tre corni con biga, lievito madre e strutto: crosta spessa e mollica fitta e bianca.",
+    "en": "Three-horned rolls from Parma with a biga, sourdough starter and lard: thick crust, dense white crumb."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "lievito-madre"
+  ],
+  "servings": 22,
+  "servings_unit": {
+    "it": [
+      "micca",
+      "micche"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "pasta-machine",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Biga (12 ore)",
+        "en": "Biga (12 hours)"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 1000,
+      "original": "1 kg di farina manitoba"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500,
+      "unit": "ml",
+      "original": "500 ml di acqua"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 10
+    },
+    {
+      "heading": {
+        "it": "Impasto (più tutta la biga)",
+        "en": "Dough (plus all the biga)"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 1600,
+      "original": "1,6 kg di farina debole 180/220 W",
+      "note": {
+        "it": "debole, W 180–220",
+        "en": "weak, W 180–220"
+      }
+    },
+    {
+      "ingredient": "sourdough-starter",
+      "grams": 600,
+      "original": "600 g di lievito madre in forza",
+      "note": {
+        "it": "in forza (rinfrescato e attivo)",
+        "en": "active, freshly fed"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 500,
+      "unit": "ml",
+      "original": "500 ml di acqua"
+    },
+    {
+      "ingredient": "lard",
+      "grams": 250
+    },
+    {
+      "ingredient": "salt",
+      "grams": 50
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 15
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 10
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la biga impastando grossolanamente manitoba, acqua e lievito e lasciala maturare 12 ore al fresco.",
+        "en": "Make the biga by roughly mixing the strong flour, water and yeast and leave it to mature for 12 hours somewhere cool."
+      },
+      "active_min": 5,
+      "passive_min": 720,
+      "original_time": "biga di 12 ore (in cella)"
+    },
+    {
+      "text": {
+        "it": "Nell'impastatrice unisci alla biga l'acqua, il lievito di birra e la farina; poi il lievito madre e il malto; poi lo strutto e infine il sale. L'impasto deve risultare sodo, più duro dei soliti pani. Toglilo dall'impastatrice e lascialo riposare 5 minuti sotto un panno umido.",
+        "en": "In the mixer, add the water, yeast and flour to the biga; then the sourdough starter and the malt; then the lard and finally the salt. The dough should be firm, stiffer than usual bread doughs. Take it out of the mixer and let it rest for 5 minutes under a damp cloth."
+      },
+      "active_min": 15,
+      "passive_min": 5,
+      "original_time": "fate riposare per 5 minuti"
+    },
+    {
+      "text": {
+        "it": "Forma dei panetti e tirali in strisce con la sfogliatrice (o la macchina per la pasta). Sovrapponi 3 strisce e arrotolale dal lato lungo.",
+        "en": "Shape blocks and sheet them into strips with a dough sheeter (or pasta machine). Stack 3 strips and roll them up from the long side."
+      },
+      "active_min": 25
+    },
+    {
+      "text": {
+        "it": "Schiaccia leggermente con la mano e taglia a pezzi da circa 200 g. Metti a lievitare all'aria senza coprire, così si forma una bella pelle in superficie.",
+        "en": "Flatten slightly with your hand and cut into pieces of about 200 g. Leave to rise uncovered, so a good skin forms on the surface."
+      },
+      "active_min": 10,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Prima del raddoppio incidi ogni pezzo partendo dal centro a forma di piramide e fai un'altra piccola incisione di lato: servirà a far sviluppare uno dei 3 corni.",
+        "en": "Before they double, score each piece from the centre in a pyramid shape and make one more small cut on the side: it lets one of the 3 horns develop."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno ben caldo a 220 °C con la valvola aperta per 15 minuti, ventilato delicato, poi 10 minuti a 190 °C, sempre con la valvola aperta.",
+        "en": "Bake in a hot oven at 220 °C with the vent open for 15 minutes on a gentle fan setting, then 10 minutes at 190 °C, still with the vent open."
+      },
+      "passive_min": 25,
+      "original_time": "Cuocete a forno ben caldo (220°) con camino aperto per 15 minuti con ventola soft e poi per 10 minuti a 190°"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La crosta viene spessa e croccante, la mollica fitta, morbida e bianca. Buonissima calda con salame o culatello.",
+      "en": "The crust comes out thick and crisp, the crumb dense, soft and white. Delicious warm with salame or culatello."
+    },
+    {
+      "it": "Le dosi sono da panificio: nel documento la mamma le ha divise per 3 (333 g di manitoba, 167 g di acqua e 3,3 g di lievito nella biga; 533 g di farina, 200 g di lievito madre, 167 g di acqua, 83 g di strutto, 17 g di sale, 5 g di malto e 3,3 g di lievito nell'impasto).",
+      "en": "These are bakery quantities: in the document Mum divided them by 3 (333 g strong flour, 167 g water and 3.3 g yeast in the biga; 533 g flour, 200 g sourdough starter, 167 g water, 83 g lard, 17 g salt, 5 g malt and 3.3 g yeast in the dough)."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Micca di Parma.doc"
+  },
+  "reviewed": false
+}

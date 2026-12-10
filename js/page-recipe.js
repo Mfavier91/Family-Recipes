@@ -311,9 +311,12 @@ function ingredientsSection(f) {
       const note = ing.note ? h('span', { class: 'note' }, `, ${tr(ing.note)}`) : null;
 
       if (ing.to_taste) {
+        const label = ing.recipe
+          ? h('a', { href: `recipe.html?id=${encodeURIComponent(ing.recipe)}` }, ingredientLabel(ing), ' →')
+          : ingredientLabel(ing);
         return h('li', {},
           h('span', { class: 'qty' }, t('to_taste')),
-          h('span', {}, ingredientLabel(ing), note,
+          h('span', {}, label, note,
             ing.original ? h('span', { class: 'hint' }, t('original_label', { text: ing.original })) : null));
       }
 

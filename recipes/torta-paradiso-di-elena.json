@@ -1,0 +1,124 @@
+{
+  "id": "torta-paradiso-di-elena",
+  "title": {
+    "it": "Torta Paradiso di Elena",
+    "en": "Elena's Paradise cake"
+  },
+  "description": {
+    "it": "Torta Paradiso con fecola e burro, montata tutta insieme: senza glutine.",
+    "en": "A Torta Paradiso made with potato starch and butter, all whisked together: gluten-free."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "springform",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "potato-starch",
+      "grams": 200
+    },
+    {
+      "ingredient": "butter",
+      "grams": 200,
+      "note": {
+        "it": "fuori dal frigo da 1 ora",
+        "en": "out of the fridge for 1 hour"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo intero"
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 36,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 tuorli"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di vanillina"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 8,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/2 bustina lievito per torte"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Togli il burro dal frigo un'ora prima.",
+        "en": "Take the butter out of the fridge an hour ahead."
+      },
+      "passive_min": 60,
+      "original_time": "Burro tolto dal frigo 1 ora prima"
+    },
+    {
+      "text": {
+        "it": "Monta bene tutti gli ingredienti insieme con le fruste elettriche e versa in una tortiera imburrata e infarinata.",
+        "en": "Beat all the ingredients together well with an electric mixer and pour into a buttered and floured cake tin."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 2
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Cuoci a 180 °C per 45 minuti. Fai la prova dello stecchino solo dopo almeno 35 minuti.",
+        "en": "Bake at 180 °C for 45 minutes. Only test with a skewer after at least 35 minutes."
+      },
+      "passive_min": 45,
+      "original_time": "Forno a 180° per 45 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per tenerla senza glutine infarina la tortiera con fecola o farina senza glutine.",
+      "en": "To keep it gluten-free, dust the tin with potato starch or gluten-free flour."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/torta Paradiso di Elena C.docx",
+    "credit": "Elena"
+  },
+  "reviewed": false
+}

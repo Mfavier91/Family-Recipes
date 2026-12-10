@@ -1,0 +1,250 @@
+{
+  "id": "chiocciola-al-miele",
+  "title": {
+    "it": "Chiocciola al miele",
+    "en": "Honey brioche snail"
+  },
+  "description": {
+    "it": "Focaccia di pasta brioche leggerissima, avvolta a spirale e coperta da una crema di miele, burro e albume.",
+    "en": "A very light brioche dough coiled into a spiral and topped with a honey, butter and egg-white cream."
+  },
+  "tags": [
+    "dolce",
+    "pane",
+    "colazione",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 24
+  },
+  "equipment": [
+    "springform",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 50
+    },
+    {
+      "ingredient": "water",
+      "grams": 30,
+      "unit": "g"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pizzico di zucchero"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12,
+      "unit": "piece",
+      "original": "12 g lievito di birra (1/2 cubetto)"
+    },
+    {
+      "heading": {
+        "it": "Impasto (più tutto il lievitino)",
+        "en": "Dough (plus all the starter)"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 300
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo intero"
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 18,
+      "unit": "piece",
+      "estimated": true,
+      "original": "più un tuorlo"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 107,
+      "estimated": true,
+      "original": "tanto latte quanto basta a raggiungere, col peso delle uova, 180 g"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 120
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di scorza di limone grattugiata"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di vanillina"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di sale"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "heading": {
+        "it": "Per spalmare",
+        "en": "Topping"
+      }
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un albume"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "note": {
+        "it": "morbido",
+        "en": "softened"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 25
+    },
+    {
+      "ingredient": "honey",
+      "grams": 70,
+      "note": {
+        "it": "saporito, non d'acacia",
+        "en": "strongly flavoured, not acacia"
+      }
+    },
+    {
+      "ingredient": "almonds",
+      "to_taste": true,
+      "original": "facoltativo (io senza): mandorle, noci, nocciole",
+      "note": {
+        "it": "o noci, nocciole; facoltative",
+        "en": "or walnuts, hazelnuts; optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il lievitino con farina, acqua, zucchero e lievito e lascialo gonfiare.",
+        "en": "Make the starter with the flour, water, sugar and yeast and let it puff up."
+      },
+      "active_min": 3,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "Nella ciotola del lievitino unisci il latte con le uova, lo zucchero, la vanillina, la scorza di limone e la farina (meno un cucchiaio); per ultimi il sale e il burro. Quando l'impasto comincia a formarsi, rovescialo sulla spianatoia e lavoralo bene con le mani.",
+        "en": "Into the starter bowl add the milk and eggs, sugar, vanillin, lemon zest and the flour (minus one spoonful); add the salt and butter last. When a dough starts to form, turn it onto the board and knead well by hand."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia riposare l'impasto in una ciotola leggermente unta finché raddoppia.",
+        "en": "Let the dough rest in a lightly oiled bowl until doubled."
+      },
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Forma un lungo serpente e avvolgilo a spirale in una tortiera da 24 cm coperta di carta forno. Lascia lievitare fino al raddoppio.",
+        "en": "Roll it into a long snake and coil it into a spiral in a 24 cm cake tin lined with baking paper. Let it rise until doubled."
+      },
+      "active_min": 5,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Mentre lievita, monta con le fruste l'albume con lo zucchero, il burro e il miele.",
+        "en": "While it rises, whip the egg white with the sugar, butter and honey."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Prima di infornare, spalma delicatamente il composto al miele sulla focaccia e, se vuoi, aggiungi un po' di frutta secca spezzettata. Cuoci a 180 °C per circa 30 minuti. Si può servire anche calda.",
+        "en": "Before baking, gently spread the honey mixture over the dough and, if you like, add some broken nuts. Bake at 180 °C for about 30 minutes. It can be served warm too."
+      },
+      "active_min": 3,
+      "passive_min": 30,
+      "original_time": "Cuocere a 180° per 30 minuti circa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta viene da un vecchio libro di cucina a cura di Lisa Biondi; la mamma ha solo modificato un po' l'esecuzione. Per lei, chi ama il miele la trova molto centrata.",
+      "en": "The recipe comes from an old cookbook edited by Lisa Biondi; Mum only changed the method slightly. In her view, honey lovers will find it spot on."
+    },
+    {
+      "it": "Attenzione: nel lievitino le dosi di acqua e farina sono dimezzate rispetto al solito.",
+      "en": "Note: the starter uses half the usual amounts of water and flour."
+    },
+    {
+      "it": "Usa un miele saporito: quello d'acacia è bandito! La mamma non mette la frutta secca.",
+      "en": "Use a strongly flavoured honey: acacia honey is banned! Mum leaves out the nuts."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/lievitati/Chiocciola al miele.doc",
+    "credit": "Lisa Biondi (libro di cucina)"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,162 @@
+{
+  "id": "chiffon-cake",
+  "title": {
+    "it": "Chiffon cake al limone",
+    "en": "Lemon chiffon cake"
+  },
+  "description": {
+    "it": "La chiffon cake di famiglia, collaudata: altissima e soffice, profumata al limone. Serve lo stampo apposito.",
+    "en": "The family's tried-and-tested chiffon cake: very tall and fluffy, scented with lemon. You need a proper chiffon tin."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "equipment": [
+    "chiffon-tin",
+    "hand-mixer",
+    "food-processor"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "flour-00",
+      "grams": 285,
+      "original": "285 g farina (per il GF Bi-Aglut)",
+      "note": {
+        "it": "o Bi-Aglut per la versione senza glutine",
+        "en": "or Bi-Aglut for a gluten-free version"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 300,
+      "note": {
+        "it": "150 g con il limone, 150 g negli albumi",
+        "en": "150 g with the lemon, 150 g in the whites"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 200,
+      "unit": "ml",
+      "original": "200 ml acqua"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 16,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 bustina di lievito per dolci"
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 110,
+      "unit": "ml",
+      "original": "120 ml olio di semi"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 372,
+      "unit": "piece",
+      "estimated": true,
+      "original": "6 uova grandi"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una busta di vanillina"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "la scorza di un limone non trattato"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pizzico di sale"
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "zucchero a velo per spolverare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita 150 g di zucchero con la scorza di limone. Separa le uova e monta gli albumi a neve fermissima con gli altri 150 g di zucchero, fino a una meringa soda e lucida.",
+        "en": "Blitz 150 g of the sugar with the lemon zest. Separate the eggs and whisk the whites to very stiff peaks with the other 150 g of sugar, to a firm, glossy meringue."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 6
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Con la planetaria o le fruste monta benissimo i tuorli con l'olio, lo zucchero al limone, la vanillina, il sale e l'acqua. Incorpora la farina senza smontare, poi gli albumi.",
+        "en": "With a stand mixer or electric whisk beat the yolks very well with the oil, lemon sugar, vanillin, salt and water. Fold in the flour without knocking out the air, then the whites."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Versa nello stampo da chiffon cake NON imburrato e cuoci in forno statico già caldo a 160-170 °C per almeno 60 minuti, anche 10 in più.",
+        "en": "Pour into the chiffon tin, NOT greased, and bake in a preheated conventional oven at 160–170 °C for at least 60 minutes, even 10 more."
+      },
+      "passive_min": 65,
+      "original_time": "cuocere in forno statico preriscaldato a 160° /170° per 60 minuti minimo, anche 10 in più"
+    },
+    {
+      "text": {
+        "it": "Sforna e capovolgi lo stampo. Togli la torta non prima di 3 ore, e comunque solo quando è completamente fredda. Spolvera di zucchero a velo.",
+        "en": "Take out and turn the tin upside down. Unmould no sooner than 3 hours, and only when completely cold. Dust with icing sugar."
+      },
+      "active_min": 3,
+      "passive_min": 180,
+      "original_time": "toglierla dallo stesso non prima di 3 ore"
+    }
+  ],
+  "tips": [
+    {
+      "it": "È fondamentale usare lo stampo specifico da chiffon cake, e non va imburrato.",
+      "en": "A proper chiffon cake tin is essential, and it must not be greased."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/Chiffon cake.docx"
+  },
+  "reviewed": false
+}

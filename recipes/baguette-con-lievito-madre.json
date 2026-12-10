@@ -1,0 +1,174 @@
+{
+  "id": "baguette-con-lievito-madre",
+  "title": {
+    "it": "Baguette con lievito madre e biga",
+    "en": "Sourdough baguettes with biga"
+  },
+  "description": {
+    "it": "Sei baguette con biga di una notte, lievito madre e un pizzico di lievito di birra, cotte in forno molto caldo e umido.",
+    "en": "Six baguettes with an overnight biga, sourdough starter and a little brewer's yeast, baked in a very hot, steamy oven."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "lievito-madre"
+  ],
+  "servings": 6,
+  "servings_unit": {
+    "it": [
+      "baguette",
+      "baguette"
+    ],
+    "en": [
+      "baguette",
+      "baguettes"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "rolling-pin",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Biga (il giorno prima)",
+        "en": "Biga (the day before)"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 80
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 160
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 5
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 400,
+      "note": {
+        "it": "tiepida",
+        "en": "lukewarm"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 340
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 300
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 2
+    },
+    {
+      "ingredient": "sourdough-starter",
+      "grams": 50
+    },
+    {
+      "ingredient": "salt",
+      "grams": 16
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Il giorno prima prepara la biga: sciogli il lievito nell'acqua, versala a poco a poco nella farina disposta a fontana e impasta a mano fino a un impasto liscio. Mettila in un contenitore alto appena oliato, copri con pellicola e lasciala lievitare circa 12 ore: raddoppia e si riempie di grandi alveoli.",
+        "en": "The day before make the biga: dissolve the yeast in the water, pour it gradually into a well of the flour and knead by hand until smooth. Put it in a tall, lightly oiled container, cover with cling film and let it rise for about 12 hours: it will double and fill with large holes."
+      },
+      "active_min": 5,
+      "passive_min": 720,
+      "original_time": "Lasciare lievitare la biga per circa 12 ore"
+    },
+    {
+      "text": {
+        "it": "Il giorno dopo sciogli il sale in 200 g di acqua tiepida e i 2 g di lievito negli altri 200 g. Mescola le farine in una ciotola, unisci la biga e il lievito madre e aggiungi poco alla volta l'acqua con il lievito, impastando; poi l'acqua salata. Lavora a mano o in planetaria col gancio fino a una pasta liscia, morbida e omogenea.",
+        "en": "The next day dissolve the salt in 200 g of lukewarm water and the 2 g of yeast in the other 200 g. Mix the flours in a bowl, add the biga and the starter, then gradually knead in the yeast water, followed by the salted water. Knead by hand or with the dough hook until smooth, soft and even."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Copri con pellicola e lascia lievitare un paio d'ore nel forno con la luce accesa, fino al raddoppio.",
+        "en": "Cover with cling film and let it rise for a couple of hours in the oven with the light on, until doubled."
+      },
+      "passive_min": 120,
+      "original_time": "lasciate lievitare per un paio d'ore in forno con la luce accesa"
+    },
+    {
+      "text": {
+        "it": "Dividi in 6 pezzi da 200 g. Stendi ognuno col mattarello e arrotolalo dal lato corto, premendo delicatamente. Lascia riposare i cilindri su un vassoio infarinato, con la chiusura sotto, per 45 minuti - 1 ora.",
+        "en": "Divide into 6 pieces of 200 g. Roll each out with a rolling pin and roll it up from the short side, pressing gently. Leave the logs on a floured tray, seam down, for 45 minutes to 1 hour."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 6
+        }
+      ],
+      "passive_min": 52,
+      "original_time": "per 45 minuti-1 ora"
+    },
+    {
+      "text": {
+        "it": "Stendi di nuovo i cilindri e arrotolali questa volta dal lato lungo. Comprimili con le mani e allungali fino a circa 35 cm, assottigliando le punte. Mettili su un telo infarinato, separati dalle pieghe del canovaccio, e lasciali lievitare un'altra ora.",
+        "en": "Roll out the logs again and this time roll them up from the long side. Press them with your hands and stretch to about 35 cm, tapering the ends. Lay them on a floured cloth, separated by folds in the cloth, and let them rise for another hour."
+      },
+      "active_min": 12,
+      "passive_min": 60,
+      "original_time": "lasciate lievitare per un'altra ora"
+    },
+    {
+      "text": {
+        "it": "Dopo mezz'ora accendi il forno a 250 °C con una teglia di acqua bollente sul fondo e la leccarda dentro a scaldare. Prima di infornare fai dei tagli decisi con una lametta e spruzza le baguette d'acqua; falle scivolare dal telo sulla leccarda calda.",
+        "en": "After half an hour heat the oven to 250 °C with a tray of boiling water on the bottom and the baking tray inside to heat. Before baking make firm slashes with a blade and mist the baguettes with water; slide them from the cloth onto the hot tray."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Abbassa a 240 °C e cuoci 30 minuti. Quando cominciano a dorarsi apri lo sportello un paio di volte per far uscire il vapore. Spegni e lasciale in forno altri 10 minuti, poi falle raffreddare su una gratella.",
+        "en": "Lower to 240 °C and bake for 30 minutes. When they start to colour, open the door a couple of times to let out the steam. Turn off and leave them in the oven for 10 more minutes, then cool on a rack."
+      },
+      "passive_min": 40,
+      "original_time": "cuocete le baguette a questa temperatura per 30 minuti … lasciate le baguette ancora per dieci minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma le ha trovate ottime. Consiglia di fare il primo rotolo corto e cicciotto, come le biove.",
+      "en": "Mum found them excellent. She suggests making the first roll short and plump, like biove."
+    },
+    {
+      "it": "Nota della mamma: «Provare, per il PaneinPavo, a usare 4 o 6 g di lievito al posto di 2 e dimezzare o più la lievitazione».",
+      "en": "Mum's note: \"For the PaneinPavo, try using 4 or 6 g of yeast instead of 2 and halving the rising time or more\"."
+    },
+    {
+      "it": "Il lievito di birra nella biga non si può sostituire: dà la spinta alla lievitazione. Quello nell'impasto si può omettere aumentando di 10 g il lievito madre.",
+      "en": "The brewer's yeast in the biga can't be replaced: it gives the rise its push. The yeast in the dough can be left out by adding 10 g more starter."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Baguette con lievito madre e birra.doc"
+  },
+  "reviewed": false
+}

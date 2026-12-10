@@ -1,0 +1,196 @@
+{
+  "id": "zuppa-di-salmone-miso-e-porro",
+  "title": {
+    "it": "Zuppa di salmone, miso e porro",
+    "en": "Salmon, miso and leek soup"
+  },
+  "description": {
+    "it": "Zuppa cremosa di patate, carota e porro con miso, salsa di pesce e cubetti di salmone.",
+    "en": "Creamy potato, carrot and leek soup with miso, fish sauce and cubes of salmon."
+  },
+  "tags": [
+    "primo",
+    "zuppa",
+    "pesce"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Zuppa",
+        "en": "Soup"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 1500,
+      "unit": "ml",
+      "original": "1,5l water"
+    },
+    {
+      "ingredient": "potato",
+      "grams": 300,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 potatoes"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 carrot"
+    },
+    {
+      "ingredient": "leek",
+      "grams": 150,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 leek"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 tsp salt"
+    },
+    {
+      "heading": {
+        "it": "Nel sacchetto per spezie",
+        "en": "In a spice bag"
+      }
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 tsp peppercorns, crushed",
+      "note": {
+        "it": "in grani, schiacciato",
+        "en": "peppercorns, crushed"
+      }
+    },
+    {
+      "ingredient": "juniper-berries",
+      "grams": 0.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 juniper berries, crushed",
+      "note": {
+        "it": "schiacciate",
+        "en": "crushed"
+      }
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.6,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 bay leaves, optionally put directly into pot"
+    },
+    {
+      "heading": {
+        "it": "Da mescolare in una ciotola",
+        "en": "Mixed in a bowl"
+      }
+    },
+    {
+      "ingredient": "white-miso",
+      "grams": 50
+    },
+    {
+      "ingredient": "cornstarch",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "50g Tbsp corn starch"
+    },
+    {
+      "ingredient": "fish-sauce",
+      "grams": 25
+    },
+    {
+      "ingredient": "cooking-cream",
+      "grams": 200,
+      "unit": "ml",
+      "original": "200ml cream"
+    },
+    {
+      "heading": {
+        "it": "Alla fine",
+        "en": "To finish"
+      }
+    },
+    {
+      "ingredient": "salmon",
+      "grams": 200,
+      "unit": "g",
+      "note": {
+        "it": "a cubetti",
+        "en": "cubed"
+      }
+    },
+    {
+      "ingredient": "dill",
+      "to_taste": true,
+      "original": "dill, roughly chopped"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pela e taglia patate, carota e porro. Mettili in una pentola con l'acqua, il sale e il sacchetto di spezie e cuoci a fuoco alto finché le verdure sono cotte.",
+        "en": "Peel and cut the potatoes, carrot and leek. Put them in a pot with the water, salt and spice bag and cook over high heat until the vegetables are tender."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 2
+        },
+        {
+          "action": "chop-carrot",
+          "units": 1
+        },
+        {
+          "action": "chop-vegetables",
+          "units": 1.5
+        }
+      ],
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Abbassa a fuoco medio. In una ciotola mescola miso, amido, salsa di pesce e panna fino a ottenere una cremina liscia, poi versala nella zuppa.",
+        "en": "Turn the heat down to medium. In a bowl mix the miso, cornflour, fish sauce and cream into a smooth slurry, then stir it into the soup."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Quando la zuppa si è addensata aggiungi il salmone a cubetti e cuoci pochi minuti. Togli il sacchetto di spezie e completa con l'aneto tritato grossolanamente.",
+        "en": "Once the soup has thickened, add the cubed salmon and cook for a few minutes. Remove the spice bag and finish with roughly chopped dill."
+      },
+      "active_min": 3,
+      "passive_min": 8
+    }
+  ],
+  "tips": [
+    {
+      "it": "Negli appunti c'è «50g Tbsp corn starch»: probabilmente 1 cucchiaio di amido (circa 12 g); 50 g addenserebbero troppo. Da verificare.",
+      "en": "The notes say \"50g Tbsp corn starch\": probably 1 tablespoon of cornflour (about 12 g); 50 g would make it far too thick. To be checked."
+    },
+    {
+      "it": "Il titolo originale degli appunti è «zuppa buona».",
+      "en": "The original title in the notes is \"zuppa buona\" (good soup)."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/zuppa buona.txt"
+  },
+  "reviewed": false
+}

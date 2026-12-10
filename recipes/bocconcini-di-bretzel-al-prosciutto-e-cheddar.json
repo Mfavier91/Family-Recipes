@@ -1,0 +1,226 @@
+{
+  "id": "bocconcini-di-bretzel-al-prosciutto-e-cheddar",
+  "title": {
+    "it": "Bocconcini di bretzel al prosciutto e cheddar",
+    "en": "Prosciutto and cheddar pretzel bites"
+  },
+  "description": {
+    "it": "Piccoli bretzel ripieni di prosciutto crudo e cheddar, scottati nell'acqua con bicarbonato e cotti al forno. Restano morbidi 3 giorni e si possono congelare.",
+    "en": "Small pretzel bites filled with prosciutto and cheddar, poached in water with bicarbonate of soda and baked. They stay soft for 3 days and freeze well."
+  },
+  "tags": [
+    "antipasto",
+    "forno",
+    "mondo"
+  ],
+  "servings": 48,
+  "servings_unit": {
+    "it": [
+      "bocconcino",
+      "bocconcini"
+    ],
+    "en": [
+      "bite",
+      "bites"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "baking-tray",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 4.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 et 1/2 cuillères à thé de levure sèche active"
+    },
+    {
+      "ingredient": "brown-sugar",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cuillères à table de cassonade"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60,
+      "unit": "ml",
+      "original": "60 ml d'eau"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 258,
+      "unit": "ml",
+      "estimated": true,
+      "original": "250 ml de lait"
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 375,
+      "original": "375 g de farine (più qualche cucchiaio se serve)"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cuillère à thé de sel"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "prosciutto",
+      "grams": 100,
+      "note": {
+        "it": "tritato finemente",
+        "en": "finely chopped"
+      }
+    },
+    {
+      "ingredient": "cheddar",
+      "grams": 64,
+      "unit": "ml",
+      "estimated": true,
+      "original": "160 ml de cheddar fort, râpé",
+      "note": {
+        "it": "stagionato, grattugiato",
+        "en": "strong, grated"
+      }
+    },
+    {
+      "heading": {
+        "it": "Per la scottatura",
+        "en": "For poaching"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 1500,
+      "original": "1,5 litre d'eau"
+    },
+    {
+      "ingredient": "baking-soda",
+      "grams": 16,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "4 cuillères à thé de bicarbonate de soude"
+    },
+    {
+      "heading": {
+        "it": "Per finire",
+        "en": "To finish"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 60,
+      "note": {
+        "it": "non salato, fuso",
+        "en": "unsalted, melted"
+      }
+    },
+    {
+      "ingredient": "coarse-salt",
+      "grams": 27,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 à 2 cuillères à table de gros sel (optionnel)",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Intiepidisci latte e acqua a 43 °C e versali nella ciotola della planetaria con il gancio. Cospargi il lievito e lascialo ammorbidire circa 2 minuti, poi incorpora lo zucchero di canna e 125 g di farina con un cucchiaio di legno.",
+        "en": "Warm the milk and water to 43 °C and pour into the stand mixer bowl fitted with the hook. Sprinkle over the yeast and let it soften for about 2 minutes, then stir in the brown sugar and 125 g of the flour with a wooden spoon."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi la farina restante e il sale fino a ottenere una pasta appiccicosa; se serve aggiungi qualche cucchiaio di farina per formare una palla. Impasta 5-8 minuti, finché è liscia, elastica e non si attacca più alle dita.",
+        "en": "Add the remaining flour and the salt to get a sticky dough; add a few spoonfuls of flour if needed to form a ball. Knead for 5–8 minutes until smooth, elastic and no longer sticky."
+      },
+      "active_min": 8,
+      "original_time": "soit 5 à 8 minutes"
+    },
+    {
+      "text": {
+        "it": "Metti la palla in una ciotola appena unta, copri con pellicola e lasciala lievitare al caldo finché raddoppia, circa 2 ore.",
+        "en": "Put the ball in a lightly oiled bowl, cover with cling film and leave somewhere warm until doubled, about 2 hours."
+      },
+      "passive_min": 120,
+      "original_time": "environ 2 heures"
+    },
+    {
+      "text": {
+        "it": "Scalda il forno a 200 °C e copri due teglie di carta forno. Dividi l'impasto in 4. Allunga ogni pezzo in un cordone di 30 cm e appiattiscilo in un rettangolo largo 10 cm.",
+        "en": "Heat the oven to 200 °C and line two trays with baking paper. Divide the dough into 4. Roll each piece into a 30 cm rope and flatten it into a 10 cm wide rectangle."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Distribuisci un quarto di prosciutto e cheddar lungo il terzo inferiore del rettangolo, lasciando 1 cm di bordo. Arrotola stretto partendo dal basso, sigillando bene, taglia il cordone in 12 pezzi e mettili sulle teglie. Ripeti con gli altri 3 cordoni.",
+        "en": "Spread a quarter of the prosciutto and cheddar along the bottom third of the rectangle, leaving a 1 cm border. Roll up tightly from the bottom, sealing well, cut the rope into 12 pieces and place them on the trays. Repeat with the other 3 ropes."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Lasciali riposare scoperti a temperatura ambiente per 30 minuti: gonfieranno leggermente.",
+        "en": "Leave them uncovered at room temperature for 30 minutes: they will rise slightly."
+      },
+      "passive_min": 30,
+      "original_time": "Laisser reposer à température ambiante, à découvert, 30 minutes"
+    },
+    {
+      "text": {
+        "it": "Porta a ebollizione l'acqua in una pentola grande, abbassa al minimo bollore e aggiungi il bicarbonato. Scotta i bocconcini pochi alla volta, girandoli una volta, finché gonfiano appena (circa 20 secondi). Scolali con una schiumarola e rimettili sulle teglie.",
+        "en": "Bring the water to the boil in a large pot, lower to a bare simmer and add the bicarbonate of soda. Poach the bites a few at a time, turning once, until slightly puffed (about 20 seconds). Lift them out with a slotted spoon and put them back on the trays."
+      },
+      "active_min": 15,
+      "original_time": "environ 20 secondes"
+    },
+    {
+      "text": {
+        "it": "Cuoci 15 minuti, finché sono gonfi e dorati. Appena sfornati spennellali con il burro fuso e, se vuoi, cospargili di sale grosso. Servili tiepidi o a temperatura ambiente.",
+        "en": "Bake for 15 minutes until puffed and golden. As soon as they come out, brush with the melted butter and sprinkle with coarse salt if you like. Serve warm or at room temperature."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "Enfourner 15 minutes"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Restano morbidissimi per 3 giorni in una scatola di plastica ermetica.",
+      "en": "They stay very soft for 3 days in an airtight plastic box."
+    },
+    {
+      "it": "Si possono preparare fino a 2 settimane prima e congelare una volta freddi: scongelali 30 minuti e riscaldali 10 minuti in forno caldo a 200 °C.",
+      "en": "They can be made up to 2 weeks ahead and frozen once cool: thaw for 30 minutes and reheat for 10 minutes in an oven preheated to 200 °C."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/AAA BOUCHÉES DE BRETZELS AUX PROSCIUTTO ET CHEDDAR.doc",
+    "credit": "Ezra Pound Cake (blog), da Gourmet, ottobre 2009"
+  },
+  "reviewed": false
+}

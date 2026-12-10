@@ -1,0 +1,150 @@
+{
+  "id": "trevisano-in-agrodolce",
+  "title": {
+    "it": "Trevisano in agrodolce",
+    "en": "Sweet and sour Treviso radicchio"
+  },
+  "description": {
+    "it": "Spicchi di radicchio scottati in acqua e aceto aromatizzata, poi conditi a strati con aglio, coriandolo, pepe e olio buono.",
+    "en": "Wedges of radicchio blanched in spiced vinegar water, then layered with garlic, coriander, pepper and good oil."
+  },
+  "tags": [
+    "contorno",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot",
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "radicchio",
+      "to_taste": true,
+      "original": "cespi di radicchio trevisano (quantità non indicata)"
+    },
+    {
+      "heading": {
+        "it": "Acqua di cottura",
+        "en": "Blanching liquid"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 600,
+      "unit": "ml",
+      "estimated": true,
+      "original": "3 bicchieri di acqua"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "un po' di sale"
+    },
+    {
+      "ingredient": "vinegar",
+      "grams": 100,
+      "unit": "ml",
+      "estimated": true,
+      "original": "mezzo bicchiere di aceto"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di zucchero"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.6,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 foglie di alloro"
+    },
+    {
+      "ingredient": "cloves",
+      "grams": 0.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 chiodi di garofano"
+    },
+    {
+      "heading": {
+        "it": "Condimento",
+        "en": "Dressing"
+      }
+    },
+    {
+      "ingredient": "coriander-seeds",
+      "to_taste": true,
+      "original": "grani di coriandolo"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "aglio a fettine"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "grani di pepe tricolore",
+      "note": {
+        "it": "tricolore, in grani",
+        "en": "mixed peppercorns"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "abbondante olio e.v. di quello buono"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Dividi i cespi di radicchio in quarti o in sesti, pelando un po' il gambo ma senza tagliarlo.",
+        "en": "Cut the radicchio heads into quarters or sixths, peeling the stem a little without cutting it off."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Porta a ebollizione l'acqua con un po' di sale, l'aceto, lo zucchero, l'alloro e i chiodi di garofano.",
+        "en": "Bring the water to the boil with a little salt, the vinegar, sugar, bay leaves and cloves."
+      },
+      "active_min": 2,
+      "passive_min": 8
+    },
+    {
+      "text": {
+        "it": "Scotta il radicchio pochi pezzi alla volta per circa due minuti. Scolalo bene ma con delicatezza, senza staccare le foglie dal cespo, e fallo raffreddare su un panno pulito.",
+        "en": "Blanch the radicchio a few pieces at a time for about two minutes. Drain it well but gently, without detaching the leaves from the stem, and let it cool on a clean cloth."
+      },
+      "active_min": 10,
+      "passive_min": 15,
+      "original_time": "Scottare i trevisani (circa due minuti), pochi alla volta"
+    },
+    {
+      "text": {
+        "it": "Disponilo per il lungo in una pirofila, alternando grani di coriandolo, aglio a fettine, pepe in grani e abbondante olio buono.",
+        "en": "Lay it lengthways in a dish, alternating with coriander seeds, sliced garlic, peppercorns and plenty of good oil."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "È più buono preparato in anticipo.",
+      "en": "It is better made ahead."
+    },
+    {
+      "it": "La mamma ha usato il radicchio trevigiano precoce, meno pregiato del tardivo; vanno bene anche il Castelfranco e il Verona.",
+      "en": "Mum used early Treviso radicchio, less prized than the late variety; Castelfranco and Verona radicchio also work."
+    }
+  ],
+  "source": {
+    "file": "verdure/AAA TREVISANO  IN AGRODOLCE.doc"
+  },
+  "reviewed": false
+}

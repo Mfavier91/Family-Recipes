@@ -1,0 +1,113 @@
+{
+  "id": "yogurt-cotto-con-miele",
+  "title": {
+    "it": "Yogurt cotto con miele",
+    "en": "Set honey yoghurt pots"
+  },
+  "description": {
+    "it": "Budini di yogurt greco e latte addolciti con miele e rassodati con la colla di pesce, da sformare o servire nelle ciotoline.",
+    "en": "Little puddings of Greek yoghurt and milk sweetened with honey and set with gelatine, turned out or served in their bowls."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "saucepan",
+    "ramekins"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "greek-yogurt",
+      "grams": 300,
+      "original": "300 g di yogurt greco (intero)",
+      "note": {
+        "it": "intero; oppure yogurt normale, yogurt e ricotta, o in parte panna",
+        "en": "full-fat; or plain yoghurt, yoghurt and ricotta, or partly cream"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 77,
+      "unit": "ml",
+      "estimated": true,
+      "original": "75 ml di latte intero",
+      "note": {
+        "it": "intero",
+        "en": "whole"
+      }
+    },
+    {
+      "ingredient": "honey",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di miele liquido poco saporito (acacia) aggiungere un po' di zucchero se si preferisce più dolce",
+      "note": {
+        "it": "liquido e delicato (acacia)",
+        "en": "runny and mild (acacia)"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "to_taste": true,
+      "original": "un po' di zucchero se si preferisce più dolce"
+    },
+    {
+      "ingredient": "gelatine-sheets",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1,5 fogli di colla di pesce"
+    },
+    {
+      "ingredient": "vanilla",
+      "to_taste": true,
+      "original": "aroma limone (o poca buccia tritata) e/o vaniglia"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Ammorbidisci la colla di pesce in acqua fredda.",
+        "en": "Soften the gelatine in cold water."
+      },
+      "active_min": 1,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Porta il latte a leggera ebollizione. Fuori dal fuoco aggiungi il miele, l'aroma di limone e/o vaniglia e la colla di pesce strizzata, e mescola finché è tutto sciolto.",
+        "en": "Bring the milk to a gentle boil. Off the heat add the honey, the lemon and/or vanilla flavouring and the squeezed-out gelatine, and stir until everything has dissolved."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Aggiungi lo yogurt poco alla volta, mescolando bene.",
+        "en": "Add the yoghurt a little at a time, stirring well."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Sciacqua 4 ciotoline sotto l'acqua fredda e lasciale sgocciolare senza asciugarle, così il budino si stacca meglio. Riempile e metti in frigo a rapprendere.",
+        "en": "Rinse 4 small bowls under cold water and let them drain without drying them, so the puddings turn out more easily. Fill them and chill to set."
+      },
+      "active_min": 3,
+      "passive_min": 300,
+      "original_time": "in frigo a rapprendere almeno 5 ore"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Se alla fine il composto è troppo morbido per sformarlo, servilo direttamente nelle ciotoline.",
+      "en": "If the mixture turns out too soft to unmould, serve it in the bowls."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/creme - budini - panna cotta -creme brulè/AAA Yogurt cotto con miele.doc"
+  },
+  "reviewed": false
+}

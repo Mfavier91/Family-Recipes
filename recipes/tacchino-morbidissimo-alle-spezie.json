@@ -1,0 +1,373 @@
+{
+  "id": "tacchino-morbidissimo-alle-spezie",
+  "title": {
+    "it": "Tacchino al forno morbidissimo alle spezie",
+    "en": "Very tender spiced roast turkey"
+  },
+  "description": {
+    "it": "Tacchino intero in salamoia aromatica da una notte a due giorni, poi arrosto e spennellato con burro e sciroppo d'acero; con salsa di interiora.",
+    "en": "Whole turkey brined with spices for one night to two days, then roasted and basted with butter and maple syrup; with a giblet gravy."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno"
+  ],
+  "servings": 10,
+  "equipment": [
+    "large-pot",
+    "oven-dish",
+    "pressure-cooker",
+    "saucepan",
+    "immersion-blender",
+    "strainer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Salamoia",
+        "en": "Brine"
+      }
+    },
+    {
+      "ingredient": "turkey",
+      "grams": 4000,
+      "estimated": true,
+      "original": "un tacchino di circa 4 kg"
+    },
+    {
+      "ingredient": "water",
+      "grams": 6000,
+      "unit": "ml",
+      "estimated": true,
+      "original": "circa 6 litri d'acqua"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 125,
+      "note": {
+        "it": "fino",
+        "en": "fine"
+      }
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 18,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai di pepe nero in grani",
+      "note": {
+        "it": "in grani",
+        "en": "whole peppercorns"
+      }
+    },
+    {
+      "ingredient": "thyme",
+      "to_taste": true,
+      "original": "un mazzetto di timo, alloro e prezzemolo, legati insieme con spago da cucina"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "to_taste": true,
+      "original": "alloro (nel mazzetto)"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo (nel mazzetto)"
+    },
+    {
+      "ingredient": "mustard-seeds",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di semi di senape"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 150
+    },
+    {
+      "ingredient": "onion",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 cipolle"
+    },
+    {
+      "ingredient": "fresh-ginger",
+      "grams": 18,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un pezzetto di zenzero fresco da circa 6cm"
+    },
+    {
+      "ingredient": "cinnamon-stick",
+      "grams": 3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una stecca di cannella"
+    },
+    {
+      "ingredient": "cumin",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un cucchiaio di semi di cumino",
+      "note": {
+        "it": "in semi",
+        "en": "seeds"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 16,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 spicchi di aglio"
+    },
+    {
+      "ingredient": "allspice",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un cucchiaio di pepe di Giamaica"
+    },
+    {
+      "ingredient": "star-anise",
+      "grams": 2,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 anici stellati"
+    },
+    {
+      "ingredient": "orange",
+      "grams": 200,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un'arancia"
+    },
+    {
+      "ingredient": "maple-syrup",
+      "grams": 80,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai di sciroppo d'acero"
+    },
+    {
+      "ingredient": "honey",
+      "grams": 80,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai di miele"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "gambi di prezzemolo"
+    },
+    {
+      "heading": {
+        "it": "Per spennellare",
+        "en": "For basting"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 75
+    },
+    {
+      "ingredient": "maple-syrup",
+      "grams": 60,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai di sciroppo d'acero o miele",
+      "note": {
+        "it": "o miele",
+        "en": "or honey"
+      }
+    },
+    {
+      "heading": {
+        "it": "Salsa di accompagnamento",
+        "en": "Gravy"
+      }
+    },
+    {
+      "ingredient": "turkey-giblets",
+      "to_taste": true,
+      "original": "le interiora del tacchino ed il collo"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una cipolla"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un gambo di sedano"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 75,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una carota"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una foglia di alloro"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "un mazzetto di prezzemolo"
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000,
+      "unit": "ml",
+      "original": "un litro d'acqua"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di sale"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 18,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un cucchiaio e mezzo di farina"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 15
+    },
+    {
+      "ingredient": "marsala",
+      "grams": 15,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "un cucchiaio di Marsala"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Versa l'acqua in un recipiente molto capiente e aggiungi tutti gli ingredienti della salamoia: l'arancia tagliata in quattro senza sbucciarla, spremendone il succo nell'acqua, lo zenzero affettato e le cipolle tagliate a metà. Mescola bene finché sale e zucchero si sciolgono.",
+        "en": "Pour the water into a very large container and add all the brine ingredients: the orange cut into quarters without peeling, squeezing its juice into the water, the sliced ginger and the onions cut in half. Stir well until the salt and sugar dissolve."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Togli dal tacchino il sacchetto con le interiora (tienile per la salsa) e immergilo nella salamoia: deve essere completamente coperto, aggiungi liquido se serve. Tieni il recipiente in frigo o in un luogo molto freddo da una notte a due giorni.",
+        "en": "Remove the bag of giblets from the turkey (keep them for the gravy) and immerse the bird in the brine: it must be completely covered, so add liquid if needed. Keep the container in the fridge or a very cold place for one night to two days."
+      },
+      "active_min": 5,
+      "passive_min": 1800,
+      "original_time": "lasciarlo da un minimo di una notte a due giorni"
+    },
+    {
+      "text": {
+        "it": "Al momento di cuocerlo tira fuori il tacchino, asciugalo con carta da cucina e lascialo a temperatura ambiente per un'oretta.",
+        "en": "When it is time to cook, take the turkey out, pat it dry with kitchen paper and leave it at room temperature for about an hour."
+      },
+      "active_min": 5,
+      "passive_min": 60,
+      "original_time": "lasciarlo a temperatura ambiente per un'oretta"
+    },
+    {
+      "text": {
+        "it": "Sciogli il burro con lo sciroppo d'acero (o il miele) e spennella tutto il tacchino con un pennello da cucina.",
+        "en": "Melt the butter with the maple syrup (or honey) and brush it all over the turkey with a pastry brush."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Inforna a 220 °C (forno già caldo) per mezz'ora, poi abbassa a 180 °C e continua per un'altra ora e mezza, spennellando il tacchino con il burro ogni venti minuti.",
+        "en": "Roast in a preheated oven at 220 °C for half an hour, then lower to 180 °C and continue for another hour and a half, basting the turkey with the butter every twenty minutes."
+      },
+      "active_min": 10,
+      "passive_min": 120,
+      "original_time": "a 220 gradi per mezz'ora, quindi abbassare la temperatura a 180 gradi e continuare per un'ulteriore ora e mezzo"
+    },
+    {
+      "text": {
+        "it": "Dopo le due ore togli il tacchino dal forno e lascialo riposare almeno mezz'ora a temperatura ambiente.",
+        "en": "After the two hours take the turkey out of the oven and let it rest for at least half an hour at room temperature."
+      },
+      "passive_min": 30,
+      "original_time": "lasciarlo riposare minimo mezz'ora a temperatura ambiente"
+    },
+    {
+      "text": {
+        "it": "Per la salsa metti nella pentola a pressione l'acqua, le interiora (tranne il fegato), il collo, la cipolla, il sedano, la carota, le erbe e il sale. Chiudi e cuoci 20 minuti dal fischio, poi spegni.",
+        "en": "For the gravy put the water, giblets (except the liver), neck, onion, celery, carrot, herbs and salt in the pressure cooker. Close it and cook for 20 minutes from when it starts to hiss, then turn off."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "chop-carrot",
+          "units": 1
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 30,
+      "original_time": "cuocere per 20 minuti dal fischio"
+    },
+    {
+      "text": {
+        "it": "In una casseruola rosola il fegato nel burro e toglilo. Nella stessa casseruola, senza lavarla, metti tre o quattro cucchiai del fondo di cottura del tacchino, aggiungi la farina e mescola sempre a fuoco basso; unisci mezzo litro del brodo filtrato e cuoci mescolando qualche minuto finché si addensa.",
+        "en": "In a saucepan brown the liver in the butter and take it out. In the same pan, without washing it, put three or four spoonfuls of the turkey's roasting juices, add the flour and stir constantly over a low heat; add half a litre of the strained stock and cook, stirring, for a few minutes until it thickens."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Rimetti il fegato e frulla tutto con il frullatore a immersione. Aggiungi il Marsala, cuoci ancora un minuto e servi la salsa calda con il tacchino a fette.",
+        "en": "Return the liver and blend everything with an immersion blender. Add the Marsala, cook for one more minute and serve the gravy hot with the sliced turkey."
+      },
+      "active_min": 8
+    }
+  ],
+  "tips": [
+    {
+      "it": "Secondo la mamma il tacchino è strepitoso; la salsa però non l'ha mai preparata.",
+      "en": "Mum says the turkey is amazing; she never made the gravy, though."
+    },
+    {
+      "it": "Senza pentola a pressione puoi fare la salsa in una pentola normale: porta a bollore acqua e ingredienti, poi copri e cuoci piano al minimo per due ore.",
+      "en": "Without a pressure cooker you can make the gravy in an ordinary pot: bring the water and ingredients to the boil, then cover and simmer very gently for two hours."
+    },
+    {
+      "it": "Se prepari la salsa mentre il tacchino riposa, riscaldala prima di servirla.",
+      "en": "If you make the gravy while the turkey rests, reheat it before serving."
+    },
+    {
+      "it": "Le dosi bastano per dieci persone, con porzioni generose.",
+      "en": "The amounts serve ten people generously."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Tacchino al forno morbidissimo.doc",
+    "credit": "Nigella Lawson (Feast)"
+  },
+  "reviewed": false
+}

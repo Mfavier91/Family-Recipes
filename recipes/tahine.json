@@ -1,0 +1,100 @@
+{
+  "id": "tahine",
+  "title": {
+    "it": "Tahine (crema di sesamo)",
+    "en": "Tahini (sesame paste)"
+  },
+  "description": {
+    "it": "Pasta di semi di sesamo appena tostati frullati con olio di semi: la base per hummus e salse.",
+    "en": "Paste of lightly toasted sesame seeds blended with seed oil: the base for hummus and sauces."
+  },
+  "tags": [
+    "mondo",
+    "base",
+    "salsa",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 150,
+  "servings_unit": {
+    "it": [
+      "grammo",
+      "grammi"
+    ],
+    "en": [
+      "gram",
+      "grams"
+    ]
+  },
+  "yield_g": 150,
+  "equipment": [
+    "frying-pan",
+    "immersion-blender",
+    "glass-jar"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "sesame-seeds",
+      "grams": 100
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 50,
+      "unit": "g",
+      "note": {
+        "it": "di girasole (o di arachidi)",
+        "en": "sunflower (or groundnut)"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "Mezzo cucchiaino (molto scarso) di sale – Facoltativo",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Tosta il sesamo in padella a fiamma media per circa 5 minuti, mescolando di continuo: deve tostarsi pochissimo, altrimenti diventa amaro.",
+        "en": "Toast the sesame in a pan over medium heat for about 5 minutes, stirring constantly: it should colour only very lightly, or it turns bitter."
+      },
+      "active_min": 5,
+      "original_time": "tostarlo per circa 5 minuti (nel mio caso 10 minuti)"
+    },
+    {
+      "text": {
+        "it": "Trasferiscilo subito in un piatto resistente al calore, perché nella padella calda continuerebbe a tostare, e lascialo raffreddare qualche minuto.",
+        "en": "Tip it at once onto a heatproof plate, because in the hot pan it would keep toasting, and let it cool for a few minutes."
+      },
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Frulla il sesamo ancora tiepido con l'olio e, se vuoi, il sale, finché diventa una pasta liscia e fluida. Mettila in un barattolo e lasciala raffreddare.",
+        "en": "Blend the still-warm sesame with the oil and, if you like, the salt until it is a smooth, runny paste. Put it in a jar and let it cool."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nella ricetta originale ci sono voluti 10 minuti di tostatura invece di 5: controlla il colore più che il tempo.",
+      "en": "In the original recipe toasting took 10 minutes instead of 5: go by the colour rather than the time."
+    },
+    {
+      "it": "Si conserva in frigo per parecchi mesi.",
+      "en": "It keeps in the fridge for several months."
+    }
+  ],
+  "source": {
+    "file": "fai da te/TAHINE.doc",
+    "credit": "Cookaround"
+  },
+  "reviewed": false
+}

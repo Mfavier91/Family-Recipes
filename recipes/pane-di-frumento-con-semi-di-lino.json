@@ -1,0 +1,156 @@
+{
+  "id": "pane-di-frumento-con-semi-di-lino",
+  "title": {
+    "it": "Pane di frumento con semi di lino",
+    "en": "Wheat bread with flaxseeds"
+  },
+  "description": {
+    "it": "Pagnotta con prefermento di una notte e semi di lino ammollati in acqua bollente, cotta sulla pietra con vapore.",
+    "en": "A loaf with an overnight pre-ferment and flaxseeds soaked in boiling water, baked on a stone with steam."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "pagnotta",
+      "pagnotte"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "proofing-basket",
+    "baking-stone"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Prefermento (la sera)",
+        "en": "Pre-ferment (evening)"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 1,
+      "original": "1g lievito birra"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 145,
+      "original": "145 g farina"
+    },
+    {
+      "ingredient": "water",
+      "grams": 70
+    },
+    {
+      "heading": {
+        "it": "Semi di lino (la sera)",
+        "en": "Flaxseeds (evening)"
+      }
+    },
+    {
+      "ingredient": "flaxseeds",
+      "grams": 50
+    },
+    {
+      "ingredient": "water",
+      "grams": 125,
+      "note": {
+        "it": "bollente",
+        "en": "boiling"
+      }
+    },
+    {
+      "heading": {
+        "it": "Impasto (il giorno dopo)",
+        "en": "Dough (next day)"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 300,
+      "original": "300 g farina"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 8
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "La sera impasta il prefermento con lievito, farina e acqua. Versa l'acqua bollente sui semi di lino e copri subito per trattenere il vapore. Lascia riposare entrambi fino al giorno dopo.",
+        "en": "In the evening mix the pre-ferment with the yeast, flour and water. Pour the boiling water over the flaxseeds and cover at once to keep in the steam. Leave both until the next day."
+      },
+      "active_min": 5,
+      "passive_min": 720,
+      "original_time": "Dopo 12 ore"
+    },
+    {
+      "text": {
+        "it": "Mescola 150 g di acqua con i semi di lino, unisci 300 g di farina e lascia riposare 40 minuti (anche fino a 2 ore).",
+        "en": "Mix 150 g of water with the flaxseeds, add 300 g of flour and leave for 40 minutes (up to 2 hours)."
+      },
+      "active_min": 3,
+      "passive_min": 40,
+      "original_time": "lasciar riposare per 40 minuti (anche fino a 2 ore)"
+    },
+    {
+      "text": {
+        "it": "Aggiungi il prefermento a pezzetti e per ultimo il sale. Impasta bene e lascia lievitare mezz'ora.",
+        "en": "Add the pre-ferment in pieces and finally the salt. Knead well and let it rise for half an hour."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.9
+        }
+      ],
+      "passive_min": 30,
+      "original_time": "Far lievitare una mezz'ora."
+    },
+    {
+      "text": {
+        "it": "Sgonfia l'impasto e chiudilo a palla; lascialo lievitare ancora. Poi forma una pagnotta stretta e mettila nel cestino da lievitazione.",
+        "en": "Knock back the dough and shape it into a ball; let it rise again. Then shape a tight loaf and put it in the proofing basket."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 1
+        }
+      ],
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Incidi la pagnotta e cuocila direttamente sulla pietra a 250 °C con vapore per 15 minuti, poi altri 35 minuti senza vapore.",
+        "en": "Slash the loaf and bake it directly on the stone at 250 °C with steam for 15 minutes, then 35 more minutes without steam."
+      },
+      "active_min": 3,
+      "passive_min": 50,
+      "original_time": "per 15 minuti con vapore a 250C, e poi altri 35 minuti senza vapore"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma lo ha segnato come un suo esperimento.",
+      "en": "Mum noted this as one of her experiments."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Pane di frumento con semi di lino.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,120 @@
+{
+  "id": "minestra-di-riso-e-patate",
+  "title": {
+    "it": "Minestra di riso e patate",
+    "en": "Rice and potato soup"
+  },
+  "description": {
+    "it": "Minestra casalinga di patate grattugiate e riso, profumata al prezzemolo.",
+    "en": "A homely soup of grated potatoes and rice, fragrant with parsley."
+  },
+  "tags": [
+    "primo",
+    "zuppa",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rice",
+      "grams": 100,
+      "estimated": true,
+      "original": "un pugnetto di riso a testa (possibilmente riso originario)",
+      "note": {
+        "it": "possibilmente Originario",
+        "en": "Originario (round) rice if possible"
+      }
+    },
+    {
+      "ingredient": "potato",
+      "grams": 450,
+      "unit": "piece",
+      "estimated": true,
+      "original": "alcune patate crude"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una cipolla"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "poco prezzemolo tritato (più una punta alla fine)"
+    },
+    {
+      "ingredient": "stock-cube",
+      "grams": 10,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un dado"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua calda"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita la cipolla e soffriggila in poco olio. Pela le patate e grattugiale crude con la grattugia a fori larghi.",
+        "en": "Chop the onion and fry it gently in a little oil. Peel the potatoes and grate them raw on the coarse side of the grater."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "peel-potato",
+          "units": 3
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Unisci le patate e un po' di prezzemolo tritato e lascia insaporire un paio di minuti, mescolando sempre perché attacca al fondo.",
+        "en": "Add the potatoes and a little chopped parsley and cook for a couple of minutes, stirring all the time because it sticks to the bottom."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Aggiungi acqua calda, pepe e il dado e cuoci per una mezz'ora.",
+        "en": "Add hot water, pepper and the stock cube and cook for about half an hour."
+      },
+      "active_min": 1,
+      "passive_min": 30,
+      "original_time": "Far cuocere per una mezzora"
+    },
+    {
+      "text": {
+        "it": "Unisci un pugnetto di riso a testa e porta a cottura. Fuori dal fuoco aggiungi un'altra punta di prezzemolo tritato e servi.",
+        "en": "Add a small handful of rice per person and cook until done. Off the heat add another pinch of chopped parsley and serve."
+      },
+      "active_min": 2,
+      "passive_min": 15
+    }
+  ],
+  "source": {
+    "file": "PRIMI/primi in brodo/minestra di riso e patate.doc"
+  },
+  "reviewed": false
+}

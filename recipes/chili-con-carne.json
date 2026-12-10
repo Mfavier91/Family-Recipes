@@ -1,0 +1,224 @@
+{
+  "id": "chili-con-carne",
+  "title": {
+    "it": "Chili con carne",
+    "en": "Chili con carne"
+  },
+  "description": {
+    "it": "Manzo e maiale a cubetti cotti con peperoni, cipolla, pomodoro, spezie e fagioli rossi. La mamma lo serve con i pancakes di fagioli rossi.",
+    "en": "Diced beef and pork cooked with peppers, onion, tomato, spices and red kidney beans. Mum serves it with red bean pancakes."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "mondo"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "beef",
+      "grams": 250,
+      "original": "Carne bovina polpa di manzo 250 gr",
+      "note": {
+        "it": "polpa",
+        "en": "lean stewing beef"
+      }
+    },
+    {
+      "ingredient": "pork",
+      "grams": 250,
+      "original": "Carne di suino polpa di maiale 250 gr"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 100
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Aglio 1 spicchio"
+    },
+    {
+      "ingredient": "bell-pepper",
+      "grams": 400,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Peperoni rosso e giallo 1",
+      "note": {
+        "it": "uno rosso e uno giallo",
+        "en": "one red and one yellow"
+      }
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "grams": 200
+    },
+    {
+      "ingredient": "red-kidney-beans",
+      "grams": 250,
+      "original": "Fagioli rossi (o borlotti) in scatola 250 gr",
+      "note": {
+        "it": "in scatola, o borlotti",
+        "en": "tinned, or borlotti"
+      }
+    },
+    {
+      "ingredient": "fresh-coriander",
+      "grams": 20,
+      "unit": "g",
+      "estimated": true,
+      "original": "Coriandolo fresco un mazzetto"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 50,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "Olio di oliva extravergine 5 cucchiai"
+    },
+    {
+      "ingredient": "cinnamon",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "Cannella in polvere 1 pizzico"
+    },
+    {
+      "ingredient": "meat-stock",
+      "grams": 150,
+      "unit": "ml",
+      "original": "Brodo di manzo 150 ml",
+      "note": {
+        "it": "di manzo",
+        "en": "beef stock"
+      }
+    },
+    {
+      "ingredient": "cumin",
+      "grams": 0.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "Cumino polvere 1/4 di un cucchiaino",
+      "note": {
+        "it": "in polvere; la mamma lo omette",
+        "en": "ground; Mum leaves it out"
+      }
+    },
+    {
+      "ingredient": "chili",
+      "grams": 5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "Peperoncino fresco piccante 1",
+      "note": {
+        "it": "fresco, piccante",
+        "en": "fresh, hot"
+      }
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "Pepe nero macinato a piacere"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale q.b."
+    },
+    {
+      "heading": {
+        "it": "Per servire (facoltativo)",
+        "en": "To serve (optional)"
+      }
+    },
+    {
+      "recipe": "pancakes-di-fagioli-rossi",
+      "grams": 460,
+      "original": "pancakes di fagioli rossi"
+    },
+    {
+      "recipe": "tortillas-di-mais",
+      "to_taste": true,
+      "note": {
+        "it": "per servire (l'originale usa tortillas di farina)",
+        "en": "to serve (the original uses flour tortillas)"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Taglia a cubetti la carne di manzo e di maiale. Trita finemente cipolla e aglio. Lava i peperoni, togli semi e filamenti e tagliali a quadretti. Togli i semi al peperoncino e tritalo.",
+        "en": "Dice the beef and pork. Finely chop the onion and garlic. Wash the peppers, remove the seeds and pith and cut them into squares. Deseed the chilli and chop it finely."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "chop-garlic",
+          "units": 1
+        },
+        {
+          "action": "chop-vegetables",
+          "units": 4
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "In un tegame metti olio, cipolla, aglio, peperoncino e peperoni e soffriggili con la carne per 10 minuti.",
+        "en": "Put the oil, onion, garlic, chilli and peppers in a pan and fry them with the meat for 10 minutes."
+      },
+      "active_min": 10,
+      "original_time": "fate soffriggere gli ingredienti assieme alla carne per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Aggiungi la polpa di pomodoro, il coriandolo, il cumino, la cannella, il pepe e il sale e cuoci per circa 25 minuti, aggiungendo il brodo se serve.",
+        "en": "Add the chopped tomatoes, coriander, cumin, cinnamon, pepper and salt and cook for about 25 minutes, adding stock if needed."
+      },
+      "active_min": 3,
+      "passive_min": 25,
+      "original_time": "lasciate cuocere per circa 25 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci i fagioli e lascia addensare, poi spegni. Servi guarnito con foglie di coriandolo fresco.",
+        "en": "Add the beans and let the chili thicken, then turn off the heat. Serve garnished with fresh coriander leaves."
+      },
+      "active_min": 2,
+      "passive_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "Se vuoi, durante la cottura aggiungi la scorza grattugiata di un lime.",
+      "en": "If you like, add the grated zest of a lime during cooking."
+    },
+    {
+      "it": "Accompagnalo con tortillas di farina calde o riso alla messicana, ciotoline di panna acida o crema di fagioli. Per le tortillas c'è una ricetta nella raccolta (Kebab, tortillas e falafel).",
+      "en": "Serve it with warm flour tortillas or Mexican rice, and small bowls of sour cream or refried bean purée. There is a tortilla recipe in the collection (Kebab, tortillas and falafel)."
+    },
+    {
+      "it": "La versione della mamma: solo 500 g di polpa di manzo, senza maiale, senza fagioli nel chili (li usa per i pancakes) e senza cumino. Rosola prima cipolla e aglio, poi unisce i peperoni e li fa stufare, poi il pomodoro; frulla tutto e aggiunge la carne rosolata a parte in un'altra padella con poco olio, insieme agli odori. Forse sarebbe meglio spellare prima i peperoni abbrustolendoli (oppure non frullare). Con questo metodo i tempi sono MOLTO più lunghi: almeno 3 ore.",
+      "en": "Mum's version: only 500 g of lean beef, no pork, no beans in the chili (she uses them for the pancakes) and no cumin. She first fries the onion and garlic, then adds the peppers and lets them stew, then the tomato; she blends it all and adds the meat, browned separately in another pan with a little oil, together with the herbs and spices. It might be better to char and peel the peppers first (or not to blend). With this method it takes MUCH longer: at least 3 hours."
+    },
+    {
+      "it": "La mamma trova ottima l'idea dei pancakes di fagioli rossi da servire con il chili: «sono perfetti!».",
+      "en": "Mum thinks serving it with red bean pancakes is a great idea: \"they're perfect!\""
+    }
+  ],
+  "source": {
+    "file": "CARNE/manzo/AAA GZRic-Chili-con-carne.pdf",
+    "credit": "GialloZafferano"
+  },
+  "reviewed": false
+}

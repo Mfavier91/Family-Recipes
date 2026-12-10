@@ -1,0 +1,97 @@
+{
+  "id": "mousse-di-cioccolato-all-aquafaba",
+  "title": {
+    "it": "Mousse di cioccolato all'aquafaba",
+    "en": "Aquafaba chocolate mousse"
+  },
+  "description": {
+    "it": "Mousse senza uova: l'acqua di cottura dei ceci montata come un albume e unita al cioccolato fondente fuso.",
+    "en": "Egg-free mousse: chickpea cooking water whipped like egg white and folded into melted dark chocolate."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 2,
+  "equipment": [
+    "saucepan",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 100
+    },
+    {
+      "ingredient": "brown-sugar",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "zucchero di canna, cucchiai: 1"
+    },
+    {
+      "ingredient": "aquafaba",
+      "grams": 100,
+      "unit": "ml",
+      "original": "acqua di governo dei ceci, millilitri: 100"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "succo di limone, gocce: 1"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il cioccolato a bagnomaria, aggiungi lo zucchero e fallo sciogliere.",
+        "en": "Melt the chocolate in a bain-marie, add the sugar and let it dissolve."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "In una ciotola monta l'aquafaba con un goccio di limone con le fruste elettriche, finché è soda come un albume montato a neve.",
+        "en": "In a bowl whip the aquafaba with a drop of lemon juice using an electric mixer, until it is as firm as stiffly whipped egg white."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Unisci il cioccolato fuso mescolando dal basso verso l'alto con un cucchiaio di legno. Versa in due coppette e metti in frigo per qualche ora.",
+        "en": "Fold in the melted chocolate with a wooden spoon, lifting from the bottom. Pour into two glasses and chill for a few hours."
+      },
+      "active_min": 3,
+      "passive_min": 180,
+      "original_time": "mettete in frigo per qualche ora"
+    }
+  ],
+  "tips": [
+    {
+      "it": "L'aquafaba è l'acqua di cottura dei ceci: puoi ottenerla cuocendo i ceci secchi ammollati (e usarli poi per altro) oppure usare quella dei ceci in vasetto, meglio se biologici e conservati nel vetro.",
+      "en": "Aquafaba is the cooking water of chickpeas: cook soaked dried chickpeas yourself (and use them for something else) or use the liquid from jarred chickpeas, ideally organic ones in glass."
+    },
+    {
+      "it": "Per una mousse più decisa non mettere lo zucchero ma un aroma come cannella, zenzero o peperoncino.",
+      "en": "For a stronger mousse, leave out the sugar and add a flavouring such as cinnamon, ginger or chilli."
+    },
+    {
+      "it": "Servila con dei biscottini.",
+      "en": "Serve with small biscuits."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Aquafaba/Mousse di cioccolato all_aquafaba - ric... Francesca Quaglia - D - Repubblica.it.pdf",
+    "url": "https://la.repubblica.it/cucina/ricetta/mousse-allaquafaba/54214/",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Francesca Quaglia, D - Repubblica.it"
+  },
+  "reviewed": false
+}

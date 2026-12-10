@@ -1,0 +1,117 @@
+{
+  "id": "confettura-di-limoni-e-mele",
+  "title": {
+    "it": "Confettura di limoni e mele",
+    "en": "Lemon and apple jam"
+  },
+  "description": {
+    "it": "Limoni interi affettati sottili e cotti con mele e zucchero finché diventano trasparenti.",
+    "en": "Whole lemons sliced thinly and cooked with apples and sugar until translucent."
+  },
+  "tags": [
+    "conserva",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 15,
+  "servings_unit": {
+    "it": [
+      "vasetto da 250 g",
+      "vasetti da 250 g"
+    ],
+    "en": [
+      "250 g jar",
+      "250 g jars"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "jam-jars"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lemon",
+      "grams": 1000,
+      "note": {
+        "it": "non trattati",
+        "en": "unwaxed"
+      }
+    },
+    {
+      "ingredient": "apple",
+      "grams": 2000,
+      "original": "2 kg di mele già sbucciate e senza torsolo",
+      "note": {
+        "it": "peso già sbucciate e senza torsolo",
+        "en": "weight after peeling and coring"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 1500,
+      "original": "1 kg e ½ di zucchero"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "poca acqua"
+    },
+    {
+      "ingredient": "brandy",
+      "grams": 47.5,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bicchierino di brandy (facoltativo)",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava bene i limoni e, interi, tagliali in 4 per il lungo. Affettali sottili tenendo da parte il succo ed eliminando via via i semi.",
+        "en": "Wash the lemons well and cut them, whole, lengthways into quarters. Slice them thinly, saving the juice and removing the pips as you go."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 10
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Affetta le mele.",
+        "en": "Slice the apples."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "In una pentola antiaderente unisci limoni con il loro succo, mele, zucchero e poca acqua. Cuoci a fuoco basso, mescolando di tanto in tanto, finché i limoni sono trasparenti e, assaggiandoli, non troppo duri: le mele intanto si saranno sfatte.",
+        "en": "In a non-stick pot combine the lemons with their juice, the apples, the sugar and a little water. Cook over a low heat, stirring now and then, until the lemons are translucent and not too firm when tasted: by then the apples will have broken down."
+      },
+      "active_min": 15,
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Prima di togliere dal fuoco profuma con il brandy, se lo usi. Invasa.",
+        "en": "Before taking it off the heat, add the brandy if using. Pour into jars."
+      },
+      "active_min": 15
+    }
+  ],
+  "tips": [
+    {
+      "it": "Puoi variare le dosi mantenendo le proporzioni: 1 parte di limoni, 2 di mele e 1 e ½ di zucchero.",
+      "en": "You can change the quantities as long as you keep the proportions: 1 part lemons, 2 parts apples and 1½ parts sugar."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/Confettura di limoni e mele.doc"
+  },
+  "reviewed": false
+}

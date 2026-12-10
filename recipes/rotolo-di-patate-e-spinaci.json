@@ -1,0 +1,147 @@
+{
+  "id": "rotolo-di-patate-e-spinaci",
+  "title": {
+    "it": "Rotolo di patate e spinaci",
+    "en": "Potato and spinach roll"
+  },
+  "description": {
+    "it": "Impasto di gnocchi farcito di spinaci, arrotolato in un canovaccio, lessato e servito a fette con burro e salvia.",
+    "en": "Gnocchi dough filled with spinach, rolled up in a tea towel, poached and served in slices with butter and sage."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tea-towel",
+    "kitchen-string",
+    "large-pot",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "recipe": "gnocchi-di-patate",
+      "grams": 1300,
+      "estimated": true,
+      "original": "un impasto per gli gnocchi"
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pangrattato (una spolverata)"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "spinach",
+      "to_taste": true,
+      "original": "spinaci lessati e ripassati in olio e aglio"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio (per ripassare gli spinaci)"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "aglio (per ripassare gli spinaci)"
+    },
+    {
+      "ingredient": "cheese",
+      "to_taste": true,
+      "original": "formaggio a piacere"
+    },
+    {
+      "heading": {
+        "it": "Per servire",
+        "en": "To serve"
+      }
+    },
+    {
+      "ingredient": "parmigiano",
+      "to_taste": true,
+      "original": "grana",
+      "note": {
+        "it": "o grana",
+        "en": "or Grana Padano"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro fritto con salvia"
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "salvia"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lessa gli spinaci, strizzali e ripassali in padella con olio e aglio.",
+        "en": "Boil the spinach, squeeze it and sauté it in a pan with oil and garlic."
+      },
+      "active_min": 10,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Prepara un impasto per gli gnocchi e stendilo in un rettangolo su un canovaccio pulitissimo e ben infarinato.",
+        "en": "Make a batch of gnocchi dough and roll it out into a rectangle on a spotlessly clean, well-floured tea towel."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Spolvera di pangrattato, distribuisci sopra gli spinaci e il formaggio che preferisci.",
+        "en": "Sprinkle with breadcrumbs, then spread the spinach and the cheese of your choice over it."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Arrotola stretto aiutandoti con il canovaccio, avvolgilo nel canovaccio e chiudi le estremità con lo spago da cucina.",
+        "en": "Roll it up tightly using the towel, wrap it in the towel and tie the ends with kitchen string."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Lessalo in acqua bollente per circa 50 minuti.",
+        "en": "Poach it in boiling water for about 50 minutes."
+      },
+      "passive_min": 50,
+      "original_time": "Lessare in acqua bollente per 50 minuti circa"
+    },
+    {
+      "text": {
+        "it": "Scolalo bollente, togli il canovaccio e taglialo a fette. Cospargi di grana e burro fritto con la salvia e servi subito.",
+        "en": "Drain it while piping hot, unwrap it and cut into slices. Top with grated Grana and butter fried with sage, and serve at once."
+      },
+      "active_min": 7
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per l'impasto la mamma usa i suoi gnocchi di patate (con farina Bi-Aglut). Con il pangrattato normale il rotolo non è senza glutine.",
+      "en": "For the dough Mum uses her potato gnocchi (with Bi-Aglut flour). With ordinary breadcrumbs the roll is not gluten-free."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/gnocchi, canederli, spaetzle, rotoli di gnocco/Rotolo di patate e spinaci.doc"
+  },
+  "reviewed": false
+}

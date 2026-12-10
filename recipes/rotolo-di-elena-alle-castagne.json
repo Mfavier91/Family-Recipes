@@ -1,0 +1,119 @@
+{
+  "id": "rotolo-di-elena-alle-castagne",
+  "title": {
+    "it": "Rotolo di Elena alle castagne",
+    "en": "Elena's chestnut roll"
+  },
+  "description": {
+    "it": "Rotolo di pasta biscotto al cacao farcito di panna montata e marron glacé tritati.",
+    "en": "Cocoa sponge roll filled with whipped cream and chopped marrons glacés."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "rotolo",
+      "rotoli"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Base",
+        "en": "Base"
+      }
+    },
+    {
+      "recipe": "pasta-biscotto-al-cacao",
+      "grams": 400,
+      "estimated": true,
+      "original": "Base per pasta biscotto (4 uova)"
+    },
+    {
+      "heading": {
+        "it": "Ripieno e decorazione",
+        "en": "Filling and decoration"
+      }
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 250,
+      "unit": "ml",
+      "estimated": true,
+      "original": "panna montata (dose non indicata)"
+    },
+    {
+      "ingredient": "marron-glace",
+      "grams": 150,
+      "estimated": true,
+      "original": "marron glacé tritati, più alcuni interi per guarnire (dose non indicata)"
+    },
+    {
+      "ingredient": "cocoa",
+      "to_taste": true,
+      "original": "cacao per spolverare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la pasta biscotto al cacao, rovesciala sullo strofinaccio umido, coprila di pellicola e falla raffreddare.",
+        "en": "Make the cocoa sponge sheet, turn it out onto the damp tea towel, cover with cling film and let it cool."
+      }
+    },
+    {
+      "text": {
+        "it": "Monta la panna e mescolane la maggior parte con i marron glacé tritati, tenendone da parte un po' per guarnire.",
+        "en": "Whip the cream and mix most of it with the chopped marrons glacés, keeping a little aside for decoration."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Togli la carta, spalma la crema sulla pasta e chiudi arrotolando.",
+        "en": "Peel off the paper, spread the cream over the sheet and roll it up."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Spolvera uniformemente di cacao e guarnisci con marron glacé interi e ciuffetti di panna.",
+        "en": "Dust evenly with cocoa and decorate with whole marrons glacés and small rosettes of cream."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel documento c'è scritto «buono!!!».",
+      "en": "The document notes: \"delicious!!!\"."
+    },
+    {
+      "it": "Le dosi di panna e marron glacé non sono indicate: quelle date sono una stima.",
+      "en": "The amounts of cream and marrons glacés are not given: the ones here are an estimate."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Rotoli Tronchetti Strudel/Rotolo Elena alle castagne.doc",
+    "credit": "Elena"
+  },
+  "reviewed": false
+}

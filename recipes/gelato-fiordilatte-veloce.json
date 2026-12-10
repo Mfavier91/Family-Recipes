@@ -1,0 +1,75 @@
+{
+  "id": "gelato-fiordilatte-veloce",
+  "title": {
+    "it": "Gelato fiordilatte veloce",
+    "en": "Quick fior di latte ice cream"
+  },
+  "description": {
+    "it": "Panna, latte, zucchero e vanillina mescolati a crudo e mantecati subito in gelatiera.",
+    "en": "Cream, milk, sugar and vanillin mixed uncooked and churned straight away."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "tornata in gelatiera",
+      "tornate in gelatiera"
+    ],
+    "en": [
+      "ice-cream maker batch",
+      "ice-cream maker batches"
+    ]
+  },
+  "equipment": [
+    "ice-cream-maker"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "whipping-cream",
+      "grams": 225,
+      "estimated": true,
+      "original": "panna: 200/250 g"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 460
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 135,
+      "estimated": true,
+      "original": "zucchero: da 120 a 150 g dipende dai gusti (se servito con salse o sciroppi meglio 120)"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "vanillina: 1 bustina"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola tutti gli ingredienti finché lo zucchero si è sciolto e manteca nella gelatiera.",
+        "en": "Mix all the ingredients until the sugar has dissolved and churn in the ice-cream maker."
+      },
+      "active_min": 5,
+      "passive_min": 30
+    }
+  ],
+  "tips": [
+    {
+      "it": "Se lo servi con salse o sciroppi, meglio usare solo 120 g di zucchero.",
+      "en": "If serving it with sauces or syrups, use just 120 g of sugar."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/gelati/Fiordilatte veloce.odt"
+  },
+  "reviewed": false
+}

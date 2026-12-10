@@ -1,22 +1,67 @@
 {
   "id": "crema-pasticcera",
-  "title": {"it": "Crema pasticcera dello zio Piero", "en": "Uncle Piero's pastry cream"},
+  "title": {
+    "it": "Crema pasticcera dello zio Piero",
+    "en": "Uncle Piero's pastry cream"
+  },
   "description": {
     "it": "Crema pasticcera con le uova montate versate nel latte caldo: si addensa in pochi secondi.",
     "en": "Pastry cream made by pouring whipped eggs into hot milk: it thickens in seconds."
   },
-  "tags": ["dolce", "base", "senza-glutine"],
+  "tags": [
+    "dolce",
+    "base",
+    "senza-glutine",
+    "vegetariano"
+  ],
   "servings": 750,
-  "servings_unit": {"it": ["grammo di crema", "grammi di crema"], "en": ["gram of cream", "grams of cream"]},
+  "servings_unit": {
+    "it": [
+      "grammo di crema",
+      "grammi di crema"
+    ],
+    "en": [
+      "gram of cream",
+      "grams of cream"
+    ]
+  },
   "yield_g": 750,
-  "equipment": ["saucepan", "hand-mixer", "whisk"],
+  "equipment": [
+    "saucepan",
+    "hand-mixer",
+    "whisk"
+  ],
   "ingredients": [
-    {"ingredient": "milk", "grams": 500, "unit": "g"},
-    {"ingredient": "sugar", "grams": 150},
-    {"ingredient": "egg-yolk", "grams": 72, "unit": "piece", "estimated": true, "original": "tuorli 4"},
-    {"ingredient": "cornstarch", "grams": 40, "original": "maizena o farina Bi-Aglut 40 gr",
-     "note": {"it": "o farina senza glutine Bi-Aglut", "en": "or Bi-Aglut gluten-free flour"}},
-    {"ingredient": "vanilla", "to_taste": true, "original": "bacca di vaniglia o scorza limone o vanillina"}
+    {
+      "ingredient": "milk",
+      "grams": 500,
+      "unit": "g"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 150
+    },
+    {
+      "ingredient": "egg-yolk",
+      "grams": 72,
+      "unit": "piece",
+      "estimated": true,
+      "original": "tuorli 4"
+    },
+    {
+      "ingredient": "cornstarch",
+      "grams": 40,
+      "original": "maizena o farina Bi-Aglut 40 gr",
+      "note": {
+        "it": "o farina senza glutine Bi-Aglut",
+        "en": "or Bi-Aglut gluten-free flour"
+      }
+    },
+    {
+      "ingredient": "vanilla",
+      "to_taste": true,
+      "original": "bacca di vaniglia o scorza limone o vanillina"
+    }
   ],
   "steps": [
     {
@@ -24,7 +69,16 @@
         "it": "Monta a lungo i tuorli con lo zucchero, poi incorpora l'amido cercando di non smontare il composto.",
         "en": "Whip the yolks and sugar for a long time, then fold in the starch without knocking the air out."
       },
-      "actions": [{"action": "separate-egg", "units": 4}, {"action": "whip", "units": 1}]
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 4
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
     },
     {
       "text": {
@@ -56,6 +110,9 @@
       "en": "Uncle Piero's method (learned from Montersino; there is a video online), with Bi-Aglut's quantities."
     }
   ],
-  "source": {"file": "DOLCI/creme - budini - panna cotta -creme brulè/CREMA PASTICCERA.doc", "credit": "Zio Piero"},
+  "source": {
+    "file": "DOLCI/creme - budini - panna cotta -creme brulè/CREMA PASTICCERA.doc",
+    "credit": "Zio Piero"
+  },
   "reviewed": false
 }

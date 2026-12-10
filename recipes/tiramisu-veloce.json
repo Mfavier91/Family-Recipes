@@ -1,0 +1,105 @@
+{
+  "id": "tiramisu-veloce",
+  "title": {
+    "it": "Tiramisù veloce (solo tuorli)",
+    "en": "Quick tiramisù (yolks only)"
+  },
+  "description": {
+    "it": "Crema di tuorli, zucchero e mascarpone, senza albumi.",
+    "en": "A cream of yolks, sugar and mascarpone, without egg whites."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "egg-yolk",
+      "grams": 72,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 tuorli"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 125
+    },
+    {
+      "ingredient": "mascarpone",
+      "grams": 250
+    },
+    {
+      "ingredient": "coffee",
+      "to_taste": true,
+      "original": "caffe qb"
+    },
+    {
+      "ingredient": "cocoa",
+      "to_taste": true,
+      "original": "cacao qb"
+    },
+    {
+      "ingredient": "ladyfingers",
+      "to_taste": true,
+      "original": "savoiardi qb"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Monta i tuorli con lo zucchero finché sono chiari e spumosi.",
+        "en": "Whip the yolks with the sugar until pale and fluffy."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 4
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Aggiungi il mascarpone e monta ancora per 3 minuti, senza esagerare perché la crema non impazzisca.",
+        "en": "Add the mascarpone and whip for another 3 minutes, without overdoing it so the cream doesn't split."
+      },
+      "active_min": 3,
+      "original_time": "montare la massa con il mascarpone 3 minuti ma senza fare impazzire"
+    },
+    {
+      "text": {
+        "it": "Inzuppa i savoiardi nel caffè, alternali a strati con la crema e finisci con il cacao.",
+        "en": "Dip the ladyfingers in the coffee, layer them with the cream and finish with cocoa."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Lascia riposare in frigo almeno 4 ore.",
+        "en": "Leave in the fridge for at least 4 hours."
+      },
+      "passive_min": 240
+    }
+  ],
+  "tips": [
+    {
+      "it": "Gli appunti descrivono solo la crema; la composizione e il riposo in frigo sono quelli classici.",
+      "en": "The notes only describe the cream; the layering and the time in the fridge are the classic ones."
+    },
+    {
+      "it": "Contiene tuorli crudi.",
+      "en": "Contains raw egg yolks."
+    }
+  ],
+  "source": {
+    "file": "Cucina/ricette da codificare/tiramisu.txt"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,171 @@
+{
+  "id": "besan-ka-puda",
+  "title": {
+    "it": "Besan ka puda (frittelle indiane di farina di ceci)",
+    "en": "Besan ka puda (Indian chickpea-flour pancakes)"
+  },
+  "description": {
+    "it": "Sottili frittelle salate di farina di ceci e zucchine, veloci da fare: per colazione o per un pranzo leggero.",
+    "en": "Thin savoury pancakes of chickpea flour and courgettes, quick to make: for breakfast or a light lunch."
+  },
+  "tags": [
+    "mondo",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 5,
+  "servings_unit": {
+    "it": [
+      "puda",
+      "puda"
+    ],
+    "en": [
+      "puda",
+      "pudas"
+    ]
+  },
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chickpea-flour",
+      "grams": 90,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 tazza (cup) di besan (farina di ceci)"
+    },
+    {
+      "ingredient": "rice-flour",
+      "grams": 40,
+      "unit": "g",
+      "estimated": true,
+      "original": "1/4 di tazza di farina di riso (facoltativa)",
+      "note": {
+        "it": "facoltativa",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di sale"
+    },
+    {
+      "ingredient": "water",
+      "grams": 180,
+      "unit": "ml",
+      "estimated": true,
+      "original": "3/4 di tazza di acqua"
+    },
+    {
+      "ingredient": "cumin",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di semi di cumino (jeera)",
+      "note": {
+        "it": "in semi",
+        "en": "seeds"
+      }
+    },
+    {
+      "ingredient": "chili",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di peperoncini verdi tritati",
+      "note": {
+        "it": "verde fresco, tritato",
+        "en": "fresh green, chopped"
+      }
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 120,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 tazza di zucchine grattugiate",
+      "note": {
+        "it": "grattugiate con la buccia",
+        "en": "grated with the skin on"
+      }
+    },
+    {
+      "ingredient": "fresh-coriander",
+      "grams": 4,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 cucchiaio di coriandolo fresco tritato",
+      "note": {
+        "it": "tritato",
+        "en": "chopped"
+      }
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 60,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "circa 6 cucchiai di olio per cuocere"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Grattugia le zucchine con la buccia e tienile da parte.",
+        "en": "Grate the courgettes with the skin on and set aside."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Mescola gli ingredienti secchi (farina di ceci, farina di riso, cumino e sale) e aggiungi l'acqua poco alla volta fino a una pastella liscia, densa come quella dei pancake. Unisci peperoncino, coriandolo e zucchine e mescola bene.",
+        "en": "Mix the dry ingredients (chickpea flour, rice flour, cumin and salt) and add the water a little at a time until you have a smooth batter, as thick as pancake batter. Add the chilli, coriander and courgettes and mix well."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Scalda una padella antiaderente a fuoco medio-alto: qualche goccia d'acqua deve sfrigolare subito. Versa circa mezza tazza di pastella e stendila in fretta con il dorso di un cucchiaio, a spirale dal centro, in un cerchio di circa 18 cm. Quando la superficie comincia ad asciugarsi, spennellala con un cucchiaino d'olio, aspetta 30 secondi e gira la puda. Premila leggermente con la spatola e girala 3-4 volte finché è croccante e dorata da entrambi i lati. Ripeti con il resto della pastella.",
+        "en": "Heat a non-stick pan over medium-high heat: a few drops of water should sizzle at once. Pour in about half a cup of batter and spread it quickly with the back of a spoon, spiralling out from the centre into a circle about 18 cm across. When the surface starts to dry, spread a teaspoon of oil over it, wait 30 seconds and flip the puda. Press it lightly with the spatula and turn it 3–4 times until crisp and brown on both sides. Repeat with the rest of the batter."
+      },
+      "actions": [
+        {
+          "action": "cook-crepe",
+          "units": 5
+        }
+      ],
+      "original_time": "aspettare circa 30 secondi e girare… girare la puda tre o quattro volte"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Stendi la pastella in fretta, altrimenti comincia ad asciugarsi e non si stende più.",
+      "en": "Spread the batter quickly, or it starts to dry and becomes hard to spread."
+    },
+    {
+      "it": "Servila con yogurt, chutney, sottaceti piccanti o ketchup, oppure piegata come una quesadilla con cheddar grattugiato, pomodori a fette o verdure arrosto.",
+      "en": "Serve with yoghurt, chutney, spicy pickles or ketchup, or folded like a quesadilla with grated Cheddar, sliced tomatoes or roast vegetables."
+    },
+    {
+      "it": "Al posto delle zucchine puoi usare spinaci tritati fini, patate grattugiate o cavolo tagliato finissimo. Il coriandolo fresco si può sostituire con coriandolo in polvere.",
+      "en": "Instead of courgettes you can use finely chopped spinach, grated potatoes or finely shredded cabbage. Fresh coriander can be replaced with ground coriander."
+    },
+    {
+      "it": "Se la fai senza verdure, non mettere la farina di riso: le puda verrebbero troppo secche.",
+      "en": "If you make it without vegetables, leave out the rice flour: the pudas would turn out too dry."
+    },
+    {
+      "it": "Il testo originale è in inglese con misure in tazze americane (cup): le quantità originali sono tradotte e i grammi sono una stima.",
+      "en": "The original is in English with US cup measures: the original amounts are translated and the grams are an estimate."
+    }
+  ],
+  "source": {
+    "file": "Crepes/AAA BasenKa Puda.doc",
+    "credit": "Manjula's Kitchen"
+  },
+  "reviewed": false
+}

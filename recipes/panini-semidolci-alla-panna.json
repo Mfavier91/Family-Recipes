@@ -1,0 +1,165 @@
+{
+  "id": "panini-semidolci-alla-panna",
+  "title": {
+    "it": "Panini semidolci alla panna di Raffy",
+    "en": "Raffy's semi-sweet cream rolls"
+  },
+  "description": {
+    "it": "Panini morbidi dolci o semidolci con panna da cucina, fatti con il lievitino.",
+    "en": "Soft sweet or semi-sweet rolls made with cooking cream and a starter."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 16,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 100
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/4 di cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 20
+    },
+    {
+      "heading": {
+        "it": "Impasto (più tutto il lievitino)",
+        "en": "Dough (plus all the starter)"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 500
+    },
+    {
+      "ingredient": "cooking-cream",
+      "grams": 200,
+      "unit": "ml",
+      "original": "200 ml di panna da cucina UHT (una qualsiasi, anche la meno costosa che trovate, stile discount)",
+      "note": {
+        "it": "UHT, anche economica",
+        "en": "UHT, even a cheap one"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 100
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 45,
+      "estimated": true,
+      "original": "da 30 a 60 g di zucchero a seconda che si vogliano realizzare panini dolci o semi dolci"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 12
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il lievitino mescolando farina, acqua, zucchero e lievito e lascialo lievitare finché è gonfio e pieno di bolle.",
+        "en": "Make the starter by mixing the flour, water, sugar and yeast and let it rise until puffy and bubbly."
+      },
+      "active_min": 3,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Nella ciotola del lievitino unisci, nell'ordine, panna, acqua, zucchero e farina, mescolando con un cucchiaio di legno. Aggiungi il sale. Se l'impasto è troppo sostenuto aggiungi poca acqua. Quando si forma una palla, rovescia sulla spianatoia infarinata e lavora bene a mano.",
+        "en": "Add to the starter, in this order, the cream, water, sugar and flour, stirring with a wooden spoon. Add the salt. If the dough is too stiff, add a little water. When a ball forms, turn it onto a floured board and knead well by hand."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti l'impasto nella ciotola leggermente unta, copri e lascia riposare circa un'ora.",
+        "en": "Put the dough in the lightly oiled bowl, cover and leave for about an hour."
+      },
+      "passive_min": 60,
+      "original_time": "lasciar riposare per circa un'ora"
+    },
+    {
+      "text": {
+        "it": "Rovescia sulla spianatoia, porziona da 50 a 80 g e forma delle palline strette.",
+        "en": "Turn out onto the board, divide into 50–80 g portions and shape into tight balls."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 16
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare fino al raddoppio.",
+        "en": "Let them rise until doubled."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Spennella con acqua e cuoci a 200 °C per circa 13 minuti (controlla!). Fai raffreddare su una gratella.",
+        "en": "Brush with water and bake at 200 °C for about 13 minutes (check!). Cool on a rack."
+      },
+      "active_min": 2,
+      "passive_min": 13,
+      "original_time": "infornare a 200° per circa 13 minuti (controllare !!!)"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Si usa panna da cucina invece di quella fresca: costa meno, si conserva a lungo e gli addensanti che contiene rendono il pane più soffice.",
+      "en": "Cooking cream is used instead of fresh cream: it is cheaper, keeps for a long time and its thickeners make the bread softer."
+    },
+    {
+      "it": "30 g di zucchero per panini semidolci, 60 g per panini dolci.",
+      "en": "30 g of sugar for semi-sweet rolls, 60 g for sweet rolls."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/panini dolci o semidolci/Panini semi dolci alla panna di Raffy.doc",
+    "credit": "Raffy"
+  },
+  "reviewed": false
+}

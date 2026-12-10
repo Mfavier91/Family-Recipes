@@ -1,0 +1,214 @@
+{
+  "id": "ravioli-cinesi-brasati-alla-carne",
+  "title": {
+    "it": "Ravioli cinesi brasati alla carne",
+    "en": "Pan-fried Chinese meat dumplings"
+  },
+  "description": {
+    "it": "Ravioli ripieni di manzo, porro e cavolo cinese, cotti un po' alla piastra e un po' al vapore: dorati sotto e morbidi sopra.",
+    "en": "Dumplings filled with beef, leek and Chinese cabbage, cooked partly seared and partly steamed: golden underneath and soft on top."
+  },
+  "tags": [
+    "mondo",
+    "antipasto",
+    "carne"
+  ],
+  "servings": 6,
+  "equipment": [
+    "rolling-pin",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Pasta",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 310,
+      "original": "310 g di farina (sui 360 g totali)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 130,
+      "unit": "g"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di sale"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "minced-beef",
+      "grams": 300
+    },
+    {
+      "ingredient": "leek",
+      "grams": 100,
+      "note": {
+        "it": "tagliato finemente",
+        "en": "finely sliced"
+      }
+    },
+    {
+      "ingredient": "chinese-cabbage",
+      "grams": 80,
+      "note": {
+        "it": "tagliato finemente; o verza o bietole",
+        "en": "finely sliced; or Savoy cabbage or chard"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 150,
+      "unit": "g"
+    },
+    {
+      "ingredient": "soy-sauce",
+      "grams": 60,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai da tavola di Salsa di soia (shoyu)"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "un cucchiaino di sale (l'elenco ingredienti dice 3 g di sale in tutto)"
+    },
+    {
+      "ingredient": "ground-ginger",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiai da tè di Zenzero macinato (la mamma: ne basta molto meno)",
+      "note": {
+        "it": "la mamma ne mette molto meno",
+        "en": "Mum uses much less"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 50,
+      "original": "50 g farina"
+    },
+    {
+      "heading": {
+        "it": "Cottura",
+        "en": "Cooking"
+      }
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 20,
+      "unit": "g",
+      "original": "20 grammi di Olio di semi di girasole (un paio di cucchiai per padellata)",
+      "note": {
+        "it": "di girasole",
+        "en": "sunflower"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 200,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bicchiere d'acqua (e altra se necessario)"
+    },
+    {
+      "ingredient": "soy-sauce",
+      "to_taste": true,
+      "original": "salsa di soia per servire"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pasta: metti la farina e il sale in una ciotola e aggiungi piano piano l'acqua mescolando con una forchetta. Impasta a mano fino a un impasto liscio e lascialo riposare in frigo circa 20 minuti.",
+        "en": "Dough: put the flour and salt in a bowl and slowly add the water, stirring with a fork. Knead by hand until smooth and rest it in the fridge for about 20 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.6
+        }
+      ],
+      "passive_min": 20,
+      "original_time": "Far riposare per circa 20 minuti in frigorifero"
+    },
+    {
+      "text": {
+        "it": "Ripieno: schiaccia la carne con una forchetta, aggiungi porro e cavolo e mescola. Unisci l'acqua, la salsa di soia, il sale, lo zenzero e la farina e mescola fino a un composto morbido; se è troppo liquido aggiungi un po' di farina.",
+        "en": "Filling: mash the meat with a fork, add the leek and cabbage and mix. Add the water, soy sauce, salt, ginger and flour and stir to a soft mixture; if it is too runny, add a little flour."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 1.8
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Su una spianatoia infarinata forma dei cordoncini di pasta come per gli gnocchi e tagliali ogni 1,5-2 cm. Fai delle palline e stendile con il mattarello in dischi sottili di circa 5 cm. Metti un cucchiaio di ripieno su ogni disco e chiudi i ravioli pizzicando i bordi con le dita. Ne vengono circa 30.",
+        "en": "On a floured board roll the dough into ropes as for gnocchi and cut every 1.5–2 cm. Shape into balls and roll each into a thin disc about 5 cm across. Put a spoonful of filling on each disc and seal the dumplings by pinching the edges. You will get about 30."
+      },
+      "actions": [
+        {
+          "action": "shape-dumpling",
+          "units": 30
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Scalda una padella a fuoco medio-alto con un paio di cucchiai d'olio e disponi qualche raviolo. Quando il fondo è ben dorato versa un bicchiere d'acqua e copri subito; aggiungi acqua se serve. Sono pronti quando la pasta è quasi trasparente. Procedi a più riprese e servili caldi con salsa di soia.",
+        "en": "Heat a pan over medium-high heat with a couple of spoonfuls of oil and add some dumplings. When the bottoms are well browned pour in a glass of water and cover at once; add more water if needed. They are done when the dough is almost translucent. Cook in batches and serve hot with soy sauce."
+      },
+      "active_min": 10,
+      "passive_min": 30
+    }
+  ],
+  "tips": [
+    {
+      "it": "Note della mamma («da leggere prima di fare i ravioli cinesi»): lei usa farina senza glutine al posto di quella indicata. Con la farina senza glutine l'acqua dell'impasto va calcolata al 70-80 % del peso della farina; l'acqua che avanza, o poco più, va nel ripieno.",
+      "en": "Mum's notes (\"to read before making Chinese dumplings\"): she uses gluten-free flour instead of the flour given. With gluten-free flour the water in the dough should be 70–80% of the flour weight; the water left over, or a little more, goes into the filling."
+    },
+    {
+      "it": "Attenzione alla cottura: la farina senza glutine brucia subito, e si rischia di avere l'esterno bruciato con la carne dentro ancora cruda.",
+      "en": "Watch the cooking: gluten-free flour burns quickly, and you risk a burnt outside with the meat still raw inside."
+    },
+    {
+      "it": "Lo zenzero indicato è troppo: ne basta molto meno. Se non trovi il cavolo cinese usa verza o bietole.",
+      "en": "The amount of ginger given is too much: much less is enough. If you can't find Chinese cabbage, use Savoy cabbage or chard."
+    },
+    {
+      "it": "L'elenco ingredienti della fonte dice 360 g di farina, 300 g di acqua e 3 g di sale, ma il procedimento usa 310 + 50 g di farina, 130 + 150 g di acqua e due cucchiaini di sale: qui si seguono le dosi del procedimento. Per la pasta più sottile cuociono prima.",
+      "en": "The source's ingredient list says 360 g flour, 300 g water and 3 g salt, but the method uses 310 + 50 g flour, 130 + 150 g water and two teaspoons of salt: the method's amounts are used here. Thinner dough cooks faster."
+    },
+    {
+      "it": "Dosi per 6 persone come antipasto o per 3-4 come piatto principale. Per un senza glutine sicuro usa anche una salsa di soia senza glutine (tamari).",
+      "en": "Serves 6 as a starter or 3–4 as a main course. For a safely gluten-free version also use gluten-free soy sauce (tamari)."
+    }
+  ],
+  "source": {
+    "file": "ravioli cinesi/AAA Ricetta _Ravioli cinesi brasati alla carne_buonissimi.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-ravioli_cinesi_brasati_alla",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Fine Dining for Little People, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,148 @@
+{
+  "id": "meringata",
+  "title": {
+    "it": "Meringata",
+    "en": "Meringue and cream gateau"
+  },
+  "description": {
+    "it": "Tre dischi di meringa alternati a panna montata con meringhe sbriciolate, da tenere in freezer.",
+    "en": "Three meringue discs layered with whipped cream and crushed meringues, kept in the freezer."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "meringata",
+      "meringate"
+    ],
+    "en": [
+      "gateau",
+      "gateaux"
+    ]
+  },
+  "pan": {
+    "shape": "round",
+    "d_cm": 25
+  },
+  "equipment": [
+    "stand-mixer",
+    "hand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Meringa",
+        "en": "Meringue"
+      }
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 210,
+      "unit": "piece",
+      "estimated": true,
+      "original": "6 albumi"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 300
+    },
+    {
+      "heading": {
+        "it": "Crema di panna",
+        "en": "Cream filling"
+      }
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 800
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 busta vanillina"
+    },
+    {
+      "heading": {
+        "it": "Per servire (facoltativo)",
+        "en": "To serve (optional)"
+      }
+    },
+    {
+      "recipe": "salsa-al-caramello",
+      "to_taste": true,
+      "original": "Volendo, servire con salsa al caramello"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Monta gli albumi con lo zucchero a neve fermissima.",
+        "en": "Whisk the egg whites with the sugar to very stiff peaks."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 6
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Sulla carta forno forma 3 dischi di meringa di circa 25 cm di diametro, più qualche meringa sparsa da sbriciolare poi nella panna.",
+        "en": "On baking paper shape 3 meringue discs about 25 cm across, plus a few loose meringues to crumble into the cream later."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Cuoci a 100 °C finché sono asciutte, senza farle colorare. Lasciale raffreddare.",
+        "en": "Bake at 100 °C until dry, without letting them colour. Leave to cool."
+      },
+      "passive_min": 60,
+      "original_time": "Cuocere a 100° per almeno 1 ora"
+    },
+    {
+      "text": {
+        "it": "Monta la panna e unisci le meringhe sbriciolate e la vanillina.",
+        "en": "Whip the cream and fold in the crumbled meringues and the vanillin."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Componi il dolce: sul piatto da portata metti un disco di meringa, metà della panna, un altro disco e il resto della panna. Termina con l'ultimo disco, quello venuto meglio. Metti in freezer.",
+        "en": "Assemble: on the serving plate place a meringue disc, half the cream, another disc and the rest of the cream. Finish with the last disc, the best-looking one. Freeze."
+      },
+      "active_min": 10,
+      "passive_min": 360
+    }
+  ],
+  "tips": [
+    {
+      "it": "Volendo, servila con la salsa al caramello.",
+      "en": "If you like, serve with caramel sauce."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/semifreddi meringate/meringata.doc"
+  },
+  "reviewed": false
+}

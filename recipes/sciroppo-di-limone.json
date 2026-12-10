@@ -1,0 +1,102 @@
+{
+  "id": "sciroppo-di-limone",
+  "title": {
+    "it": "Sciroppo di limone",
+    "en": "Lemon syrup"
+  },
+  "description": {
+    "it": "Una ricetta antica: succo e scorza di limone in sciroppo di zucchero, per granite, ghiaccioli, bagne o da diluire come dissetante.",
+    "en": "An old recipe: lemon juice and zest in sugar syrup, for granitas, ice lollies, soaking fruit cakes or diluting as a cool drink."
+  },
+  "tags": [
+    "base",
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "litro",
+      "litri"
+    ],
+    "en": [
+      "litre",
+      "litres"
+    ]
+  },
+  "yield_g": 1150,
+  "equipment": [
+    "saucepan",
+    "bottles"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lemon-juice",
+      "grams": 350,
+      "unit": "piece",
+      "estimated": true,
+      "original": "10 limoni non trattati"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "to_taste": true,
+      "original": "scorza di limone"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500,
+      "unit": "ml",
+      "original": "1/2 litro di acqua"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava i limoni sotto l'acqua corrente, asciugali, prendi un po' di scorza e spremili.",
+        "en": "Wash the lemons under running water, dry them, take some of the zest and squeeze them."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Fai bollire l'acqua con lo zucchero.",
+        "en": "Boil the water with the sugar."
+      },
+      "active_min": 2,
+      "passive_min": 5,
+      "original_time": "per circa 5 minuti"
+    },
+    {
+      "text": {
+        "it": "Abbassa il fuoco, aggiungi succo e scorza e fai addensare a fuoco lento mescolando con un cucchiaio di legno.",
+        "en": "Lower the heat, add the juice and zest and let it thicken over a low heat, stirring with a wooden spoon."
+      },
+      "active_min": 10,
+      "original_time": "per circa 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare, imbottiglia e conserva in frigo.",
+        "en": "Let it cool, bottle it and keep it in the fridge."
+      },
+      "active_min": 5,
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ottimo per granite, ghiaccioli e per bagnare torte alla frutta; d'estate diluito come dissetante e, con un pizzico di bicarbonato, come digestivo.",
+      "en": "Great for granitas, ice lollies and soaking fruit cakes; diluted as a cool summer drink and, with a pinch of bicarbonate of soda, as a digestive."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/SCORZETTE DI ARANCIA CANDITE di Rossanina.doc",
+    "credit": "Rossanina"
+  },
+  "reviewed": false
+}

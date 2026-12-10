@@ -1,0 +1,178 @@
+{
+  "id": "salmi",
+  "title": {
+    "it": "Salmì del nonno Vittorio",
+    "en": "Grandpa Vittorio's salmì"
+  },
+  "description": {
+    "it": "Coniglio, lepre o selvaggina marinati per giorni nel vino rosso con verdure e spezie, poi cotti, sminuzzati e ridotti in un sugo per tagliatelle.",
+    "en": "Rabbit, hare or game marinated for days in red wine with vegetables and spices, then cooked, shredded and reduced to a sauce for tagliatelle."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tall-pan",
+    "food-mill"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rabbit",
+      "to_taste": true,
+      "original": "carne a pezzi: coniglio, lepre, selvaggina",
+      "note": {
+        "it": "o lepre, o selvaggina",
+        "en": "or hare, or game"
+      }
+    },
+    {
+      "ingredient": "celery",
+      "to_taste": true,
+      "original": "sedano"
+    },
+    {
+      "ingredient": "carrot",
+      "to_taste": true,
+      "original": "carote"
+    },
+    {
+      "ingredient": "onion",
+      "to_taste": true,
+      "original": "cipolle"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "aglio"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "cinnamon",
+      "to_taste": true,
+      "original": "un po' di cannella"
+    },
+    {
+      "ingredient": "cloves",
+      "to_taste": true,
+      "original": "qualche chiodo di garofano"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "to_taste": true,
+      "original": "alloro"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "to_taste": true,
+      "original": "buccia di limone",
+      "note": {
+        "it": "buccia a pezzi",
+        "en": "peel in strips"
+      }
+    },
+    {
+      "ingredient": "red-wine",
+      "to_taste": true,
+      "original": "vino rosso, possibilmente barolo (seh), quanto basta a coprire",
+      "note": {
+        "it": "possibilmente Barolo",
+        "en": "ideally Barolo"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "un po' di burro"
+    },
+    {
+      "ingredient": "egg-pasta",
+      "to_taste": true,
+      "original": "paste asciutte, soprattutto tagliatelle",
+      "note": {
+        "it": "tagliatelle",
+        "en": "tagliatelle"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti la carne a pezzi in un recipiente con sedano, carote, cipolle, prezzemolo, aglio, pepe, un po' di cannella, qualche chiodo di garofano, alloro e buccia di limone. Copri di vino rosso e lascia marinare in un luogo fresco (la mamma: in frigo) per 5-6 giorni.",
+        "en": "Put the meat, in pieces, in a container with celery, carrots, onions, parsley, garlic, pepper, a little cinnamon, a few cloves, bay leaves and lemon peel. Cover with red wine and leave to marinate somewhere cool (Mum uses the fridge) for 5–6 days."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 3
+        }
+      ],
+      "active_min": 15,
+      "passive_min": 7920,
+      "original_time": "lasciare macerare in luogo fresco (io frigo) per 5/6 giorni"
+    },
+    {
+      "text": {
+        "it": "Versa tutto in un tegame e cuoci finché la carne è tenera.",
+        "en": "Tip everything into a pan and cook until the meat is tender."
+      },
+      "active_min": 5,
+      "passive_min": 120
+    },
+    {
+      "text": {
+        "it": "Togli la carne, disossala e tagliala a pezzettini. Passa il liquido di cottura e le verdure al passaverdura.",
+        "en": "Lift out the meat, bone it and cut it into small pieces. Pass the cooking liquid and vegetables through a food mill."
+      },
+      "active_min": 25
+    },
+    {
+      "text": {
+        "it": "Unisci la carne sminuzzata al sugo passato e fai ridurre. Alla fine aggiungi un po' di burro.",
+        "en": "Add the shredded meat to the sieved sauce and let it reduce. Finish with a little butter."
+      },
+      "active_min": 5,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Usalo per condire la pasta asciutta, soprattutto le tagliatelle.",
+        "en": "Use it to dress pasta, especially tagliatelle."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "È la ricetta del nonno Vittorio, copiata parola per parola dalla mamma, con le sue osservazioni tra parentesi.",
+      "en": "This is Grandpa Vittorio's recipe, copied word for word by Mum, with her own remarks in brackets."
+    },
+    {
+      "it": "Il nonno voleva possibilmente il Barolo; la mamma commenta con un ironico «seh».",
+      "en": "Grandpa wanted Barolo if possible; Mum comments with an ironic \"yeah, right\"."
+    },
+    {
+      "it": "Secondo la mamma il burro è assolutamente irrinunciabile, ed è meglio aggiungerlo al momento di condire la pasta.",
+      "en": "According to Mum the butter is absolutely essential, and it is better added when you dress the pasta."
+    },
+    {
+      "it": "Il testo non dà quantità né tempi di cottura: dosi a occhio.",
+      "en": "The text gives no amounts or cooking times: go by eye."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/Salmì.pdf",
+    "credit": "nonno Vittorio"
+  },
+  "reviewed": false
+}

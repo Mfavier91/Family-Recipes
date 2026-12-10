@@ -1,0 +1,119 @@
+{
+  "id": "pizzoccheri-senza-glutine",
+  "title": {
+    "it": "Pizzoccheri senza glutine",
+    "en": "Gluten-free pizzoccheri"
+  },
+  "description": {
+    "it": "Pizzoccheri fatti in casa con metà farina di grano saraceno e metà mix senza glutine, cotti con verza e patate.",
+    "en": "Homemade pizzoccheri with half buckwheat flour and half gluten-free flour mix, cooked with Savoy cabbage and potatoes."
+  },
+  "tags": [
+    "primo",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 1,
+  "equipment": [
+    "rolling-pin",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "buckwheat-flour",
+      "grams": 62.5,
+      "original": "125 g di mix al 50% farina di grano saraceno"
+    },
+    {
+      "ingredient": "gluten-free-flour",
+      "grams": 62.5,
+      "original": "125 g di mix al 50% farina bianca (mix senza bicarbonato)",
+      "note": {
+        "it": "farina bianca senza glutine, senza bicarbonato",
+        "en": "white gluten-free flour mix without bicarbonate"
+      }
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua (senza sale), quanto basta per un impasto malleabile"
+    },
+    {
+      "ingredient": "savoy-cabbage",
+      "grams": 40,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 foglia grande di verza"
+    },
+    {
+      "ingredient": "potato",
+      "grams": 112,
+      "unit": "piece",
+      "estimated": true,
+      "original": "mezza patata grande"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "acqua bollente salata"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola le due farine e impastale con acqua, senza sale, fino a ottenere un impasto malleabile ma non secco. Copri con uno strofinaccio e lascia riposare 40 minuti.",
+        "en": "Mix the two flours and knead them with water, without salt, until the dough is pliable but not dry. Cover with a cloth and leave to rest for 40 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.25
+        }
+      ],
+      "passive_min": 40,
+      "original_time": "Lasciare riposare per 40 min, coperto da straccio"
+    },
+    {
+      "text": {
+        "it": "Stendi la pasta con il mattarello, tagliala a strisce e disponi i pizzoccheri su un vassoio cosparso di abbondante farina. Cuocili presto: se riposano troppo si seccano e non si separano più.",
+        "en": "Roll out the dough with a rolling pin, cut it into strips and lay the pizzoccheri on a tray dusted with plenty of flour mix. Cook them soon: if they sit too long they dry out and can no longer be separated."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Pela la patata e tagliala a pezzi, taglia la verza a strisce. Mettile nell'acqua bollente salata 10 minuti prima dei pizzoccheri, poi aggiungi la pasta e cuoci finché è tenera.",
+        "en": "Peel the potato and cut it into chunks; cut the cabbage into strips. Put them into the boiling salted water 10 minutes before the pizzoccheri, then add the pasta and cook until tender."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 0.5
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 18,
+      "original_time": "Acqua bollente salata. 10 min prima"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le dosi sono per una persona: moltiplicale per il numero di commensali.",
+      "en": "The amounts are for one person: multiply them by the number of diners."
+    },
+    {
+      "it": "Il testo originale si interrompe dopo «Acqua bollente salata. 10 min prima»: si intende che verza e patate vanno in pentola 10 minuti prima della pasta. Il condimento non è indicato; di solito i pizzoccheri si condiscono con burro fuso, aglio, salvia e formaggio.",
+      "en": "The original text stops after \"boiling salted water. 10 min before\": presumably the cabbage and potato go in 10 minutes before the pasta. No dressing is given; pizzoccheri are usually dressed with melted butter, garlic, sage and cheese."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/Pizzoccheri/Untitled document.docx"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,166 @@
+{
+  "id": "polpette-di-pollo-e-verdure-al-forno",
+  "title": {
+    "it": "Polpette di pollo e verdure al forno",
+    "en": "Baked chicken and vegetable patties"
+  },
+  "description": {
+    "it": "Polpette morbide di verdure al vapore, petto di pollo e parmigiano, cotte in forno. Piacciono ai bambini e si possono congelare.",
+    "en": "Soft patties of steamed vegetables, chicken breast and Parmigiano, baked in the oven. Children like them and they freeze well."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno"
+  ],
+  "servings": 4,
+  "equipment": [
+    "steamer",
+    "food-processor",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "mixed-vegetables",
+      "grams": 500,
+      "note": {
+        "it": "per esempio fagiolini, fagioli corallo, melanzana, carote, zucchine",
+        "en": "for example green beans, flat beans, aubergine, carrots, courgettes"
+      }
+    },
+    {
+      "ingredient": "spring-onion",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un cipollotto"
+    },
+    {
+      "ingredient": "potato",
+      "grams": 90,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una piccola patata sbucciata (piccola = media × 0,6)"
+    },
+    {
+      "ingredient": "chicken-breast",
+      "grams": 150
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 70,
+      "unit": "g",
+      "estimated": true,
+      "original": "una generosa manciata (sui 70g) di parmigiano grattugiato"
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "grams": 40,
+      "unit": "g",
+      "estimated": true,
+      "original": "una o due manciate di pane grattato"
+    },
+    {
+      "heading": {
+        "it": "Per impanare",
+        "en": "For coating"
+      }
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "pangrattato"
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "to_taste": true,
+      "original": "semi di sesamo (facoltativi)",
+      "note": {
+        "it": "facoltativi",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "un filo d'olio d'oliva"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti le verdure a pezzi, il cipollotto e la patata nella vaporiera e cuocile per 30-40 minuti, finché sono ben morbide.",
+        "en": "Put the cut vegetables, spring onion and potato in the steamer and cook for 30–40 minutes, until very soft."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 5
+        },
+        {
+          "action": "peel-potato",
+          "units": 1
+        }
+      ],
+      "passive_min": 35,
+      "original_time": "far cuocere il tutto per 30-40 minuti"
+    },
+    {
+      "text": {
+        "it": "Trita le verdure nel mixer a pezzettini piccoli, non a crema, e mettile in una ciotola capiente. Trita nel mixer anche il petto di pollo, finché è macinato.",
+        "en": "Chop the vegetables in the food processor into small pieces, not a purée, and put them in a large bowl. Mince the chicken breast in the food processor too."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Unisci il pollo alle verdure, poi aggiungi il parmigiano e una o due manciate di pangrattato e mescola bene. L'impasto può restare un po' molle: si rassoda in forno, perché il pollo fa da legante.",
+        "en": "Add the chicken to the vegetables, then the Parmigiano and one or two handfuls of breadcrumbs, and mix well. The mixture can stay a little soft: it firms up in the oven, as the chicken binds it."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Preleva delle noci di impasto, passale nel pangrattato (anche mescolato con semi di sesamo), schiacciale leggermente e disponile su una teglia con carta forno.",
+        "en": "Take walnut-sized pieces of the mixture, roll them in breadcrumbs (mixed with sesame seeds if you like), flatten them slightly and place them on a tray lined with baking paper."
+      },
+      "actions": [
+        {
+          "action": "shape-small-pieces",
+          "units": 8
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Condisci con un filo d'olio, se vuoi, e cuoci in forno a 200 °C per circa 25 minuti.",
+        "en": "Drizzle with a little oil if you like and bake at 200 °C for about 25 minutes."
+      },
+      "active_min": 1,
+      "passive_min": 25,
+      "original_time": "infornare a 200°C per 25 minuti circa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Usa le verdure di stagione che preferisci.",
+      "en": "Use whichever seasonal vegetables you like."
+    },
+    {
+      "it": "Per la panatura l'autrice mescola panatura di mais e semi di sesamo; puoi variare a piacere.",
+      "en": "For the coating the author mixes cornmeal crumbs and sesame seeds; vary as you like."
+    },
+    {
+      "it": "Si congelano bene da cotte: scongelale e ripassale brevemente in forno.",
+      "en": "They freeze well once cooked: thaw them and warm them briefly in the oven."
+    },
+    {
+      "it": "La mamma ha una sua versione, cotta in padella: vedi «Polpette di pollo e verdure della mamma».",
+      "en": "Mum has her own version, cooked in a pan: see \"Mum's chicken and vegetable meatballs\"."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Polpette di pollo e verdure.doc"
+  },
+  "reviewed": false
+}

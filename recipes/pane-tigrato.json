@@ -1,0 +1,221 @@
+{
+  "id": "pane-tigrato",
+  "title": {
+    "it": "Pane tigrato",
+    "en": "Tiger bread"
+  },
+  "description": {
+    "it": "Panini con biga coperti da una crema di farina di riso che in cottura si screpola come la pelle di una tigre.",
+    "en": "Rolls made with a biga and coated with a rice-flour paste that cracks in the oven like a tiger's skin."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 35,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Biga (20–24 ore)",
+        "en": "Biga (20–24 hours)"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 100,
+      "original": "100 gr di farina Forte o Manitoba"
+    },
+    {
+      "ingredient": "water",
+      "grams": 50,
+      "note": {
+        "it": "a temperatura ambiente",
+        "en": "at room temperature"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 1
+    },
+    {
+      "heading": {
+        "it": "Impasto finale (più tutta la biga)",
+        "en": "Final dough (plus all the biga)"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 1000,
+      "original": "1 kg di farina 0 (W280)",
+      "note": {
+        "it": "W280",
+        "en": "W280"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 450,
+      "note": {
+        "it": "a temperatura ambiente",
+        "en": "at room temperature"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25
+    },
+    {
+      "ingredient": "butter",
+      "grams": 75,
+      "note": {
+        "it": "a temperatura ambiente",
+        "en": "at room temperature"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 50
+    },
+    {
+      "ingredient": "salt",
+      "grams": 20
+    },
+    {
+      "heading": {
+        "it": "Per la copertura tigrata",
+        "en": "For the tiger topping"
+      }
+    },
+    {
+      "ingredient": "rice-flour",
+      "grams": 125
+    },
+    {
+      "ingredient": "water",
+      "grams": 125
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 6
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 6,
+      "original": "6 gr di olio"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 6
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Il giorno prima prepara la biga impastandola solo grossolanamente, sigillala con la pellicola e lasciala al riparo per circa 22 ore.",
+        "en": "The day before, make the biga by mixing it only roughly, seal it with cling film and leave it somewhere sheltered for about 22 hours."
+      },
+      "active_min": 3,
+      "passive_min": 1320,
+      "original_time": "Biga da 20/24 ore (22 h)"
+    },
+    {
+      "text": {
+        "it": "Il giorno dopo, per prima cosa prepara la copertura mescolando con un cucchiaio tutti i suoi ingredienti: va fatta almeno un'ora e mezza prima di stenderla sui panini.",
+        "en": "The next day, first make the topping by stirring all its ingredients with a spoon: it must be made at least an hour and a half before spreading it on the rolls."
+      },
+      "active_min": 3,
+      "original_time": "almeno un'ora e mezzo prima di spalmarlo sulla superficie dei pani"
+    },
+    {
+      "text": {
+        "it": "Impasta la biga con la farina, il lievito e l'acqua. Aggiungi lo zucchero e, quando è assorbito, il sale; per ultimo il burro morbido. Deve venire un impasto tenace, liscio e lucido.",
+        "en": "Knead the biga with the flour, yeast and water. Add the sugar and, once absorbed, the salt; finally the soft butter. The dough should be strong, smooth and glossy."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 2.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia riposare coperto per 45 minuti.",
+        "en": "Let it rest, covered, for 45 minutes."
+      },
+      "passive_min": 45,
+      "original_time": "per 45 minuti"
+    },
+    {
+      "text": {
+        "it": "Forma delle palline da 50 g e mettile su teglie foderate di carta forno.",
+        "en": "Shape 50 g balls and place them on trays lined with baking paper."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 35
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Copri e lascia lievitare ancora un'ora e mezza.",
+        "en": "Cover and let them rise for another hour and a half."
+      },
+      "passive_min": 90,
+      "original_time": "ho lasciato lievitare l'impasto ancora un'ora e mezzo"
+    },
+    {
+      "text": {
+        "it": "Poco prima di infornare stendi la copertura sui panini con una spatolina bagnata.",
+        "en": "Shortly before baking, spread the topping on the rolls with a wet spatula."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Cuoci a 200 °C ventilato con vapore (una teglia d'acqua in alto) per 15 minuti, poi togli la teglia d'acqua e prosegui altri 5 minuti perché si colorino.",
+        "en": "Bake at 200 °C fan with steam (a tray of water on the top shelf) for 15 minutes, then remove the water tray and bake 5 more minutes so they colour."
+      },
+      "passive_min": 20,
+      "original_time": "ho cotto per 15 minuti poi ho tolto la teglia e proseguito per altri 5 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nella versione originale si sono fatti 20 panini da 50 g e 2 filoncini da circa 380 g; i filoncini cuociono 20 + 5 minuti.",
+      "en": "The original made 20 rolls of 50 g and 2 small loaves of about 380 g; the loaves bake for 20 + 5 minutes."
+    },
+    {
+      "it": "Se la crema è troppo densa per il pennello, stendila con una spatolina bagnata in acqua fredda. Meno è densa, meno si screpola; l'effetto comincia a vedersi a metà cottura. Con molti panini la crema può non bastare per i filoncini.",
+      "en": "If the paste is too thick to brush, spread it with a spatula dipped in cold water. The thinner it is, the less it cracks; the effect starts to show halfway through baking. With many rolls there may not be enough paste for the loaves."
+    },
+    {
+      "it": "Mollica sofficissima e asciutta; la crosta ricorda le patatine. Non è un pane dolce: va bene con dolce e salato.",
+      "en": "Very soft, dry crumb; the crust tastes a bit like crisps. It is not a sweet bread: it goes with both sweet and savoury."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Pane tigrato.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,113 @@
+{
+  "id": "ketchup",
+  "title": {
+    "it": "Ketchup fatto in casa",
+    "en": "Homemade ketchup"
+  },
+  "description": {
+    "it": "Il ketchup della mamma: passata, aceto, zucchero e spezie, ridotti finché la salsa si addensa.",
+    "en": "Mum's ketchup: passata, vinegar, sugar and spices, reduced until the sauce thickens."
+  },
+  "tags": [
+    "salsa",
+    "conserva",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 550,
+  "servings_unit": {
+    "it": [
+      "grammo",
+      "grammi"
+    ],
+    "en": [
+      "gram",
+      "grams"
+    ]
+  },
+  "yield_g": 550,
+  "equipment": [
+    "saucepan",
+    "glass-jar"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tomato-passata",
+      "grams": 750,
+      "original": "1 barattolo di passata (750 g)"
+    },
+    {
+      "ingredient": "vinegar",
+      "grams": 110,
+      "unit": "g",
+      "estimated": true,
+      "original": "100-120 g aceto rosso",
+      "note": {
+        "it": "di vino rosso",
+        "en": "red wine"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 50
+    },
+    {
+      "ingredient": "cloves",
+      "grams": 0.4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 chiodi di garofano"
+    },
+    {
+      "ingredient": "cinnamon",
+      "to_taste": true,
+      "original": "Un po' di cannella in polvere o in stecche",
+      "note": {
+        "it": "in polvere o in stecca",
+        "en": "ground or a stick"
+      }
+    },
+    {
+      "ingredient": "chili",
+      "to_taste": true,
+      "original": "peperoncino (a freddo, in polvere, a piacere)",
+      "note": {
+        "it": "in polvere",
+        "en": "ground"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti in un pentolino passata, aceto, zucchero, chiodi di garofano, cannella e sale e fai bollire, mescolando ogni tanto, finché la salsa si addensa.",
+        "en": "Put the passata, vinegar, sugar, cloves, cinnamon and salt in a saucepan and boil, stirring now and then, until the sauce thickens."
+      },
+      "active_min": 10,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Togli i chiodi di garofano (e la stecca di cannella). A freddo aggiungi peperoncino in polvere a piacere. Versa in un barattolo e conserva in frigo.",
+        "en": "Remove the cloves (and the cinnamon stick). Once cold, add ground chilli to taste. Pour into a jar and keep in the fridge."
+      },
+      "active_min": 3,
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ricetta della mamma.",
+      "en": "Mum's own recipe."
+    }
+  ],
+  "source": {
+    "file": "fai da te/Ketchup.docx"
+  },
+  "reviewed": false
+}

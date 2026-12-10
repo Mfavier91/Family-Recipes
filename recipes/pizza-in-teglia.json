@@ -1,0 +1,100 @@
+{
+  "id": "pizza-in-teglia",
+  "title": {
+    "it": "Pizza in teglia",
+    "en": "Tray-baked pizza"
+  },
+  "description": {
+    "it": "Pizza sottile in teglia fatta con l'impasto base molto idratato, steso con le mani unte e farcito a piacere.",
+    "en": "Thin tray pizza made with the very wet basic dough, spread with oiled hands and topped as you like."
+  },
+  "tags": [
+    "pizza-focaccia",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "teglia",
+      "teglie"
+    ],
+    "en": [
+      "tray",
+      "trays"
+    ]
+  },
+  "pan": {
+    "equipment": "baking-tray",
+    "shape": "rect",
+    "w_cm": 30,
+    "l_cm": 36
+  },
+  "equipment": [
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "recipe": "impasto-base-pizza-e-focaccia",
+      "grams": 634,
+      "estimated": true,
+      "original": "farina: superficie della teglia : 3 (per una teglia 30 × 36, 360 g di farina)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio per ungere"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lascia riposare l'impasto appena fatto nella ciotola per 10-20 minuti.",
+        "en": "Leave the freshly mixed dough to rest in the bowl for 10–20 minutes."
+      },
+      "passive_min": 15,
+      "original_time": "Lasciate riposare l'impasto nella ciotola per 10 - 20 minuti"
+    },
+    {
+      "text": {
+        "it": "Rovescialo sulla teglia coperta di carta forno, ungilo con poco olio e stendilo in modo uniforme con le mani ben unte.",
+        "en": "Turn it out onto the tray lined with baking paper, brush it with a little oil and spread it evenly with well-oiled hands."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Fai lievitare nel forno spento per circa un'ora (in estate possono bastare 30 minuti, in inverno aspetta un po' di più).",
+        "en": "Let it rise in the switched-off oven for about an hour (30 minutes may be enough in summer; in winter wait a little longer)."
+      },
+      "passive_min": 60,
+      "original_time": "Fate lievitare nel forno spento per un'ora circa (in estate 30 minuti possono bastare , in inverno si può aspettare un po' di più)"
+    },
+    {
+      "text": {
+        "it": "Togli la teglia dal forno e accendilo a 220 °C. Mentre si scalda, farcisci la pizza a piacere.",
+        "en": "Take the tray out and heat the oven to 220 °C. While it heats, add your toppings."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Cuoci per 20 minuti, controlla ed eventualmente prolunga la cottura.",
+        "en": "Bake for 20 minutes, check, and bake a little longer if needed."
+      },
+      "passive_min": 20,
+      "original_time": "Infornare e cuocere per 20 minuti. Controllare la cottura ed eventualmente prolungarla."
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per una teglia di altra misura: grammi di farina = superficie in cm² ÷ 3 (vedi l'impasto base).",
+      "en": "For a different tray: grams of flour = area in cm² ÷ 3 (see the basic dough)."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/Pizza Focaccia alta e bassa.doc"
+  },
+  "reviewed": false
+}

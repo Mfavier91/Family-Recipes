@@ -1,0 +1,184 @@
+{
+  "id": "dolce-di-farina-di-riso-cocco-e-papavero",
+  "title": {
+    "it": "Dolce di farina di riso con cocco e semi di papavero",
+    "en": "Rice-flour cake with coconut and poppy seeds"
+  },
+  "description": {
+    "it": "Ciambellone senza glutine al limone, con farina di cocco e semi di papavero (8 porzioni). Secondo la mamma è molto buono.",
+    "en": "A gluten-free lemon ring cake with desiccated coconut and poppy seeds (8 portions). Mum says it is very good."
+  },
+  "tags": [
+    "dolce",
+    "colazione",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "ring-mould",
+    "shape": "round",
+    "d_cm": 23
+  },
+  "equipment": [
+    "ring-mould",
+    "hand-mixer",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rice-flour",
+      "grams": 200
+    },
+    {
+      "ingredient": "desiccated-coconut",
+      "grams": 50,
+      "original": "farina di cocco grammi: 50"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 165,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uova biologiche 3"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 160
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 80,
+      "note": {
+        "it": "di girasole",
+        "en": "sunflower"
+      }
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 6,
+      "unit": "piece",
+      "estimated": true,
+      "original": "limoni non trattati 2 (scorza grattugiata)"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 70,
+      "unit": "piece",
+      "estimated": true,
+      "original": "limoni non trattati 2 (succo)"
+    },
+    {
+      "ingredient": "poppy-seeds",
+      "grams": 18,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "semi di papavero cucchiai: 2"
+    },
+    {
+      "ingredient": "limoncello",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "liquore al limone cucchiai: 2 (ed eventualmente un po' di limoncello in più)"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 16
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "sale pizzichi: 1"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "vanillina 1 busta"
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "zucchero a velo (citato solo nel procedimento)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Accendi il forno a 180 °C. Imburra e infarina uno stampo a ciambella da 23 cm. Separa i tuorli dagli albumi.",
+        "en": "Heat the oven to 180 °C. Butter and flour a 23 cm ring tin. Separate the yolks from the whites."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 3
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Lavora i tuorli con metà dello zucchero fino a ottenere una crema chiara e, sempre lavorando, versa l'olio a filo. Aggiungi un pizzico di sale, la farina di cocco, i semi di papavero, il liquore, la scorza grattugiata e il succo dei limoni. Setaccia sopra la farina di riso; se l'impasto è troppo denso aggiungi un po' di limoncello (dipende da quanto sono succosi i limoni). Unisci il lievito setacciato e la vanillina.",
+        "en": "Beat the yolks with half the sugar until pale and creamy and, still beating, pour in the oil in a thin stream. Add a pinch of salt, the coconut, poppy seeds, liqueur, and the grated zest and juice of the lemons. Sift in the rice flour; if the batter is too thick add a little more limoncello (it depends on how juicy the lemons are). Add the sifted baking powder and the vanillin."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Monta gli albumi a neve ben ferma con il resto dello zucchero e incorporali con una spatola, dal basso verso l'alto. Versa nello stampo e cuoci per 30-35 minuti, finché uno stecchino esce asciutto.",
+        "en": "Whisk the whites to stiff peaks with the rest of the sugar and fold them in with a spatula, lifting from the bottom. Pour into the tin and bake for 30–35 minutes, until a skewer comes out dry."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 32.5,
+      "original_time": "infornate per 30/35 minuti"
+    },
+    {
+      "text": {
+        "it": "Sforna e lascia raffreddare completamente su una gratella prima di cospargere di zucchero a velo. Affetta e servi.",
+        "en": "Take out and leave to cool completely on a rack before dusting with icing sugar. Slice and serve."
+      },
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "Se non hai la farina di cocco puoi usare le scaglie, tritate finemente nel mixer.",
+      "en": "If you have no desiccated coconut you can use coconut flakes, finely ground in a food processor."
+    },
+    {
+      "it": "Per lo stampo usa farina di riso o senza glutine, così il dolce resta senza glutine.",
+      "en": "Dust the tin with rice or gluten-free flour so the cake stays gluten-free."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Ciambelle e cake  da colazione - merenda - tea/AAA Dolce di farina di riso con cocco e papavero.doc"
+  },
+  "reviewed": false
+}

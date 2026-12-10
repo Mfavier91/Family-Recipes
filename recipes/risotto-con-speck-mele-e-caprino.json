@@ -1,0 +1,149 @@
+{
+  "id": "risotto-con-speck-mele-e-caprino",
+  "title": {
+    "it": "Risotto con speck, mele e caprino",
+    "en": "Risotto with speck, apples and goat's cheese"
+  },
+  "description": {
+    "it": "Risotto con speck saltato e mele a dadini sfumate al vino rosso, mantecato con il caprino.",
+    "en": "Risotto with sautéed speck and diced apples deglazed with red wine, made creamy with goat's cheese."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "risotto-rice",
+      "grams": 300,
+      "note": {
+        "it": "Carnaroli",
+        "en": "Carnaroli"
+      }
+    },
+    {
+      "ingredient": "speck",
+      "grams": 100,
+      "note": {
+        "it": "a cubetti",
+        "en": "diced"
+      }
+    },
+    {
+      "ingredient": "goat-cheese",
+      "grams": 100,
+      "note": {
+        "it": "o un altro formaggio",
+        "en": "or another cheese"
+      }
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "to_taste": true,
+      "original": "brodo vegetale"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 360,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 mele"
+    },
+    {
+      "ingredient": "shallot",
+      "to_taste": true,
+      "original": "scalogno"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50
+    },
+    {
+      "ingredient": "red-wine",
+      "to_taste": true,
+      "original": "vino rosso"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "chives",
+      "to_taste": true,
+      "original": "ho aggiunto un filo di erba cipollina per guarnire il piatto"
+    },
+    {
+      "ingredient": "parmigiano",
+      "to_taste": true,
+      "original": "volendo, scaglie di grana o parmigiano",
+      "note": {
+        "it": "o grana, a scaglie, facoltativo",
+        "en": "or Grana, shaved, optional"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita lo scalogno, sbuccia le mele e tagliale a dadini. Scalda il brodo.",
+        "en": "Chop the shallot, peel the apples and dice them. Heat the stock."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 0.3
+        },
+        {
+          "action": "peel-fruit",
+          "units": 3.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "In un tegame fai appassire lo scalogno nel burro a fiamma dolce, unisci lo speck a cubetti e saltalo. Aggiungi le mele e sfuma con il vino rosso. Sala e pepa.",
+        "en": "In a wide pan soften the shallot in the butter over a low heat, add the diced speck and sauté it. Add the apples and pour in the red wine. Season with salt and pepper."
+      },
+      "active_min": 7
+    },
+    {
+      "text": {
+        "it": "Aggiungi il riso e un po' di brodo, poi continua ad aggiungere brodo poco alla volta fino a cottura.",
+        "en": "Add the rice and a little stock, then keep adding stock a little at a time until the rice is cooked."
+      },
+      "active_min": 17
+    },
+    {
+      "text": {
+        "it": "Fuori dal fuoco manteca con il caprino. Servi, se vuoi, con scaglie di grana o parmigiano e un filo di erba cipollina.",
+        "en": "Off the heat stir in the goat's cheese. Serve, if you like, with shavings of Grana or Parmigiano and a few chives."
+      },
+      "active_min": 3
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma ha aggiunto un filo di erba cipollina per guarnire il piatto.",
+      "en": "Mum added a few chives to garnish the dish."
+    },
+    {
+      "it": "Al posto del caprino va bene anche un altro formaggio.",
+      "en": "Another cheese works instead of the goat's cheese."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/riso risotto sformati di riso/AAA Risotto mele speck.doc"
+  },
+  "reviewed": false
+}

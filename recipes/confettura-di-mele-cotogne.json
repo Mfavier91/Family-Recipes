@@ -1,0 +1,143 @@
+{
+  "id": "confettura-di-mele-cotogne",
+  "title": {
+    "it": "Confettura di mele cotogne (e cotognata)",
+    "en": "Quince jam (and quince paste)"
+  },
+  "description": {
+    "it": "Cotogne cotte intere in acqua, frullate e ricotte con zucchero e limone. Cuocendo più a lungo diventa cotognata da tagliare a cubetti.",
+    "en": "Quinces boiled whole in water, puréed and cooked again with sugar and lemon. Cooked longer it becomes quince paste to cut into cubes."
+  },
+  "tags": [
+    "conserva",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "servings_unit": {
+    "it": [
+      "vasetto da 250 g",
+      "vasetti da 250 g"
+    ],
+    "en": [
+      "250 g jar",
+      "250 g jars"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "immersion-blender",
+    "jam-jars",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "quince",
+      "grams": 1000,
+      "estimated": true,
+      "original": "mele/pere cotogne (le dosi sono per ogni kg di passata ottenuta)",
+      "note": {
+        "it": "mele o pere cotogne; circa 1 kg per 1 kg di passata",
+        "en": "apple or pear quinces; about 1 kg for 1 kg of purée"
+      }
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua (a coprire le cotogne)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 400,
+      "original": "400 g di zucchero per ogni kg di passata"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "il succo di un limone per ogni kg di passata"
+    },
+    {
+      "heading": {
+        "it": "Per la cotognata",
+        "en": "For the quince paste"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "to_taste": true,
+      "original": "zucchero semolato per passare i cubetti"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava molto bene le cotogne e tagliale in quarti senza sbucciarle e senza togliere i semi.",
+        "en": "Wash the quinces very well and cut them into quarters without peeling them or removing the seeds."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Mettile in una pentola, coprile d'acqua e cuocile finché sono molto morbide.",
+        "en": "Put them in a pot, cover with water and cook until very soft."
+      },
+      "active_min": 3,
+      "passive_min": 30,
+      "original_time": "circa 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Scolale tenendo da parte l'acqua di cottura, togli i semi e frulla tutto. Pesa la passata.",
+        "en": "Drain them, keeping the cooking water, remove the seeds and blend everything. Weigh the purée."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Rimetti la purea nella pentola pulita con 400 g di zucchero e il succo di un limone per ogni kg di passata. Porta a bollore e cuoci mescolando di continuo finché raggiunge la consistenza giusta.",
+        "en": "Put the purée back in the clean pot with 400 g of sugar and the juice of one lemon for every kg of purée. Bring to the boil and cook, stirring constantly, until it reaches the right consistency."
+      },
+      "active_min": 30
+    },
+    {
+      "text": {
+        "it": "Per la confettura: invasa e metti i vasetti capovolti sotto una coperta finché sono completamente freddi.",
+        "en": "For jam: pour into jars and leave them upside down under a blanket until completely cold."
+      },
+      "active_min": 10,
+      "passive_min": 600
+    },
+    {
+      "text": {
+        "it": "Per la cotognata: continua invece a cuocere mescolando senza sosta (tende ad attaccarsi) finché si addensa in modo evidente e comincia a staccarsi dalla pentola. Versala bollente in una o più teglie rettangolari inumidite, in uno strato di circa 2 cm, livella e lascia raffreddare.",
+        "en": "For quince paste: instead keep cooking and stirring non-stop (it tends to stick) until it has clearly thickened and starts to come away from the pot. Pour it boiling into one or more dampened rectangular tins, about 2 cm thick, level it and let it cool."
+      },
+      "active_min": 20
+    },
+    {
+      "text": {
+        "it": "Copri con un canovaccio pulito e lascia asciugare per diversi giorni (dipende dall'umidità). Sforma, taglia a cubetti e passali nello zucchero semolato.",
+        "en": "Cover with a clean tea towel and leave to dry for several days (depending on the humidity). Turn out, cut into cubes and roll them in caster sugar."
+      },
+      "active_min": 15,
+      "passive_min": 4320,
+      "original_time": "lasciare asciugare diversi giorni (a seconda dell'umidità)"
+    }
+  ],
+  "tips": [
+    {
+      "it": "L'acqua di cottura tenuta da parte serve per le infornate successive di marmellata; l'ultima rimasta, ricca di pectina, usala per preparare la gelatina.",
+      "en": "Use the cooking water you kept for the next batches of jam; the last of it, rich in pectin, is for making jelly."
+    },
+    {
+      "it": "La mamma l'ha fatta nel 2017.",
+      "en": "Mum made this in 2017."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/Marmellata  di cotogne fatta 2017.doc"
+  },
+  "reviewed": false
+}

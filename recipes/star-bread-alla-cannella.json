@@ -1,0 +1,206 @@
+{
+  "id": "star-bread-alla-cannella",
+  "title": {
+    "it": "Star bread alla cannella",
+    "en": "Cinnamon star bread"
+  },
+  "description": {
+    "it": "Pane soffice a forma di stella, a strati di zucchero e cannella, da staccare a spicchi.",
+    "en": "Soft star-shaped bread layered with cinnamon sugar, for tearing apart at the table."
+  },
+  "tags": [
+    "dolce",
+    "pane",
+    "colazione",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "stella",
+      "stelle"
+    ],
+    "en": [
+      "star loaf",
+      "star loaves"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 129,
+      "unit": "ml",
+      "original": "125 ml di latte tiepido"
+    },
+    {
+      "ingredient": "water",
+      "grams": 125,
+      "unit": "ml",
+      "original": "125 ml di acqua tiepida"
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 6,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di lievito di birra disidratato"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 160,
+      "original": "160 gr di farina 00 (primo momento)"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 320,
+      "original": "320 gr di farina 00 (secondo momento)"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 65,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo grande"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "3 cucchiai di olio d'oliva"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di sale"
+    },
+    {
+      "heading": {
+        "it": "Ripieno e decorazione",
+        "en": "Filling and glaze"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 60,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "5 cucchiai di zucchero"
+    },
+    {
+      "ingredient": "cinnamon",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di cannella"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo, leggermente sbattuto"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Nella ciotola della planetaria mescola bene latte, acqua, lievito e 160 g di farina. Copri con pellicola e lascia riposare 15 minuti.",
+        "en": "In the stand mixer bowl mix the milk, water, yeast and 160 g of flour well. Cover with cling film and leave for 15 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "lasciamo riposare per 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Aggiungi l'uovo, l'olio, il sale e il resto della farina e impasta con il gancio finché l'impasto è lucido e compatto. Mettilo in una ciotola leggermente unta, copri e lascia lievitare circa un'ora, finché raddoppia.",
+        "en": "Add the egg, oil, salt and the rest of the flour and knead with the dough hook until glossy and firm. Put it in a lightly oiled bowl, cover and let it rise for about an hour, until doubled."
+      },
+      "active_min": 5,
+      "passive_min": 60,
+      "original_time": "lasciamo riposare per un'oretta, fino a quando sarà raddoppiato in volume"
+    },
+    {
+      "text": {
+        "it": "Dividi l'impasto in 4 parti, forma delle palle e lasciale riposare 10 minuti. Intanto mescola zucchero e cannella.",
+        "en": "Divide the dough into 4 pieces, shape them into balls and let them rest for 10 minutes. Meanwhile mix the sugar and cinnamon."
+      },
+      "active_min": 3,
+      "passive_min": 10,
+      "original_time": "lasciamo riposare per 10 minuti"
+    },
+    {
+      "text": {
+        "it": "Stendi sottile una palla su un foglio di carta forno, spennellala con l'uovo e cospargila di zucchero alla cannella lasciando libero circa 1 cm dal bordo. Ripeti con altre due palle, sovrapponendo ogni disco al precedente. Stendi l'ultima e appoggiala semplicemente sopra, senza condirla.",
+        "en": "Roll one ball out thinly on a sheet of baking paper, brush with egg and sprinkle with cinnamon sugar, leaving about 1 cm clear at the edge. Repeat with two more balls, stacking each disc on the one before. Roll out the last one and simply lay it on top, without topping."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 4
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti un bicchierino al centro. Partendo dal bicchiere, taglia con un coltello affilato quattro linee come i punti cardinali, poi dividi ogni quarto in altre quattro parti uguali. Prendi due spicchi vicini e attorcigliali tre volte verso l'esterno, uno verso sinistra e l'altro verso destra; pizzica insieme le punte. Ripeti tutto intorno per formare la stella.",
+        "en": "Place a small glass in the centre. Starting from the glass, cut four lines with a sharp knife like the points of a compass, then divide each quarter into four equal parts. Take two neighbouring strips and twist them outwards three times, one to the left and one to the right; pinch the ends together. Repeat all the way round to form the star."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Copri la stella con pellicola e lasciala riposare circa un'ora. Intanto scalda il forno a 200 °C.",
+        "en": "Cover the star with cling film and leave it for about an hour. Meanwhile heat the oven to 200 °C."
+      },
+      "passive_min": 60,
+      "original_time": "la lasciamo riposare per un'oretta"
+    },
+    {
+      "text": {
+        "it": "Spennella tutta la stella con l'uovo sbattuto, trasferiscila sulla leccarda e cuocila per circa 40-45 minuti, finché è dorata e fragrante. Lasciala intiepidire prima di servire.",
+        "en": "Brush the whole star with beaten egg, slide it onto the oven tray and bake for about 40–45 minutes, until golden and fragrant. Let it cool slightly before serving."
+      },
+      "active_min": 2,
+      "passive_min": 42.5,
+      "original_time": "facendola cuocere per circa 40-45 minuti, fino a quando sia dorata e fragrante"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Varianti dolci: marmellata di mirtilli e pinoli; Nutella e granella di nocciole; crema pasticcera e farina di cocco.",
+      "en": "Sweet variations: blueberry jam and pine nuts; Nutella and chopped hazelnuts; pastry cream and desiccated coconut."
+    },
+    {
+      "it": "Varianti salate: pesto e pinoli; prosciutto cotto e mozzarella; fontina e rosmarino.",
+      "en": "Savoury variations: pesto and pine nuts; cooked ham and mozzarella; fontina and rosemary."
+    },
+    {
+      "it": "In tavola ognuno stacca le sue punte della stella.",
+      "en": "At the table everyone pulls off their own points of the star."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/lievitati/AAA pandispagna.net-Star Bread alla Cannella.pdf",
+    "url": "https://www.pandispagna.net/blog/2018/01/21/star-bread-alla-cannella/",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "pandispagna.net (blog)"
+  },
+  "reviewed": false
+}

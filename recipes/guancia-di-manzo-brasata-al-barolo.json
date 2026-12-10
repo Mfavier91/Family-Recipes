@@ -1,0 +1,230 @@
+{
+  "id": "guancia-di-manzo-brasata-al-barolo",
+  "title": {
+    "it": "Guancia di manzo brasata al Barolo",
+    "en": "Beef cheeks braised in Barolo"
+  },
+  "description": {
+    "it": "Guance di manzo rosolate e brasate per ore nel Barolo con verdure, spezie e brodo, servite con la loro salsa frullata e ristretta e il purè.",
+    "en": "Beef cheeks browned and braised for hours in Barolo with vegetables, spices and stock, served with their blended, reduced sauce and mashed potatoes."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan",
+    "large-pot",
+    "blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "beef-cheek",
+      "grams": 1000,
+      "estimated": true,
+      "original": "2 guanciali di manzo da circa 1 kg (tagliati in due parti uguali verticalmente in modo da ottenere 4 porzioni)",
+      "note": {
+        "it": "tagliate a metà in verticale: 4 porzioni",
+        "en": "halved vertically: 4 portions"
+      }
+    },
+    {
+      "ingredient": "meat-stock",
+      "grams": 1000,
+      "unit": "ml",
+      "original": "1 litro di brodo di carne caldo",
+      "note": {
+        "it": "caldo",
+        "en": "hot"
+      }
+    },
+    {
+      "ingredient": "red-wine",
+      "grams": 743,
+      "unit": "ml",
+      "original": "750 ml di Barolo",
+      "note": {
+        "it": "Barolo",
+        "en": "Barolo"
+      }
+    },
+    {
+      "ingredient": "marsala",
+      "grams": 50,
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "balsamic-vinegar",
+      "grams": 20
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 20
+    },
+    {
+      "ingredient": "cloves",
+      "grams": 0.4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 chiodi di garofano"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 8,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 spicchi d'aglio"
+    },
+    {
+      "ingredient": "juniper-berries",
+      "grams": 0.3,
+      "unit": "piece",
+      "estimated": true,
+      "original": "3 bacche di ginepro"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 150,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 carote"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 cipolle"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.6,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 foglie di alloro"
+    },
+    {
+      "ingredient": "cinnamon",
+      "grams": 1,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pezzetto di cannella in stecca",
+      "note": {
+        "it": "in stecca",
+        "en": "stick"
+      }
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "1 rametto di rosmarino"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "estimated": true,
+      "original": "olio extravergine di oliva (circa 30 g per il soffritto, più quello per rosolare)"
+    },
+    {
+      "ingredient": "coarse-salt",
+      "to_taste": true,
+      "original": "sale grosso"
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 0.3,
+      "unit": "g",
+      "estimated": true,
+      "original": "pepe in grani (5 grani)",
+      "note": {
+        "it": "in grani",
+        "en": "whole peppercorns"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Cospargi le guance di sale grosso su tutti i lati e rosolale a fiamma vivace in una padella antiaderente unta d'olio, finché sono colorite in modo uniforme.",
+        "en": "Sprinkle the cheeks with coarse salt on all sides and brown them over a high heat in an oiled non-stick pan until evenly coloured."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Lava e monda verdure ed erbe, affetta cipolle e carote e mettile in una casseruola con rosmarino, alloro, cannella, ginepro, 5 grani di pepe, l'aglio a fettine e i chiodi di garofano. Rosola tutto con circa 30 g di olio, mescolando ogni tanto.",
+        "en": "Wash and trim the vegetables and herbs, slice the onions and carrots and put them in a casserole with the rosemary, bay, cinnamon, juniper, 5 peppercorns, sliced garlic and cloves. Fry everything in about 30 g of oil, stirring now and then."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 2
+        },
+        {
+          "action": "chop-carrot",
+          "units": 2
+        },
+        {
+          "action": "chop-garlic",
+          "units": 2
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Unisci le guance, lasciale insaporire un momento e aggiungi Barolo, Marsala, aceto balsamico e zucchero. Mescola e cuoci scoperto per circa 40 minuti, girando la carne ogni tanto.",
+        "en": "Add the cheeks, let them take on the flavours briefly and add the Barolo, Marsala, balsamic vinegar and sugar. Stir and cook uncovered for about 40 minutes, turning the meat from time to time."
+      },
+      "active_min": 5,
+      "passive_min": 40,
+      "original_time": "fate cuocere scoperto per circa 40 minuti"
+    },
+    {
+      "text": {
+        "it": "Quando parte del liquido è evaporato aggiungi il brodo caldo, abbassa la fiamma al minimo, copri chiudendo il più possibile e brasa per 3 ore, girando la carne ogni tanto perché non si attacchi.",
+        "en": "When some of the liquid has evaporated, add the hot stock, turn the heat to the minimum, cover as tightly as possible and braise for 3 hours, turning the meat now and then so it doesn't stick."
+      },
+      "active_min": 6,
+      "passive_min": 180,
+      "original_time": "brasate per 3 ore"
+    },
+    {
+      "text": {
+        "it": "Togli le guance e tienile coperte con un foglio di alluminio. Elimina dal fondo alloro, rosmarino, cannella, ginepro e chiodi di garofano, frulla il fondo fino a renderlo liscio e fallo ridurre scoperto a fiamma media per circa 30 minuti.",
+        "en": "Lift out the cheeks and keep them covered with foil. Remove the bay, rosemary, cinnamon, juniper and cloves from the liquid, blend it until smooth and reduce it uncovered over a medium heat for about 30 minutes."
+      },
+      "active_min": 8,
+      "passive_min": 30,
+      "original_time": "fatelo ridurre a fiamma media, scoperto, per circa 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Rimetti le guance nella salsa, scaldale per 4-5 minuti e spegni. Servi con purè di patate, irrorando con la salsa.",
+        "en": "Return the cheeks to the sauce, heat them for 4–5 minutes and turn off the heat. Serve with mashed potatoes, spooning the sauce over."
+      },
+      "active_min": 3,
+      "passive_min": 5,
+      "original_time": "fateli scaldare per 4-5 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Si può preparare in anticipo: prima di servire basta riscaldarlo, mescolando ogni tanto perché le guance non si attacchino al fondo.",
+      "en": "It can be made ahead: just reheat before serving, stirring now and then so the cheeks don't stick to the bottom."
+    },
+    {
+      "it": "Ricetta leggermente modificata rispetto all'originale dello chef.",
+      "en": "Slightly modified from the chef's original recipe."
+    }
+  ],
+  "source": {
+    "file": "CARNE/manzo/AAA Guancia di manzo brasata al Barolo.doc",
+    "credit": "Massimo Camia, La Cucina Italiana (gennaio 2009)"
+  },
+  "reviewed": false
+}

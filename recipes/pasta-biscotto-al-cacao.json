@@ -1,0 +1,123 @@
+{
+  "id": "pasta-biscotto-al-cacao",
+  "title": {
+    "it": "Pasta biscotto al cacao per rotoli",
+    "en": "Cocoa sponge sheet for Swiss rolls"
+  },
+  "description": {
+    "it": "Base sottile al cacao, senza farina, che cuoce in pochi minuti e si arrotola facilmente.",
+    "en": "Thin flourless cocoa sponge sheet that bakes in a few minutes and rolls up easily."
+  },
+  "tags": [
+    "dolce",
+    "base",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "foglio di pasta biscotto",
+      "fogli di pasta biscotto"
+    ],
+    "en": [
+      "sponge sheet",
+      "sponge sheets"
+    ]
+  },
+  "yield_g": 400,
+  "equipment": [
+    "baking-tray",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 220,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 uova"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 140,
+      "note": {
+        "it": "semolato",
+        "en": "granulated"
+      }
+    },
+    {
+      "ingredient": "cocoa",
+      "grams": 30
+    },
+    {
+      "ingredient": "potato-starch",
+      "grams": 70
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di lievito in polvere"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro per la carta forno"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Separa le uova. Monta i tuorli con lo zucchero e, a parte, gli albumi a neve.",
+        "en": "Separate the eggs. Whip the yolks with the sugar and, separately, the whites to stiff peaks."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 4
+        },
+        {
+          "action": "whip",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Incorpora ai tuorli la fecola, il cacao, il lievito e gli albumi montati.",
+        "en": "Fold the potato starch, cocoa, baking powder and whipped whites into the yolks."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Stendi il composto in una teglia coperta di carta forno imburrata e cuoci a 200 °C per 6-7 minuti.",
+        "en": "Spread the mixture in a tray lined with buttered baking paper and bake at 200 °C for 6–7 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 6.5,
+      "original_time": "cuocere 200° per 6 / 7 minuti"
+    },
+    {
+      "text": {
+        "it": "Rovescia la pasta su uno strofinaccio umido, coprila con pellicola e lasciala raffreddare.",
+        "en": "Turn the sheet out onto a damp tea towel, cover it with cling film and let it cool."
+      },
+      "active_min": 2,
+      "passive_min": 30
+    }
+  ],
+  "tips": [
+    {
+      "it": "È la base comune del rotolo di Elena alle castagne e del rotolo Foresta Nera.",
+      "en": "It is the shared base of Elena's chestnut roll and the Black Forest roll."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Rotoli Tronchetti Strudel/Rotolo Elena alle castagne.doc"
+  },
+  "reviewed": false
+}

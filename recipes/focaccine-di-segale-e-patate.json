@@ -1,0 +1,217 @@
+{
+  "id": "focaccine-di-segale-e-patate",
+  "title": {
+    "it": "Focaccine di segale e patate",
+    "en": "Rye and potato flatbreads"
+  },
+  "description": {
+    "it": "Focaccine profumate all'anice e al finocchio, da cuocere sottili in padella o morbide in forno.",
+    "en": "Flatbreads scented with aniseed and fennel, cooked thin in a pan or soft in the oven."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 20,
+  "servings_unit": {
+    "it": [
+      "focaccina",
+      "focaccine"
+    ],
+    "en": [
+      "flatbread",
+      "flatbreads"
+    ]
+  },
+  "equipment": [
+    "frying-pan",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Primo impasto",
+        "en": "First dough"
+      }
+    },
+    {
+      "ingredient": "anise-seeds",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cno di semi di anice"
+    },
+    {
+      "ingredient": "fennel-seeds",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1cno semi finocchio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 7.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cno e mezzo di sale"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50
+    },
+    {
+      "ingredient": "milk",
+      "grams": 257.5,
+      "unit": "ml",
+      "original": "250 ml latte"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 5,
+      "original": "5 g lievito (nell'originale sono 15..io come sempre, preferisco ridurlo e allungare i tempi di lievitazione)"
+    },
+    {
+      "ingredient": "honey",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di miele (in origine 2 cucchiai di melassa bianca)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di zucchero"
+    },
+    {
+      "ingredient": "rye-flour",
+      "grams": 75
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 250,
+      "original": "250 g farina forte (io ho usato metà 0 e metà manitoba)",
+      "note": {
+        "it": "o metà farina 0 e metà manitoba",
+        "en": "or half type 0 and half strong flour"
+      }
+    },
+    {
+      "heading": {
+        "it": "Impasto finale",
+        "en": "Final dough"
+      }
+    },
+    {
+      "ingredient": "potato",
+      "grams": 300,
+      "original": "300 g patate calde appena bollite",
+      "note": {
+        "it": "calde, appena lessate",
+        "en": "hot, freshly boiled"
+      }
+    },
+    {
+      "ingredient": "rye-flour",
+      "grams": 90,
+      "note": {
+        "it": "setacciata",
+        "en": "sifted"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 90,
+      "original": "90 g farina forte"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "un po' di burro (per pennellare, cottura in forno)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pesta i semi di anice e di finocchio nel mortaio.",
+        "en": "Crush the aniseed and fennel seeds in a mortar."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Fai sciogliere il burro, unisci latte, miele, zucchero e semi e porta il tutto a circa 38 °C (tiepido).",
+        "en": "Melt the butter, add the milk, honey, sugar and seeds and bring everything to about 38 °C (lukewarm)."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Versa sul lievito sbriciolato e mescola. Unisci la farina poco alla volta fino ad avere un impasto appiccicoso. Copri con un canovaccio e lascia lievitare fino al raddoppio (al caldo circa 2–2 ½ ore).",
+        "en": "Pour over the crumbled yeast and stir. Add the flour a little at a time until you have a sticky dough. Cover with a tea towel and let it rise until doubled (somewhere warm, about 2–2½ hours)."
+      },
+      "active_min": 5,
+      "passive_min": 135,
+      "original_time": "al caldo ci vorranno circa due ore, due ore e mezzo"
+    },
+    {
+      "text": {
+        "it": "Verso la fine della lievitazione lessa le patate.",
+        "en": "Towards the end of the rising, boil the potatoes."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Schiaccia le patate calde e incorporale all'impasto, poi unisci le due farine restanti e impasta fino ad avere un impasto liscio.",
+        "en": "Mash the hot potatoes and work them into the dough, then add the two remaining flours and knead until smooth."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Dividi in 20 pezzi. In padella: appiattiscili sottili e cuocili come piadine in una padella calda per poco, finché prendono un po' di colore. In forno: dai la forma tonda di focaccina, spennella con un po' di burro e cuoci a 180 °C per circa 10 minuti.",
+        "en": "Divide into 20 pieces. In a pan: flatten them thin and cook like piadine in a hot pan briefly, until lightly coloured. In the oven: shape into round flatbreads, brush with a little butter and bake at 180 °C for about 10 minutes."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 20
+        }
+      ],
+      "passive_min": 10,
+      "original_time": "per circa 10 minuti a 180°C"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Leila le cuoce in padella, ma vengono bene anche in forno: sottili quelle in padella, morbidissime quelle al forno. Prova entrambi i modi.",
+      "en": "Leila cooks them in a pan, but they also work in the oven: thin in the pan, very soft in the oven. Try both."
+    },
+    {
+      "it": "Nell'originale c'erano 15 g di lievito: qui è ridotto a 5 g con tempi di lievitazione più lunghi.",
+      "en": "The original used 15 g of yeast: here it is reduced to 5 g with longer rising times."
+    },
+    {
+      "it": "Al posto del miele, in origine 2 cucchiai di melassa chiara.",
+      "en": "Instead of the honey, the original had 2 tablespoons of light molasses."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/focaccine di segale.doc",
+    "credit": "Leila"
+  },
+  "reviewed": false
+}

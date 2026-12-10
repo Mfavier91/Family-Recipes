@@ -1,0 +1,171 @@
+{
+  "id": "stecche-senza-impasto",
+  "title": {
+    "it": "Stecche senza impastare",
+    "en": "No-knead bread sticks (stecche)"
+  },
+  "description": {
+    "it": "Lunghe stecche di pane croccante con pochissimo lievito e una lievitazione di 18 ore, senza impastare: solo una mescolata e qualche piega.",
+    "en": "Long, crisp bread sticks with very little yeast and an 18-hour rise, no kneading: just a stir and a few folds."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "servings_unit": {
+    "it": [
+      "stecca",
+      "stecche"
+    ],
+    "en": [
+      "stick",
+      "sticks"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 227.5,
+      "original": "farina forte 455 g (metà manitoba, metà 00)"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 227.5,
+      "original": "farina forte 455 g (metà manitoba, metà 00)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 350,
+      "original": "acqua fredda (12-18°) 350 g",
+      "note": {
+        "it": "fredda, 12-18 °C",
+        "en": "cold, 12–18 °C"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 8
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 3
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 1,
+      "original": "lievito fresco 1 g"
+    },
+    {
+      "heading": {
+        "it": "Per la superficie",
+        "en": "For the top"
+      }
+    },
+    {
+      "ingredient": "semolina",
+      "to_taste": true,
+      "original": "semola, o farina per polenta, per spolverare (abbondante)",
+      "note": {
+        "it": "o farina per polenta",
+        "en": "or polenta flour"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio di oliva per spennellare"
+    },
+    {
+      "ingredient": "coarse-salt",
+      "to_taste": true,
+      "original": "sale grosso"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una ciotola larga mescola farina, sale e zucchero. Unisci l'acqua in cui hai sciolto il lievito e mescola con un cucchiaio solo finché gli ingredienti sono appena amalgamati: deve risultare una palla umida e appiccicosa.",
+        "en": "In a wide bowl mix the flour, salt and sugar. Add the water in which you have dissolved the yeast and stir with a spoon just until combined: you should get a wet, sticky ball."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Copri con pellicola e lascia a temperatura ambiente finché l'impasto è raddoppiato e la superficie è piena di bolle.",
+        "en": "Cover with cling film and leave at room temperature until doubled and covered in bubbles."
+      },
+      "passive_min": 1080,
+      "original_time": "finche' l'impasto e' raddoppiato e la superficie e' coperta di bolle (18 ore circa)"
+    },
+    {
+      "text": {
+        "it": "Spolvera abbondantemente di semola il piano o un foglio di carta forno. Capovolgi la ciotola e fai scendere l'impasto, aiutandoti con una spatola morbida senza maltrattarlo. Piega i quattro lembi verso il centro come un fazzoletto, ribalta e dai la forma di una palla appiattita con la chiusura sotto.",
+        "en": "Dust the work surface or a sheet of baking paper generously with semolina. Tip the bowl and let the dough slide out, helping with a soft spatula without handling it roughly. Fold the four sides to the centre like a handkerchief, turn it over and shape a flattish ball, seam side down."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Spennella delicatamente con olio, cospargi di sale grosso e pochissima semola. Copri con un telo pulito che non sappia di detersivo e lascia lievitare ancora due ore, finché quasi raddoppia e, premendo con un dito, l'impronta resta.",
+        "en": "Brush gently with oil and sprinkle with coarse salt and a very little semolina. Cover with a clean cloth that doesn't smell of detergent and let it rise for two more hours, until nearly doubled and a fingerprint stays when pressed."
+      },
+      "active_min": 2,
+      "passive_min": 120,
+      "original_time": "lasciarla lievitare ancora per due ore"
+    },
+    {
+      "text": {
+        "it": "Mezz'ora prima della fine accendi il forno a 250 °C con dentro la teglia vuota.",
+        "en": "Half an hour before the end, heat the oven to 250 °C with the empty baking tray inside."
+      },
+      "active_min": 1,
+      "original_time": "Circa mezz'ora prima della fine della seconda lievitazione"
+    },
+    {
+      "text": {
+        "it": "Con una spatola tagliente dividi l'impasto in 4 con un colpo netto e allunga delicatamente ogni pezzo quanto la teglia. Disponile distanziate, spennellale di olio e cospargile di sale grosso. Non vanno più fatte lievitare.",
+        "en": "With a sharp scraper cut the dough into 4 with one clean stroke and gently stretch each piece to the length of the tray. Space them apart, brush with oil and sprinkle with coarse salt. Do not let them rise again."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 4
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Fai scivolare le stecche con tutta la carta forno sulla teglia rovente (attenzione a non scottarti) e cuoci 25 minuti per averle super croccanti, 5-6 minuti in meno se le vuoi più morbide. Lasciale 5 minuti nella teglia, poi falle raffreddare su una gratella.",
+        "en": "Slide the sticks, paper and all, onto the hot tray (careful not to burn yourself) and bake for 25 minutes for very crisp sticks, 5–6 minutes less if you want them softer. Leave them in the tray for 5 minutes, then cool on a rack."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "Cuocere nel forno caldo per 25 minuti … Far riposare le stecche nella teglia ancora per 5 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Per pesare 1 g di lievito senza errori: sciogli 10 g di lievito in 490 g di acqua e usa 50 g della miscela, togliendo 50 g di acqua dalla ricetta (oppure 10 g in 90 g di acqua, usandone 10 g).",
+      "en": "To measure 1 g of yeast accurately: dissolve 10 g of yeast in 490 g of water and use 50 g of the mixture, taking 50 g of water off the recipe (or 10 g in 90 g of water, using 10 g)."
+    },
+    {
+      "it": "Con la pasta madre al posto del lievito: 50 g e lievitazione di 24 ore. La mamma le fa anche con il licoli (le chiama «stecche di Jim»): sostituisci il lievito di birra con 50 g di licoli.",
+      "en": "With sourdough starter instead of yeast: 50 g and a 24-hour rise. Mum also makes them with licoli (she calls them \"Jim's sticks\"): replace the yeast with 50 g of licoli."
+    },
+    {
+      "it": "L'impasto è morbidissimo e sembra scivolare dalle mani: il taglio va dato con un colpo netto. Il telo si unge molto: usa un pezzo di vecchio lenzuolo.",
+      "en": "The dough is extremely soft and seems to slip through your fingers: cut it with one clean stroke. The cloth gets very oily: use a piece of old sheet."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Stecche.doc",
+    "credit": "Cookaround"
+  },
+  "reviewed": false
+}

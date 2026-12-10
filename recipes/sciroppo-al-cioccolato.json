@@ -1,0 +1,76 @@
+{
+  "id": "sciroppo-al-cioccolato",
+  "title": {
+    "it": "Sciroppo al cioccolato",
+    "en": "Chocolate syrup"
+  },
+  "description": {
+    "it": "Il classico topping al cacao per gelati, creme e yogurt, pronto in dieci minuti.",
+    "en": "The classic cocoa topping for ice cream, puddings and yoghurt, ready in ten minutes."
+  },
+  "tags": [
+    "dolce",
+    "salsa",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 330,
+  "servings_unit": {
+    "it": [
+      "grammo di sciroppo",
+      "grammi di sciroppo"
+    ],
+    "en": [
+      "gram of syrup",
+      "grams of syrup"
+    ]
+  },
+  "yield_g": 330,
+  "equipment": [
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "water",
+      "grams": 180
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 150
+    },
+    {
+      "ingredient": "cocoa",
+      "grams": 40
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola lo zucchero con il cacao setacciato e aggiungi l'acqua a filo, così non si formano grumi.",
+        "en": "Mix the sugar with the sifted cocoa and add the water in a thin stream so no lumps form."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Fai bollire in un pentolino dai bordi alti: bollendo lo sciroppo si gonfia molto e rischia di uscire.",
+        "en": "Boil in a tall saucepan: the syrup swells a lot as it boils and may spill over."
+      },
+      "active_min": 2,
+      "passive_min": 5.5,
+      "original_time": "far bollire per 5-6 minuti"
+    },
+    {
+      "text": {
+        "it": "Lascia raffreddare e conserva in frigo in un contenitore ermetico.",
+        "en": "Leave to cool and keep in the fridge in an airtight container."
+      },
+      "active_min": 1,
+      "passive_min": 30
+    }
+  ],
+  "source": {
+    "file": "DOLCI/salse/AAA Sciroppo al cioccolato.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,177 @@
+{
+  "id": "torta-ricotta-mele-e-noci",
+  "title": {
+    "it": "Torta ricotta, mele e noci",
+    "en": "Ricotta, apple and walnut cake"
+  },
+  "description": {
+    "it": "Torta soffice di ricotta con fettine di mela e noci in superficie, alleggerita con albumi montati (8 porzioni). La mamma la fa con la farina Mix C.",
+    "en": "A soft ricotta cake topped with apple slices and walnuts, lightened with whipped egg whites (8 portions). Mum makes it with Mix C flour."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 26
+  },
+  "equipment": [
+    "springform",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "ricotta",
+      "grams": 200,
+      "note": {
+        "it": "vaccina",
+        "en": "cow's milk"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 Uova, intere"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 140,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 Albume"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 200,
+      "note": {
+        "it": "la mamma usa la farina senza glutine Mix C",
+        "en": "Mum uses Mix C gluten-free flour"
+      }
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 16,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 Lievito per dolci"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 360,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 Mele, fette sottili"
+    },
+    {
+      "ingredient": "walnuts",
+      "grams": 50,
+      "note": {
+        "it": "sgusciate, possibilmente intere",
+        "en": "shelled, ideally whole halves"
+      }
+    },
+    {
+      "ingredient": "lemon-zest",
+      "grams": 10,
+      "original": "10 grammi di Buccia di limone, grattugiata"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "un pizzico di sale (per gli albumi)"
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "dello zucchero a velo (facoltativo)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lavora le uova intere con lo zucchero con le fruste elettriche fino a ottenere una crema chiara e spumosa. Aggiungi la ricotta e continua a sbattere.",
+        "en": "Beat the whole eggs with the sugar with an electric mixer until pale and fluffy. Add the ricotta and keep beating."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Grattugia la scorza di limone, poi aggiungi poco alla volta la farina setacciata e mescola fino a un composto liscio e senza grumi.",
+        "en": "Grate in the lemon zest, then add the sifted flour a little at a time and mix to a smooth batter with no lumps."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "A parte monta gli albumi con un pizzico di sale. Sbuccia e taglia le mele a fette sottili.",
+        "en": "Separately whisk the egg whites with a pinch of salt. Peel the apples and cut them into thin slices."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        },
+        {
+          "action": "peel-fruit",
+          "units": 3.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Incorpora il lievito setacciato e poi gli albumi, mescolando dal basso verso l'alto. Versa in una tortiera da 26 cm imburrata e infarinata e disponi sopra le mele e le noci.",
+        "en": "Fold in the sifted baking powder and then the whites, lifting from the bottom. Pour into a buttered and floured 26 cm tin and arrange the apples and walnuts on top."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno già caldo a 180 °C per 30-40 minuti. Lascia intiepidire e, se vuoi, spolvera di zucchero a velo.",
+        "en": "Bake in a preheated oven at 180 °C for 30–40 minutes. Leave to cool a little and dust with icing sugar if you like."
+      },
+      "passive_min": 35,
+      "original_time": "Cuocete in forno pre-riscaldato per 30-40 minuti a 180°C"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma: buona con la farina senza glutine Mix C al posto della 00 (e la ricetta usa gli albumi avanzati).",
+      "en": "Mum: good with Mix C gluten-free flour instead of flour type 00 (and the recipe uses up spare egg whites)."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/AAA Ricetta _Torta ricotta, mele e noci_buona con MIX C_ usa albumi.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-torta_ricotta_mele_e_noci_",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Fantasia in cucina con Valentina, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,157 @@
+{
+  "id": "biove-delle-sorelle-simili",
+  "title": {
+    "it": "Biove delle sorelle Simili",
+    "en": "Biove rolls (Sorelle Simili)"
+  },
+  "description": {
+    "it": "Pane piemontese a chiocciola tagliata a metà, con strutto e malto, dal libro «Pane e roba dolce».",
+    "en": "Piedmontese bread made from rolled-up snails cut in half, with lard and malt, from the book 'Pane e roba dolce'."
+  },
+  "tags": [
+    "pane",
+    "forno"
+  ],
+  "servings": 4,
+  "servings_unit": {
+    "it": [
+      "biova",
+      "biove"
+    ],
+    "en": [
+      "biova",
+      "biove"
+    ]
+  },
+  "equipment": [
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievitino",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 100,
+      "original": "100 g dei 500 g di farina"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60,
+      "original": "60 g dei 280 g di acqua"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 20,
+      "original": "20 g lievito di birra (4%)"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 400,
+      "original": "il resto dei 500 g di farina"
+    },
+    {
+      "ingredient": "water",
+      "grams": 220,
+      "original": "il resto dei 280 g di acqua (56%)"
+    },
+    {
+      "ingredient": "lard",
+      "grams": 20,
+      "original": "20 g strutto (4%)"
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 10
+    },
+    {
+      "ingredient": "salt",
+      "grams": 8
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara il lievitino con 60 g di acqua, tutto il lievito e 100 g di farina e lascialo riposare almeno 10 minuti.",
+        "en": "Make the starter with 60 g of water, all the yeast and 100 g of flour and leave it for at least 10 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 10,
+      "original_time": "Far riposare almeno 10'."
+    },
+    {
+      "text": {
+        "it": "Impasta con il resto degli ingredienti, sbattendo bene l'impasto sulla spianatoia. Lascia riposare 20 minuti.",
+        "en": "Knead in the rest of the ingredients, slapping the dough well on the board. Let it rest for 20 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ],
+      "passive_min": 20,
+      "original_time": "Lasciar riposare 20'."
+    },
+    {
+      "text": {
+        "it": "Dividi in 2 parti e fai due palle. Allunga ciascuna in un filone e poi in un rettangolo, arrotolalo dal lato lungo, mettilo in verticale davanti a te e stendilo col mattarello in una striscia sottile. Arrotola la striscia evitando che si formino punte ai lati.",
+        "en": "Divide into 2 and shape two balls. Stretch each into a log and then a rectangle, roll it up from the long side, turn it vertically in front of you and roll it out with a rolling pin into a thin strip. Roll the strip up, avoiding pointed ends."
+      },
+      "actions": [
+        {
+          "action": "shape-loaf",
+          "units": 2
+        },
+        {
+          "action": "roll-out-dough",
+          "units": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Metti a lievitare le 2 chiocciole strette tra loro alle estremità, così lievitano solo di lato, per circa 30–40 minuti.",
+        "en": "Leave the 2 snails to rise pressed together at the ends, so they only rise sideways, for about 30–40 minutes."
+      },
+      "passive_min": 35,
+      "original_time": "Dopo 30/40 minuti circa"
+    },
+    {
+      "text": {
+        "it": "Taglia ogni chiocciola in 2 con una spatola, appoggia i pezzi sulla placca con il taglio verso l'alto e incidi al centro per circa 1 cm di profondità.",
+        "en": "Cut each snail in 2 with a scraper, place the pieces on the tray cut side up and score down the middle about 1 cm deep."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Cuoci a 200 °C per circa 30 minuti.",
+        "en": "Bake at 200 °C for about 30 minutes."
+      },
+      "passive_min": 30,
+      "original_time": "Forno a 200° per 30 minuti circa."
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel documento originale ci sono le foto dei passaggi di formatura.",
+      "en": "The original document has photos of the shaping steps."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Biove delle Simili.doc",
+    "credit": "Sorelle Simili, «Pane e roba dolce»"
+  },
+  "reviewed": false
+}

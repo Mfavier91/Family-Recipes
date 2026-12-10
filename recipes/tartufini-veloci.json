@@ -1,0 +1,92 @@
+{
+  "id": "tartufini-veloci",
+  "title": {
+    "it": "Tartufini veloci al cocco",
+    "en": "Quick coconut truffles"
+  },
+  "description": {
+    "it": "Palline di ricotta, cocco e zucchero senza cottura, con varianti quasi infinite.",
+    "en": "No-bake balls of ricotta, coconut and sugar, with almost endless variations."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 40,
+  "servings_unit": {
+    "it": [
+      "tartufino",
+      "tartufini"
+    ],
+    "en": [
+      "truffle",
+      "truffles"
+    ]
+  },
+  "ingredients": [
+    {
+      "ingredient": "ricotta",
+      "grams": 250
+    },
+    {
+      "ingredient": "desiccated-coconut",
+      "grams": 250
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 125,
+      "estimated": true,
+      "original": "100 / 150 g di zucchero"
+    },
+    {
+      "ingredient": "desiccated-coconut",
+      "to_taste": true,
+      "original": "farina di cocco per rotolarle",
+      "note": {
+        "it": "per rotolare",
+        "en": "for rolling"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola ricotta, cocco e zucchero con un attrezzo qualsiasi.",
+        "en": "Mix the ricotta, coconut and sugar with any utensil."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Forma delle palline, rotolale nella farina di cocco e mettile nei pirottini: la presentazione è più accattivante.",
+        "en": "Shape into small balls, roll them in desiccated coconut and put them in paper cases: they look more inviting."
+      },
+      "actions": [
+        {
+          "action": "shape-small-pieces",
+          "units": 6.25
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "it": "Bianchi: ricetta base con mezza amarena sciroppata in cima.",
+      "en": "White: the basic recipe with half a sour cherry in syrup on top."
+    },
+    {
+      "it": "Marroncini: aggiungi all'impasto cannella in polvere e scorze di agrumi canditi.",
+      "en": "Light brown: add ground cinnamon and candied citrus peel to the mixture."
+    },
+    {
+      "it": "Scuri: aggiungi all'impasto caffè solubile (si scioglie mescolando), rotolali nel cacao e mettici sopra un chicco di caffè ricoperto di cioccolato fondente.",
+      "en": "Dark: add instant coffee to the mixture (it dissolves as you mix), roll them in cocoa and top with a dark-chocolate-coated coffee bean."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/piccola pasticceria/AAA Tartufini veloci(gennarino).doc",
+    "credit": "Gennarino"
+  },
+  "reviewed": false
+}

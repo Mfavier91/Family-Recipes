@@ -1,0 +1,130 @@
+{
+  "id": "pan-di-spagna-bi-aglut",
+  "title": {
+    "it": "Pan di spagna con farina Bi-Aglut (per tiramisù)",
+    "en": "Bi-Aglut gluten-free sponge (for tiramisù)"
+  },
+  "description": {
+    "it": "Pan di spagna senza glutine con farina Bi-Aglut, da usare al posto dei savoiardi nel tiramisù.",
+    "en": "Gluten-free sponge made with Bi-Aglut flour, to use instead of ladyfingers in tiramisù."
+  },
+  "tags": [
+    "dolce",
+    "base",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "pan di spagna",
+      "pan di spagna"
+    ],
+    "en": [
+      "sponge cake",
+      "sponge cakes"
+    ]
+  },
+  "yield_g": 600,
+  "equipment": [
+    "springform",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 200
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 180
+    },
+    {
+      "ingredient": "egg",
+      "grams": 260,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4 uova grandi o 5 piccole"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 8,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/2 bustina di lievito per dolci"
+    },
+    {
+      "ingredient": "vanillin",
+      "to_taste": true,
+      "original": "vanillina"
+    },
+    {
+      "ingredient": "water",
+      "grams": 38,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 o 3 cucchiai di acqua molto calda",
+      "note": {
+        "it": "molto calda",
+        "en": "very hot"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Separa le uova e monta gli albumi a neve fermissima.",
+        "en": "Separate the eggs and whip the whites to very stiff peaks."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 4
+        },
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Monta i tuorli con lo zucchero, aggiungendo l'acqua calda.",
+        "en": "Whip the yolks with the sugar, adding the hot water."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Setaccia la farina con il lievito e la vanillina e incorporala ai tuorli alternandola con gli albumi montati.",
+        "en": "Sift the flour with the baking powder and vanillin and fold it into the yolks, alternating with the whipped whites."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Versa nello stampo e cuoci a 160 °C per circa 30 minuti.",
+        "en": "Pour into the tin and bake at 160 °C for about 30 minutes."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "Cuocere a 160 gradi per 30 minuti circa"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel tiramisù la mamma lo usa al posto dei savoiardi pronti, così il dolce è senza glutine.",
+      "en": "Mum uses it in tiramisù instead of shop-bought ladyfingers, so the dessert is gluten-free."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/A base di biscotti - tiramisù-   salami di cioccolata  - zuccotti -  panettone o pandoro farcito/AAA Tiramisù.docx"
+  },
+  "reviewed": false
+}

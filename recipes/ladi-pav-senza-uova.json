@@ -1,0 +1,203 @@
+{
+  "id": "ladi-pav-senza-uova",
+  "title": {
+    "it": "Pav di Mumbai senza uova (ladi pav)",
+    "en": "Eggless Mumbai ladi pav"
+  },
+  "description": {
+    "it": "Panini indiani morbidissimi, cotti vicini in uno stampo e spennellati di burro.",
+    "en": "Very soft Indian buns, baked close together in a tin and brushed with butter."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "mondo"
+  ],
+  "servings": 11,
+  "servings_unit": {
+    "it": [
+      "pav",
+      "pav"
+    ],
+    "en": [
+      "bun",
+      "buns"
+    ]
+  },
+  "equipment": [
+    "springform"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Per attivare il lievito",
+        "en": "To proof the yeast"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 185,
+      "unit": "ml",
+      "estimated": true,
+      "original": "¾ Cup milk"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 Tablespoon Sugar"
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 6,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 teaspoons active dry Yeast"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 250,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 Cups All purpose flour"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "½ teaspoon Salt"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 Tablespoons Butter or Oil",
+      "note": {
+        "it": "o olio",
+        "en": "or oil"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "to_taste": true,
+      "original": "Extra flour for kneading the dough"
+    },
+    {
+      "heading": {
+        "it": "Per lo stampo e per spennellare",
+        "en": "For the tin and for brushing"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "Extra Butter and flour for greasing and dusting the pan; butter for brushing pavs"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "Milk and butter for brushing pavs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Intiepidisci il latte, aggiungi zucchero e lievito, mescola e tieni al caldo 10–15 minuti, finché fa la schiuma.",
+        "en": "Warm the milk, add the sugar and yeast, stir and keep warm for 10–15 minutes, until frothy."
+      },
+      "active_min": 2,
+      "passive_min": 12.5,
+      "original_time": "keep in a warm place for 10 to 15 minutes till it becomes frothy"
+    },
+    {
+      "text": {
+        "it": "In una ciotola mescola farina e sale, fai una conca e versa il lievito. Impasta fino ad avere un impasto morbido ed elastico, aggiungendo il burro.",
+        "en": "Mix the flour and salt in a bowl, make a well and pour in the yeast mixture. Knead to a soft, pliable dough, adding the butter."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Trasferisci in una ciotola grande, copri e lascia al caldo per circa un'ora, finché raddoppia.",
+        "en": "Move to a large bowl, cover and leave somewhere warm for about an hour, until doubled."
+      },
+      "passive_min": 60,
+      "original_time": "keep aside in a warm place about one hour"
+    },
+    {
+      "text": {
+        "it": "Impasta ancora 2–3 minuti, con un po' di farina se è troppo appiccicoso. Dividi in parti uguali e fai delle palline.",
+        "en": "Knead for another 2–3 minutes, adding a little flour if too sticky. Divide into equal portions and shape into balls."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 11
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Imburra uno stampo da torta e sistemaci le palline vicine tra loro. Copri e lascia lievitare mezz'ora.",
+        "en": "Grease a cake tin and arrange the balls close together. Cover and let them rise for half an hour."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "keep aside for half an hour till they rise"
+    },
+    {
+      "text": {
+        "it": "Spennella con latte e cuoci in forno caldo a 200 °C per 15–18 minuti, finché sono ben coloriti.",
+        "en": "Brush with milk and bake in an oven preheated to 200 °C for 15–18 minutes, until browned."
+      },
+      "active_min": 1,
+      "passive_min": 16.5,
+      "original_time": "bake for 15 to 18 minutes"
+    },
+    {
+      "text": {
+        "it": "Sforna e spennella con burro.",
+        "en": "Take out and brush with butter."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le tazze sono quelle americane (240 ml): ¾ di tazza di latte sono circa 180 ml, 2 tazze di farina circa 250 g.",
+      "en": "The cups are US cups (240 ml): ¾ cup of milk is about 180 ml, 2 cups of flour about 250 g."
+    },
+    {
+      "it": "Ne vengono 10–12, secondo la grandezza.",
+      "en": "Makes 10–12, depending on size."
+    },
+    {
+      "it": "Sono i panini del pav bhaji.",
+      "en": "These are the buns served with pav bhaji."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/Eggless Ladi Pav Bread Buns Recipe _ Mumbai Pav Recipe _ How to make soft bun bread at home _ Eggless Dinner Rolls Recipe.pdf",
+    "url": "http://www.masalakorb.com/eggless-ladi-pav-bread-buns-recipe-mumbai-pav-rolls/",
+    "url_status": "ok",
+    "checked": "2026-12-09",
+    "credit": "Masalakorb (Padma)"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,148 @@
+{
+  "id": "penne-ritorte-ai-carciofi",
+  "title": {
+    "it": "Penne ritorte ai carciofi, pomodori secchi e limone",
+    "en": "Penne with artichokes, sun-dried tomatoes and lemon"
+  },
+  "description": {
+    "it": "Pasta con un sugo di carciofi stufati e pomodori secchi, completata da pangrattato tostato e scorza di limone.",
+    "en": "Pasta with a sauce of braised artichokes and sun-dried tomatoes, finished with toasted breadcrumbs and lemon zest."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 2,
+  "equipment": [
+    "saucepan",
+    "frying-pan",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pasta",
+      "grams": 200,
+      "note": {
+        "it": "penne ritorte (Felicetti Monograno Matt)",
+        "en": "penne ritorte (Felicetti Monograno Matt)"
+      }
+    },
+    {
+      "ingredient": "artichoke",
+      "grams": 400,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 carciofi"
+    },
+    {
+      "ingredient": "sun-dried-tomatoes",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "6 pomodori secchi"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 spicchio d'aglio"
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "grams": 16,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di pangrattato"
+    },
+    {
+      "ingredient": "lemon-zest",
+      "to_taste": true,
+      "original": "scorza di limone grattugiata q.b."
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "succo di limone (per l'acqua acidulata, nel procedimento)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 35,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "olio extravergine di oliva (2 cucchiai + 1 cucchiaio e mezzo nel procedimento)"
+    },
+    {
+      "ingredient": "thyme",
+      "to_taste": true,
+      "original": "timo fresco"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti i pomodori secchi a bagno in acqua calda.",
+        "en": "Soak the sun-dried tomatoes in hot water."
+      },
+      "active_min": 1,
+      "passive_min": 15,
+      "original_time": "in ammollo in un piccolo contenitore con acqua calda per 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Pulisci i carciofi togliendo le foglie esterne dure e le punte, tagliali a metà, elimina l'eventuale fieno e affettali a spicchi sottili. Tienili in acqua acidulata con succo di limone perché non anneriscano. Pela i gambi e tagliali a rondelle.",
+        "en": "Trim the artichokes, removing the tough outer leaves and the tips, halve them, scrape out any choke and cut them into thin wedges. Keep them in water acidulated with lemon juice so they don't darken. Peel the stalks and slice them into rounds."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 4
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "In una casseruola scalda 2 cucchiai d'olio con l'aglio schiacciato, lascialo colorire e toglilo. Aggiungi i carciofi scolati e asciugati e il timo e falli insaporire qualche minuto a fiamma vivace. Sala, pepa, aggiungi poca acqua calda, abbassa il fuoco e cuoci coperto finché i carciofi sono teneri.",
+        "en": "In a saucepan heat 2 tablespoons of oil with the crushed garlic, let it colour and remove it. Add the drained, patted-dry artichokes and the thyme and cook over a high heat for a few minutes. Season with salt and pepper, add a little hot water, lower the heat and cook covered until the artichokes are tender."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Scola e trita al coltello i pomodori secchi, uniscili ai carciofi, mescola per qualche minuto e spegni.",
+        "en": "Drain the sun-dried tomatoes, chop them with a knife, add them to the artichokes, stir for a few minutes and turn off the heat."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "In una padellina antiaderente scalda un cucchiaio e mezzo d'olio e tosta il pangrattato finché è dorato. Intanto cuoci le penne in abbondante acqua salata.",
+        "en": "In a small non-stick pan heat one and a half tablespoons of oil and toast the breadcrumbs until golden. Meanwhile cook the penne in plenty of salted boiling water."
+      },
+      "active_min": 4,
+      "passive_min": 11
+    },
+    {
+      "text": {
+        "it": "Scola la pasta al dente, condiscila con il sugo di carciofi e il pangrattato, grattugia sopra la scorza di limone al momento, mescola e servi.",
+        "en": "Drain the pasta al dente, toss it with the artichoke sauce and the breadcrumbs, grate over some fresh lemon zest, stir and serve."
+      },
+      "active_min": 3
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo di verdure/AAA Penne ritorte ai carciofi.doc"
+  },
+  "reviewed": false
+}

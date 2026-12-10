@@ -1,0 +1,122 @@
+{
+  "id": "pesto-di-rucola-e-noci",
+  "title": {
+    "it": "Pesto di rucola (o foglie di sedano) e noci",
+    "en": "Rocket (or celery leaf) and walnut pesto"
+  },
+  "description": {
+    "it": "Pesto di rucola, noci e pinoli con parmigiano e pecorino, per condire la pasta (anche all'uovo) e non solo.",
+    "en": "Pesto of rocket, walnuts and pine nuts with Parmigiano and pecorino, for pasta (egg pasta too) and more."
+  },
+  "tags": [
+    "salsa",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "food-processor"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rocket",
+      "grams": 60,
+      "note": {
+        "it": "o foglie di sedano",
+        "en": "or celery leaves"
+      }
+    },
+    {
+      "ingredient": "pine-nuts",
+      "grams": 40
+    },
+    {
+      "ingredient": "walnuts",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "6 Noci"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 40,
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    },
+    {
+      "ingredient": "pecorino",
+      "grams": 40,
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 2,
+      "unit": "piece",
+      "estimated": true,
+      "original": "0.5 Spicchio di aglio"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 64,
+      "unit": "ml",
+      "original": "7 centilitri di Olio extravergine d'oliva"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 1.25,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "0.25 cucchiaio da tè di Sale"
+    },
+    {
+      "ingredient": "yogurt",
+      "to_taste": true,
+      "original": "aggiungere yogurt (nota della mamma nel titolo)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Se serve, monda, lava e asciuga la rucola su un canovaccio. Sguscia le noci e trita finemente noci e pinoli. A parte trita la rucola con l'aglio, aggiungendo metà dell'olio se usi il tritatutto.",
+        "en": "If needed, trim, wash and dry the rocket on a clean tea towel. Shell the walnuts and finely chop them with the pine nuts. Separately chop the rocket with the garlic, adding half the oil if you use a food processor."
+      },
+      "actions": [
+        {
+          "action": "clean-greens",
+          "units": 0.6
+        }
+      ],
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Riunisci rucola e frutta secca e trita ancora un momento. Trasferisci in una ciotola, aggiungi i formaggi e amalgama con una forchetta, regola di sale e incorpora l'olio rimasto (e, se vuoi, un po' di yogurt).",
+        "en": "Combine the rocket and nuts and chop briefly again. Transfer to a bowl, add the cheeses and mix with a fork, season with salt and stir in the remaining oil (and, if you like, a little yoghurt)."
+      },
+      "active_min": 4
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nel titolo del suo file la mamma annota che si possono usare le foglie di sedano al posto della rucola e aggiungere yogurt.",
+      "en": "In her file name Mum notes that celery leaves can replace the rocket and that you can add yoghurt."
+    },
+    {
+      "it": "Si può fare tutto a mano, tritando finemente con pazienza.",
+      "en": "You can do it all by hand, chopping finely and patiently."
+    }
+  ],
+  "source": {
+    "file": "patè hummus guacamole pesto  mousse salate/AAA Ricetta _Pesto di rucola o foglie di sedano e e noci aggiungere yogurt.pdf",
+    "url": "http://worldrecipes.expo2015.org/it/ricetta-pesto_di_rucola_e_noci_63",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "In cucina con zia Lora, Expo 2015 World Recipes"
+  },
+  "reviewed": false
+}

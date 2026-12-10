@@ -1,0 +1,126 @@
+{
+  "id": "pollo-con-funghi-e-panna-acida",
+  "title": {
+    "it": "Pollo con funghi e panna acida",
+    "en": "Chicken with mushrooms and soured cream"
+  },
+  "description": {
+    "it": "Pollo a pezzi rosolato con aromi, cotto con i funghi e completato con panna e succo di limone.",
+    "en": "Chicken pieces browned with herbs, cooked with mushrooms and finished with cream and lemon juice."
+  },
+  "tags": [
+    "secondo",
+    "carne"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chicken",
+      "grams": 1500,
+      "unit": "piece",
+      "estimated": true,
+      "original": "un pollo",
+      "note": {
+        "it": "a pezzi",
+        "en": "cut into pieces"
+      }
+    },
+    {
+      "ingredient": "mushrooms",
+      "to_taste": true,
+      "original": "funghi coltivati"
+    },
+    {
+      "ingredient": "white-wine",
+      "to_taste": true,
+      "original": "vino bianco"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "succo di limone"
+    },
+    {
+      "ingredient": "cooking-cream",
+      "to_taste": true,
+      "original": "panna da cucina"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "rosmarino"
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "salvia"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uno spicchio d'aglio"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio evo (poco)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Rosola il pollo a pezzi in poco olio, salalo e pepalo.",
+        "en": "Brown the chicken pieces in a little oil and season with salt and pepper."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Aggiungi lo spicchio d'aglio, il rosmarino e la salvia. Sfuma con il vino e togli l'aglio.",
+        "en": "Add the garlic clove, rosemary and sage. Deglaze with the wine and remove the garlic."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Unisci i funghi puliti e tagliati a fettine e porta a cottura.",
+        "en": "Add the cleaned, sliced mushrooms and cook until done."
+      },
+      "active_min": 10,
+      "passive_min": 30
+    },
+    {
+      "text": {
+        "it": "A fine cottura aggiungi la panna e il succo di limone.",
+        "en": "When it is cooked, stir in the cream and lemon juice."
+      },
+      "active_min": 2,
+      "passive_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il titolo parla di panna acida, ma la ricetta usa panna da cucina con succo di limone, che la rende acidula. Puoi usare anche direttamente panna acida.",
+      "en": "The title says soured cream, but the recipe uses cooking cream with lemon juice, which sours it. You can also use soured cream instead."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Pollo con funghi e panna acida.doc"
+  },
+  "reviewed": false
+}

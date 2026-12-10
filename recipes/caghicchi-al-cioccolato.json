@@ -1,0 +1,109 @@
+{
+  "id": "caghicchi-al-cioccolato",
+  "title": {
+    "it": "Caghicchi al cioccolato",
+    "en": "Chocolate biscuit bonbons"
+  },
+  "description": {
+    "it": "Quadretti di biscotti farciti tritati e cioccolato fondente, passati nel cacao e tenuti in freezer.",
+    "en": "Little squares of crushed chocolate sandwich biscuits and dark chocolate, rolled in cocoa and kept in the freezer."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano"
+  ],
+  "servings": 60,
+  "servings_unit": {
+    "it": [
+      "quadretto",
+      "quadretti"
+    ],
+    "en": [
+      "square",
+      "squares"
+    ]
+  },
+  "equipment": [
+    "food-processor",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "sandwich-biscuits",
+      "grams": 500,
+      "note": {
+        "it": "tipo Ringo, anche da discount",
+        "en": "Ringo-style, discount brand is fine"
+      }
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "grams": 275,
+      "estimated": true,
+      "original": "250/300 g cioccolato fondente"
+    },
+    {
+      "ingredient": "coffee",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "una tazzina di caffè"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "poco latte"
+    },
+    {
+      "ingredient": "cocoa",
+      "to_taste": true,
+      "original": "poco cacao amaro (più quello per ricoprire)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Trita molto finemente i biscotti.",
+        "en": "Grind the biscuits very finely."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Sciogli al microonde il cioccolato con il burro e il caffè.",
+        "en": "Melt the chocolate with the butter and coffee in the microwave."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Unisci tutto e aggiusta sapore e consistenza con un po' di latte e di cacao.",
+        "en": "Mix everything together and adjust the taste and texture with a little milk and cocoa."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Stendi il composto in una teglia e mettilo in freezer.",
+        "en": "Spread the mixture in a tray and put it in the freezer."
+      },
+      "active_min": 3,
+      "passive_min": 120
+    },
+    {
+      "text": {
+        "it": "Quando servono, toglili dal freezer e taglia il composto a quadretti piccoli, come bonbon. Mettine pochi alla volta in un contenitore chiuso con del cacao e scuoti perché si ricoprano bene. Conservali in freezer.",
+        "en": "When needed, take the tray out of the freezer and cut the mixture into small squares, like bonbons. Put a few at a time in a closed container with some cocoa and shake to coat them well. Keep them in the freezer."
+      },
+      "active_min": 15
+    }
+  ],
+  "source": {
+    "file": "DOLCI/A base di biscotti - tiramisù-   salami di cioccolata  - zuccotti -  panettone o pandoro farcito/Caghicchi al cioccolato.odt"
+  },
+  "reviewed": false
+}

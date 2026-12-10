@@ -1,0 +1,111 @@
+{
+  "id": "confettura-di-albicocche",
+  "title": {
+    "it": "Confettura di albicocche di Rossanina",
+    "en": "Rossanina's apricot jam"
+  },
+  "description": {
+    "it": "Albicocche macerate con zucchero e limone, una notte di riposo e una breve cottura.",
+    "en": "Apricots macerated with sugar and lemon, rested overnight and briefly boiled."
+  },
+  "tags": [
+    "conserva",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 6,
+  "servings_unit": {
+    "it": [
+      "vasetto da 250 g",
+      "vasetti da 250 g"
+    ],
+    "en": [
+      "250 g jar",
+      "250 g jars"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "jam-jars"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "apricots",
+      "grams": 1000
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 700
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "succo di un limone"
+    },
+    {
+      "ingredient": "agar-agar",
+      "grams": 1,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino piccolissimo (nostri verdi piccoli) da caffè di agar-agar",
+      "note": {
+        "it": "facoltativo, modifica della mamma",
+        "en": "optional, Mum's addition"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava e asciuga bene le albicocche, togli il nocciolo e tagliale a pezzi. Mescolale con lo zucchero e il succo di limone e lasciale riposare per un'ora.",
+        "en": "Wash and dry the apricots well, remove the stones and cut them into pieces. Mix with the sugar and lemon juice and leave to rest for an hour."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 10
+        }
+      ],
+      "passive_min": 60,
+      "original_time": "Farle riposare per un'ora"
+    },
+    {
+      "text": {
+        "it": "Porta tutto lentamente a ebollizione, mescolando. Appena bolle togli dal fuoco, versa in una ciotola, copri e lascia riposare tutta la notte.",
+        "en": "Bring everything slowly to the boil, stirring. As soon as it boils, take it off the heat, pour into a bowl, cover and leave overnight."
+      },
+      "active_min": 10,
+      "passive_min": 600,
+      "original_time": "lasciar riposare tutta la notte"
+    },
+    {
+      "text": {
+        "it": "Il giorno dopo riporta lentamente a ebollizione e fai bollire per 10-15 minuti. Se usi l'agar-agar, prima di questa cottura togli un po' di liquido, sciogliici l'agar-agar, rimettilo nella pentola e cuoci solo 5 minuti.",
+        "en": "The next day bring it slowly back to the boil and boil for 10–15 minutes. If using agar-agar, before this boil take out a little of the liquid, dissolve the agar-agar in it, return it to the pot and boil for only 5 minutes."
+      },
+      "active_min": 10,
+      "passive_min": 12.5,
+      "original_time": "far bollire per 10-15 minuti (con l'agar-agar: cuocere solo 5 minuti)"
+    },
+    {
+      "text": {
+        "it": "Invasa in vasetti caldi.",
+        "en": "Pour into warm jars."
+      },
+      "active_min": 10
+    }
+  ],
+  "tips": [
+    {
+      "it": "Modifica della mamma: prima della seconda cottura toglie un po' di liquido e ci scioglie un cucchiaino piccolissimo da caffè (i nostri verdi piccoli) di agar-agar; poi cuoce solo 5 minuti.",
+      "en": "Mum's change: before the second boil she takes out a little liquid and dissolves in it a tiny coffee spoon (our small green ones) of agar-agar; then she boils it for only 5 minutes."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Conserve/CONFETTURA DI ALBICOCCHE di Rossanina.doc",
+    "credit": "Rossanina"
+  },
+  "reviewed": false
+}

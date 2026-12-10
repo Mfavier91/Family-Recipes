@@ -1,0 +1,178 @@
+{
+  "id": "pretzel",
+  "title": {
+    "it": "Pretzel",
+    "en": "Pretzels"
+  },
+  "description": {
+    "it": "Bretzel tedeschi: impasto sodo, formatura a nodo, breve bagno in acqua bollente con bicarbonato e sale grosso in superficie.",
+    "en": "German pretzels: a firm dough, the classic knot, a quick dip in boiling water with bicarbonate of soda and coarse salt on top."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano",
+    "mondo"
+  ],
+  "servings": 6,
+  "servings_unit": {
+    "it": [
+      "pretzel",
+      "pretzel"
+    ],
+    "en": [
+      "pretzel",
+      "pretzels"
+    ]
+  },
+  "equipment": [
+    "baking-tray",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 500,
+      "original": "500 gr Farina W 200-280",
+      "note": {
+        "it": "W 200-280",
+        "en": "W 200–280"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 300,
+      "original": "300 gr Acqua/Birra chiara",
+      "note": {
+        "it": "o birra chiara",
+        "en": "or lager"
+      }
+    },
+    {
+      "ingredient": "dry-yeast",
+      "grams": 7,
+      "original": "7 gr Lievito in Polvere"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30,
+      "original": "30 gr Grasso (Olio/Strutto/Burro/Grasso oca)",
+      "note": {
+        "it": "o strutto, burro, grasso d'oca",
+        "en": "or lard, butter, goose fat"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 15,
+      "original": "15 gr Malto Diastatico (optional)",
+      "note": {
+        "it": "diastatico, facoltativo",
+        "en": "diastatic, optional"
+      }
+    },
+    {
+      "heading": {
+        "it": "Pre-cottura",
+        "en": "Pre-cooking bath"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 1500,
+      "original": "1 1/2 l Acqua"
+    },
+    {
+      "ingredient": "baking-soda",
+      "grams": 50
+    },
+    {
+      "heading": {
+        "it": "Per finire",
+        "en": "To finish"
+      }
+    },
+    {
+      "ingredient": "coarse-salt",
+      "to_taste": true,
+      "original": "q.b. Sale Grosso"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il sale nell'acqua, aggiungi un pugnetto di farina giusto per intorbidirla e subito il lievito. Poi aggiungi a pioggia, poco alla volta, la farina e gli altri ingredienti e impasta fino a ottenere la giusta consistenza.",
+        "en": "Dissolve the salt in the water, add a small handful of flour just to cloud it, then straight away the yeast. Then sprinkle in the flour and the other ingredients a little at a time and knead until the dough is right."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare 1 ora a temperatura ambiente.",
+        "en": "Let it rise for 1 hour at room temperature."
+      },
+      "passive_min": 60,
+      "original_time": "Far lievitare per 1 ore a temperatura ambiente."
+    },
+    {
+      "text": {
+        "it": "Dividi in panetti da 100-150 g. Schiaccia ogni panetto, chiudilo su se stesso a rotolino come una baguette e allungalo facendolo rotolare sul piano. Incrocia due volte le estremità del cordone e riattaccale alla base.",
+        "en": "Divide into 100–150 g pieces. Flatten each piece, roll it up like a small baguette and stretch it by rolling it on the work surface. Cross the two ends of the rope twice and press them back onto the base."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 6
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Se puoi, mettili in frigo un'ora: si rassodano e si maneggiano meglio (non è indispensabile). Intanto porta a bollore l'acqua con il bicarbonato in una padella dai bordi alti.",
+        "en": "If you can, chill them for an hour: they firm up and are easier to handle (not essential). Meanwhile bring the water and bicarbonate of soda to the boil in a deep pan."
+      },
+      "passive_min": 60,
+      "original_time": "metterli in frigo (1 ora)"
+    },
+    {
+      "text": {
+        "it": "Immergi i pretzel uno alla volta nell'acqua bollente per 30 secondi. Appena tolti cospargili di sale grosso e mettili sulla teglia.",
+        "en": "Dip the pretzels one at a time in the boiling water for 30 seconds. As soon as they come out, sprinkle with coarse salt and put them on the tray."
+      },
+      "active_min": 8,
+      "original_time": "uno alla volta per 30 secondi"
+    },
+    {
+      "text": {
+        "it": "Cuoci a 180 °C finché la superficie ha il colore desiderato.",
+        "en": "Bake at 180 °C until the surface is the colour you want."
+      },
+      "passive_min": 20
+    }
+  ],
+  "tips": [
+    {
+      "it": "Con 500 g di farina vengono 6-8 pretzel. Senza malto diastatico la superficie può venire un po' più chiara.",
+      "en": "500 g of flour makes 6–8 pretzels. Without diastatic malt the surface may be a little paler."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/Pretzel.html"
+  },
+  "reviewed": false
+}

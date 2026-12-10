@@ -1,0 +1,178 @@
+{
+  "id": "pane-a-spiga",
+  "title": {
+    "it": "Pane a spiga «una di qua e una di là»",
+    "en": "Wheat-ear bread (\"one this way, one that way\")"
+  },
+  "description": {
+    "it": "Rotolo di pasta morbida farcito di burro e formaggi, tagliato a fette non staccate e aperto alternando i pezzi a destra e a sinistra.",
+    "en": "A roll of soft dough filled with butter and cheese, cut into slices that stay attached and opened out by alternating the pieces left and right."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "spiga",
+      "spighe"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 250,
+      "original": "250 gr di farina"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 2.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di sale"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 2,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1/2 cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 52,
+      "unit": "ml",
+      "estimated": true,
+      "original": "50 ml di latte"
+    },
+    {
+      "ingredient": "water",
+      "grams": 50,
+      "unit": "ml",
+      "original": "50 ml di acqua"
+    },
+    {
+      "heading": {
+        "it": "Ripieno e finitura",
+        "en": "Filling and topping"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro morbido"
+    },
+    {
+      "ingredient": "parmigiano",
+      "to_taste": true,
+      "original": "parmigiano e pecorino fresco grattugiati"
+    },
+    {
+      "ingredient": "pecorino",
+      "to_taste": true,
+      "original": "parmigiano e pecorino fresco grattugiati",
+      "note": {
+        "it": "fresco, grattugiato",
+        "en": "young, grated"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo",
+      "note": {
+        "it": "sbattuto, per spennellare",
+        "en": "beaten, for brushing"
+      }
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "to_taste": true,
+      "original": "semi di sesamo, di papavero",
+      "note": {
+        "it": "o di papavero",
+        "en": "or poppy seeds"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli il lievito e lo zucchero nel latte tiepido. Nella planetaria (o in un robot) metti farina, acqua, latte con il lievito e uovo e impasta; quando il liquido è assorbito aggiungi il sale. Lavora fino a un impasto liscio, finendo a mano se serve. Copri e lascia lievitare mezz'ora.",
+        "en": "Dissolve the yeast and sugar in the lukewarm milk. In the stand mixer (or a food processor) put the flour, water, yeasted milk and egg and knead; when the liquid is absorbed add the salt. Knead until smooth, finishing by hand if needed. Cover and let it rise for half an hour."
+      },
+      "active_min": 10,
+      "passive_min": 30,
+      "original_time": "far lievitare per una mezz'oretta"
+    },
+    {
+      "text": {
+        "it": "Stendi la pasta in un rettangolo di 2-3 mm, spennellala di burro morbido e cospargila di formaggi. Arrotolala dal lato lungo.",
+        "en": "Roll the dough into a rectangle 2–3 mm thick, brush with softened butter and sprinkle with the cheeses. Roll it up from the long side."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Con un coltello fai dei tagli ogni 1-1,5 cm, fermandoti almeno 5 mm prima del fondo. Trasferisci su una teglia con carta forno (anche in due pezzi) e apri le fette: la prima resta al suo posto, la seconda va tirata dalla parte opposta, e così via, una di qua e una di là.",
+        "en": "With a knife cut every 1–1.5 cm, stopping at least 5 mm before the bottom. Move to a tray lined with baking paper (in two pieces if you like) and open out the slices: the first stays in place, the second is pulled to the opposite side, and so on, one this way and one that way."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Copri con uno strofinaccio e lascia lievitare mezz'ora. Spennella con l'uovo sbattuto, cospargi di semi e cuoci a 180 °C per 20 minuti.",
+        "en": "Cover with a tea towel and let rise for half an hour. Brush with beaten egg, sprinkle with seeds and bake at 180 °C for 20 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 50,
+      "original_time": "far lievitare per una mezz'oretta … Cuocere in forno a 180 gradi per 20 minuti."
+    }
+  ],
+  "tips": [
+    {
+      "it": "Il formaggio nel ripieno è un'aggiunta di chi ha scritto la ricetta. A casa sua questa forma la chiamano «una di qua e una di là».",
+      "en": "The cheese filling is the author's own addition. At her home this shape is called \"one this way, one that way\"."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Pane ingranaggio.doc"
+  },
+  "reviewed": false
+}

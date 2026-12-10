@@ -1,0 +1,104 @@
+{
+  "id": "arrosto-di-lonza-base",
+  "title": {
+    "it": "Arrosto di lonza base",
+    "en": "Basic pork loin roast"
+  },
+  "description": {
+    "it": "Il metodo base: lonza rosolata e cotta pochi minuti per lato nel vino, affettata sottile e finita di cuocere nel sugo ristretto.",
+    "en": "The basic method: pork loin browned and cooked a few minutes per side in wine, thinly sliced and finished in the reduced sauce."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-loin",
+      "grams": 800,
+      "estimated": true,
+      "original": "Un pezzo di lonza"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio evo"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 150,
+      "unit": "ml",
+      "estimated": true,
+      "original": "vino bianco"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "to_taste": true,
+      "original": "succo di limone se serve"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "poco burro (facoltativo)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sala e pepa la lonza e rosolala bene nell'olio.",
+        "en": "Season the loin with salt and pepper and brown it well in the oil."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Bagna con il vino e cuoci coperto da 10 a 15 minuti al massimo per lato.",
+        "en": "Pour in the wine and cook covered for 10 to 15 minutes at most per side."
+      },
+      "active_min": 2,
+      "passive_min": 25,
+      "original_time": "far cuocere coperto da 10 a 15 minuti max per lato"
+    },
+    {
+      "text": {
+        "it": "Se hai tempo lascia raffreddare la carne nel sugo.",
+        "en": "If you have time, let the meat cool in the sauce."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Togli la lonza e fai restringere il sugo, regolando di sale; aggiungi succo di limone se serve un po' di acidità e, se vuoi, poco burro per ammorbidirlo.",
+        "en": "Take out the loin and reduce the sauce, adjusting the salt; add lemon juice if it needs some acidity and, if you like, a little butter to soften it."
+      },
+      "active_min": 5,
+      "passive_min": 5
+    },
+    {
+      "text": {
+        "it": "Affetta la lonza molto sottile; se alcune fette sono ancora crude non importa. Versa nel sugo che bolle il liquido uscito dalla carne, spegni, unisci le fettine (quelle troppo crude finiranno di cuocere nel liquido bollente) e servi.",
+        "en": "Slice the loin very thinly; it doesn't matter if some slices are still raw. Pour the juices released by the meat into the boiling sauce, turn off the heat, add the slices (any that are too raw will finish cooking in the hot liquid) and serve."
+      },
+      "active_min": 8
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/Arrosto di lonza base.doc"
+  },
+  "reviewed": false
+}

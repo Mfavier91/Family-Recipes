@@ -1,0 +1,154 @@
+{
+  "id": "sarde-ripiene",
+  "title": {
+    "it": "Sarde ripiene alla genovese",
+    "en": "Genoese stuffed sardines"
+  },
+  "description": {
+    "it": "Classica ricetta genovese: sarde aperte a libro e accoppiate a «tramezzino» con un ripieno di sarde tritate, mollica, grana, erbe e uova, poi cotte in forno. Buone calde e fredde.",
+    "en": "A classic Genoese recipe: butterflied sardines sandwiched in pairs around a filling of chopped sardines, breadcrumb, grana, herbs and eggs, then baked. Good hot or cold."
+  },
+  "tags": [
+    "secondo",
+    "pesce",
+    "forno"
+  ],
+  "servings": 6,
+  "equipment": [
+    "oven-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "sardines",
+      "grams": 1200
+    },
+    {
+      "ingredient": "bread",
+      "grams": 40,
+      "unit": "g",
+      "estimated": true,
+      "original": "La mollica di un panino ammollata nel latte",
+      "note": {
+        "it": "solo la mollica",
+        "en": "the crumb only"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "latte per ammollare la mollica"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 100,
+      "original": "100 g. di grana grattugiato",
+      "note": {
+        "it": "grana grattugiato",
+        "en": "grated grana"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 spicchio d'aglio"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "Un ciuffo di prezzemolo"
+    },
+    {
+      "ingredient": "marjoram",
+      "grams": 2,
+      "unit": "g",
+      "estimated": true,
+      "original": "Un cucchiaio di foglioline di maggiorana",
+      "note": {
+        "it": "fresca, in foglioline",
+        "en": "fresh leaves"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "to_taste": true,
+      "original": "Pane grattugiato q.b."
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "Olio d'oliva q.b."
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale q.b."
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "pochino di acqua"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pulisci le sarde e togli la lisca senza separare i due filetti. Tieni da parte le più grandi, controllando che siano in numero pari.",
+        "en": "Clean the sardines and remove the backbone without separating the two fillets. Set aside the largest ones, making sure there is an even number."
+      },
+      "actions": [
+        {
+          "action": "clean-fish",
+          "units": 12
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Trita grossolanamente le altre sarde e mettile in una ciotola con la mollica strizzata e sbriciolata, un trito finissimo di prezzemolo, maggiorana e aglio, il grana e le uova. Sala leggermente. Se il ripieno è troppo morbido aggiungi un po' di pangrattato.",
+        "en": "Roughly chop the remaining sardines and put them in a bowl with the squeezed, crumbled bread, very finely chopped parsley, marjoram and garlic, the grana and the eggs. Salt lightly. If the filling is too soft, add a little breadcrumbs."
+      },
+      "actions": [
+        {
+          "action": "chop-garlic",
+          "units": 1
+        }
+      ],
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Distribuisci il ripieno su metà delle sarde tenute da parte e coprile con le altre, formando dei «tramezzini». Passali nel pangrattato a secco.",
+        "en": "Spread the filling over half of the sardines you set aside and cover with the others to make little \"sandwiches\". Coat them in dry breadcrumbs."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Ungi d'olio una teglia che li contenga tutti, adagiali e versa un pochino d'acqua (o, se non ti preoccupa la linea, ancora un po' d'olio). Cuoci in forno a 180 °C per circa 25 minuti.",
+        "en": "Oil a baking dish large enough to hold them all, lay them in it and add a splash of water (or, if you aren't watching your waistline, a little more oil). Bake at 180 °C for about 25 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 25,
+      "original_time": "Cuocete in forno a 180 gradi per circa 25 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le sarde sono pesce azzurro, fresco ed economico; questi «tramezzini» sono buoni sia caldi che freddi.",
+      "en": "Sardines are oily fish, fresh and cheap; these \"sandwiches\" are good both hot and cold."
+    }
+  ],
+  "source": {
+    "file": "PESCE/AAA Sarde ripiene.doc"
+  },
+  "reviewed": false
+}

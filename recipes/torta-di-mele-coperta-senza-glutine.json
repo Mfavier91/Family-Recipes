@@ -1,0 +1,199 @@
+{
+  "id": "torta-di-mele-coperta-senza-glutine",
+  "title": {
+    "it": "Torta di mele coperta senza glutine",
+    "en": "Gluten-free covered apple pie"
+  },
+  "description": {
+    "it": "Torta di mele renette chiusa tra due dischi di frolla senza glutine, con un velo di marmellata e briciole di biscotto sul fondo.",
+    "en": "A pie of Reinette apples between two discs of gluten-free pastry, with a layer of jam and biscuit crumbs on the bottom."
+  },
+  "tags": [
+    "dolce",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "pie",
+      "pies"
+    ]
+  },
+  "pan": {
+    "equipment": "springform",
+    "shape": "round",
+    "d_cm": 24
+  },
+  "equipment": [
+    "springform",
+    "rolling-pin"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Crosta",
+        "en": "Pastry"
+      }
+    },
+    {
+      "recipe": "frolla-leggera-allo-yogurt",
+      "grams": 560,
+      "original": "una dose di pasta frolla gf uguale alla torta di riso al limoncello"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "apple",
+      "grams": 990,
+      "unit": "piece",
+      "estimated": true,
+      "original": "mele renetta 5/6",
+      "note": {
+        "it": "renette",
+        "en": "Reinette"
+      }
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 100
+    },
+    {
+      "ingredient": "gf-flour-bi-aglut",
+      "grams": 36,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "farina Bi-Aglut per dolci 3 cucchiai (mix c per versione senza lattosio)",
+      "note": {
+        "it": "o Mix C per la versione senza lattosio",
+        "en": "or Mix C for a lactose-free version"
+      }
+    },
+    {
+      "ingredient": "biscuits",
+      "to_taste": true,
+      "original": "qualche biscotto sbriciolato",
+      "note": {
+        "it": "senza glutine",
+        "en": "gluten-free"
+      }
+    },
+    {
+      "ingredient": "jam",
+      "to_taste": true,
+      "original": "qualche cucchiaio di marmellata"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "succo di 1 limone"
+    },
+    {
+      "ingredient": "rum",
+      "to_taste": true,
+      "original": "liquore a piacere",
+      "note": {
+        "it": "o altro liquore",
+        "en": "or another liqueur"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "sale una presa"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "qualche cucchiaio di latte per spennellare"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prepara la frolla e lasciala in frigo per un paio d'ore.",
+        "en": "Make the pastry and chill it for a couple of hours."
+      },
+      "passive_min": 120,
+      "original_time": "lasciarlo in frigo per un paio d'ore"
+    },
+    {
+      "text": {
+        "it": "Ripieno: sbuccia le mele, tagliale in quarti, togli il torsolo e affettale a 1 cm di spessore. Condiscile con zucchero, succo di limone, sale, liquore e farina, mescolando bene perché tutti gli spicchi siano conditi.",
+        "en": "Filling: peel the apples, quarter and core them and slice them 1 cm thick. Toss with the sugar, lemon juice, salt, liqueur and flour so every slice is coated."
+      },
+      "actions": [
+        {
+          "action": "peel-fruit",
+          "units": 9.9
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Stendi il primo disco di pasta a 2-3 mm e sistemalo nella teglia imburrata lasciando uscire i bordi. Vela il fondo di marmellata, coprilo di briciole di biscotto e riempi con le mele.",
+        "en": "Roll the first disc of pastry 2–3 mm thick and lay it in the buttered tin, letting the edges overhang. Spread a thin layer of jam over the bottom, cover with biscuit crumbs and fill with the apples."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Stendi il secondo disco (oppure grattugia sopra l'impasto tenuto in freezer) e appoggialo sulle mele. Premi i bordi e rifila la pasta in eccesso. Pratica 3 tagli al centro e, se vuoi, decora con foglioline ritagliate dagli avanzi. Spennella con il latte.",
+        "en": "Roll out the second disc (or grate dough kept in the freezer over the top) and lay it over the apples. Press the edges together and trim off the excess. Cut 3 slits in the centre and, if you like, decorate with little leaves cut from the trimmings. Brush with milk."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Cuoci a 200 °C per 20 minuti, poi abbassa a 180 °C e cuoci per altri 40 minuti. Se si dora troppo in fretta, coprila con carta forno. Lasciala intiepidire prima di servire.",
+        "en": "Bake at 200 °C for 20 minutes, then lower to 180 °C and bake for another 40 minutes. If it browns too quickly, cover it with baking paper. Let it cool to lukewarm before serving."
+      },
+      "passive_min": 90,
+      "original_time": "infornare a 200° per 20 minuti, poi abbassare a 180° e lasciar cuocere per altri 40 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La mamma nella frolla leggera metterebbe il burro al posto dell'olio; lo yogurt si può sostituire con 100 g di vino bianco.",
+      "en": "In the light pastry Mum would use butter instead of oil; the yoghurt can be replaced with 100 g of white wine."
+    },
+    {
+      "it": "In alternativa usa una dose della frolla della torta crumble di ricotta e pere: 350 g di farina (Bi-Aglut), 175 g di zucchero, la scorza di mezzo limone, 2 uova, 125 g di burro freddo, mezza bustina di lievito.",
+      "en": "Alternatively use one batch of the pastry from the ricotta and pear crumble cake: 350 g flour (Bi-Aglut), 175 g sugar, the zest of half a lemon, 2 eggs, 125 g cold butter, half a sachet of baking powder."
+    },
+    {
+      "it": "La mamma aggiungerebbe un po' di uvetta e un po' di frutta secca al ripieno.",
+      "en": "Mum would add a few raisins and some nuts to the filling."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Torte non a strati/AAA Torta di mele coperta gf.doc"
+  },
+  "reviewed": false
+}

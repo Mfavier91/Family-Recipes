@@ -1,0 +1,140 @@
+{
+  "id": "ragu-di-carne",
+  "title": {
+    "it": "Ragù di carne",
+    "en": "Meat ragù"
+  },
+  "description": {
+    "it": "Il ragù di casa: manzo macinato, cipolla e passata, cotto piano per due o tre ore. Con tante varianti.",
+    "en": "The family ragù: minced beef, onion and passata, simmered slowly for two or three hours. With plenty of variations."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tall-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "onion",
+      "grams": 240,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 cipolle"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio"
+    },
+    {
+      "ingredient": "minced-beef",
+      "grams": 500,
+      "original": "circa 500g di carne trita di manzo"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 0.6,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 foglie di alloro"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "poco rosmarino"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 198,
+      "unit": "ml",
+      "estimated": true,
+      "original": "un bicchiere di vino bianco"
+    },
+    {
+      "ingredient": "tomato-passata",
+      "grams": 700,
+      "estimated": true,
+      "original": "un barattolo di passata di pomodoro"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "acqua se asciuga troppo"
+    },
+    {
+      "ingredient": "pasta",
+      "to_taste": true,
+      "original": "il formato di pasta preferito"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Affetta sottilmente le cipolle e falle appassire a fuoco lento con poco olio.",
+        "en": "Thinly slice the onions and soften them over a low heat in a little oil."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 2
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Unisci la carne, sale, pepe, l'alloro e un po' di rosmarino. Quando la carne è asciutta e rosolata bagna con il vino bianco e lascialo sfumare.",
+        "en": "Add the meat, salt, pepper, bay leaves and a little rosemary. When the meat is dry and browned, pour in the white wine and let it evaporate."
+      },
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Aggiungi la passata, copri e cuoci a fuoco basso per 2-3 ore. Se asciuga troppo aggiungi acqua.",
+        "en": "Add the passata, cover and cook over a low heat for 2–3 hours. If it dries out too much, add water."
+      },
+      "active_min": 5,
+      "passive_min": 150,
+      "original_time": "far cuocere a fuoco basso per circa 2 o 3 ore"
+    },
+    {
+      "text": {
+        "it": "Togli l'alloro e condisci il formato di pasta che preferisci.",
+        "en": "Remove the bay leaves and toss with your favourite pasta shape."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Al posto della sola cipolla puoi fare un soffritto di cipolla, carota e sedano, magari con un po' di prezzemolo, oppure aggiungere uno spicchio d'aglio.",
+      "en": "Instead of onion alone you can make a base of onion, carrot and celery, perhaps with a little parsley, or add a garlic clove."
+    },
+    {
+      "it": "Puoi sostituire il solo manzo con un misto di manzo e maiale, oppure manzo e una salamina.",
+      "en": "You can replace the beef with a mix of beef and pork, or beef and a small fresh salami (salamina)."
+    },
+    {
+      "it": "A due terzi della cottura si possono aggiungere funghi freschi o secchi. Il vino bianco si può sostituire con il rosso.",
+      "en": "Two thirds of the way through you can add fresh or dried mushrooms. You can use red wine instead of white."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/AAA Ragù.doc"
+  },
+  "reviewed": false
+}

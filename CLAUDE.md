@@ -4,7 +4,7 @@ A website with Marco's family recipes, shared with the family and hosted on **Gi
 Served as static HTML, CSS and vanilla JavaScript (no frameworks, no npm, no server).
 
 Status: **skeleton built** (list, recipe and settings pages, validator, deploy workflow), not yet
-published. Converting the family collection is in progress (see below). This file records the decisions and the open questions; update it
+published at https://mfavier91.github.io/Family-Recipes/ (repo Mfavier91/Family-Recipes). The family collection is converted (see below). This file records the decisions and the open questions; update it
 whenever a decision changes.
 
 ## Commands
@@ -128,14 +128,18 @@ Every recipe has:
 - Rewrite methods in our own words (many documents are copied from websites); keep tips in `tips`.
   Documents that contain two recipes become two files linked as sub-recipe.
 - "La mamma" in tips refers to Marco's mother, whose collection this is.
-- Status: **pilot of 10 recipes done** (from 8 documents), awaiting Marco's review before the rest.
-  Pilot: arrosto-ubriaco, panini-al-latte, torta-di-fragole (+ pan-di-spagna-senza-glutine,
-  crema-pasticcera), bietole-al-curry, gnocchi-di-ricotta-ed-erbe, vellutata-carote-zenzero-miele,
-  marmellata-di-fragole, allorino.
-- Not recipes, to skip or ask about: `sous vide complete.pdf` (guide), `Calcolatore focaccia mio.xls`
-  (calculator), `ravioli cinesi/AAA da leggere prima di fare i raviloli cinesi.doc` (notes → tips),
-  `DOLCI/Torte non a strati/agonia gradevole.doc` (empty). Duplicates: Pastiera eretica (2 folders),
-  Torta veloce di fecola di patate (2 files), Eggless Ladi Pav (2 folders).
+- Status (2026-12-09): **conversion complete** — 300 recipes in total; 284 (10 pilot + 274 converted by 10 parallel
+  subagents, one per folder group, then merged). All `reviewed: false`. What each group estimated or
+  guessed is in [docs/review-notes.md](docs/review-notes.md). Duplicate ingredient ids were folded
+  together during the merge: keep one id per ingredient and search `data/ingredients.json` before adding.
+- Not converted: the sous-vide guide, the focaccia calculator spreadsheet (its amounts were used for the
+  pizza/focaccia recipes), an empty file, and one identical duplicate (Eggless Ladi Pav in `cucina indiana/`).
+- Three `source.file` paths still contain friends' surnames (they are the exact original file names).
+- Second source (2026-12-10): `~/Dropbox/Cucina/ricette da codificare` — 18 short .txt notes by Marco (several in
+  English, mostly ingredients only). Converted into 16 recipes (`source.file` starts with `Cucina/`); where a note had
+  no method the standard one was written and a tip says so. `gnocchi.txt` + `gnocchi_eng.txt` → one recipe;
+  "zuppa che non piace alla patti" skipped (only a paste list, Marco's choice); risotto zafferano read as for
+  160 g rice / 2 people (Marco's choice).
 
 ## Build and deploy
 

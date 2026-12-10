@@ -1,0 +1,106 @@
+{
+  "id": "anima-nera",
+  "title": {
+    "it": "Anima Nera",
+    "en": "Anima Nera (liquorice liqueur)"
+  },
+  "description": {
+    "it": "Liquore dolce alla liquirizia, nero e denso, da una ricetta presa a una bancarella della fiera di San Faustino.",
+    "en": "A sweet, dark liquorice liqueur, from a recipe given by a stallholder at the San Faustino fair."
+  },
+  "tags": [
+    "liquore",
+    "vegetariano"
+  ],
+  "servings": 3.6,
+  "servings_unit": {
+    "it": [
+      "litro",
+      "litri"
+    ],
+    "en": [
+      "litre",
+      "litres"
+    ]
+  },
+  "equipment": [
+    "large-pot",
+    "bottles"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "liquorice",
+      "grams": 150,
+      "note": {
+        "it": "metà della dose originale",
+        "en": "half the original amount"
+      }
+    },
+    {
+      "ingredient": "water",
+      "grams": 2000,
+      "unit": "ml",
+      "original": "Acqua 2000 (un litro per sciogliere la liquirizia, un litro freddo per lo sciroppo)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 1000
+    },
+    {
+      "ingredient": "alcohol-95",
+      "grams": 810,
+      "unit": "ml",
+      "estimated": true,
+      "original": "Alcool 1000"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lascia la liquirizia in un litro d'acqua per 24 ore, finché si è sciolta del tutto.",
+        "en": "Leave the liquorice in one litre of water for 24 hours, until it has completely dissolved."
+      },
+      "active_min": 2,
+      "passive_min": 1440,
+      "original_time": "Lasciare la liquirizia per 24 ore in un litro di acqua"
+    },
+    {
+      "text": {
+        "it": "Aggiungi lo zucchero e scalda per 5 minuti fino a ottenere uno sciroppo. Unisci l'altro litro di acqua fredda e lascia raffreddare del tutto.",
+        "en": "Add the sugar and heat for 5 minutes to make a syrup. Add the other litre of cold water and let it cool completely."
+      },
+      "active_min": 7,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Aggiungi l'alcol e imbottiglia.",
+        "en": "Add the alcohol and bottle."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Lascia riposare per circa 40 giorni prima di berlo.",
+        "en": "Leave it to rest for about 40 days before drinking."
+      },
+      "passive_min": 57600,
+      "original_time": "Far riposare per circa 40 giorni"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta della bancarella prevedeva il doppio di liquirizia, ma era troppa e non si scioglieva: qui la dose è dimezzata.",
+      "en": "The stallholder's recipe used twice as much liquorice, but it was too much and would not dissolve: the amount here is halved."
+    },
+    {
+      "it": "Il testo dice solo «Alcool 1000»: qui si intende 1 litro di alcol a 95°, da verificare.",
+      "en": "The original just says \"Alcool 1000\": read here as 1 litre of 95% alcohol, to be checked."
+    }
+  ],
+  "source": {
+    "file": "liquori/Anima Nera.doc",
+    "credit": "Bancarella della fiera di San Faustino"
+  },
+  "reviewed": false
+}

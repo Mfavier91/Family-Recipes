@@ -1,0 +1,197 @@
+{
+  "id": "polpo-al-coccio",
+  "title": {
+    "it": "Polpo al coccio",
+    "en": "Octopus slow-cooked in a terracotta pot"
+  },
+  "description": {
+    "it": "Polpi cotti lentamente nel coccio con verdure, olio e vino bianco, senza mai aprire il coperchio, e finiti con pomodorini e basilico. Il sugo è ottimo per la scarpetta o per risottare la pasta.",
+    "en": "Octopus slowly cooked in a terracotta pot with vegetables, oil and white wine without ever lifting the lid, finished with cherry tomatoes and basil. The sauce is great for mopping up with bread or for cooking pasta risotto-style."
+  },
+  "tags": [
+    "secondo",
+    "pesce",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "terracotta-pot",
+    "flame-diffuser"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "octopus",
+      "grams": 1000,
+      "unit": "g",
+      "estimated": true,
+      "original": "2 piccoli polpi"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla rossa",
+      "note": {
+        "it": "rossa",
+        "en": "red"
+      }
+    },
+    {
+      "ingredient": "basil",
+      "to_taste": true,
+      "original": "qualche foglia di basilico"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "1 rametto di prezzemolo"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 30,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pezzetto di carota"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 24,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 piccolo gambo di sedano"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 spicchio d'aglio"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 50,
+      "original": "50 gr. di olio"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 50,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1/2 bicchiere piccolo di vino bianco"
+    },
+    {
+      "ingredient": "cherry-tomatoes",
+      "grams": 110,
+      "unit": "g",
+      "estimated": true,
+      "original": "da 5 a 10 pomodorini ciliegino o comunque piccoli e sodi"
+    },
+    {
+      "ingredient": "chili",
+      "grams": 2.5,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1/2 peperoncino (facoltativo – io l'ho omesso)",
+      "note": {
+        "it": "facoltativo; la mamma lo omette",
+        "en": "optional; Mum leaves it out"
+      }
+    },
+    {
+      "ingredient": "olives",
+      "grams": 30,
+      "unit": "g",
+      "estimated": true,
+      "original": "una manciata di olive (facoltativo – io l'ho omesso) attenzione al sale!!!",
+      "note": {
+        "it": "facoltative, snocciolate; la mamma le omette",
+        "en": "optional, pitted; Mum leaves them out"
+      }
+    },
+    {
+      "ingredient": "capers",
+      "grams": 5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 cucchiaino di capperi (facoltativo – io l'ho omesso) attenzione al sale!!!",
+      "note": {
+        "it": "facoltativi; la mamma li omette",
+        "en": "optional; Mum leaves them out"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale q.b."
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti l'olio sul fondo del coccio e aggiungi i polpi tagliati a pezzi. Coprili con cipolla, sedano, carota, aglio e prezzemolo tritati e versa il vino bianco.",
+        "en": "Put the oil in the bottom of the terracotta pot and add the octopus cut into pieces. Cover with chopped onion, celery, carrot, garlic and parsley and pour in the white wine."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 1
+        },
+        {
+          "action": "chop-garlic",
+          "units": 1
+        }
+      ],
+      "active_min": 12
+    },
+    {
+      "text": {
+        "it": "Copri il coccio e cuoci per circa due ore a fuoco bassissimo con lo spargifiamma (o in forno), senza mai aprire il coperchio. I polpi alla fine devono essere teneri.",
+        "en": "Cover the pot and cook for about two hours over the lowest heat on a heat diffuser (or in the oven), without ever lifting the lid. By the end the octopus must be tender."
+      },
+      "active_min": 2,
+      "passive_min": 105,
+      "original_time": "mettere a cuocere per circa due ore con spargifiamma a fuoco bassissimo senza mai aprire il coperchio"
+    },
+    {
+      "text": {
+        "it": "Un quarto d'ora prima della fine solleva il coperchio e controlla che i polpi siano cotti; solo a quel punto, se serve, fai restringere il sugo.",
+        "en": "A quarter of an hour before the end, lift the lid and check that the octopus is cooked; only then, if needed, reduce the sauce."
+      },
+      "active_min": 2,
+      "passive_min": 10,
+      "original_time": "A quindici minuti dal termine del tempo indicato"
+    },
+    {
+      "text": {
+        "it": "5 minuti prima di spegnere unisci i pomodorini sbucciati e tagliati a listerelle e, se vuoi, olive snocciolate e capperi. Spegni e aggiungi il basilico.",
+        "en": "5 minutes before turning off the heat, add the cherry tomatoes, peeled and cut into strips, and, if you like, pitted olives and capers. Turn off the heat and add the basil."
+      },
+      "active_min": 8,
+      "passive_min": 5,
+      "original_time": "5 minuti prima di spegnere il fuoco"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le dosi sono per 2 piccoli polpi, ma non ci sono vere dosi: tutto va a occhio e a gradimento. L'importante è la cottura lunga, in forno o sul gas a fiamma lentissima.",
+      "en": "The amounts are for 2 small octopuses, but there are no real quantities: everything is by eye and to taste. What matters is the long cooking, in the oven or on the hob over a very low flame."
+    },
+    {
+      "it": "Sul gas usa sempre lo spargifiamma, altrimenti il coccio può spaccarsi.",
+      "en": "On a gas hob always use a heat diffuser, or the terracotta pot may crack."
+    },
+    {
+      "it": "Attenzione al sale se aggiungi olive e capperi.",
+      "en": "Go easy on the salt if you add olives and capers."
+    },
+    {
+      "it": "Il sugo resta piuttosto lento, con pomodori, capperi e olive ancora consistenti: ottimo da inzuppare con pane casereccio, oppure per risottare pasta corta come lumachine o conchiglie. Scola la pasta molto al dente e finisci di cuocerla in padella aggiungendo il sugo, come per un risotto.",
+      "en": "The sauce stays fairly loose, with the tomatoes, capers and olives still holding their shape: great for dunking rustic bread, or for cooking short pasta such as lumachine or conchiglie risotto-style. Drain the pasta very al dente and finish cooking it in a pan, adding the sauce as you would for a risotto."
+    }
+  ],
+  "source": {
+    "file": "PESCE/AAA polpo al coccio.odt"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,255 @@
+{
+  "id": "polpettone-alle-verdure",
+  "title": {
+    "it": "Polpettone alle verdure",
+    "en": "Meatloaf with vegetables"
+  },
+  "description": {
+    "it": "Rotolo di carne di manzo e ricotta farcito con prosciutto cotto, fontina e bietole, cotto in forno nella carta su un letto di verdure. Quasi un piatto unico.",
+    "en": "A beef and ricotta meatloaf rolled around cooked ham, fontina and chard, baked in paper on a bed of vegetables. Almost a meal in itself."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno"
+  ],
+  "servings": 6,
+  "equipment": [
+    "frying-pan",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Meat mixture"
+      }
+    },
+    {
+      "ingredient": "minced-beef",
+      "grams": 500
+    },
+    {
+      "ingredient": "ricotta",
+      "grams": 150,
+      "note": {
+        "it": "si può omettere e sostituire con poco latte per inumidire il pane",
+        "en": "can be left out, using a little milk instead to moisten the breadcrumbs"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "grams": 100,
+      "original": "100 g pane grattugiato"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 60,
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "goccio latte"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "goccio di olio"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "prezzemolo"
+    },
+    {
+      "heading": {
+        "it": "Ripieno",
+        "en": "Filling"
+      }
+    },
+    {
+      "ingredient": "cooked-ham",
+      "grams": 100,
+      "note": {
+        "it": "si può omettere e aumentare la verdura, per un piatto più leggero",
+        "en": "can be left out, with more vegetables, for a lighter dish"
+      }
+    },
+    {
+      "ingredient": "fontina",
+      "grams": 100,
+      "note": {
+        "it": "o altro formaggio; con i peperoni usa scamorza",
+        "en": "or another cheese; with peppers use scamorza"
+      }
+    },
+    {
+      "ingredient": "chard",
+      "grams": 120,
+      "estimated": true,
+      "original": "120 bietole o spinaci o peperoni stufati",
+      "note": {
+        "it": "o spinaci, o peperoni stufati",
+        "en": "or spinach, or stewed peppers"
+      }
+    },
+    {
+      "heading": {
+        "it": "Contorno in teglia",
+        "en": "Vegetables for the tin"
+      }
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 150,
+      "unit": "piece",
+      "estimated": true,
+      "original": "carote"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla o scalogno",
+      "note": {
+        "it": "o scalogno",
+        "en": "or shallot"
+      }
+    },
+    {
+      "ingredient": "potato",
+      "grams": 600,
+      "unit": "piece",
+      "estimated": true,
+      "original": "patate"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "aglio"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "rosmarino"
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "salvia"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "white-wine",
+      "to_taste": true,
+      "original": "vino bianco (poco)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lava le bietole e cuocile in padella con poca acqua e sale (se vuoi stufale con aglio e olio). Scolale e strizzale bene.",
+        "en": "Wash the chard and cook it in a pan with a little water and salt (or stew it with garlic and oil if you like). Drain and squeeze it well."
+      },
+      "actions": [
+        {
+          "action": "clean-greens",
+          "units": 1.2
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 8
+    },
+    {
+      "text": {
+        "it": "Intanto in una ciotola capiente mescola tutti gli ingredienti dell'impasto fino a ottenere un composto omogeneo e non troppo duro.",
+        "en": "Meanwhile in a large bowl mix all the meat-mixture ingredients until smooth and not too stiff."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Ungi un foglio di carta da forno e stendici sopra l'impasto a rettangolo. Copri con uno strato di prosciutto cotto e uno di fettine di fontina e metti al centro le bietole ben strizzate.",
+        "en": "Oil a sheet of baking paper and flatten the mixture on it into a rectangle. Cover with a layer of cooked ham and one of sliced fontina and put the well-squeezed chard down the middle."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Sollevando la carta forma un rotolo e chiudilo bene. Lascialo avvolto nella carta, legata con lo spago, e bucherella la carta con una forchetta.",
+        "en": "Lifting the paper, roll it up and seal it well. Leave it wrapped in the paper, tied with string, and prick the paper with a fork."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Adagia il polpettone in una teglia antiaderente e circondalo con le verdure a pezzi. Ungi leggermente, cospargi di rosmarino, sale e pepe e bagna con poco vino bianco.",
+        "en": "Lay the meatloaf in a non-stick roasting tin and surround it with the vegetables cut into pieces. Drizzle lightly with oil, sprinkle with rosemary, salt and pepper and pour over a little white wine."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 4
+        },
+        {
+          "action": "chop-carrot",
+          "units": 2
+        },
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Cuoci in forno già caldo a 180 °C per 60-70 minuti. Ogni 15-20 minuti preleva con un cucchiaio il liquido dalla teglia e versalo sulle verdure perché non si secchino in superficie. Servi caldo.",
+        "en": "Bake in a preheated oven at 180 °C for 60–70 minutes. Every 15–20 minutes spoon the liquid from the tin over the vegetables so their surface doesn't dry out. Serve hot."
+      },
+      "active_min": 6,
+      "passive_min": 65,
+      "original_time": "infornarlo per 60/70 minuti, ogni 15/20 minuti con un cucchiaio prelevare il liquido"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Ottimo su una base di patate.",
+      "en": "Excellent on a bed of potatoes."
+    },
+    {
+      "it": "Le verdure del contorno sono «a piacere»: le quantità sono stimate.",
+      "en": "The vegetables for the tin are \"to taste\": the amounts are estimates."
+    }
+  ],
+  "source": {
+    "file": "CARNE/manzo/AAA Polpettone alle verdure.doc"
+  },
+  "reviewed": false
+}

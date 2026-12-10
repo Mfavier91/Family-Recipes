@@ -1,0 +1,162 @@
+{
+  "id": "dolce-di-farina-di-riso-all-arancia",
+  "title": {
+    "it": "Dolce di farina di riso all'arancia",
+    "en": "Orange rice-flour cake"
+  },
+  "description": {
+    "it": "Ciambellone leggero e morbido con farina di riso e arance, veloce da preparare: per colazione o merenda (8 porzioni).",
+    "en": "A light, soft ring cake made with rice flour and oranges, quick to make: for breakfast or a snack (8 portions)."
+  },
+  "tags": [
+    "dolce",
+    "colazione",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "torta",
+      "torte"
+    ],
+    "en": [
+      "cake",
+      "cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "ring-mould",
+    "shape": "round",
+    "d_cm": 20
+  },
+  "equipment": [
+    "ring-mould",
+    "hand-mixer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rice-flour",
+      "grams": 250
+    },
+    {
+      "ingredient": "egg",
+      "grams": 165,
+      "unit": "piece",
+      "estimated": true,
+      "original": "uova 3"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 180
+    },
+    {
+      "ingredient": "seed-oil",
+      "grams": 60,
+      "note": {
+        "it": "di girasole",
+        "en": "sunflower"
+      }
+    },
+    {
+      "ingredient": "orange-zest",
+      "grams": 10,
+      "unit": "piece",
+      "estimated": true,
+      "original": "arance non trattate 2 (scorza grattugiata)"
+    },
+    {
+      "ingredient": "orange-juice",
+      "grams": 160,
+      "unit": "piece",
+      "estimated": true,
+      "original": "arance non trattate 2 (succo)"
+    },
+    {
+      "ingredient": "baking-powder",
+      "grams": 16
+    },
+    {
+      "ingredient": "salt",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "sale pizzichi: 1"
+    },
+    {
+      "ingredient": "rum",
+      "to_taste": true,
+      "original": "il rum (citato solo nel procedimento)"
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "zucchero a velo per cospargere la superficie"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Accendi il forno a 180 °C. Imburra e infarina uno stampo a ciambella con bordi alti da 20 cm. Separa i tuorli dagli albumi.",
+        "en": "Heat the oven to 180 °C. Butter and flour a deep 20 cm ring tin. Separate the yolks from the whites."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 3
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Lavora i tuorli con lo zucchero fino a ottenere una crema chiara e, sempre lavorando, versa l'olio a filo. Aggiungi un pizzico di sale, il rum, la scorza grattugiata e il succo delle arance. Setaccia sopra la farina con il lievito e amalgama.",
+        "en": "Beat the yolks with the sugar until pale and creamy and, still beating, pour in the oil in a thin stream. Add a pinch of salt, the rum, and the grated zest and juice of the oranges. Sift in the flour with the baking powder and mix."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Monta gli albumi a neve ben ferma e incorporali con una spatola, mescolando dal basso verso l'alto. Versa nello stampo e cuoci per 30-35 minuti, finché uno stecchino esce asciutto.",
+        "en": "Whisk the whites to stiff peaks and fold them in with a spatula, lifting from the bottom. Pour into the tin and bake for 30–35 minutes, until a skewer comes out dry."
+      },
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 32.5,
+      "original_time": "infornate per 30/35 minuti"
+    },
+    {
+      "text": {
+        "it": "Sforna e lascia raffreddare completamente prima di cospargere di zucchero a velo. Affetta e servi.",
+        "en": "Take out and leave to cool completely before dusting with icing sugar. Slice and serve."
+      },
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "Nell'elenco degli ingredienti il rum non c'è, ma il procedimento lo cita: aggiungine un goccio a piacere.",
+      "en": "Rum is not in the ingredient list but the method mentions it: add a splash if you like."
+    },
+    {
+      "it": "Adatto anche a chi è celiaco, perché c'è solo farina di riso (per lo stampo usa farina di riso o senza glutine).",
+      "en": "Suitable for coeliacs too, as it only uses rice flour (dust the tin with rice or gluten-free flour)."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/Ciambelle e cake  da colazione - merenda - tea/AAA Dolce di farina di riso alla arancia.doc"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,135 @@
+{
+  "id": "riso-venere-con-gamberetti-pomodorini-e-zucchine",
+  "title": {
+    "it": "Riso Venere con gamberetti, pomodorini e zucchine",
+    "en": "Venere black rice with shrimps, cherry tomatoes and courgettes"
+  },
+  "description": {
+    "it": "Riso nero lessato e saltato in padella con gamberetti sfumati al brandy, pomodorini e, se vuoi, zucchine croccanti.",
+    "en": "Boiled black rice tossed in the pan with brandy-flamed shrimps, cherry tomatoes and, if you like, crisp courgettes."
+  },
+  "tags": [
+    "primo",
+    "pesce"
+  ],
+  "servings": 4,
+  "equipment": [
+    "large-pot",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "black-rice",
+      "to_taste": true,
+      "original": "Riso venere"
+    },
+    {
+      "ingredient": "shrimp",
+      "to_taste": true,
+      "original": "Gamberetti in salamoia o surgelati",
+      "note": {
+        "it": "in salamoia o surgelati",
+        "en": "in brine or frozen"
+      }
+    },
+    {
+      "ingredient": "zucchini",
+      "to_taste": true,
+      "original": "Zucchine (facoltativo)",
+      "note": {
+        "it": "facoltative",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "cherry-tomatoes",
+      "to_taste": true,
+      "original": "Pomodorini"
+    },
+    {
+      "ingredient": "garlic",
+      "to_taste": true,
+      "original": "Aglio"
+    },
+    {
+      "ingredient": "brandy",
+      "to_taste": true,
+      "original": "Brandy"
+    },
+    {
+      "ingredient": "parsley",
+      "to_taste": true,
+      "original": "Prezzemolo"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "Olio"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "Pepe"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "Sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Lessa il riso in acqua salata per circa 30 minuti, scolalo e tieni da parte un bicchiere di acqua di cottura.",
+        "en": "Boil the rice in salted water for about 30 minutes, drain it and keep back a glass of the cooking water."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "Lessare il riso per circa 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Nel frattempo, in una padella larga che possa poi contenere tutto, salta le zucchine tagliate a fiammifero in olio e uno spicchio d'aglio intero, lasciandole croccanti. Mettile da parte e togli l'aglio.",
+        "en": "Meanwhile, in a wide pan that will later hold everything, sauté the courgettes cut into matchsticks in oil with a whole garlic clove, keeping them crisp. Set them aside and discard the garlic."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 3
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Nella stessa padella salta in olio e aglio intero i pomodorini tagliati a metà. Mettili da parte e togli l'aglio.",
+        "en": "In the same pan sauté the halved cherry tomatoes in oil with a whole garlic clove. Set them aside and discard the garlic."
+      },
+      "active_min": 6
+    },
+    {
+      "text": {
+        "it": "Se usi gamberetti surgelati, buttali in padella, falli asciugare e sfumali con il brandy. Se usi quelli in salamoia, sfuma invece il fondo della padella con il brandy e lascia evaporare l'alcol.",
+        "en": "If you are using frozen shrimps, put them in the pan, let them dry out and pour in the brandy. If you are using shrimps in brine, deglaze the empty pan with the brandy instead and let the alcohol evaporate."
+      },
+      "active_min": 4
+    },
+    {
+      "text": {
+        "it": "Rimetti in padella zucchine e pomodorini, unisci il riso lessato (e i gamberetti in salamoia, se usi quelli). Aggiusta di sale e pepe, bagnando con l'acqua di cottura tenuta da parte se serve. Togli dal fuoco, aggiungi poco prezzemolo tritato e servi.",
+        "en": "Return the courgettes and tomatoes to the pan and add the boiled rice (and the shrimps in brine, if using). Season with salt and pepper, moistening with the reserved cooking water if needed. Take off the heat, add a little chopped parsley and serve."
+      },
+      "active_min": 4
+    }
+  ],
+  "tips": [
+    {
+      "it": "Le zucchine sono facoltative: nel titolo originale la mamma le aveva messe con un punto di domanda.",
+      "en": "The courgettes are optional: Mum's original title had them with a question mark."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/riso risotto sformati di riso/AAA Riso venere con gamberetti pomodorini (e zucchine).doc"
+  },
+  "reviewed": false
+}

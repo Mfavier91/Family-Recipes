@@ -1,0 +1,200 @@
+{
+  "id": "coscette-di-pollo-glassate-al-ketchup-e-miele",
+  "title": {
+    "it": "Coscette di pollo al forno glassate al ketchup e miele",
+    "en": "Oven-baked chicken drumsticks glazed with ketchup and honey"
+  },
+  "description": {
+    "it": "Una classica ricetta americana, alternativa al pollo fritto: coscette marinate e glassate, con patate e cipolle al forno.",
+    "en": "A classic American recipe and an alternative to fried chicken: marinated, glazed drumsticks with roast potatoes and onions."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "forno"
+  ],
+  "servings": 4,
+  "equipment": [
+    "oven-dish",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Coscette e marinata",
+        "en": "Drumsticks and marinade"
+      }
+    },
+    {
+      "ingredient": "chicken-drumstick",
+      "grams": 960,
+      "unit": "piece",
+      "estimated": true,
+      "original": "8 coscette di pollo"
+    },
+    {
+      "ingredient": "honey",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di miele d'acacia",
+      "note": {
+        "it": "d'acacia",
+        "en": "acacia"
+      }
+    },
+    {
+      "ingredient": "ketchup",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di ketchup"
+    },
+    {
+      "ingredient": "mustard-powder",
+      "grams": 6,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di senape in polvere"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 20,
+      "unit": "piece",
+      "estimated": true,
+      "original": "5 spicchi d'aglio"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "succo di 1 limone"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "rosmarino"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 45,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4/5 cucchiai di olio d'oliva"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepate"
+    },
+    {
+      "heading": {
+        "it": "Contorno",
+        "en": "Side dish"
+      }
+    },
+    {
+      "ingredient": "potato",
+      "grams": 675,
+      "unit": "piece",
+      "estimated": true,
+      "original": "4/5 patate medie"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 180,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla grande (media × 1,5)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale e pepe"
+    },
+    {
+      "ingredient": "water",
+      "to_taste": true,
+      "original": "un mestolo d'acqua"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Pulisci le coscette e sistemale in una teglia dal bordo abbastanza alto. Sbuccia e schiaccia l'aglio e trita grossolanamente il rosmarino.",
+        "en": "Clean the drumsticks and put them in a fairly deep baking dish. Peel and crush the garlic and roughly chop the rosemary."
+      },
+      "actions": [
+        {
+          "action": "chop-garlic",
+          "units": 5
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "In una ciotola capiente prepara la marinata con miele, ketchup, senape, rosmarino, aglio, succo di limone e 4-5 cucchiai d'olio. Sala, pepa e mescola bene il pollo con la marinata. Lascialo riposare almeno due ore.",
+        "en": "In a large bowl make the marinade with the honey, ketchup, mustard, rosemary, garlic, lemon juice and 4–5 tablespoons of oil. Season with salt and pepper and mix the chicken well with the marinade. Leave it to rest for at least two hours."
+      },
+      "active_min": 5,
+      "passive_min": 120,
+      "original_time": "Lasciatelo riposare nella marinatura per almeno due ore"
+    },
+    {
+      "text": {
+        "it": "Intanto prepara il contorno in un'altra teglia: patate a spicchi e cipolla a fettine non troppo sottili, condite con olio, sale e pepe. Aggiungi sul fondo un mestolo d'acqua.",
+        "en": "Meanwhile prepare the side dish in another tray: potatoes cut into wedges and the onion in not-too-thin slices, dressed with oil, salt and pepper. Add a ladle of water to the bottom."
+      },
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 4.5
+        },
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ],
+      "active_min": 2
+    },
+    {
+      "text": {
+        "it": "Inforna le due teglie a 180 °C per 35 minuti, girando le coscette e spennellandole spesso con la marinata. Alla fine alza la temperatura per far gratinare tutto.",
+        "en": "Bake both trays at 180 °C for 35 minutes, turning the drumsticks and brushing them often with the marinade. At the end turn up the oven to brown everything."
+      },
+      "active_min": 6,
+      "passive_min": 40,
+      "original_time": "Infornate le due teglie a 180° per 35 minuti"
+    },
+    {
+      "text": {
+        "it": "Servi le coscette su un letto di patate e cipolle.",
+        "en": "Serve the drumsticks on a bed of potatoes and onions."
+      },
+      "active_min": 2
+    }
+  ],
+  "tips": [
+    {
+      "it": "Di solito la mamma non le accompagna con patate e cipolle ma con riso lesso, e cuoce tutto sul fuoco invece che in forno; però ammette che in forno (fatte una volta sola) sono migliori.",
+      "en": "Mum usually serves them with boiled rice instead of potatoes and onions, and cooks everything on the hob rather than in the oven; she admits, though, that they are better in the oven (she made them that way once)."
+    }
+  ],
+  "source": {
+    "file": "CARNE/pollame/AAA Coscette di pollo al forno glassate al ketchup e miele.doc",
+    "credit": "Ricette dal mondo (Vini Santa Margherita)"
+  },
+  "reviewed": false
+}

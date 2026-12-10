@@ -1,0 +1,235 @@
+{
+  "id": "angelica-con-impasto-di-glutine",
+  "title": {
+    "it": "Angelica con l'impasto di Glutine",
+    "en": "Angelica with Glutine's overnight dough"
+  },
+  "description": {
+    "it": "Variante dell'Angelica con un lievitino all'uovo e una maturazione di una notte in frigo: si conserva meglio.",
+    "en": "A version of the Angelica with an egg-enriched starter and an overnight rise in the fridge: it keeps better."
+  },
+  "tags": [
+    "dolce",
+    "pane",
+    "colazione",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "angelica",
+      "angeliche"
+    ],
+    "en": [
+      "plaited ring",
+      "plaited rings"
+    ]
+  },
+  "equipment": [
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Lievito",
+        "en": "Starter"
+      }
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 130,
+      "original": "130 gr di farina di forza",
+      "note": {
+        "it": "farina di forza",
+        "en": "strong flour"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 80,
+      "unit": "g"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 55,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 uovo"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 3.5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "mezzo cucchiaino di malto d'orzo"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 360,
+      "estimated": true,
+      "original": "340-380 gr di farina 0"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 65
+    },
+    {
+      "ingredient": "butter",
+      "grams": 120,
+      "note": {
+        "it": "a temperatura ambiente",
+        "en": "at room temperature"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5
+    },
+    {
+      "ingredient": "water",
+      "grams": 60,
+      "unit": "g",
+      "original": "60 gr di acqua circa"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 60,
+      "unit": "g"
+    },
+    {
+      "heading": {
+        "it": "Ripieno e glassa (come nella versione delle Simili)",
+        "en": "Filling and glaze (as in the Simili version)"
+      }
+    },
+    {
+      "ingredient": "raisins",
+      "grams": 75,
+      "estimated": true,
+      "original": "75 gr di uva sultanina (dalla versione delle Simili)"
+    },
+    {
+      "ingredient": "candied-orange-peel",
+      "grams": 75,
+      "estimated": true,
+      "original": "75 gr di arancia candita tritata (dalla versione delle Simili)"
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "estimated": true,
+      "original": "50 gr di burro fuso (dalla versione delle Simili)"
+    },
+    {
+      "ingredient": "icing-sugar",
+      "grams": 32,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai di zucchero a velo (dalla versione delle Simili)"
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 chiara d'uovo (dalla versione delle Simili)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sbatti l'uovo con il latte tenendone da parte 2 cucchiai. In una ciotola capiente sciogli il lievito con i 2 cucchiai di latte, poi unisci il resto del liquido, il malto e la farina, fino a una crema. Copri e lascia lievitare 30-40 minuti.",
+        "en": "Beat the egg with the milk, keeping back 2 tablespoons of milk. In a large bowl dissolve the yeast in those 2 tablespoons, then add the rest of the liquid, the malt and the flour to make a batter. Cover and leave to rise for 30–40 minutes."
+      },
+      "active_min": 4,
+      "passive_min": 35,
+      "original_time": "Coprire e far lievitare 30-40 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci lo zucchero al lievito, poi la farina, l'acqua e il latte. Impasta nella ciotola battendo finché si stacca dalle pareti, poi trasferisci sul tagliere e lavora per 5-8 minuti.",
+        "en": "Add the sugar to the starter, then the flour, water and milk. Mix in the bowl, beating until it comes away from the sides, then move to the board and knead for 5–8 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 0.98
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Unisci il burro (della stessa consistenza dell'impasto) a piccole porzioni, battendo, e il sale. Lavora a lungo finché l'impasto è molto elastico.",
+        "en": "Add the butter (as soft as the dough) a little at a time, beating, and the salt. Work it for a long time until very elastic."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Metti l'impasto in una ciotola imburrata e lascialo lievitare circa un'ora. Sgonfialo, riformalo a palla, rimettilo nella ciotola coperta e lascialo in frigo tutta la notte (circa 12 ore).",
+        "en": "Put the dough in a buttered bowl and let it rise for about an hour. Knock it back, shape it into a ball again, return it to the covered bowl and leave it in the fridge overnight (about 12 hours)."
+      },
+      "active_min": 2,
+      "passive_min": 780,
+      "original_time": "Far lievitare per un'ora circa, sgonfiarlo … trasferire in frigo per tutta la notte e utilizzarlo il mattino successivo (12 ore circa)"
+    },
+    {
+      "text": {
+        "it": "Il mattino dopo stendi l'impasto, spennellalo di burro fuso, farciscilo e forma la treccia a ciambella come nell'Angelica delle Sorelle Simili. Lascia lievitare finché quasi raddoppia.",
+        "en": "Next morning roll out the dough, brush with melted butter, fill it and shape the plaited ring as for the Simili sisters' Angelica. Let it rise until almost doubled."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 1
+        }
+      ],
+      "active_min": 13,
+      "passive_min": 45
+    },
+    {
+      "text": {
+        "it": "Cuoci a circa 210 °C: il tempo dipende dalla grandezza. Glassa come nella versione delle Simili.",
+        "en": "Bake at about 210 °C: the time depends on the size. Glaze as in the Simili version."
+      },
+      "active_min": 4,
+      "passive_min": 25,
+      "original_time": "Cuocere indicativamente a 210°, il tempo di cottura è determinato dalla pezzatura"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Secondo Glutine l'angelica si conserva meglio se l'impasto è lavorato molto bene e lievita una notte.",
+      "en": "According to Glutine, the Angelica keeps better if the dough is worked very well and left to rise overnight."
+    },
+    {
+      "it": "Variante 1: al posto dei 120 g di burro dell'impasto usa 50 g di ricotta; volendo, sostituisci anche il burro per spennellare la sfoglia con latte e zucchero vanigliato.",
+      "en": "Variation 1: use 50 g of ricotta instead of the 120 g of butter in the dough; if you like, replace the butter for brushing the sheet with milk and vanilla sugar too."
+    },
+    {
+      "it": "Variante 2: sostituisci il lievitino con 140 g di lievito madre.",
+      "en": "Variation 2: replace the yeast starter with 140 g of sourdough starter."
+    },
+    {
+      "it": "Il documento dà solo l'impasto: ripieno, forma e glassa sono presi dalla versione delle Sorelle Simili nello stesso documento.",
+      "en": "The document gives only the dough: filling, shaping and glaze are taken from the Simili sisters' version in the same document."
+    }
+  ],
+  "source": {
+    "file": "DOLCI/lievitati/Angelica delle Sorelle Simili.doc",
+    "credit": "Glutine (forum)"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,152 @@
+{
+  "id": "stecche-di-jim-senza-glutine",
+  "title": {
+    "it": "Stecche di Jim senza glutine",
+    "en": "Jim's gluten-free bread sticks"
+  },
+  "description": {
+    "it": "Filoncini senza glutine a lunghissima lievitazione con pochissimo lievito: leggeri, croccanti fuori, morbidi e alveolati dentro.",
+    "en": "Gluten-free loaves with a very long rise and very little yeast: light, crisp outside, soft and open inside."
+  },
+  "tags": [
+    "pane",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 4,
+  "servings_unit": {
+    "it": [
+      "stecca",
+      "stecche"
+    ],
+    "en": [
+      "stick",
+      "sticks"
+    ]
+  },
+  "equipment": [
+    "baking-stone",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "recipe": "mix-per-pane-di-felix-e-cappera",
+      "grams": 455,
+      "original": "455 g di mix di Felix e Cappera"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400,
+      "unit": "g"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino scarso di sale"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 1,
+      "unit": "g"
+    },
+    {
+      "heading": {
+        "it": "Per la superficie",
+        "en": "For the top"
+      }
+    },
+    {
+      "ingredient": "corn-flour",
+      "to_taste": true,
+      "original": "farina di mais sottilissima (abbondante, per la carta forno)",
+      "note": {
+        "it": "finissima",
+        "en": "very fine"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "poco olio"
+    },
+    {
+      "ingredient": "coarse-salt",
+      "to_taste": true,
+      "original": "sale grosso (a piacere, meglio poco le prime volte)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una grande ciotola metti 1 g di lievito. Aggiungi tutta l'acqua e lo zucchero e sciogli bene, poi unisci il mix e per ultimo il sale. L'impasto viene morbido e granuloso: va bene così.",
+        "en": "Put 1 g of yeast in a large bowl. Add all the water and the sugar and dissolve well, then add the flour mix and finally the salt. The dough will be soft and grainy: that's fine."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Copri e lascia riposare 16 ore (12 bastano d'estate).",
+        "en": "Cover and leave to rest for 16 hours (12 are enough in summer)."
+      },
+      "passive_min": 960,
+      "original_time": "Lasciar riposare coperto per 16 ore (ne bastano 12 in estate)"
+    },
+    {
+      "text": {
+        "it": "Cospargi abbondantemente un foglio di carta forno con farina di mais finissima e rovesciaci sopra l'impasto, aiutandoti con la spatola solo alla fine. Se vuoi dai le pieghe e capovolgi delicatamente la pagnotta con le pieghe sotto. Spennellala con poco olio, cospargi di sale grosso e farina di mais e coprila con un canovaccio pulitissimo.",
+        "en": "Dust a sheet of baking paper generously with very fine maize flour and tip the dough onto it, helping with a spatula only at the end. If you like, fold it and gently turn the loaf over so the folds are underneath. Brush with a little oil, sprinkle with coarse salt and maize flour and cover with a spotless tea towel."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare per due ore: si allargherà un po'. Mezz'ora prima della fine scalda la pietra refrattaria (o la placca del forno) a 250 °C.",
+        "en": "Let it rise for two hours: it will spread a little. Half an hour before the end, heat the baking stone (or the oven tray) to 250 °C."
+      },
+      "passive_min": 120,
+      "original_time": "Lasciatela lievitare per due ore"
+    },
+    {
+      "text": {
+        "it": "Taglia l'impasto in 4 pezzi con una lama affilata e allungali delicatamente. Infornali con la carta forno sotto e cuoci a 250 °C per 20-30 minuti: con 20 minuti restano più morbide.",
+        "en": "Cut the dough into 4 pieces with a sharp blade and stretch them gently. Bake them on the baking paper at 250 °C for 20–30 minutes: after 20 minutes they stay softer."
+      },
+      "active_min": 3,
+      "passive_min": 25,
+      "original_time": "Cuocete sempre a 250° per 20 - 30 minuti"
+    }
+  ],
+  "tips": [
+    {
+      "it": "Pesare 1 g di lievito è difficile: le prime volte sciogli 10 g di lievito in 90 g di acqua e usa 10 g di questa miscela, togliendo 10 g di acqua dalla ricetta. Con l'esperienza si fa a occhio.",
+      "en": "Weighing 1 g of yeast is tricky: the first few times dissolve 10 g of yeast in 90 g of water and use 10 g of that mixture, taking 10 g of water out of the recipe. With practice you can judge it by eye."
+    },
+    {
+      "it": "Senza glutine le pieghe non creano struttura come negli impasti normali, ma aiutano a tenere in forma un impasto così idratato.",
+      "en": "Without gluten, folding doesn't build structure as in normal doughs, but it helps such a wet dough hold its shape."
+    },
+    {
+      "it": "Schiacciatina: dall'impasto lievitato stacca 1/4, mettilo su carta forno e tiralo con le dita bagnate o unte in un rettangolo il più sottile possibile (qualche buchino non importa). Cuocilo sulla refrattaria finché è dorato.",
+      "en": "Flatbread: take 1/4 of the risen dough, put it on baking paper and stretch it with wet or oiled fingers into a rectangle as thin as possible (a few holes don't matter). Bake on the stone until golden."
+    },
+    {
+      "it": "Secondo la mamma, che l'ha provata, è un pane buonissimo, e dopo la prima volta si fa in un attimo sporcando pochissimo.",
+      "en": "According to Mum, who tried it, it's a wonderful bread, and after the first time it's quick to make with hardly any mess."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Le Stecche di Jim senza glutine.doc",
+    "credit": "Cucinainsimpatia (Felix e Cappera)"
+  },
+  "reviewed": false
+}

@@ -1,21 +1,62 @@
 {
   "id": "allorino",
-  "title": {"it": "Allorino", "en": "Allorino (bay leaf liqueur)"},
+  "title": {
+    "it": "Allorino",
+    "en": "Allorino (bay leaf liqueur)"
+  },
   "description": {
     "it": "Liquore digestivo di foglie di alloro in infusione nell'alcol.",
     "en": "A digestif liqueur of bay leaves steeped in alcohol."
   },
-  "tags": ["liquore"],
+  "tags": [
+    "liquore",
+    "vegetariano"
+  ],
   "servings": 1.3,
-  "servings_unit": {"it": ["litro", "litri"], "en": ["litre", "litres"]},
-  "equipment": ["glass-jar", "strainer", "bottles"],
+  "servings_unit": {
+    "it": [
+      "litro",
+      "litri"
+    ],
+    "en": [
+      "litre",
+      "litres"
+    ]
+  },
+  "equipment": [
+    "glass-jar",
+    "strainer",
+    "bottles"
+  ],
   "ingredients": [
-    {"ingredient": "bay-leaf", "grams": 12, "unit": "piece", "estimated": true,
-     "original": "25 foglie di alloro (troppo poche, aumentare almeno fino a 40)",
-     "note": {"it": "almeno 40 foglie: 25 sono troppo poche", "en": "at least 40 leaves: 25 are too few"}},
-    {"ingredient": "alcohol-95", "grams": 400, "unit": "ml", "original": "400 g di alcool a 95° (½ litro)"},
-    {"ingredient": "water", "grams": 600, "unit": "g", "original": "600 acqua"},
-    {"ingredient": "sugar", "grams": 400, "original": "400 zucchero"}
+    {
+      "ingredient": "bay-leaf",
+      "grams": 12,
+      "unit": "piece",
+      "estimated": true,
+      "original": "25 foglie di alloro (troppo poche, aumentare almeno fino a 40)",
+      "note": {
+        "it": "almeno 40 foglie: 25 sono troppo poche",
+        "en": "at least 40 leaves: 25 are too few"
+      }
+    },
+    {
+      "ingredient": "alcohol-95",
+      "grams": 400,
+      "unit": "ml",
+      "original": "400 g di alcool a 95° (½ litro)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600,
+      "unit": "g",
+      "original": "600 acqua"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 400,
+      "original": "400 zucchero"
+    }
   ],
   "steps": [
     {
@@ -51,6 +92,8 @@
       "original_time": "consumare dopo 15 giorni"
     }
   ],
-  "source": {"file": "liquori/AAA Allorino.doc"},
+  "source": {
+    "file": "liquori/AAA Allorino.doc"
+  },
   "reviewed": false
 }

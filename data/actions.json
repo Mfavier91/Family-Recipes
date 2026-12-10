@@ -1,18 +1,48 @@
 {
+  "bread-meat": {
+    "name": {"it": "Impanare", "en": "Bread (coat in crumbs)"},
+    "unit": {"it": ["pezzo", "pezzi"], "en": ["piece", "pieces"]},
+    "default_s": 30
+  },
   "chop-carrot": {
     "name": {"it": "Pelare e tagliare carote", "en": "Peel and cut carrots"},
     "unit": {"it": ["carota", "carote"], "en": ["carrot", "carrots"]},
     "default_s": 60
+  },
+  "chop-garlic": {
+    "name": {"it": "Pelare e tritare aglio", "en": "Peel and chop garlic"},
+    "unit": {"it": ["spicchio", "spicchi"], "en": ["clove", "cloves"]},
+    "default_s": 30
   },
   "chop-onion": {
     "name": {"it": "Pelare e tritare cipolle", "en": "Peel and chop onions"},
     "unit": {"it": ["cipolla", "cipolle"], "en": ["onion", "onions"]},
     "default_s": 120
   },
+  "chop-vegetables": {
+    "name": {"it": "Tagliare verdure", "en": "Cut vegetables"},
+    "unit": {"it": ["etto", "etti"], "en": ["× 100 g", "× 100 g"]},
+    "default_s": 90
+  },
+  "clean-fish": {
+    "name": {"it": "Pulire pesce", "en": "Clean fish"},
+    "unit": {"it": ["etto", "etti"], "en": ["× 100 g", "× 100 g"]},
+    "default_s": 120
+  },
   "clean-greens": {
     "name": {"it": "Mondare e lavare verdure a foglia", "en": "Trim and wash leafy greens"},
     "unit": {"it": ["etto", "etti"], "en": ["× 100 g", "× 100 g"]},
     "default_s": 90
+  },
+  "cook-crepe": {
+    "name": {"it": "Cuocere crêpes o piadine in padella", "en": "Cook crêpes or flatbreads in a pan"},
+    "unit": {"it": ["crêpe", "crêpes"], "en": ["crêpe", "crêpes"]},
+    "default_s": 90
+  },
+  "grate-cheese": {
+    "name": {"it": "Grattugiare formaggio", "en": "Grate cheese"},
+    "unit": {"it": ["etto", "etti"], "en": ["× 100 g", "× 100 g"]},
+    "default_s": 180
   },
   "hull-strawberries": {
     "name": {"it": "Lavare e tagliare fragole", "en": "Wash, hull and cut strawberries"},
@@ -24,15 +54,50 @@
     "unit": {"it": ["impasto da ½ kg di farina", "impasti da ½ kg di farina"], "en": ["batch of ½ kg flour", "batches of ½ kg flour"]},
     "default_s": 600
   },
+  "peel-fruit": {
+    "name": {"it": "Sbucciare e tagliare frutta", "en": "Peel and cut fruit"},
+    "unit": {"it": ["etto", "etti"], "en": ["× 100 g", "× 100 g"]},
+    "default_s": 60
+  },
   "peel-potato": {
     "name": {"it": "Pelare e tagliare patate", "en": "Peel and cut potatoes"},
     "unit": {"it": ["patata", "patate"], "en": ["potato", "potatoes"]},
     "default_s": 60
   },
+  "pit-cherries": {
+    "name": {"it": "Snocciolare ciliegie", "en": "Pit cherries"},
+    "unit": {"it": ["etto", "etti"], "en": ["× 100 g", "× 100 g"]},
+    "default_s": 60
+  },
+  "roll-involtini": {
+    "name": {"it": "Preparare involtini", "en": "Roll up stuffed slices"},
+    "unit": {"it": ["involtino", "involtini"], "en": ["roll", "rolls"]},
+    "default_s": 40
+  },
+  "roll-out-dough": {
+    "name": {"it": "Stendere l'impasto", "en": "Roll out dough"},
+    "unit": {"it": ["impasto", "impasti"], "en": ["batch", "batches"]},
+    "default_s": 300
+  },
   "separate-egg": {
     "name": {"it": "Separare uova", "en": "Separate eggs"},
     "unit": {"it": ["uovo", "uova"], "en": ["egg", "eggs"]},
     "default_s": 20
+  },
+  "shape-balls": {
+    "name": {"it": "Formare palline (canederli, polpette)", "en": "Shape balls (dumplings, meatballs)"},
+    "unit": {"it": ["pallina", "palline"], "en": ["ball", "balls"]},
+    "default_s": 30
+  },
+  "shape-dumpling": {
+    "name": {"it": "Formare ravioli", "en": "Shape dumplings"},
+    "unit": {"it": ["raviolo", "ravioli"], "en": ["dumpling", "dumplings"]},
+    "default_s": 45
+  },
+  "shape-loaf": {
+    "name": {"it": "Formare pagnotte o filoni", "en": "Shape loaves"},
+    "unit": {"it": ["pagnotta", "pagnotte"], "en": ["loaf", "loaves"]},
+    "default_s": 120
   },
   "shape-roll": {
     "name": {"it": "Formare panini", "en": "Shape rolls"},
@@ -43,6 +108,11 @@
     "name": {"it": "Formare gnocchi o pezzetti", "en": "Shape gnocchi or small pieces"},
     "unit": {"it": ["etto di impasto", "etti di impasto"], "en": ["× 100 g dough", "× 100 g dough"]},
     "default_s": 120
+  },
+  "stretch-and-fold": {
+    "name": {"it": "Dare le pieghe all'impasto", "en": "Stretch and fold the dough"},
+    "unit": {"it": ["giro di pieghe", "giri di pieghe"], "en": ["round", "rounds"]},
+    "default_s": 60
   },
   "whip": {
     "name": {"it": "Montare (uova, panna)", "en": "Whip (eggs, cream)"},

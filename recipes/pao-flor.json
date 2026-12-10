@@ -1,0 +1,201 @@
+{
+  "id": "pao-flor",
+  "title": {
+    "it": "Pão flor (versione della mamma)",
+    "en": "Pão flor, flower bread (Mum's version)"
+  },
+  "description": {
+    "it": "Pane portoghese a forma di fiore: due pile di dischi sottili spennellati di burro, tagliate a petali alternati, con una pallina al centro.",
+    "en": "A Portuguese flower-shaped bread: two stacks of thin discs brushed with butter, cut into alternating petals, with a small ball in the centre."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "pane",
+      "pani"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "equipment": [
+    "rolling-pin",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 700,
+      "original": "700 gr di farina (100 g nel lievitino)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25,
+      "unit": "piece",
+      "original": "1 cubetto di lievito di birra"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di zucchero (un cucchiaino nel lievitino)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 30
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "buttermilk",
+      "grams": 250,
+      "estimated": true,
+      "original": "tanto latticello quanto basta a raggiungere i 360 g incluso il peso delle uova (oppure uno yogurt da 125 + latte; oppure tutto latte)",
+      "note": {
+        "it": "fino a 360 g insieme alle uova; o yogurt e latte, o solo latte",
+        "en": "up to 360 g together with the eggs; or yoghurt and milk, or milk only"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di sale"
+    },
+    {
+      "heading": {
+        "it": "Sfogliatura e guarnizione",
+        "en": "Layering and topping"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 50,
+      "note": {
+        "it": "fuso",
+        "en": "melted"
+      }
+    },
+    {
+      "ingredient": "flaxseeds",
+      "to_taste": true,
+      "original": "semi di lino (al centro)"
+    },
+    {
+      "ingredient": "sesame-seeds",
+      "to_taste": true,
+      "original": "semi di sesamo (sui petali)"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Impasta l'acqua, il lievito, un cucchiaino di zucchero e 100 g di farina e lascia riposare circa 30 minuti.",
+        "en": "Mix the water, yeast, a teaspoon of the sugar and 100 g of the flour and leave for about 30 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 30,
+      "original_time": "far riposare circa 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Unisci tutti gli altri ingredienti dell'impasto, lavora bene e lascia riposare circa 20 minuti.",
+        "en": "Add all the other dough ingredients, knead well and leave for about 20 minutes."
+      },
+      "actions": [
+        {
+          "action": "knead-dough",
+          "units": 1.4
+        }
+      ],
+      "passive_min": 20,
+      "original_time": "far riposare circa 20'"
+    },
+    {
+      "text": {
+        "it": "Dividi l'impasto in due. Da una parte stacca un pezzetto e fanne una pallina: sarà il centro del fiore. Dividi il pezzo più grande in 5 e stendi ognuno in un disco di 24 cm; spennella di burro fuso e sovrapponi i dischi. Stendi il quinto un po' più largo così da coprire i lati degli altri e rimboccalo sotto.",
+        "en": "Divide the dough in two. Pinch a small piece off one half and make a ball: the centre of the flower. Divide the larger piece into 5 and roll each into a 24 cm disc; brush with melted butter and stack them. Roll the fifth a little wider so it covers the sides of the others and tuck it underneath."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 5
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Trasferisci la pila sulla teglia unta e infarinata e con un coltello affilato dividila in 8 spicchi, lasciando intatto 1 cm al centro.",
+        "en": "Move the stack onto the greased, floured tray and with a sharp knife cut it into 8 wedges, leaving 1 cm uncut in the middle."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Ripeti con l'altra parte dell'impasto facendo 5 dischi più piccoli (circa 18 cm). Mettili sopra la prima pila, dividili in 8 spicchi alternati rispetto ai precedenti e metti la pallina al centro.",
+        "en": "Repeat with the other half, making 5 smaller discs (about 18 cm). Place them on top of the first stack, cut into 8 wedges alternating with the ones below, and put the ball in the centre."
+      },
+      "actions": [
+        {
+          "action": "roll-out-dough",
+          "units": 5
+        }
+      ],
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare circa 1 ora. Scalda il forno a 200 °C. Bagna con acqua, metti i semi di lino al centro e il sesamo sui petali.",
+        "en": "Let it rise for about 1 hour. Heat the oven to 200 °C. Brush with water, put flaxseeds in the centre and sesame on the petals."
+      },
+      "active_min": 3,
+      "passive_min": 60,
+      "original_time": "Far lievitare per circa 1 ora."
+    },
+    {
+      "text": {
+        "it": "Cuoci 10 minuti a 200 °C e poi 20 minuti a 180 °C. Copri se scurisce troppo.",
+        "en": "Bake for 10 minutes at 200 °C and then 20 minutes at 180 °C. Cover if it browns too much."
+      },
+      "passive_min": 30,
+      "original_time": "Cuocere 10' a 200° poi 20 a 180°."
+    }
+  ],
+  "tips": [
+    {
+      "it": "Secondo la mamma è un pane bellissimo!",
+      "en": "Mum says it is a beautiful bread!"
+    },
+    {
+      "it": "La versione di Pane in Pavo, con burro e zucchero al posto dell'olio, è la ricetta «Stella di Natale».",
+      "en": "The Pane in Pavo version, with butter and sugar instead of oil, is the \"Christmas star bread\" recipe."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/Pão flor (mia versione).doc"
+  },
+  "reviewed": false
+}

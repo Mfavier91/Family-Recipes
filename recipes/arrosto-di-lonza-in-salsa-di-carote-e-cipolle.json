@@ -1,0 +1,178 @@
+{
+  "id": "arrosto-di-lonza-in-salsa-di-carote-e-cipolle",
+  "title": {
+    "it": "Arrosto di lonza in salsa di carote e cipolle",
+    "en": "Pork loin in carrot and onion sauce"
+  },
+  "description": {
+    "it": "Lonza cotta poco e in fretta su un letto di cipolle e carote stufate, poi affettata sottile e finita di cuocere nel fondo frullato con la panna.",
+    "en": "Pork loin cooked briefly on a bed of stewed onions and carrots, then thinly sliced and finished in the blended cooking juices with cream."
+  },
+  "tags": [
+    "secondo",
+    "carne",
+    "senza-glutine"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tall-pan",
+    "immersion-blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pork-loin",
+      "grams": 950,
+      "estimated": true,
+      "original": "900/1000 g lonza di maiale",
+      "note": {
+        "it": "un trancio intero",
+        "en": "one whole piece"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 450,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2, 3 cipolle grandi"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 610,
+      "unit": "piece",
+      "estimated": true,
+      "original": "6, 7 carote medio grandi"
+    },
+    {
+      "ingredient": "white-wine",
+      "grams": 400,
+      "unit": "ml",
+      "estimated": true,
+      "original": "2 bicchieri vino bianco secco",
+      "note": {
+        "it": "secco",
+        "en": "dry"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 25,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2/3 cucchiai olio extra vergine d'oliva"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "rosmarino secco tritato (una generosa spolverata)",
+      "note": {
+        "it": "secco, tritato",
+        "en": "dried, chopped"
+      }
+    },
+    {
+      "ingredient": "thyme",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "timo essiccato solo un pizzico",
+      "note": {
+        "it": "secco",
+        "en": "dried"
+      }
+    },
+    {
+      "ingredient": "bay-leaf",
+      "grams": 1.4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "alloro (4 o 5 foglie)"
+    },
+    {
+      "ingredient": "cooking-cream",
+      "grams": 200,
+      "unit": "ml",
+      "original": "200 ml panna da cucina"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Affetta le cipolle e mettile a stufare in poco olio. Intanto pela le carote, tagliale a tocchetti e uniscile alle cipolle.",
+        "en": "Slice the onions and let them stew gently in a little oil. Meanwhile peel the carrots, cut them into chunks and add them to the onions."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 2.5
+        },
+        {
+          "action": "chop-carrot",
+          "units": 6.5
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 10
+    },
+    {
+      "text": {
+        "it": "Quando le verdure sono appassite aggiungi la carne ben salata e pepata, 4 o 5 foglie di alloro, un pizzico di timo e una generosa spolverata di rosmarino. Rosola a fuoco vivace, girando un paio di volte, per non più di 15 minuti.",
+        "en": "When the vegetables have softened, add the meat, well seasoned with salt and pepper, 4 or 5 bay leaves, a pinch of thyme and a generous sprinkling of rosemary. Brown over a high heat, turning a couple of times, for no more than 15 minutes."
+      },
+      "active_min": 15,
+      "original_time": "per non più di 15 minuti"
+    },
+    {
+      "text": {
+        "it": "Bagna con il vino, abbassa la fiamma, copri e cuoci 30 minuti, girando la carne una volta a metà. Non prolungare la cottura: la lonza troppo cotta diventa asciutta e stopposa.",
+        "en": "Pour in the wine, lower the heat, cover and cook for 30 minutes, turning the meat once halfway through. Don't overcook it: overcooked loin turns dry and stringy."
+      },
+      "active_min": 2,
+      "passive_min": 30,
+      "original_time": "coprire e cuocere 30 minuti girando il pezzo una volta a metà cottura"
+    },
+    {
+      "text": {
+        "it": "Togli la carne, mettila su un tagliere e affettala sottile; se dentro è ancora poco cotta non importa, finirà di cuocere dopo. Versa nella pentola i succhi usciti dalla carne.",
+        "en": "Lift out the meat, put it on a board and slice it thinly; if it is still underdone inside, never mind, it will finish cooking later. Pour the juices released by the meat into the pan."
+      },
+      "active_min": 8
+    },
+    {
+      "text": {
+        "it": "Togli le foglie di alloro e frulla il fondo di cottura con il frullatore a immersione. Riporta a bollore, unisci la panna e le fettine, mescola velocemente e togli dal fuoco: il calore della salsa finisce di cuocere la carne. Servi con polenta morbida e fumante.",
+        "en": "Remove the bay leaves and blend the cooking juices with an immersion blender. Bring back to the boil, add the cream and the slices, stir quickly and take off the heat: the heat of the sauce finishes cooking the meat. Serve with soft, steaming polenta."
+      },
+      "active_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "È la versione della mamma («la mia»).",
+      "en": "This is Mum's own version (\"la mia\")."
+    },
+    {
+      "it": "Le fette devono essere sottili, perché è il calore della salsa a finire la cottura.",
+      "en": "The slices must be thin, because it is the heat of the sauce that finishes the cooking."
+    },
+    {
+      "it": "Per prepararla in anticipo cuoci la carne 20-25 minuti invece di 30 e lasciala raffreddare intera nel fondo (frullato o no). Al momento di servire affettala, porta a bollore solo la salsa, unisci panna e fettine e lasciale sul fuoco 30 secondi in più del solito, perché la carne sarà fredda.",
+      "en": "To make it ahead, cook the meat for 20–25 minutes instead of 30 and let it cool whole in the cooking juices (blended or not). At serving time slice it, bring just the sauce to the boil, add the cream and slices and leave them on the heat 30 seconds longer than usual, since the meat will be cold."
+    }
+  ],
+  "source": {
+    "file": "CARNE/maiale/AAA Lonza con salsa carote cipolle (la mia).doc",
+    "credit": "Mamma"
+  },
+  "reviewed": false
+}

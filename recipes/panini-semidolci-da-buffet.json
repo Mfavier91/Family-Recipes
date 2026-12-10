@@ -1,0 +1,205 @@
+{
+  "id": "panini-semidolci-da-buffet",
+  "title": {
+    "it": "Panini semidolci da buffet (bacini)",
+    "en": "Semi-sweet buffet rolls (bacini)"
+  },
+  "description": {
+    "it": "Piccoli panini da buffet con burro e strutto, da farcire dolci o salati; restano morbidi un paio di giorni.",
+    "en": "Small buffet rolls with butter and lard, for sweet or savoury fillings; they stay soft for a couple of days."
+  },
+  "tags": [
+    "pane",
+    "forno"
+  ],
+  "servings": 110,
+  "servings_unit": {
+    "it": [
+      "panino",
+      "panini"
+    ],
+    "en": [
+      "roll",
+      "rolls"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Preimpasto",
+        "en": "Pre-dough"
+      }
+    },
+    {
+      "ingredient": "milk",
+      "grams": 500,
+      "original": "500gr latte intero",
+      "note": {
+        "it": "intero, intiepidito",
+        "en": "whole, warmed"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 12
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino malto"
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 500,
+      "original": "500 g del kg di farina W250"
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "flour-0",
+      "grams": 500,
+      "original": "1kg farina W250 (in alternativa farina 0 per pizza 12% proteine min., con buon assorbimento)",
+      "note": {
+        "it": "W250, o farina 0 per pizza con almeno 12 % di proteine",
+        "en": "W250, or type 0 pizza flour with at least 12% protein"
+      }
+    },
+    {
+      "ingredient": "egg",
+      "grams": 160,
+      "original": "160gr uova intere (ca. 3)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 80
+    },
+    {
+      "ingredient": "salt",
+      "grams": 18
+    },
+    {
+      "ingredient": "butter",
+      "grams": 100
+    },
+    {
+      "ingredient": "lard",
+      "grams": 30
+    },
+    {
+      "heading": {
+        "it": "Per lucidare",
+        "en": "For glazing"
+      }
+    },
+    {
+      "ingredient": "egg-white",
+      "to_taste": true,
+      "original": "albume battuto con pari quantità di latte"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "pari quantità di latte"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sciogli lievito e malto nel latte intiepidito, unisci 500 g di farina e lascia gonfiare circa 90 minuti.",
+        "en": "Dissolve the yeast and malt in the warm milk, mix in 500 g of flour and let it puff up for about 90 minutes."
+      },
+      "active_min": 3,
+      "passive_min": 90,
+      "original_time": "lasciamo gonfiare (ca. 90')"
+    },
+    {
+      "text": {
+        "it": "Aggiungi una manciata di farina e avvia l'impastatrice col gancio a bassa velocità. Quando l'impasto si è asciugato, unisci le uova una alla volta con un po' di zucchero e qualche cucchiaiata di farina, senza far smollare la massa. Con l'ultimo uovo aggiungi il sale.",
+        "en": "Add a handful of flour and start the mixer with the hook on low speed. When the dough has dried out, add the eggs one at a time with a little sugar and a few spoonfuls of flour, without letting the dough go slack. Add the salt with the last egg."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Aumenta la velocità e impasta finché la massa è incordata, poi aggiungi il burro e, quando si è di nuovo incordata, lo strutto. Continua a velocità sostenuta finché l'impasto è elastico, semilucido e fa il velo.",
+        "en": "Increase the speed and knead until the dough is strong, then add the butter and, once it is strong again, the lard. Keep kneading at a fairly high speed until the dough is elastic, semi-glossy and passes the windowpane test."
+      },
+      "active_min": 5,
+      "passive_min": 15
+    },
+    {
+      "text": {
+        "it": "Copri e metti a 26 °C fino al raddoppio.",
+        "en": "Cover and leave at 26 °C until doubled."
+      },
+      "passive_min": 90
+    },
+    {
+      "text": {
+        "it": "Rovescia sulla spianatoia, sgonfia l'impasto appiattendolo con le mani, dai le pieghe e copri con una ciotola rovesciata. Lascia riposare 30 minuti.",
+        "en": "Turn out onto the board, deflate the dough by flattening it with your hands, fold it and cover with an upturned bowl. Leave for 30 minutes."
+      },
+      "actions": [
+        {
+          "action": "stretch-and-fold",
+          "units": 1
+        }
+      ],
+      "passive_min": 30,
+      "original_time": "Dopo 30'"
+    },
+    {
+      "text": {
+        "it": "Porziona a 15–20 g e forma delle palline strette.",
+        "en": "Divide into 15–20 g pieces and shape into tight balls."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 110
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lascia lievitare a 28 °C fino al raddoppio.",
+        "en": "Let them rise at 28 °C until doubled."
+      },
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Lucida con albume sbattuto con altrettanto latte e cuoci a 190 °C per circa 12 minuti.",
+        "en": "Glaze with egg white beaten with the same amount of milk and bake at 190 °C for about 12 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 12,
+      "original_time": "inforniamo a 190° per ca. 12'"
+    }
+  ],
+  "tips": [
+    {
+      "it": "A mano: fai la fontana con la farina, sale e zucchero all'esterno, preimpasto e uova al centro, e impasta fino ad avere una massa elastica. Chiudi il burro morbido al centro e impasta sbattendo sulla spianatoia; ripeti con lo strutto.",
+      "en": "By hand: make a well with the flour, salt and sugar around the outside, the pre-dough and eggs in the centre, and knead until elastic. Fold the soft butter into the centre and knead, slapping the dough on the board; repeat with the lard."
+    },
+    {
+      "it": "Si mantengono morbidi un paio di giorni chiusi in contenitori ermetici.",
+      "en": "They stay soft for a couple of days in airtight containers."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani piccoli/panini dolci o semidolci/panini semidolci da buffet(Adriano).doc",
+    "credit": "Adriano"
+  },
+  "reviewed": false
+}

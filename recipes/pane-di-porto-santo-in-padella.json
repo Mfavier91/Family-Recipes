@@ -1,0 +1,166 @@
+{
+  "id": "pane-di-porto-santo-in-padella",
+  "title": {
+    "it": "Pane di Porto Santo cotto in padella",
+    "en": "Porto Santo pan-cooked bread"
+  },
+  "description": {
+    "it": "Pane di Madeira cotto sul fornello in una padella antiaderente, girandolo più volte come una frittata: niente forno, ideale in barca o d'estate.",
+    "en": "A Madeiran bread cooked on the hob in a non-stick pan, turned several times like an omelette: no oven needed, ideal on a boat or in summer."
+  },
+  "tags": [
+    "pane",
+    "vegetariano",
+    "mondo",
+    "lievito-madre"
+  ],
+  "servings": 1,
+  "servings_unit": {
+    "it": [
+      "pagnotta",
+      "pagnotte"
+    ],
+    "en": [
+      "loaf",
+      "loaves"
+    ]
+  },
+  "pan": {
+    "equipment": "frying-pan",
+    "shape": "round",
+    "d_cm": 27
+  },
+  "equipment": [
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 400,
+      "original": "400 grammi farina da pane (meglio se Manitoba)"
+    },
+    {
+      "ingredient": "rye-flour",
+      "grams": 100,
+      "original": "100 grammi di farina di segale o integrale se non disponibile",
+      "note": {
+        "it": "o integrale",
+        "en": "or wholemeal"
+      }
+    },
+    {
+      "ingredient": "coarse-salt",
+      "grams": 20,
+      "original": "20 gr di sale grosso (possibilmente di mare)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di olio di oliva extravergine"
+    },
+    {
+      "ingredient": "lard",
+      "grams": 25,
+      "original": "25 grammi di strutto (se disponibile e di gradimento)",
+      "note": {
+        "it": "facoltativo",
+        "en": "optional"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 25,
+      "unit": "piece",
+      "original": "25 grammi di lievito di birra fresco o 8 gr. di liofilizzato",
+      "note": {
+        "it": "o 8 g di lievito secco",
+        "en": "or 8 g dried yeast"
+      }
+    },
+    {
+      "ingredient": "honey",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di miele o 1/2 di zucchero"
+    },
+    {
+      "ingredient": "sourdough-starter",
+      "grams": 100,
+      "original": "100 gr. di lievito naturale (pasta madre)"
+    },
+    {
+      "ingredient": "walnuts",
+      "to_taste": true,
+      "original": "qualche gheriglio di noce (se c'è)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400,
+      "original": "400 grammi di acqua calda a 36°",
+      "note": {
+        "it": "a 36 °C",
+        "en": "at 36 °C"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "In una tazza mescola il lievito, il miele e 3 cucchiai di acqua tiepida e lascia riposare 15 minuti. Sciogli il sale nel resto dell'acqua a 36 °C.",
+        "en": "In a cup mix the yeast, honey and 3 tablespoons of lukewarm water and leave for 15 minutes. Dissolve the salt in the rest of the water at 36 °C."
+      },
+      "active_min": 3,
+      "passive_min": 15,
+      "original_time": "lasciare riposare 15 minuti"
+    },
+    {
+      "text": {
+        "it": "In un'insalatiera capiente metti le farine, l'olio, lo strutto, il lievito sciolto e l'acqua salata. Mescola per 3 minuti, poi aggiungi la pasta madre e le noci e mescola altri 3 minuti.",
+        "en": "In a large bowl put the flours, oil, lard, dissolved yeast and salted water. Stir for 3 minutes, then add the sourdough starter and walnuts and stir for 3 more minutes."
+      },
+      "active_min": 7,
+      "original_time": "Mescolare per 3 minuti … per altri 3 minuti"
+    },
+    {
+      "text": {
+        "it": "Copri con pellicola e lascia lievitare 40 minuti a 22-24 °C. L'impasto è molto liquido e appiccicoso.",
+        "en": "Cover with cling film and let it rise for 40 minutes at 22–24 °C. The dough is very wet and sticky."
+      },
+      "passive_min": 40,
+      "original_time": "Far lievitare coperto con pellicola per 40 minuti a 22- 24° di temp. ambiente"
+    },
+    {
+      "text": {
+        "it": "Infarina la superficie e versa l'impasto in una padella antiaderente a bordi alti di 26-28 cm ben infarinata. Con un cucchiaio di legno infarina i bordi dell'impasto e fai delle fossette sulla superficie.",
+        "en": "Flour the top and tip the dough into a well-floured, deep non-stick pan of 26–28 cm. With a wooden spoon flour the edges of the dough and make small dimples on top."
+      },
+      "active_min": 3
+    },
+    {
+      "text": {
+        "it": "Copri a metà con un coperchio e cuoci sul fornello più piccolo, al minimo, per 30 minuti. Capovolgi aiutandoti con il coperchio infarinato, come una frittata, e cuoci mezzo coperto altri 30 minuti. Capovolgi ancora e cuoci 15 minuti, poi un'ultima volta per altri 15. Il pane deve suonare come un tamburo.",
+        "en": "Half cover with a lid and cook on the smallest burner at the lowest heat for 30 minutes. Turn it over with the help of the floured lid, like an omelette, and cook half covered for another 30 minutes. Turn again and cook 15 minutes, then one last time for another 15. The bread should sound like a drum."
+      },
+      "active_min": 5,
+      "passive_min": 90,
+      "original_time": "cuocere … per 30 minuti … per altri 30 minuti … 15 minuti … 15 minuti (nel testo: 1h20' di cottura)"
+    }
+  ],
+  "tips": [
+    {
+      "it": "È il pane dei navigatori oceanici e dell'isola di Madeira: si usa in barca e a casa d'estate, quando non si ha voglia di accendere il forno.",
+      "en": "It is the bread of ocean sailors and of Madeira: made on boats, and at home in summer when you don't want to turn the oven on."
+    },
+    {
+      "it": "Si conserva 2-3 giorni, ma sparisce molto prima. Il testo indica 1 ora e 20 di cottura, ma la somma dei passaggi fa 1 ora e mezza.",
+      "en": "It keeps for 2–3 days, but disappears much sooner. The text gives 1 hour 20 of cooking, though the stages add up to an hour and a half."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/pani grandi/AAA Il pane di porto santo- pane cotto in padella.doc"
+  },
+  "reviewed": false
+}

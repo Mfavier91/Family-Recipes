@@ -1,0 +1,106 @@
+{
+  "id": "pita-senza-glutine-senza-lievito",
+  "title": {
+    "it": "Pita senza glutine e senza lievito",
+    "en": "Gluten-free, yeast-free pitta"
+  },
+  "description": {
+    "it": "Pita fatta solo con il mix di Felix e Cappera, acqua frizzante ghiacciata e sale, cotta nel fornetto per la pizza.",
+    "en": "Pitta made only with Felix and Cappera's mix, ice-cold sparkling water and salt, baked in a pizza oven."
+  },
+  "tags": [
+    "pane",
+    "mondo",
+    "senza-glutine",
+    "vegetariano",
+    "forno"
+  ],
+  "servings": 3,
+  "servings_unit": {
+    "it": [
+      "pita",
+      "pite"
+    ],
+    "en": [
+      "pitta",
+      "pittas"
+    ]
+  },
+  "ingredients": [
+    {
+      "recipe": "mix-per-pane-di-felix-e-cappera",
+      "grams": 150,
+      "original": "150 gr Mix farine dietoterapeutiche (è il mix di Felix e Cappera)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 140,
+      "unit": "g",
+      "original": "140 gr di acqua frizzante (si può provare anche con la birra senza glutine)",
+      "note": {
+        "it": "frizzante e ben fredda; o birra senza glutine",
+        "en": "sparkling and well chilled; or gluten-free beer"
+      }
+    },
+    {
+      "ingredient": "salt",
+      "grams": 3
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti la bottiglietta di acqua frizzante in freezer per 10 minuti, perché sia ben fredda.",
+        "en": "Put the bottle of sparkling water in the freezer for 10 minutes so it is very cold."
+      },
+      "passive_min": 10,
+      "original_time": "10 minuti in freezer"
+    },
+    {
+      "text": {
+        "it": "Impasta il mix con l'acqua e il sale e lascia riposare l'impasto coperto per circa 45 minuti.",
+        "en": "Mix the flour blend with the water and salt and let the dough rest, covered, for about 45 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 45,
+      "original_time": "lasciato riposare l'impasto coperto per circa 45 minuti"
+    },
+    {
+      "text": {
+        "it": "Dividi l'impasto in tre parti e, con altra farina e le mani, forma tre palline senza pieghe né tagli sulla superficie. Stendile a uno spessore di circa 5 mm e lasciale riposare circa 10 minuti, mentre il fornetto per la pizza si scalda bene.",
+        "en": "Divide the dough into three and, with a little more flour and your hands, shape three balls with no folds or cracks on the surface. Roll them out about 5 mm thick and let them rest for about 10 minutes while the pizza oven gets very hot."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 3
+        }
+      ],
+      "active_min": 5,
+      "passive_min": 10,
+      "original_time": "lasciato riposare 10 minuti circa"
+    },
+    {
+      "text": {
+        "it": "Cuoci le pite finché prendono colore.",
+        "en": "Bake the pittas until they colour."
+      },
+      "passive_min": 5
+    }
+  ],
+  "tips": [
+    {
+      "it": "Come dice Dario Bressanini, la superficie delle palline non deve avere pieghe o tagli, altrimenti la pita non si gonfia.",
+      "en": "As Dario Bressanini says, the surface of the balls must have no folds or cracks, or the pitta won't puff up."
+    },
+    {
+      "it": "Ottima con i falafel al forno.",
+      "en": "Great with the baked falafel."
+    }
+  ],
+  "source": {
+    "file": "lievitati senza glutine/Pita (senza lievito).doc",
+    "credit": "Cucinainsimpatia"
+  },
+  "reviewed": false
+}

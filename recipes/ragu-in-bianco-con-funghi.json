@@ -1,0 +1,155 @@
+{
+  "id": "ragu-in-bianco-con-funghi",
+  "title": {
+    "it": "Ragù in bianco con funghi",
+    "en": "White ragù with mushrooms"
+  },
+  "description": {
+    "it": "Il ragù in bianco di «Bele»: carne macinata mista con soffritto, funghi ammollati nel latte e grana, cotto a lungo. Senza dosi: ogni volta viene diverso.",
+    "en": "\"Bele's\" white ragù: mixed minced meat with a soffritto, mushrooms soaked in milk and Grana, slow-cooked. No set amounts: it comes out different every time."
+  },
+  "tags": [
+    "primo",
+    "carne"
+  ],
+  "servings": 6,
+  "equipment": [
+    "tall-pan",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "mixed-minced-meat",
+      "to_taste": true,
+      "original": "macinato misto, a vostro gusto: più è misto, meglio è"
+    },
+    {
+      "ingredient": "butter",
+      "to_taste": true,
+      "original": "burro"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio ev"
+    },
+    {
+      "ingredient": "onion",
+      "to_taste": true,
+      "original": "cipolle (tante)"
+    },
+    {
+      "ingredient": "carrot",
+      "to_taste": true,
+      "original": "carote (tante)"
+    },
+    {
+      "ingredient": "celery",
+      "to_taste": true,
+      "original": "sedano (poco)"
+    },
+    {
+      "ingredient": "white-wine",
+      "to_taste": true,
+      "original": "vino bianco se vi piace, se no un mestolo di brodo",
+      "note": {
+        "it": "o un mestolo di brodo",
+        "en": "or a ladle of stock"
+      }
+    },
+    {
+      "ingredient": "dried-mushrooms",
+      "to_taste": true,
+      "original": "dei funghi"
+    },
+    {
+      "ingredient": "milk",
+      "to_taste": true,
+      "original": "latte caldo (per i funghi) e latte o brodo per ammorbidire"
+    },
+    {
+      "ingredient": "meat-stock",
+      "to_taste": true,
+      "original": "brodo (vero, non di dado)",
+      "note": {
+        "it": "vero, non di dado",
+        "en": "real stock, not from a cube"
+      }
+    },
+    {
+      "ingredient": "parmigiano",
+      "to_taste": true,
+      "original": "una coccia di grana o parmigiano grattata",
+      "note": {
+        "it": "o grana, un pezzo grattugiato",
+        "en": "or Grana Padano, a grated chunk"
+      }
+    },
+    {
+      "ingredient": "sage",
+      "to_taste": true,
+      "original": "salvia oppure lauro oppure timo, o tutte insieme",
+      "note": {
+        "it": "oppure alloro o timo, o un mazzetto di tutte",
+        "en": "or bay or thyme, or a bouquet of all three"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Metti i funghi in ammollo nel latte caldo. Trita cipolle e carote in abbondanza e un po' di sedano.",
+        "en": "Soak the mushrooms in hot milk. Chop plenty of onions and carrots and a little celery."
+      },
+      "actions": [
+        {
+          "action": "chop-vegetables",
+          "units": 4
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 20
+    },
+    {
+      "text": {
+        "it": "Rosola la carne a fuoco vivace in un misto di burro e olio, in modo da sigillarla. Aggiungi il trito di verdure e fai rosolare bene il tutto.",
+        "en": "Brown the meat over a high heat in a mixture of butter and oil to seal it. Add the chopped vegetables and brown everything well."
+      },
+      "active_min": 15
+    },
+    {
+      "text": {
+        "it": "Sfuma con il vino bianco oppure con un mestolo di brodo. Aggiungi i funghi scolati e poi versa sul tutto il loro latte. Unisci il grana grattugiato e le erbe.",
+        "en": "Deglaze with white wine or a ladle of stock. Add the drained mushrooms, then pour their milk over everything. Stir in the grated Grana and the herbs."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Cuoci a lungo, dalle due ore in su. Quando il sugo comincia ad attaccarsi un po' alla pentola, ammorbidiscilo con un mestolo di brodo o di latte.",
+        "en": "Cook for a long time, two hours or more. Whenever the sauce starts to catch on the pan, loosen it with a ladle of stock or milk."
+      },
+      "active_min": 10,
+      "passive_min": 120,
+      "original_time": "deve cuocere un bel po' dalle due ore in sù"
+    }
+  ],
+  "tips": [
+    {
+      "it": "La ricetta originale non dà quantità: è il bello, ogni volta il risultato è diverso.",
+      "en": "The original recipe gives no amounts: that is the fun of it, the result is different every time."
+    },
+    {
+      "it": "Erbe: salvia, alloro o timo, oppure un mazzetto con tutte e tre, come preferisci.",
+      "en": "Herbs: sage, bay or thyme, or a bouquet of all three, as you like."
+    }
+  ],
+  "source": {
+    "file": "PRIMI/pasta con sugo a base di carni diverse/lospaziodistaximo.com-Il Ragù in Bianco.pdf",
+    "url": "https://lospaziodistaximo.com/2016/12/il-ragu-in-bianco.html",
+    "url_status": "dead",
+    "checked": "2026-12-09",
+    "credit": "Bele (forum Prezzemolo e Finocchio), via il blog Lo spazio di Staximo"
+  },
+  "reviewed": false
+}

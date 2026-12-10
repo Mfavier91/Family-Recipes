@@ -1,0 +1,99 @@
+{
+  "id": "sorbetto-al-limone",
+  "title": {
+    "it": "Sorbetto al limone",
+    "en": "Lemon sorbet"
+  },
+  "description": {
+    "it": "Sciroppo profumato alla scorza di limone, succo fresco e un albume, mantecato in gelatiera.",
+    "en": "A syrup infused with lemon zest, fresh juice and an egg white, churned in the ice-cream maker."
+  },
+  "tags": [
+    "dolce",
+    "vegetariano",
+    "senza-glutine"
+  ],
+  "servings": 4,
+  "equipment": [
+    "saucepan",
+    "strainer",
+    "ice-cream-maker"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lemon-zest",
+      "grams": 6,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 limoni con buccia non trattata (la buccia)"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 70,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 limoni con buccia non trattata (il succo)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 125
+    },
+    {
+      "ingredient": "water",
+      "grams": 450,
+      "unit": "ml",
+      "original": "450 cc di acqua"
+    },
+    {
+      "ingredient": "egg-white",
+      "grams": 35,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 albume"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Grattugia la buccia dei limoni e spremili.",
+        "en": "Grate the zest of the lemons and squeeze them."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "In una casseruola porta a bollore la buccia con lo zucchero e l'acqua e fai sobbollire.",
+        "en": "In a saucepan bring the zest, sugar and water to the boil and simmer."
+      },
+      "active_min": 2,
+      "passive_min": 5,
+      "original_time": "Far sobbollire per 5 minuti"
+    },
+    {
+      "text": {
+        "it": "Fuori dal fuoco unisci il succo di limone e lascia raffreddare.",
+        "en": "Off the heat add the lemon juice and leave to cool."
+      },
+      "active_min": 1,
+      "passive_min": 60
+    },
+    {
+      "text": {
+        "it": "Sbatti appena l'albume per romperlo e uniscilo al liquido. Passa tutto al colino e manteca in gelatiera.",
+        "en": "Lightly beat the egg white just to break it up and add it to the liquid. Pour everything through a strainer and churn in the ice-cream maker."
+      },
+      "actions": [
+        {
+          "action": "separate-egg",
+          "units": 1
+        }
+      ],
+      "active_min": 3,
+      "passive_min": 30
+    }
+  ],
+  "source": {
+    "file": "DOLCI/gelati/Sorbetto al limone.odt"
+  },
+  "reviewed": false
+}

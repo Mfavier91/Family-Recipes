@@ -1,0 +1,180 @@
+{
+  "id": "friselle-fatte-in-casa",
+  "title": {
+    "it": "Friselle fatte in casa",
+    "en": "Homemade friselle"
+  },
+  "description": {
+    "it": "Ciambelle di pane con farina d'orzo, tagliate a metà con lo spago e biscottate in forno: ruvide, per trattenere bene il condimento.",
+    "en": "Rings of bread made with barley flour, split in half with string and dried in the oven: rough-textured so they soak up the dressing."
+  },
+  "tags": [
+    "pane",
+    "forno",
+    "vegetariano"
+  ],
+  "servings": 2,
+  "servings_unit": {
+    "it": [
+      "teglia colma",
+      "teglie colme"
+    ],
+    "en": [
+      "full tray",
+      "full trays"
+    ]
+  },
+  "equipment": [
+    "stand-mixer",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "barley-flour",
+      "grams": 250
+    },
+    {
+      "ingredient": "manitoba-flour",
+      "grams": 250,
+      "original": "250 g di farina di forza, maggiore di W 300; oppure una farina dall'alto valore proteico"
+    },
+    {
+      "ingredient": "water",
+      "grams": 350,
+      "estimated": true,
+      "original": "350 g (circa) di acqua",
+      "note": {
+        "it": "tiepida, la quantità dipende dalla farina",
+        "en": "lukewarm; the amount depends on the flour"
+      }
+    },
+    {
+      "ingredient": "fresh-yeast",
+      "grams": 3,
+      "original": "3 g di lievito di birra fresco (in estate è più che sufficiente) 5-6 gr di inverno",
+      "note": {
+        "it": "5-6 g in inverno",
+        "en": "5–6 g in winter"
+      }
+    },
+    {
+      "ingredient": "barley-malt",
+      "grams": 7,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di malto"
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio di olio extravergine"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 4,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "1 cucchiaino di zucchero"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 10,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "2 cucchiaini di sale fino"
+    },
+    {
+      "ingredient": "flour-00",
+      "to_taste": true,
+      "original": "poca farina 00 per lo spolvero"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Mescola e setaccia le due farine con il malto nella ciotola dell'impastatrice. Fai un buco al centro, sbriciolaci il lievito, aggiungi lo zucchero e circa mezzo bicchiere di acqua tiepida presa dal totale, e mescola con un cucchiaio incorporando un po' di farina. Copri questo pastello con altra farina e lascia attivare il lievito per circa 30 minuti.",
+        "en": "Mix and sift the two flours with the malt into the mixer bowl. Make a well, crumble in the yeast, add the sugar and about half a glass of lukewarm water from the total, and stir with a spoon, drawing in a little flour. Cover this paste with more flour and let the yeast activate for about 30 minutes."
+      },
+      "active_min": 5,
+      "passive_min": 30,
+      "original_time": "lasciare attivare il lievito per circa 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Metti il sale lungo i bordi della ciotola e lavora con la foglia a bassa velocità, aggiungendo man mano l'acqua e per ultimo l'olio a filo. Aumenta piano la velocità fino a un impasto liscio, omogeneo ed elastico.",
+        "en": "Put the salt around the edge of the bowl and mix with the paddle on low speed, gradually adding the water and finally the oil in a thin stream. Slowly increase the speed until the dough is smooth, even and elastic."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Rovescia l'impasto sulla spianatoia infarinata, tira i lembi verso il centro per farne una palla, girala con la chiusura sotto e arrotondala. Mettila in una ciotola, fai un taglio a croce e lasciala lievitare fino al raddoppio nel forno spento.",
+        "en": "Turn the dough onto a floured board, pull the edges to the centre to make a ball, turn it seam side down and round it. Put it in a bowl, cut a cross on top and let it rise in the switched-off oven until doubled."
+      },
+      "active_min": 3,
+      "passive_min": 120
+    },
+    {
+      "text": {
+        "it": "Rovescia l'impasto e taglialo in pezzi più o meno regolari. Schiaccia ogni pezzo col palmo, chiudilo su se stesso dal lato lungo e allungalo rotolandolo; chiudi ogni filoncino ad anello come un tarallo.",
+        "en": "Turn out the dough and cut it into roughly even pieces. Flatten each with your palm, fold it over along the long side and roll it out into a rope; close each rope into a ring like a tarallo."
+      },
+      "actions": [
+        {
+          "action": "shape-roll",
+          "units": 16
+        }
+      ]
+    },
+    {
+      "text": {
+        "it": "Lasciale lievitare distanziate per circa 30 minuti sulle teglie coperte di carta forno, sotto un canovaccio.",
+        "en": "Let them rise, spaced apart, for about 30 minutes on trays lined with baking paper, under a tea towel."
+      },
+      "passive_min": 30,
+      "original_time": "lasciateli lievitare, distanti tra loro, per circa 30 minuti"
+    },
+    {
+      "text": {
+        "it": "Cuocile in forno statico già caldo a 200 °C per circa 20-25 minuti.",
+        "en": "Bake in a preheated conventional oven at 200 °C for about 20–25 minutes."
+      },
+      "passive_min": 22,
+      "original_time": "infornare per circa 20-25 minuti in forno già caldo"
+    },
+    {
+      "text": {
+        "it": "Tagliale senza farle raffreddare troppo: incidi ogni ciambella con un piccolo taglio orizzontale, poi dividila in due con uno spago da cucina tenuto teso tra le mani.",
+        "en": "Split them before they cool too much: make a small horizontal cut in each ring, then divide it in two with a piece of kitchen string held taut between your hands."
+      },
+      "active_min": 10
+    },
+    {
+      "text": {
+        "it": "Rimettile in forno a 100-120 °C a biscottare fino a doratura.",
+        "en": "Put them back in the oven at 100–120 °C to dry out until golden."
+      },
+      "passive_min": 60
+    }
+  ],
+  "tips": [
+    {
+      "it": "L'olio extravergine non è previsto dalla tradizione: serve a dare sapore ed elasticità.",
+      "en": "Extra virgin olive oil isn't traditional: it adds flavour and elasticity."
+    },
+    {
+      "it": "Tagliate ancora calde vengono più ruvide, e più sono ruvide meglio trattengono il condimento.",
+      "en": "Split while still warm they come out rougher, and the rougher they are, the better they hold the dressing."
+    },
+    {
+      "it": "Si conservano a lungo in scatole di latta o in sacchetti di carta o di plastica microforata.",
+      "en": "They keep for a long time in tins or in paper or micro-perforated plastic food bags."
+    }
+  ],
+  "source": {
+    "file": "PANE  Pizza Focaccia  Pan Brioches/Pizza, focaccia, salatini, grissini ecc/Friselle fatte in casa.odt"
+  },
+  "reviewed": false
+}

@@ -1,0 +1,211 @@
+{
+  "id": "canederli-di-spinaci",
+  "title": {
+    "it": "Canederli di spinaci",
+    "en": "Spinach dumplings (canederli)"
+  },
+  "description": {
+    "it": "Canederli altoatesini di pane raffermo e spinaci, serviti con parmigiano e burro nocciola.",
+    "en": "South Tyrolean dumplings of stale bread and spinach, served with Parmigiano and brown butter."
+  },
+  "tags": [
+    "primo",
+    "vegetariano"
+  ],
+  "servings": 4,
+  "equipment": [
+    "frying-pan",
+    "immersion-blender",
+    "large-pot",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "heading": {
+        "it": "Verdura",
+        "en": "Vegetables"
+      }
+    },
+    {
+      "ingredient": "onion",
+      "grams": 60
+    },
+    {
+      "ingredient": "spinach",
+      "grams": 200,
+      "original": "200 g di spinaci lessi",
+      "note": {
+        "it": "lessati",
+        "en": "boiled"
+      }
+    },
+    {
+      "heading": {
+        "it": "Impasto",
+        "en": "Dough"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 30,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 C di burro"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "milk",
+      "grams": 52,
+      "unit": "ml",
+      "original": "50 ml di latte"
+    },
+    {
+      "ingredient": "cheese",
+      "grams": 30,
+      "original": "30 g di formaggio tagliato a dadini",
+      "note": {
+        "it": "a dadini",
+        "en": "diced"
+      }
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 12,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 C di farina"
+    },
+    {
+      "ingredient": "stale-bread",
+      "grams": 150,
+      "original": "150 g di pane raffermo tagliato a dadini o di pane per canederli",
+      "note": {
+        "it": "a dadini, o pane per canederli",
+        "en": "diced, or ready-cut dumpling bread"
+      }
+    },
+    {
+      "heading": {
+        "it": "Condimento",
+        "en": "Seasoning"
+      }
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 spicchio d'aglio"
+    },
+    {
+      "ingredient": "nutmeg",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 presa di noce moscata grattugiata"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe appena macinato"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "heading": {
+        "it": "Per servire",
+        "en": "To serve"
+      }
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 30,
+      "note": {
+        "it": "grattugiato",
+        "en": "grated"
+      }
+    },
+    {
+      "ingredient": "butter",
+      "grams": 70,
+      "original": "70 g di burro nocciola",
+      "note": {
+        "it": "cotto fino al color nocciola",
+        "en": "cooked until nut-brown"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Sbuccia cipolla e aglio, tritali finemente e rosolali nel burro.",
+        "en": "Peel the onion and garlic, chop them finely and fry them gently in the butter."
+      },
+      "actions": [
+        {
+          "action": "chop-onion",
+          "units": 0.5
+        },
+        {
+          "action": "chop-garlic",
+          "units": 1
+        }
+      ],
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Trita gli spinaci, uniscili al soffritto e condiscili con sale, pepe e noce moscata. Frullali insieme alle uova.",
+        "en": "Chop the spinach, add it to the onion and season with salt, pepper and nutmeg. Blend it with the eggs."
+      },
+      "active_min": 5
+    },
+    {
+      "text": {
+        "it": "Unisci al pane gli spinaci frullati, il latte, il formaggio a dadini, la farina, sale e pepe e mescola bene. Copri e lascia riposare circa 15 minuti; intanto porta a ebollizione l'acqua salata in una pentola grande.",
+        "en": "Add the blended spinach, milk, diced cheese, flour, salt and pepper to the bread and mix well. Cover and leave to rest for about 15 minutes; meanwhile bring salted water to the boil in a large pot."
+      },
+      "active_min": 4,
+      "passive_min": 15,
+      "original_time": "Fare riposare l'impasto per circa 15 minuti coperto"
+    },
+    {
+      "text": {
+        "it": "Forma i canederli con le mani inumidite o con un cucchiaio e cuocili nell'acqua salata bollente. Intanto scalda il burro in un pentolino finché diventa color nocciola.",
+        "en": "Shape the dumplings with wet hands or a spoon and cook them in the boiling salted water. Meanwhile heat the butter in a small pan until it turns nut-brown."
+      },
+      "actions": [
+        {
+          "action": "shape-balls",
+          "units": 12
+        }
+      ],
+      "passive_min": 17.5,
+      "original_time": "Tempo di cottura: 15-20 minuti"
+    },
+    {
+      "text": {
+        "it": "Disponi i canederli su un vassoio o nei piatti e servili cosparsi di parmigiano e burro nocciola.",
+        "en": "Arrange the dumplings on a platter or on plates and serve them topped with Parmigiano and brown butter."
+      },
+      "active_min": 3
+    }
+  ],
+  "source": {
+    "file": "PRIMI/gnocchi, canederli, spaetzle, rotoli di gnocco/Canederli di spinaci.pdf",
+    "url": "https://www.altoadige-tirolo.com/canederli-di-spinaci/",
+    "url_status": "ok",
+    "checked": "2026-12-09",
+    "credit": "Hotel Plunhof (altoadige-tirolo.com)"
+  },
+  "reviewed": false
+}
