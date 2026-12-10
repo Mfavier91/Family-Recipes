@@ -107,6 +107,9 @@ Each line is one of:
 | `estimated` | `true` when the grams were worked out from a non-weight amount using [conversions](conversions.md). The page shows them as `~120 g`. |
 | `note` | Extra detail or alternatives, `{it, en}`: "o amido di mais", "fresche". |
 
+**When the original gives an exact amount (in g, kg, ml, dl or l), always use that amount**, even if the method or
+your own judgement suggests something else; explain doubts in `tips` instead. Volumes become grams through the
+ingredient's `density` (110 ml brandy = 104.5 g). Only amounts worked out from non-weight wording are `estimated`.
 When the original gives a range ("600/700 gr"), use the middle and mark it `estimated`.
 When the same ingredient appears in two parts of the recipe (flour for the dough and for the béchamel),
 use two lines under different headings.

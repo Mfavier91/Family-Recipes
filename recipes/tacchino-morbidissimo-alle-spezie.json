@@ -32,14 +32,12 @@
     {
       "ingredient": "turkey",
       "grams": 4000,
-      "estimated": true,
       "original": "un tacchino di circa 4 kg"
     },
     {
       "ingredient": "water",
       "grams": 6000,
       "unit": "ml",
-      "estimated": true,
       "original": "circa 6 litri d'acqua"
     },
     {

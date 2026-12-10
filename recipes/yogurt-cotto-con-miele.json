@@ -31,7 +31,6 @@
       "ingredient": "milk",
       "grams": 77,
       "unit": "ml",
-      "estimated": true,
       "original": "75 ml di latte intero",
       "note": {
         "it": "intero",

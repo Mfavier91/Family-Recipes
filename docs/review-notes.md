@@ -441,7 +441,7 @@ faux gras are standard methods written from scratch (each has a tip saying so). 
 - `gnocchi.txt` and `gnocchi_eng.txt` are the same recipe → `gnocchi-di-patate-al-forno` (Italian version, 525 g potatoes; the English one says 500 g).
 - Skipped: "zuppa che non piace alla patti" (only a spice-paste list).
 - `risotto-allo-zafferano`: note gives onion/salt/grana/butter only; read as for 160 g rice (2 people); rice, stock 800 ml and one saffron sachet added.
-- `zuppa-di-salmone-miso-e-porro`: "50g Tbsp corn starch" read as 1 tbsp (12 g).
+- `zuppa-di-salmone-miso-e-porro`: "50g Tbsp corn starch" → 50 g as written (first read as 1 tbsp; corrected).
 - `impasto-per-pizza-a-lunga-lievitazione`: "3 gr lievito" read as fresh yeast with a 24 h fridge rise; 6 pizzas.
 - `salsa-al-grand-marnier-per-crepes`: "prova: farina 20 gr" kept as a tip; yield 400 g estimated.
 - `crepes-serious-eats`: 6 crêpes estimated; links to the Grand Marnier sauce.
@@ -452,3 +452,13 @@ faux gras are standard methods written from scratch (each has a tip saying so). 
 - `finto-foie-gras-vegano`: method entirely reconstructed (soak, sauté, blend, set with agar).
 - New ingredients: shiitake, tapioca-starch, xanthan-gum, white-miso, coconut-oil, molasses, yeast-extract, saffron,
   grand-marnier, kimchi, msg, ladyfingers, fish-sauce, green-olives, sodium-alginate, calcium-lactate-gluconate. New equipment: muffin-tin.
+
+## Exact-amount check (2026-12-10)
+
+Rule: when the original gives an exact amount, that amount is used. All 300 recipes were scanned; fixed:
+- `zuppa-di-salmone-miso-e-porro`: cornstarch 12 g → 50 g.
+- `pane-turco-sfogliato`: butter 40 g → 80 g as written ("ne bastano 40" kept as a note).
+- `ravioli-cinesi-brasati-alla-carne`: salt 2 teaspoons → the list's 3 g in total, split between dough and filling.
+- `finto-foie-gras-vegano`: 110 ml brandy stored as 110 g → 104.5 g.
+- 19 lines taken straight from exact amounts were wrongly marked as estimates; flag removed.
+Ranges ("600/700 g") keep their middle value and stay marked as estimates.

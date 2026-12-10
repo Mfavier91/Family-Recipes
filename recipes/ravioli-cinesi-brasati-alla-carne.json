@@ -37,10 +37,14 @@
     },
     {
       "ingredient": "salt",
-      "grams": 5,
-      "unit": "tsp",
+      "grams": 1.5,
+      "unit": "g",
       "estimated": true,
-      "original": "un cucchiaino di sale"
+      "original": "un cucchiaino di sale (l'elenco ingredienti dice 3 g di sale in tutto)",
+      "note": {
+        "it": "metà dei 3 g dell'elenco ingredienti",
+        "en": "half of the 3 g in the ingredient list"
+      }
     },
     {
       "heading": {
@@ -82,10 +86,14 @@
     },
     {
       "ingredient": "salt",
-      "grams": 5,
-      "unit": "tsp",
+      "grams": 1.5,
+      "unit": "g",
       "estimated": true,
-      "original": "un cucchiaino di sale (l'elenco ingredienti dice 3 g di sale in tutto)"
+      "original": "un cucchiaino di sale (l'elenco ingredienti dice 3 g di sale in tutto)",
+      "note": {
+        "it": "metà dei 3 g dell'elenco ingredienti",
+        "en": "half of the 3 g in the ingredient list"
+      }
     },
     {
       "ingredient": "ground-ginger",
@@ -195,8 +203,8 @@
       "en": "The amount of ginger given is too much: much less is enough. If you can't find Chinese cabbage, use Savoy cabbage or chard."
     },
     {
-      "it": "L'elenco ingredienti della fonte dice 360 g di farina, 300 g di acqua e 3 g di sale, ma il procedimento usa 310 + 50 g di farina, 130 + 150 g di acqua e due cucchiaini di sale: qui si seguono le dosi del procedimento. Per la pasta più sottile cuociono prima.",
-      "en": "The source's ingredient list says 360 g flour, 300 g water and 3 g salt, but the method uses 310 + 50 g flour, 130 + 150 g water and two teaspoons of salt: the method's amounts are used here. Thinner dough cooks faster."
+      "it": "L'elenco ingredienti della fonte dice 360 g di farina, 300 g di acqua e 3 g di sale, ma il procedimento usa 310 + 50 g di farina, 130 + 150 g di acqua e un cucchiaino di sale sia nella pasta sia nel ripieno. Qui si seguono le quantità precise: le dosi di farina e acqua del procedimento e i 3 g di sale dell'elenco, divisi a metà. Per la pasta più sottile cuociono prima.",
+      "en": "The source's ingredient list says 360 g flour, 300 g water and 3 g salt, but the method uses 310 + 50 g flour, 130 + 150 g water and a teaspoon of salt in both the dough and the filling. This version keeps the exact amounts: the method's flour and water and the list's 3 g of salt, split in half. Thinner dough cooks faster."
     },
     {
       "it": "Dosi per 6 persone come antipasto o per 3-4 come piatto principale. Per un senza glutine sicuro usa anche una salsa di soia senza glutine (tamari).",

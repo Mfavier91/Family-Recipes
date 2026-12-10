@@ -89,11 +89,11 @@
     },
     {
       "ingredient": "butter",
-      "grams": 40,
+      "grams": 80,
       "original": "80 gr di burro sciolto (ne bastano 40)",
       "note": {
-        "it": "fuso, liquido ma non caldo",
-        "en": "melted, liquid but not hot"
+        "it": "fuso, liquido ma non caldo; ne bastano anche 40 g",
+        "en": "melted, liquid but not hot; 40 g is also enough"
       }
     },
     {
@@ -205,8 +205,8 @@
       "en": "The document has the note '(30 g)' next to the oil and 'weigh it' next to the sugar: perhaps much less oil can be used."
     },
     {
-      "it": "Il burro per sfogliare deve restare liquido ma non caldo; se si solidifica, scioglilo di nuovo. Ne bastano 40 g invece di 80.",
-      "en": "The butter for layering must stay liquid but not hot; if it sets, melt it again. 40 g is enough instead of 80."
+      "it": "Il burro per sfogliare deve restare liquido ma non caldo; se si solidifica, scioglilo di nuovo.",
+      "en": "The butter for layering must stay liquid but not hot; if it sets, melt it again."
     }
   ],
   "source": {

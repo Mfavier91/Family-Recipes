@@ -105,9 +105,8 @@
     },
     {
       "ingredient": "cornstarch",
-      "grams": 12,
-      "unit": "tbsp",
-      "estimated": true,
+      "grams": 50,
+      "unit": "g",
       "original": "50g Tbsp corn starch"
     },
     {
@@ -180,10 +179,6 @@
     }
   ],
   "tips": [
-    {
-      "it": "Negli appunti c'è «50g Tbsp corn starch»: probabilmente 1 cucchiaio di amido (circa 12 g); 50 g addenserebbero troppo. Da verificare.",
-      "en": "The notes say \"50g Tbsp corn starch\": probably 1 tablespoon of cornflour (about 12 g); 50 g would make it far too thick. To be checked."
-    },
     {
       "it": "Il titolo originale degli appunti è «zuppa buona».",
       "en": "The original title in the notes is \"zuppa buona\" (good soup)."

@@ -34,7 +34,6 @@
       "ingredient": "milk",
       "grams": 1030,
       "unit": "ml",
-      "estimated": true,
       "original": "1 litro di latte intero",
       "note": {
         "it": "intero",

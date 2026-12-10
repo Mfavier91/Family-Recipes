@@ -70,7 +70,6 @@
       "ingredient": "milk",
       "grams": 155,
       "unit": "ml",
-      "estimated": true,
       "original": "150 ml latte"
     },
     {
@@ -88,7 +87,6 @@
       "ingredient": "olive-oil",
       "grams": 36,
       "unit": "ml",
-      "estimated": true,
       "original": "40 ml olio extravergine d'oliva"
     }
   ],

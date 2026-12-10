@@ -59,14 +59,12 @@
       "ingredient": "olive-oil",
       "grams": 64,
       "unit": "ml",
-      "estimated": true,
       "original": "70 ml di olio extra vergine di oliva"
     },
     {
       "ingredient": "water",
       "grams": 35,
       "unit": "ml",
-      "estimated": true,
       "original": "35 ml circa di acqua tiepida"
     },
     {
