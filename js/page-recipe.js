@@ -9,7 +9,7 @@
 import { h, positive } from './dom.js';
 import { t, tr, plural, formatNumber } from './i18n.js';
 import { initPage } from './layout.js';
-import { loadIndex, loadRecipe, loadTables } from './data.js';
+import { loadIndex, loadRecipe, loadTables, PREVIEW_KEY } from './data.js';
 import { loadSettings } from './settings.js';
 import { describePan, formatGrams, formatHalves, panArea, suggestion } from './scaling.js';
 import { formatDuration, recipeTime } from './timing.js';
@@ -19,6 +19,14 @@ const DEFAULT_UNIT = { it: ['porzione', 'porzioni'], en: ['serving', 'servings']
 const app = document.getElementById('app');
 const params = new URLSearchParams(location.search);
 const id = params.get('id');
+// ?preview=1 shows the proposal the editor left in localStorage instead of a published recipe.
+const previewing = params.has('preview');
+
+function previewData() {
+  const p = JSON.parse(localStorage.getItem(PREVIEW_KEY) ?? 'null');
+  if (!p) throw Object.assign(new Error('no preview'), { status: 404 });
+  return p;
+}
 
 let recipe = null;
 let tables = null;
@@ -33,13 +41,20 @@ const scale = { mode: 'servings', servings: 1, ing: 0, amount: 1, pan: null, yie
 initPage('recipe', render);
 
 Promise.all([
-  id ? loadRecipe(id) : Promise.reject(Object.assign(new Error('no id'), { status: 404 })),
+  previewing ? Promise.resolve().then(previewData)
+    : id ? loadRecipe(id).then((r) => ({ recipe: r }))
+      : Promise.reject(Object.assign(new Error('no id'), { status: 404 })),
   loadTables(),
   loadIndex().catch(() => []),
 ])
-  .then(([r, tb, index]) => {
-    recipe = r;
-    tables = tb;
+  .then(([data, tb, index]) => {
+    recipe = data.recipe;
+    // In a preview, new ingredients and equipment from the proposal are not in the tables yet.
+    tables = {
+      ...tb,
+      ingredients: { ...tb.ingredients, ...data.added?.ingredients },
+      equipment: { ...tb.equipment, ...data.added?.equipment },
+    };
     titles = Object.fromEntries(index.map((e) => [e.id, e.title]));
     readScaleFromUrl();
   })
@@ -76,7 +91,7 @@ function readScaleFromUrl() {
 }
 
 function writeUrl() {
-  const p = new URLSearchParams({ id });
+  const p = new URLSearchParams(previewing ? { preview: '1' } : { id });
   if (scale.mode === 'servings' && scale.servings !== recipe.servings) p.set('servings', scale.servings);
   if (scale.mode === 'ingredient') { p.set('ing', scale.ing); p.set('amount', scale.amount); }
   if (scale.mode === 'pan' && scale.pan) p.set('pan', scale.pan);
@@ -141,7 +156,10 @@ function render() {
   app.replaceChildren(
     h('p', { class: 'back' }, h('a', { href: 'index.html' }, t('back'))),
     h('article', { class: 'recipe' },
+      previewing ? h('p', { class: 'banner' }, t('preview_banner')) : null,
       h('h1', {}, tr(recipe.title)),
+      previewing ? null : h('p', { class: 'edit-link' },
+        h('a', { href: `editor.html?id=${encodeURIComponent(recipe.id)}` }, `✎ ${t('edit_link')}`)),
       recipe.description ? h('p', { class: 'lead' }, tr(recipe.description)) : null,
       h('ul', { class: 'tags' }, recipe.tags.map((tag) => h('li', {}, tr(tables.tags[tag])))),
       recipe.reviewed ? null : h('span', { class: 'badge' }, t('unreviewed')),
@@ -371,7 +389,7 @@ function sourceSection() {
   let link = null;
   if (src.url) {
     const host = new URL(src.url).hostname.replace(/^www\./, '');
-    link = src.url_status === 'dead'
+    link = src.url_status === 'dead' || src.url_status === 'redirect'
       ? h('span', {}, t('source_dead', { host }))
       : h('a', { href: src.url, rel: 'noopener noreferrer', target: '_blank' }, host);
   }

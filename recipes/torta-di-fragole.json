@@ -1,37 +1,131 @@
 {
   "id": "torta-di-fragole",
-  "title": {"it": "Torta di fragole", "en": "Strawberry layer cake"},
+  "title": {
+    "it": "Torta di fragole",
+    "en": "Strawberry layer cake"
+  },
   "description": {
     "it": "Pan di spagna a tre strati con bagna di fragole, crema pasticcera e panna. Va preparata il giorno prima.",
     "en": "Three layers of sponge with strawberry syrup, pastry cream and whipped cream. Make it the day before."
   },
-  "tags": ["dolce", "senza-glutine"],
+  "tags": [
+    "dolce",
+    "senza-glutine"
+  ],
   "servings": 1,
-  "servings_unit": {"it": ["torta grandissima", "torte grandissime"], "en": ["very large cake", "very large cakes"]},
-  "pan": {"equipment": "baking-tray", "shape": "rect", "w_cm": 30, "l_cm": 40},
-  "equipment": ["baking-tray", "immersion-blender", "hand-mixer"],
+  "servings_unit": {
+    "it": [
+      "torta grandissima",
+      "torte grandissime"
+    ],
+    "en": [
+      "very large cake",
+      "very large cakes"
+    ]
+  },
+  "pan": {
+    "equipment": "baking-tray",
+    "shape": "rect",
+    "w_cm": 30,
+    "l_cm": 40
+  },
+  "equipment": [
+    "baking-tray",
+    "immersion-blender",
+    "hand-mixer"
+  ],
   "ingredients": [
-    {"heading": {"it": "Bagna di fragole", "en": "Strawberry syrup"}},
-    {"ingredient": "strawberries", "grams": 750, "original": "750 gr di fragole (metà di 1,5 kg)"},
-    {"ingredient": "sugar", "grams": 200},
-    {"ingredient": "maraschino", "grams": 50, "unit": "ml", "estimated": true,
-     "original": "1 bicchierino di maraschino o altro liquore a piacere (brandy, rum)"},
-    {"ingredient": "water", "grams": 100, "unit": "ml", "estimated": true,
-     "original": "½ bicchiere di acqua, se la bagna è molto densa",
-     "note": {"it": "solo se la bagna è molto densa", "en": "only if the syrup is very thick"}},
-    {"heading": {"it": "Farcitura", "en": "Filling"}},
-    {"recipe": "crema-pasticcera", "grams": 1000, "original": "1 kg di crema pasticcera (molto densa)"},
-    {"ingredient": "vanillin", "grams": 0.25, "unit": "piece", "estimated": true,
-     "original": "½ busta di vanillina (nella crema, a freddo)"},
-    {"ingredient": "whipping-cream", "grams": 500, "unit": "ml",
-     "original": "750 ml di panna fresca da montare (500 ml nella crema)"},
-    {"heading": {"it": "Base", "en": "Base"}},
-    {"recipe": "pan-di-spagna-senza-glutine", "grams": 850, "estimated": true, "original": "1 pan di spagna da 6 uova"},
-    {"heading": {"it": "Copertura", "en": "Topping"}},
-    {"ingredient": "whipping-cream", "grams": 250, "unit": "ml",
-     "original": "il resto dei 750 ml di panna (può essere anche più di 250 ml)"},
-    {"ingredient": "strawberries", "grams": 750, "original": "le fragole restanti"},
-    {"ingredient": "icing-sugar", "to_taste": true, "original": "zucchero a velo vanigliato (o normale)"}
+    {
+      "heading": {
+        "it": "Bagna di fragole",
+        "en": "Strawberry syrup"
+      }
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 750,
+      "original": "750 gr di fragole (metà di 1,5 kg)"
+    },
+    {
+      "ingredient": "sugar",
+      "grams": 200
+    },
+    {
+      "ingredient": "maraschino",
+      "grams": 50,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bicchierino di maraschino o altro liquore a piacere (brandy, rum)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 100,
+      "unit": "ml",
+      "estimated": true,
+      "original": "½ bicchiere di acqua, se la bagna è molto densa",
+      "note": {
+        "it": "solo se la bagna è molto densa",
+        "en": "only if the syrup is very thick"
+      }
+    },
+    {
+      "heading": {
+        "it": "Farcitura",
+        "en": "Filling"
+      }
+    },
+    {
+      "recipe": "crema-pasticcera",
+      "grams": 1000,
+      "original": "1 kg di crema pasticcera (molto densa)"
+    },
+    {
+      "ingredient": "vanillin",
+      "grams": 0.25,
+      "unit": "piece",
+      "estimated": true,
+      "original": "½ busta di vanillina (nella crema, a freddo)"
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 500,
+      "unit": "ml",
+      "original": "750 ml di panna fresca da montare (500 ml nella crema)"
+    },
+    {
+      "heading": {
+        "it": "Base",
+        "en": "Base"
+      }
+    },
+    {
+      "recipe": "pan-di-spagna-senza-glutine",
+      "grams": 850,
+      "estimated": true,
+      "original": "1 pan di spagna da 6 uova"
+    },
+    {
+      "heading": {
+        "it": "Copertura",
+        "en": "Topping"
+      }
+    },
+    {
+      "ingredient": "whipping-cream",
+      "grams": 250,
+      "unit": "ml",
+      "original": "il resto dei 750 ml di panna (può essere anche più di 250 ml)"
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 750,
+      "original": "le fragole restanti"
+    },
+    {
+      "ingredient": "icing-sugar",
+      "to_taste": true,
+      "original": "zucchero a velo vanigliato (o normale)"
+    }
   ],
   "steps": [
     {
@@ -39,7 +133,12 @@
         "it": "Il mattino del giorno prima (o la sera di due giorni prima) prepara la bagna: lava 750 g di fragole, tagliale a pezzetti, mescolale con 200 g di zucchero e mettile in frigo.",
         "en": "On the morning of the day before (or the evening two days before) make the syrup: wash 750 g of strawberries, cut them small, mix with 200 g of sugar and refrigerate."
       },
-      "actions": [{"action": "hull-strawberries", "units": 7.5}]
+      "actions": [
+        {
+          "action": "hull-strawberries",
+          "units": 7.5
+        }
+      ]
     },
     {
       "text": {
@@ -61,7 +160,12 @@
         "it": "Monta la torta. Aromatizza la bagna con un po' di liquore e, se è molto densa, allungala con mezzo bicchiere d'acqua. Monta 500 ml di panna e mescolala alla crema. Taglia il pan di spagna in 3 strati e metti il primo sul vassoio da portata. Bagnalo con 1/3 della bagna e farciscilo con metà crema; sovrapponi il secondo strato, bagnalo con un altro terzo e farciscilo con la crema rimasta; sovrapponi il terzo strato e bagnalo con la bagna restante.",
         "en": "Assemble the cake. Flavour the syrup with a little liqueur and, if very thick, thin it with half a glass of water. Whip 500 ml of cream and fold it into the pastry cream. Cut the sponge into 3 layers and put the first on the serving plate. Soak it with 1/3 of the syrup and spread with half the cream; add the second layer, soak with another third and spread with the rest of the cream; add the third layer and soak it with the remaining syrup."
       },
-      "actions": [{"action": "whip", "units": 1}],
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        }
+      ],
       "active_min": 20
     },
     {
@@ -77,7 +181,16 @@
         "it": "Poco prima di servire monta la panna rimasta (si può abbondare), zuccherala con poco zucchero a velo e coprici tutto il dolce. Decora la superficie con le fragole restanti lavate e affettate.",
         "en": "Shortly before serving, whip the remaining cream (you can use more), sweeten with a little icing sugar and cover the whole cake. Decorate the top with the remaining strawberries, washed and sliced."
       },
-      "actions": [{"action": "whip", "units": 1}, {"action": "hull-strawberries", "units": 7.5}],
+      "actions": [
+        {
+          "action": "whip",
+          "units": 1
+        },
+        {
+          "action": "hull-strawberries",
+          "units": 7.5
+        }
+      ],
       "active_min": 10
     }
   ],
@@ -91,6 +204,8 @@
       "en": "Mum's sponge is gluten-free; any standard pastry cream works, as long as it is very thick."
     }
   ],
-  "source": {"file": "DOLCI/Torte a strati farciti/Torta di fragole (contiene la ricetta del Pan di spagna).doc"},
+  "source": {
+    "file": "DOLCI/Torte a strati farciti/Torta di fragole (contiene la ricetta del Pan di spagna).doc"
+  },
   "reviewed": false
 }

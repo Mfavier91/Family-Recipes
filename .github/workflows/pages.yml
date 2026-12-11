@@ -31,7 +31,7 @@ jobs:
       - name: Assemble the site
         run: |
           mkdir _site
-          cp -r index.html recipe.html settings.html robots.txt css js data recipes images _site/
+          cp -r index.html recipe.html settings.html editor.html robots.txt css js data recipes images _site/
 
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name != 'pull_request'

@@ -35,6 +35,7 @@ function render() {
   chipsBox = h('div', { class: 'chips', role: 'group', 'aria-label': t('filter_tags') });
   resultsBox = h('div', {});
   app.replaceChildren(
+    h('p', { class: 'list-actions' }, h('a', { class: 'button', href: 'editor.html' }, t('new_recipe'))),
     h('div', { class: 'search' },
       h('input', {
         type: 'search',

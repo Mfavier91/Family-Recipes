@@ -3,15 +3,16 @@
 A website with Marco's family recipes, shared with the family and hosted on **GitHub Pages**.
 Served as static HTML, CSS and vanilla JavaScript (no frameworks, no npm, no server).
 
-Status: **skeleton built** (list, recipe and settings pages, validator, deploy workflow), not yet
-published at https://mfavier91.github.io/Family-Recipes/ (repo Mfavier91/Family-Recipes). The family collection is converted (see below). This file records the decisions and the open questions; update it
-whenever a decision changes.
+Status: **live** at https://mfavier91.github.io/Family-Recipes/ (repo Mfavier91/Family-Recipes), 300 recipes,
+with an in-site editor for proposals (see "Proposing and editing"). This file records the decisions and
+the open questions; update it whenever a decision changes.
 
 ## Commands
 
 ```bash
 python3 tools/build_index.py           # validate everything + write recipes/index.json
 python3 tools/build_index.py --check   # validate only
+python3 tools/format_data.py           # rewrite data/ and recipes/ in the canonical layout (the editor's)
 python3 -m http.server 8765            # preview at http://localhost:8765 (also "site" in .claude/launch.json)
 ```
 
@@ -100,6 +101,20 @@ Every recipe has:
   There is no real sync between devices.
 - Store everything under one versioned key (e.g. `recipes.settings.v1`) so the format can change later.
 
+### Proposing and editing (decided 2026-12-11)
+- Marco **and family** can propose new recipes and changes through the **full editor** on the site
+  (`editor.html`: every field of the format, both languages, new ingredients/equipment).
+- "Send" opens a **GitHub pull request** from the browser (one commit on a `proposta/…` branch) using
+  the editor's personal token, stored only in that browser (`recipes.github.v1`, not in the settings
+  export). Nothing goes live until Marco merges; the workflow validates every pull request.
+- Family members need a GitHub account, collaborator access and a *classic* token with `public_repo`.
+  Guide for family and Marco: [docs/EDITING.md](docs/EDITING.md).
+- When Marco asks to "complete" a proposal: check out its branch, translate/convert per the format
+  rules, run the validator, push to the same branch.
+- The editor writes recipes with `JSON.stringify(r, null, 2)` and tables with `formatTable()`; both match
+  `tools/format_data.py`. Keep the three in step, and run `format_data.py` after hand edits.
+- Not in the editor yet: photos, deleting recipes, new tags/actions.
+
 ### Not wanted (for now)
 - Family stories/origin text, printable layout, tick-off checklists, built-in timers,
   "what can I make with…" search, US/imperial units.
@@ -150,7 +165,8 @@ Every recipe has:
   and deploys to GitHub Pages. Pull requests are validated but not deployed. In the repo settings,
   Pages → Source must be **GitHub Actions**. A failing validation stops the deploy.
 - **When adding a new top-level file or folder that the site needs, add it to the `cp` line in the workflow.**
-- GitHub account exists; **repo name not chosen yet**. `gh` CLI is not installed.
+- Repo `Mfavier91/Family-Recipes` (public). `gh` CLI is not installed; Marco's token is cached in git's
+  credential helper, so `git push` works from Claude's shell.
 
 ## Photos
 
@@ -162,7 +178,7 @@ Every recipe has:
 ## Layout
 
 ```
-index.html, recipe.html, settings.html   page shells; content is built by JS
+index.html, recipe.html, settings.html, editor.html   page shells; content is built by JS
 css/style.css                            all styles (light + dark via prefers-color-scheme)
 js/dom.js        h() element builder (text only, never innerHTML) + positive() number parsing
 js/i18n.js       ALL interface strings (it + en), t() / tr() / plural() / formatNumber()
@@ -172,11 +188,13 @@ js/search.js     normalize() (must match the Python one) + filtering
 js/scaling.js    pan area, gram formatting, ≈ piece / ml suggestions
 js/timing.js     active/passive time model, duration formatting
 js/layout.js     header, navigation, language toggle; initPage()
-js/page-*.js     one module per page
+js/github.js     token storage + branch/commit/pull request through the GitHub API
+js/page-*.js     one module per page (page-editor.js = the recipe editor)
 data/            shared tables
 recipes/         one JSON per recipe (+ generated index.json)
 images/<id>/     resized photos
-tools/build_index.py
+tools/build_index.py   validator + index
+tools/format_data.py   canonical layout for data/ and recipes/
 .github/workflows/pages.yml
 robots.txt       disallow all (site is unlisted)
 ```
@@ -201,5 +219,4 @@ Recipe page URL parameters: `servings=8`, or `ing=<0-based index>&amount=<g>`, o
   When to show a pinch or spoon instead of grams is undecided.
 - Whether pan scaling should also take height/volume into account, not only base area.
 - Exact tag vocabulary (`data/tags.json` has a starter set).
-- Repo name / final URL.
-- Possible future: other family members editing (currently only Marco).
+- Photos from the editor (resize in the browser with a canvas, commit as a blob).

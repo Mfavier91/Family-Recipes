@@ -3,7 +3,8 @@
 Every recipe is one JSON file in [`recipes/`](../recipes), named after its `id`:
 `recipes/panini-al-latte.json`. The site reads these files directly; there is no database.
 
-After adding or changing a recipe, run the checker. It lists every problem and must say `OK`:
+The easiest way to add or change a recipe is the editor on the site (see [EDITING.md](EDITING.md)).
+When working on the files directly, run the checker after adding or changing a recipe. It lists every problem and must say `OK`:
 
 ```bash
 python3 tools/build_index.py
@@ -151,10 +152,10 @@ speeds** using the times each reader saved in Settings.
 
 | Field | Meaning |
 |---|---|
-| `file` | Path of the original document (kept in Dropbox, not on the site). Required in `source`. Paths starting with `Cucina/` are Marco's own notes (`Dropbox/Cucina/…`); all others are inside the shared family folder "RICETTARIO CONDIVISO". |
+| `file` | Path of the original document (kept in Dropbox, not on the site). Optional: recipes written in the editor have no original document. Paths starting with `Cucina/` are Marco's own notes (`Dropbox/Cucina/…`); all others are inside the shared family folder "RICETTARIO CONDIVISO". |
 | `url` | Web page the recipe came from, if any. |
-| `url_status` | Required with `url`: `ok`, `redirect`, `dead`, or `truncated` (the address was cut off in the printout). Dead links are shown as plain text, not as links. |
-| `checked` | Required with `url`: date of the check, `YYYY-MM-DD`. Results so far are in [link-check.md](link-check.md). |
+| `url_status` | Required with `url`: `ok`, `redirect`, `dead`, `truncated` (the address was cut off in the printout), or `unchecked` (added in the editor, not checked yet). Dead and redirected links are shown as plain text, not as links. |
+| `checked` | Required with `url` unless it is `unchecked`: date of the check, `YYYY-MM-DD`. Results so far are in [link-check.md](link-check.md). |
 | `credit` | Who the recipe comes from: "Rossanina", "Zio Piero", a blog name. Shown on the page. Use first names only for private people. |
 
 ## Shared tables

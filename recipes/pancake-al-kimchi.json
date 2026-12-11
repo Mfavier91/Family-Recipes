@@ -69,13 +69,13 @@
         "it": "Strizza il kimchi tenendo da parte il liquido, e taglialo a pezzetti. Affetta sottile la cipolla.",
         "en": "Squeeze the kimchi, keeping the liquid, and chop it. Slice the onion thinly."
       },
-      "active_min": 3,
       "actions": [
         {
           "action": "chop-onion",
           "units": 1
         }
-      ]
+      ],
+      "active_min": 3
     },
     {
       "text": {

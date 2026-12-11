@@ -1,27 +1,102 @@
 {
   "id": "vellutata-carote-zenzero-miele",
-  "title": {"it": "Vellutata di carote, zenzero e miele", "en": "Honey ginger carrot soup"},
+  "title": {
+    "it": "Vellutata di carote, zenzero e miele",
+    "en": "Honey ginger carrot soup"
+  },
   "description": {
     "it": "Crema di carote profumata allo zenzero, con limone, miele e panna acida.",
     "en": "Carrot soup scented with ginger, finished with lemon, honey and sour cream."
   },
-  "tags": ["primo", "zuppa", "vegetariano"],
+  "tags": [
+    "primo",
+    "zuppa",
+    "vegetariano"
+  ],
   "servings": 4,
-  "equipment": ["saucepan", "immersion-blender"],
+  "equipment": [
+    "saucepan",
+    "immersion-blender"
+  ],
   "ingredients": [
-    {"ingredient": "carrot", "grams": 500, "note": {"it": "fresche", "en": "fresh"}},
-    {"ingredient": "potato", "grams": 150, "unit": "piece", "estimated": true, "original": "patata media 1"},
-    {"ingredient": "spring-onion", "grams": 30, "unit": "piece", "estimated": true, "original": "cipollotto fresco 1"},
-    {"ingredient": "garlic", "grams": 4, "unit": "piece", "estimated": true, "original": "aglio 1 spicchio"},
-    {"ingredient": "fresh-ginger", "grams": 5, "unit": "g", "estimated": true, "original": "zenzero fresco 1 pezzetto di 1,5cm"},
-    {"ingredient": "lemon-juice", "grams": 15, "unit": "tbsp", "estimated": true, "original": "succo di limone 1 cucchiaio"},
-    {"ingredient": "honey", "grams": 20, "unit": "tbsp", "estimated": true, "original": "miele 1 cucchiaio",
-     "note": {"it": "di fiori o di agrumi, non troppo saporito", "en": "wildflower or citrus, nothing too strong"}},
-    {"ingredient": "olive-oil", "grams": 10, "unit": "tbsp", "estimated": true, "original": "olio d'oliva (un cucchiaio nel procedimento)"},
-    {"ingredient": "salt", "to_taste": true, "original": "sale"},
-    {"ingredient": "black-pepper", "to_taste": true, "original": "pepe"},
-    {"ingredient": "sour-cream", "grams": 60, "unit": "tbsp", "estimated": true,
-     "original": "panna acida per servire (un generoso cucchiaio a ciotola)"}
+    {
+      "ingredient": "carrot",
+      "grams": 500,
+      "note": {
+        "it": "fresche",
+        "en": "fresh"
+      }
+    },
+    {
+      "ingredient": "potato",
+      "grams": 150,
+      "unit": "piece",
+      "estimated": true,
+      "original": "patata media 1"
+    },
+    {
+      "ingredient": "spring-onion",
+      "grams": 30,
+      "unit": "piece",
+      "estimated": true,
+      "original": "cipollotto fresco 1"
+    },
+    {
+      "ingredient": "garlic",
+      "grams": 4,
+      "unit": "piece",
+      "estimated": true,
+      "original": "aglio 1 spicchio"
+    },
+    {
+      "ingredient": "fresh-ginger",
+      "grams": 5,
+      "unit": "g",
+      "estimated": true,
+      "original": "zenzero fresco 1 pezzetto di 1,5cm"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "grams": 15,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "succo di limone 1 cucchiaio"
+    },
+    {
+      "ingredient": "honey",
+      "grams": 20,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "miele 1 cucchiaio",
+      "note": {
+        "it": "di fiori o di agrumi, non troppo saporito",
+        "en": "wildflower or citrus, nothing too strong"
+      }
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 10,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "olio d'oliva (un cucchiaio nel procedimento)"
+    },
+    {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "to_taste": true,
+      "original": "pepe"
+    },
+    {
+      "ingredient": "sour-cream",
+      "grams": 60,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "panna acida per servire (un generoso cucchiaio a ciotola)"
+    }
   ],
   "steps": [
     {
@@ -29,7 +104,16 @@
         "it": "Sbuccia carote e patata e tagliale a pezzetti.",
         "en": "Peel the carrots and potato and cut them into small pieces."
       },
-      "actions": [{"action": "chop-carrot", "units": 6.5}, {"action": "peel-potato", "units": 1}]
+      "actions": [
+        {
+          "action": "chop-carrot",
+          "units": 6.5
+        },
+        {
+          "action": "peel-potato",
+          "units": 1
+        }
+      ]
     },
     {
       "text": {
@@ -64,6 +148,8 @@
       "active_min": 2
     }
   ],
-  "source": {"file": "PRIMI/primi in brodo/AAA Honey Ginger Carrot Soup.doc"},
+  "source": {
+    "file": "PRIMI/primi in brodo/AAA Honey Ginger Carrot Soup.doc"
+  },
   "reviewed": false
 }

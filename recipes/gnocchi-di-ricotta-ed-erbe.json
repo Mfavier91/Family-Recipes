@@ -1,32 +1,130 @@
 {
   "id": "gnocchi-di-ricotta-ed-erbe",
-  "title": {"it": "Gnocchi di ricotta ed erbe di campo", "en": "Ricotta and wild greens gnocchi"},
+  "title": {
+    "it": "Gnocchi di ricotta ed erbe di campo",
+    "en": "Ricotta and wild greens gnocchi"
+  },
   "description": {
     "it": "Gnocchi leggeri di ricotta e verdure, simili agli gnudi toscani, con salsa e pomodorini caramellati.",
     "en": "Light ricotta and greens gnocchi, similar to Tuscan gnudi, with tomato sauce and caramelised cherry tomatoes."
   },
-  "tags": ["primo", "vegetariano", "senza-glutine"],
+  "tags": [
+    "primo",
+    "vegetariano",
+    "senza-glutine"
+  ],
   "servings": 6,
-  "equipment": ["baking-tray", "large-pot", "frying-pan", "immersion-blender", "strainer"],
+  "equipment": [
+    "baking-tray",
+    "large-pot",
+    "frying-pan",
+    "immersion-blender",
+    "strainer"
+  ],
   "ingredients": [
-    {"heading": {"it": "Gnocchi", "en": "Gnocchi"}},
-    {"ingredient": "sheep-ricotta", "grams": 500, "note": {"it": "freschissima", "en": "very fresh"}},
-    {"ingredient": "rice-flour", "grams": 150},
-    {"ingredient": "dandelion", "grams": 150},
-    {"ingredient": "borage", "grams": 150},
-    {"ingredient": "spinach", "grams": 90},
-    {"ingredient": "wild-chicory", "grams": 90},
-    {"ingredient": "nettles", "grams": 20},
-    {"ingredient": "egg", "grams": 110, "unit": "piece", "estimated": true, "original": "2 uova"},
-    {"ingredient": "parmigiano", "grams": 50, "note": {"it": "grattugiato, in parte per servire", "en": "grated, some kept for serving"}},
-    {"ingredient": "nutmeg", "grams": 0.5, "unit": "g", "estimated": true, "original": "1 pizzico di noce moscata"},
-    {"heading": {"it": "Pomodorini e salsa", "en": "Tomatoes and sauce"}},
-    {"ingredient": "cherry-tomatoes", "grams": 1000, "original": "1 chilo di pomodori di Pachino"},
-    {"ingredient": "icing-sugar", "grams": 16, "unit": "tbsp", "estimated": true, "original": "2 cucchiai da tavola di zucchero a velo"},
-    {"ingredient": "basil", "grams": 20},
-    {"ingredient": "olive-oil", "grams": 40, "unit": "tbsp", "estimated": true, "original": "4 cucchiai da tavola di olio extravergine d'oliva"},
-    {"ingredient": "salt", "grams": 15, "unit": "tbsp", "estimated": true, "original": "1 cucchiaio da tavola di sale"},
-    {"ingredient": "black-pepper", "grams": 0.5, "unit": "g", "estimated": true, "original": "1 pizzico di pepe nero"}
+    {
+      "heading": {
+        "it": "Gnocchi",
+        "en": "Gnocchi"
+      }
+    },
+    {
+      "ingredient": "sheep-ricotta",
+      "grams": 500,
+      "note": {
+        "it": "freschissima",
+        "en": "very fresh"
+      }
+    },
+    {
+      "ingredient": "rice-flour",
+      "grams": 150
+    },
+    {
+      "ingredient": "dandelion",
+      "grams": 150
+    },
+    {
+      "ingredient": "borage",
+      "grams": 150
+    },
+    {
+      "ingredient": "spinach",
+      "grams": 90
+    },
+    {
+      "ingredient": "wild-chicory",
+      "grams": 90
+    },
+    {
+      "ingredient": "nettles",
+      "grams": 20
+    },
+    {
+      "ingredient": "egg",
+      "grams": 110,
+      "unit": "piece",
+      "estimated": true,
+      "original": "2 uova"
+    },
+    {
+      "ingredient": "parmigiano",
+      "grams": 50,
+      "note": {
+        "it": "grattugiato, in parte per servire",
+        "en": "grated, some kept for serving"
+      }
+    },
+    {
+      "ingredient": "nutmeg",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di noce moscata"
+    },
+    {
+      "heading": {
+        "it": "Pomodorini e salsa",
+        "en": "Tomatoes and sauce"
+      }
+    },
+    {
+      "ingredient": "cherry-tomatoes",
+      "grams": 1000,
+      "original": "1 chilo di pomodori di Pachino"
+    },
+    {
+      "ingredient": "icing-sugar",
+      "grams": 16,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai da tavola di zucchero a velo"
+    },
+    {
+      "ingredient": "basil",
+      "grams": 20
+    },
+    {
+      "ingredient": "olive-oil",
+      "grams": 40,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "4 cucchiai da tavola di olio extravergine d'oliva"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 15,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "1 cucchiaio da tavola di sale"
+    },
+    {
+      "ingredient": "black-pepper",
+      "grams": 0.5,
+      "unit": "g",
+      "estimated": true,
+      "original": "1 pizzico di pepe nero"
+    }
   ],
   "steps": [
     {
@@ -43,7 +141,12 @@
         "it": "Lava bene le erbe, mettile in una pentola coperta e falle bollire senza aggiungere acqua per qualche minuto. Scolale, strizzale e tritale al coltello, poi lasciale sgocciolare in un colino premendo forte.",
         "en": "Wash the greens well, put them in a covered pot and boil for a few minutes without adding water. Drain, squeeze and chop them with a knife, then press them hard in a strainer to remove the excess water."
       },
-      "actions": [{"action": "clean-greens", "units": 5}],
+      "actions": [
+        {
+          "action": "clean-greens",
+          "units": 5
+        }
+      ],
       "active_min": 5,
       "passive_min": 5,
       "original_time": "fai bollire, senza aggiungere acqua, per qualche minuto"
@@ -53,7 +156,12 @@
         "it": "In una ciotola mescola le erbe con la ricotta, le uova, due cucchiai di farina, due di parmigiano, sale, pepe e noce moscata. Aggiungi altra farina poco alla volta fino a ottenere una palla uniforme. Ricavane sei salsicciotti, tagliali a gnocchetti e passali nella farina.",
         "en": "In a bowl mix the greens with the ricotta, eggs, two spoonfuls of flour, two of Parmigiano, salt, pepper and nutmeg. Add more flour a little at a time until you have a smooth ball. Roll it into six logs, cut them into small gnocchi and dust them with flour."
       },
-      "actions": [{"action": "shape-small-pieces", "units": 9}],
+      "actions": [
+        {
+          "action": "shape-small-pieces",
+          "units": 9
+        }
+      ],
       "active_min": 5
     },
     {

@@ -8,6 +8,7 @@ import { loadSettings, saveSettings, updateSettings, sanitize, toCode, fromCode 
 import { describePan } from './scaling.js';
 import { formatDuration } from './timing.js';
 import { normalize } from './search.js';
+import { getToken, setToken, checkAccess, REPO } from './github.js';
 
 const app = document.getElementById('app');
 let tables = null;
@@ -38,7 +39,9 @@ function render() {
     equipmentSection(settings),
     pansSection(settings),
     backupSection(settings),
+    githubSection(),
   ));
+  if (location.hash === '#github') document.getElementById('github')?.scrollIntoView();
 }
 
 function say(key) {
@@ -186,4 +189,35 @@ function downloadSettings(settings) {
   const a = h('a', { href: URL.createObjectURL(blob), download: 'family-recipes-settings.json' });
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// ---------- GitHub token for proposals ----------
+
+function githubSection() {
+  const status = h('p', { role: 'status' });
+  const input = h('input', {
+    type: 'password', autocomplete: 'off', spellcheck: 'false', 'aria-label': t('gh_token'),
+    placeholder: getToken() ? t('gh_token_saved') : 'github_pat_… / ghp_…',
+  });
+  const verify = async () => {
+    status.textContent = t('loading');
+    try {
+      const { login, canPush } = await checkAccess();
+      status.textContent = t(canPush ? 'gh_ok' : 'gh_no_push', { login });
+    } catch (e) {
+      status.textContent = e.code === 'no_token' ? t('gh_none') : e.status === 401 ? t('gh_bad') : t('err_send', { msg: e.message });
+    }
+  };
+  return h('section', { id: 'github' },
+    h('h2', {}, t('gh_title')),
+    h('p', { class: 'muted' }, t('gh_help')),
+    h('p', { class: 'muted small' },
+      h('a', { href: `https://github.com/${REPO}/blob/main/docs/EDITING.md`, target: '_blank', rel: 'noopener noreferrer' }, t('gh_guide'))),
+    h('div', { class: 'actions' },
+      input,
+      h('button', { type: 'button', class: 'primary', onclick: () => { if (!input.value.trim()) return; setToken(input.value); input.value = ''; input.placeholder = t('gh_token_saved'); verify(); } }, t('gh_save')),
+      h('button', { type: 'button', onclick: verify }, t('gh_check')),
+      h('button', { type: 'button', onclick: () => { setToken(''); input.placeholder = 'github_pat_… / ghp_…'; status.textContent = t('gh_removed'); } }, t('gh_remove'))),
+    status,
+  );
 }

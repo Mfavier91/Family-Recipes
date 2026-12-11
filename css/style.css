@@ -253,3 +253,57 @@ ol.steps p { margin: 0; }
   body { font-size: 16px; }
   .ingredients li { grid-template-columns: 5.5rem 1fr; }
 }
+
+/* ---------- editor ---------- */
+
+.list-actions { display: flex; justify-content: flex-end; margin: 0 0 0.75rem; }
+.edit-link { margin: 0.2rem 0 0; font-size: 0.9rem; }
+.edit-link a { color: var(--muted); }
+.banner {
+  background: var(--accent-soft);
+  color: var(--text);
+  border-radius: var(--radius);
+  padding: 0.6rem 0.9rem;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem;
+}
+
+.editor { max-width: 52rem; }
+.editor .panel h2 { margin-bottom: 0.5rem; }
+.editor .f { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.85rem; color: var(--muted); margin: 0.35rem 0; min-width: 0; }
+.editor .f > input, .editor .f > select, .editor .f > textarea { color: var(--text); font-size: 1rem; width: 100%; }
+.editor .f.grow { flex: 1 1 14rem; }
+.editor input.num { width: 7rem; }
+.editor textarea { resize: vertical; font: inherit; }
+.editor .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 0.75rem; }
+.editor .inline { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0 0.75rem; }
+.editor label.check { display: inline-flex; align-items: center; gap: 0.4rem; margin: 0.25rem 1rem 0.25rem 0; color: var(--text); font-size: 0.95rem; cursor: pointer; }
+.editor fieldset { border: none; padding: 0; margin: 0.5rem 0 0; }
+.editor legend { font-size: 0.85rem; color: var(--muted); padding: 0; margin-bottom: 0.2rem; }
+.editor .row-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.6rem 0.8rem 0.7rem;
+  margin: 0.6rem 0;
+}
+.editor .heading-card { border-style: dashed; }
+.editor .row-head { display: flex; align-items: center; gap: 0.6rem; }
+.editor .row-head strong { font-size: 0.9rem; }
+.editor .row-tools { margin-left: auto; display: flex; gap: 0.3rem; }
+.editor .row-tools button { padding: 0.15rem 0.55rem; }
+.editor .row-tools button:disabled { opacity: 0.35; cursor: default; }
+.editor button.add { background: var(--bg); }
+.editor .step-actions { margin-top: 0.4rem; }
+.editor .eq-list { max-height: 14rem; overflow-y: auto; margin: 0.5rem 0; padding: 0.3rem 0.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); }
+.editor .eq-list label.check { display: flex; }
+.editor .send { border: 2px solid var(--accent-soft); }
+.check-errors { color: var(--accent); }
+.check-errors p, .check-warnings p { margin: 0.2rem 0; font-weight: 600; }
+.check-errors ul, .check-warnings ul { margin: 0 0 0.6rem; padding-left: 1.2rem; }
+.check-warnings { color: var(--muted); }
+.check-ok { color: var(--text); font-weight: 600; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+@media (max-width: 40rem) {
+  .editor .pair { grid-template-columns: 1fr; }
+}

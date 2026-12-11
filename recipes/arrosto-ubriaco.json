@@ -1,24 +1,78 @@
 {
   "id": "arrosto-ubriaco",
-  "title": {"it": "Arrosto ubriaco di coppa", "en": "Drunken pork neck roast"},
+  "title": {
+    "it": "Arrosto ubriaco di coppa",
+    "en": "Drunken pork neck roast"
+  },
   "description": {
     "it": "Coppa di maiale cotta lentamente nello spumante, con il sugo addensato frullando patata e cipolla.",
     "en": "Pork neck slowly braised in sparkling wine, with a sauce thickened by blending the potato and onion."
   },
-  "tags": ["secondo", "carne"],
+  "tags": [
+    "secondo",
+    "carne"
+  ],
   "servings": 4,
-  "equipment": ["tall-pan", "immersion-blender"],
+  "equipment": [
+    "tall-pan",
+    "immersion-blender"
+  ],
   "ingredients": [
-    {"ingredient": "coppa-roast", "grams": 650, "estimated": true, "original": "arrosto di coppa di maiale da 600/700 gr"},
-    {"ingredient": "sparkling-wine", "grams": 740, "unit": "ml", "estimated": true, "original": "1 bottiglia di spumante brut o vino bianco"},
-    {"ingredient": "onion", "grams": 120, "unit": "piece", "estimated": true, "original": "1 cipolla media"},
-    {"ingredient": "potato", "grams": 150, "unit": "piece", "estimated": true, "original": "1 patata media"},
-    {"ingredient": "rosemary", "to_taste": true, "original": "rosmarino (un paio di rametti)"},
-    {"ingredient": "olive-oil", "to_taste": true, "original": "olio"},
-    {"ingredient": "salt", "grams": 5, "unit": "tsp", "estimated": true, "original": "sale (un cucchiaino)"},
-    {"ingredient": "flour-00", "grams": 24, "unit": "tbsp", "estimated": true,
-     "original": "2 cucchiai di farina o amido di mais (per la quantità dipende da quanto è liquido il sugo)",
-     "note": {"it": "o amido di mais, secondo quanto è liquido il sugo", "en": "or cornflour, depending on how runny the sauce is"}}
+    {
+      "ingredient": "coppa-roast",
+      "grams": 650,
+      "estimated": true,
+      "original": "arrosto di coppa di maiale da 600/700 gr"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "grams": 740,
+      "unit": "ml",
+      "estimated": true,
+      "original": "1 bottiglia di spumante brut o vino bianco"
+    },
+    {
+      "ingredient": "onion",
+      "grams": 120,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 cipolla media"
+    },
+    {
+      "ingredient": "potato",
+      "grams": 150,
+      "unit": "piece",
+      "estimated": true,
+      "original": "1 patata media"
+    },
+    {
+      "ingredient": "rosemary",
+      "to_taste": true,
+      "original": "rosmarino (un paio di rametti)"
+    },
+    {
+      "ingredient": "olive-oil",
+      "to_taste": true,
+      "original": "olio"
+    },
+    {
+      "ingredient": "salt",
+      "grams": 5,
+      "unit": "tsp",
+      "estimated": true,
+      "original": "sale (un cucchiaino)"
+    },
+    {
+      "ingredient": "flour-00",
+      "grams": 24,
+      "unit": "tbsp",
+      "estimated": true,
+      "original": "2 cucchiai di farina o amido di mais (per la quantità dipende da quanto è liquido il sugo)",
+      "note": {
+        "it": "o amido di mais, secondo quanto è liquido il sugo",
+        "en": "or cornflour, depending on how runny the sauce is"
+      }
+    }
   ],
   "steps": [
     {
@@ -26,7 +80,16 @@
         "it": "Pela patata e cipolla e tagliale in 4 pezzi. In un tegame ampio a bordi alti falle dorare in un filo d'olio.",
         "en": "Peel the potato and onion and cut each into 4. In a wide, deep pan, brown them in a little oil."
       },
-      "actions": [{"action": "peel-potato", "units": 1}, {"action": "chop-onion", "units": 1}]
+      "actions": [
+        {
+          "action": "peel-potato",
+          "units": 1
+        },
+        {
+          "action": "chop-onion",
+          "units": 1
+        }
+      ]
     },
     {
       "text": {
@@ -68,6 +131,8 @@
       "active_min": 10
     }
   ],
-  "source": {"file": "CARNE/maiale/AAA arrosto di coppa ubriaco.doc"},
+  "source": {
+    "file": "CARNE/maiale/AAA arrosto di coppa ubriaco.doc"
+  },
   "reviewed": false
 }

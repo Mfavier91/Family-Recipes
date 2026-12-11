@@ -41,7 +41,7 @@
   },
   "aquafaba": {
     "name": {"it": "Aquafaba (acqua di cottura dei ceci)", "en": "Aquafaba (chickpea cooking water)"},
-    "density": 1.0
+    "density": 1
   },
   "artichoke": {
     "name": {"it": "Carciofi", "en": "Artichokes"},
@@ -331,7 +331,7 @@
   },
   "coffee": {
     "name": {"it": "Caffè (espresso)", "en": "Coffee (espresso)"},
-    "density": 1.0,
+    "density": 1,
     "piece_g": 30,
     "piece": {"it": ["tazzina", "tazzine"], "en": ["espresso cup", "espresso cups"]},
     "tbsp_g": 15
@@ -354,7 +354,7 @@
   },
   "cooking-cream": {
     "name": {"it": "Panna da cucina", "en": "Cooking cream"},
-    "density": 1.0,
+    "density": 1,
     "tbsp_g": 15
   },
   "coppa-roast": {
@@ -594,7 +594,7 @@
   },
   "grand-marnier": {
     "name": {"it": "Grand Marnier", "en": "Grand Marnier"},
-    "density": 1.0,
+    "density": 1,
     "tbsp_g": 15
   },
   "grapefruit": {
@@ -732,7 +732,7 @@
   },
   "limoncello": {
     "name": {"it": "Limoncello", "en": "Limoncello"},
-    "density": 1.0,
+    "density": 1,
     "tbsp_g": 15
   },
   "liquorice": {
@@ -755,7 +755,7 @@
   },
   "maraschino": {
     "name": {"it": "Maraschino (o brandy, rum)", "en": "Maraschino (or brandy, rum)"},
-    "density": 1.0,
+    "density": 1,
     "tbsp_g": 15
   },
   "marjoram": {
@@ -766,7 +766,7 @@
   },
   "marsala": {
     "name": {"it": "Marsala", "en": "Marsala"},
-    "density": 1.0,
+    "density": 1,
     "tbsp_g": 15
   },
   "mascarpone": {
@@ -778,7 +778,7 @@
   },
   "meat-stock": {
     "name": {"it": "Brodo di carne", "en": "Meat stock"},
-    "density": 1.0
+    "density": 1
   },
   "melon": {
     "name": {"it": "Melone", "en": "Melon"},
@@ -1182,7 +1182,7 @@
   "sour-cream": {
     "name": {"it": "Panna acida", "en": "Sour cream"},
     "tbsp_g": 15,
-    "density": 1.0
+    "density": 1
   },
   "sourdough-starter": {
     "name": {"it": "Lievito madre (pasta madre)", "en": "Sourdough starter"}
@@ -1328,7 +1328,7 @@
   },
   "vegetable-stock": {
     "name": {"it": "Brodo vegetale", "en": "Vegetable stock"},
-    "density": 1.0
+    "density": 1
   },
   "vinegar": {
     "name": {"it": "Aceto di vino", "en": "Wine vinegar"},
@@ -1342,13 +1342,13 @@
   },
   "water": {
     "name": {"it": "Acqua", "en": "Water"},
-    "density": 1.0,
+    "density": 1,
     "tbsp_g": 15,
     "tsp_g": 5
   },
   "whipping-cream": {
     "name": {"it": "Panna fresca da montare", "en": "Whipping cream"},
-    "density": 1.0,
+    "density": 1,
     "tbsp_g": 15
   },
   "white-beans": {

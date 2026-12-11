@@ -91,13 +91,13 @@
         "it": "Sbatti i tuorli con il latticello e il burro fuso.",
         "en": "Whisk the yolks with the buttermilk and melted butter."
       },
-      "active_min": 3,
       "actions": [
         {
           "action": "separate-egg",
           "units": 2
         }
-      ]
+      ],
+      "active_min": 3
     },
     {
       "text": {

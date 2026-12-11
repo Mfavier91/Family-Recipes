@@ -30,7 +30,7 @@ RECIPE_REQUIRED = {"id", "title", "tags", "servings", "ingredients", "steps", "r
 INGREDIENT_KEYS = {"ingredient", "recipe", "grams", "to_taste", "unit", "original", "estimated", "note"}
 STEP_KEYS = {"text", "actions", "active_min", "passive_min", "original_time"}
 SOURCE_KEYS = {"file", "url", "url_status", "checked", "credit"}
-URL_STATUSES = {"ok", "redirect", "dead", "truncated"}
+URL_STATUSES = {"ok", "redirect", "dead", "truncated", "unchecked"}  # "unchecked": added in the editor
 # Unit used for the "≈ …" suggestion, and the ingredient-table field it needs.
 UNITS = {"piece": "piece_g", "tbsp": "tbsp_g", "tsp": "tsp_g", "ml": "density", "g": None}
 PAN_KEYS = {"equipment", "shape", "d_cm", "w_cm", "l_cm"}
@@ -285,8 +285,10 @@ def check_recipe(path, r, tables, errors):
         errors.append(f"{w}: 'tips' must be a list of texts with non-empty 'it' and 'en'")
     if "source" in r:
         src = r["source"]
-        if not isinstance(src, dict) or not isinstance(src.get("file"), str) or not src["file"].strip():
-            errors.append(f"{w}: 'source' needs 'file' (path of the original document)")
+        if not isinstance(src, dict) or not src:
+            errors.append(f"{w}: 'source' must be an object with at least one field")
+        elif "file" in src and not (isinstance(src["file"], str) and src["file"].strip()):
+            errors.append(f"{w}: source 'file' must be the path of the original document")
         else:
             unknown_keys(src, SOURCE_KEYS, f"{w} source", errors)
             if "url" in src:
@@ -294,8 +296,9 @@ def check_recipe(path, r, tables, errors):
                     errors.append(f"{w}: source 'url' must start with http:// or https://")
                 if src.get("url_status") not in URL_STATUSES:
                     errors.append(f"{w}: source with a 'url' needs 'url_status': {', '.join(sorted(URL_STATUSES))}")
-                if not (isinstance(src.get("checked"), str) and re.match(r"^\d{4}-\d{2}-\d{2}$", src["checked"])):
-                    errors.append(f"{w}: source with a 'url' needs 'checked' as YYYY-MM-DD")
+                if src.get("url_status") != "unchecked" and not (
+                        isinstance(src.get("checked"), str) and re.match(r"^\d{4}-\d{2}-\d{2}$", src["checked"])):
+                    errors.append(f"{w}: source with a checked 'url' needs 'checked' as YYYY-MM-DD")
             elif "url_status" in src or "checked" in src:
                 errors.append(f"{w}: 'url_status' and 'checked' only go with a source 'url'")
             if "credit" in src and not (isinstance(src["credit"], str) and src["credit"].strip()):

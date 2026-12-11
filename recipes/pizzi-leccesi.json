@@ -96,13 +96,13 @@
         "it": "Metti nel recipiente tutti gli ingredienti del preparato e mescolali bene, poi unisci il lievito e il chilo di farina. Impasta a mano, aggiungendo acqua o farina fino alla giusta consistenza.",
         "en": "Put all the ingredients of the flavouring mix in the bowl and mix well, then add the yeast and the kilo of flour. Knead by hand, adding water or flour until the texture is right."
       },
-      "active_min": 5,
       "actions": [
         {
           "action": "knead-dough",
           "units": 2
         }
-      ]
+      ],
+      "active_min": 5
     },
     {
       "text": {
