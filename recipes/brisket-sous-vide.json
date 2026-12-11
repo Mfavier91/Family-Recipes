@@ -29,20 +29,18 @@
       "original": "Punta di Petto Bovina"
     },
     {
-      "heading": {
-        "it": "Rub",
-        "en": "Rub"
-      }
-    },
-    {
       "ingredient": "salt",
-      "grams": 20,
-      "unit": "g",
-      "estimated": true,
+      "to_taste": true,
       "original": "4 parti Sale fino",
       "note": {
         "it": "fino",
         "en": "fine"
+      }
+    },
+    {
+      "heading": {
+        "it": "Rub",
+        "en": "Rub"
       }
     },
     {
@@ -63,8 +61,8 @@
   "steps": [
     {
       "text": {
-        "it": "Mescola le spezie del rub, strofinale su tutta la superficie della carne e mettila sottovuoto. Lasciala in frigorifero 4-12 ore, così il sale penetra e le spezie la insaporiscono (dry brining).",
-        "en": "Mix the rub, rub it all over the meat and vacuum-seal it. Leave it in the fridge for 4–12 hours so the salt penetrates and the spices flavour it (dry brining)."
+        "it": "Sala la carne su tutta la superficie. Poi mescola le spezie del rub, strofinale sulla carne e mettila sottovuoto. Lasciala in frigorifero 4-12 ore, così il sale penetra e le spezie la insaporiscono (dry brining).",
+        "en": "Salt the meat all over. Then mix the rub, rub it over the meat and vacuum-seal it. Leave it in the fridge for 4–12 hours so the salt penetrates and the spices flavour it (dry brining)."
       },
       "active_min": 10,
       "passive_min": 480,
@@ -106,8 +104,8 @@
   ],
   "tips": [
     {
-      "it": "Il rub è dato in parti: qui 1 parte = 5 g, circa quanto serve per 2 kg di carne (sale intorno all'1 % del peso). Il documento non dà il peso della carne né le porzioni: sono stimati.",
-      "en": "The rub is given in parts: here 1 part = 5 g, roughly enough for 2 kg of meat (salt about 1% of its weight). The document gives neither the meat weight nor the servings: both are estimates."
+      "it": "Il rub è dato in parti: qui 1 parte = 5 g, circa quanto serve per 2 kg di carne. Nell'originale il sale faceva parte del rub (4 parti, cioè 20 g, circa l'1 % del peso della carne): ora si mette a parte, a piacere. Il documento non dà il peso della carne né le porzioni: sono stimati.",
+      "en": "The rub is given in parts: here 1 part = 5 g, roughly enough for 2 kg of meat. In the original the salt was part of the rub (4 parts, i.e. 20 g, about 1% of the meat's weight): it is now added separately, to taste. The document gives neither the meat weight nor the servings: both are estimates."
     }
   ],
   "source": {

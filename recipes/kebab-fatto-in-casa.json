@@ -48,18 +48,16 @@
       "grams": 200
     },
     {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "1 cucchiaio di sale"
+    },
+    {
       "ingredient": "cumin",
       "grams": 6,
       "unit": "tbsp",
       "estimated": true,
       "original": "1 cucchiaio di cumino"
-    },
-    {
-      "ingredient": "salt",
-      "grams": 15,
-      "unit": "tbsp",
-      "estimated": true,
-      "original": "1 cucchiaio di sale"
     },
     {
       "ingredient": "thyme",
@@ -172,8 +170,8 @@
   "steps": [
     {
       "text": {
-        "it": "Mescola tutte le spezie in una ciotola. Su un foglio di pellicola disponi le fette di filetto accostate, a formare un rettangolo, e spolverale con metà delle spezie. Distribuisci sopra la carne macinata e cospargila con le spezie rimaste.",
-        "en": "Mix all the spices in a bowl. On a sheet of cling film lay the fillet slices side by side to form a rectangle and dust with half the spices. Spread the minced veal on top and sprinkle with the remaining spices."
+        "it": "Mescola tutte le spezie in una ciotola. Su un foglio di pellicola disponi le fette di filetto accostate, a formare un rettangolo: prima salale, poi spolverale con metà delle spezie. Distribuisci sopra la carne macinata, salala e cospargila con le spezie rimaste.",
+        "en": "Mix all the spices in a bowl. On a sheet of cling film lay the fillet slices side by side to form a rectangle: salt them first, then dust with half the spices. Spread the minced veal on top, salt it and sprinkle with the remaining spices."
       },
       "active_min": 10
     },
@@ -213,6 +211,10 @@
     {
       "it": "Il documento rimanda a un video. Per la salsa allo yogurt puoi usare quella dei falafel al forno.",
       "en": "The document refers to a video. For the yoghurt sauce you can use the one from the baked falafel."
+    },
+    {
+      "it": "Nell'originale il sale (1 cucchiaio, circa 15 g) era mescolato alle spezie: ora si mette a parte, a piacere, prima delle spezie.",
+      "en": "In the original the salt (1 tablespoon, about 15 g) was mixed with the spices: it is now added separately, to taste, before the spices."
     }
   ],
   "source": {

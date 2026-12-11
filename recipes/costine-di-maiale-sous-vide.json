@@ -33,6 +33,15 @@
       }
     },
     {
+      "ingredient": "salt",
+      "to_taste": true,
+      "original": "12 parti Sale fino (rub piccantino) / 4 parti Sale fino (rub classico)",
+      "note": {
+        "it": "fino",
+        "en": "fine"
+      }
+    },
+    {
       "heading": {
         "it": "Rub piccantino (in alternativa al classico)",
         "en": "Spicy rub (or use the classic one)"
@@ -55,17 +64,6 @@
       "unit": "g",
       "estimated": true,
       "original": "16 parti Zucchero di canna"
-    },
-    {
-      "ingredient": "salt",
-      "grams": 12,
-      "unit": "g",
-      "estimated": true,
-      "original": "12 parti Sale fino",
-      "note": {
-        "it": "fino",
-        "en": "fine"
-      }
     },
     {
       "ingredient": "mustard-seeds",
@@ -116,17 +114,6 @@
       }
     },
     {
-      "ingredient": "salt",
-      "grams": 16,
-      "unit": "g",
-      "estimated": true,
-      "original": "4 parti Sale fino",
-      "note": {
-        "it": "fino",
-        "en": "fine"
-      }
-    },
-    {
       "ingredient": "garlic-powder",
       "grams": 8,
       "unit": "g",
@@ -162,8 +149,8 @@
     },
     {
       "text": {
-        "it": "Strofina il rub su tutta la superficie delle costine e mettile sottovuoto. Lasciale in frigorifero 4-12 ore, così il sale penetra nella carne e le spezie la insaporiscono (dry brining).",
-        "en": "Rub the spice mix all over the ribs and vacuum-seal them. Leave them in the fridge for 4–12 hours so the salt penetrates the meat and the spices flavour it (dry brining)."
+        "it": "Sala le costine su tutta la superficie, poi strofinaci sopra il rub e mettile sottovuoto. Lasciale in frigorifero 4-12 ore, così il sale penetra nella carne e le spezie la insaporiscono (dry brining).",
+        "en": "Salt the ribs all over, then rub the spice mix over them and vacuum-seal them. Leave them in the fridge for 4–12 hours so the salt penetrates the meat and the spices flavour it (dry brining)."
       },
       "active_min": 10,
       "passive_min": 480,
@@ -205,8 +192,8 @@
   ],
   "tips": [
     {
-      "it": "Il rub è dato in parti: qui 1 parte = 1 g per il piccantino e 4 g per il classico, cioè circa quanto serve per un costato da 1,5 kg (sale intorno all'1 % del peso della carne). Le dosi non dipendono dalla quantità di costine: conviene prepararne molto e conservare quello che avanza.",
-      "en": "The rub is given in parts: here 1 part = 1 g for the spicy rub and 4 g for the classic one, roughly what a 1.5 kg rack needs (salt about 1% of the meat's weight). The amounts don't depend on the quantity of ribs: it's worth making plenty and keeping what's left."
+      "it": "Il rub è dato in parti: qui 1 parte = 1 g per il piccantino e 4 g per il classico, cioè circa quanto serve per un costato da 1,5 kg. Nell'originale il sale faceva parte del rub (12 g nel piccantino, 16 g nel classico, intorno all'1 % del peso della carne): ora si mette a parte, a piacere. Le dosi non dipendono dalla quantità di costine: conviene prepararne molto e conservare quello che avanza.",
+      "en": "The rub is given in parts: here 1 part = 1 g for the spicy rub and 4 g for the classic one, roughly what a 1.5 kg rack needs. In the original the salt was part of the rub (12 g in the spicy one, 16 g in the classic one, about 1% of the meat's weight): it is now added separately, to taste. The amounts don't depend on the quantity of ribs: it's worth making plenty and keeping what's left."
     },
     {
       "it": "Si usano le due ricette di rub in alternativa, non insieme.",
